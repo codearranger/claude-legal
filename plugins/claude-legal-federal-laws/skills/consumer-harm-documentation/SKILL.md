@@ -15,8 +15,7 @@ description: >
   scaffolds. Composes with consumer-report-ordering, consumer-
   credit-disputes, consumer-report-accuracy, consumer-credit-
   monitoring, state *-consumer-debt bundles, and state *-pro-se.
-version: 0.1.2
-version: 0.1.1
+version: 0.1.3
 ---
 
 # Consumer Harm Documentation & Evidence
