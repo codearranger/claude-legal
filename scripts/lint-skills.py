@@ -168,6 +168,8 @@ def parse(path: Path) -> Skill:
 # ---------------------------------------------------------------------------
 
 DESC_MAX_CHARS = 1024
+XML_TAG_RE = re.compile(r"<[A-Za-z/][^>]*>")
+PLUGIN_DESC_MAX_CHARS = 500
 
 
 def check(skill: Skill) -> list[str]:
@@ -178,6 +180,12 @@ def check(skill: Skill) -> list[str]:
 
     for key in sorted(REQUIRED_KEYS - skill.keys):
         errors.append(f"missing required key: {key}")
+
+    # Duplicate top-level keys make strict YAML parsers reject the whole
+    # frontmatter block (claude.ai upload: "duplicate key").
+    all_keys = TOP_KEY_RE.findall(skill.frontmatter)
+    for key in sorted({k for k in all_keys if all_keys.count(k) > 1}):
+        errors.append(f"duplicate frontmatter key: {key}")
 
     if skill.name_value and skill.name_value != skill.dir_name:
         errors.append(
@@ -190,6 +198,12 @@ def check(skill: Skill) -> list[str]:
         if dlen > DESC_MAX_CHARS:
             errors.append(
                 f"description too long: {dlen} chars (max {DESC_MAX_CHARS})"
+            )
+
+        # claude.ai rejects descriptions containing XML-like tags.
+        if XML_TAG_RE.search(skill.description_decoded):
+            errors.append(
+                "description contains an XML-like <tag> (not allowed by claude.ai)"
             )
 
     # Check 5: semver version
@@ -314,6 +328,13 @@ def check_marketplace(plugins_root: Path) -> list[str]:
         pname = entry.get("name", "")
         source = entry.get("source", "")
         manifest_names.add(pname)
+
+        pdesc = entry.get("description", "")
+        if len(pdesc) > PLUGIN_DESC_MAX_CHARS:
+            errors.append(
+                f"marketplace.json: plugin '{pname}' description is {len(pdesc)} "
+                f"chars (max {PLUGIN_DESC_MAX_CHARS})"
+            )
 
         # Resolve source relative to repo root
         if source.startswith("./"):

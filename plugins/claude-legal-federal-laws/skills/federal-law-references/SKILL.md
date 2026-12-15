@@ -12,11 +12,11 @@ description: >
   "automatic stay 362", "discharge 727", "UCC 9-609", "UCC 3-302",
   "holder in due course", "ADA Title III text", "federal statute
   text". Also the fallback for every state plugin's
-  `<state>-law-references` skill when its `federal-debt-laws/`,
+  law-references skill (e.g. wa-law-references) when its `federal-debt-laws/`,
   `federal-bankruptcy/`, or `ucc-model/` directory is missing or a
   dangling link (some install methods, such as a git-subdir
   marketplace entry, copy only the state plugin's own folder).
-version: 0.1.0
+version: 0.1.1
 ---
 
 # Federal Law References

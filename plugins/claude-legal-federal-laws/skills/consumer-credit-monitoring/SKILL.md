@@ -15,8 +15,7 @@ description: >
   checklists. Composes with consumer-report-ordering, consumer-
   credit-disputes, consumer-report-accuracy, consumer-harm-
   documentation, state *-consumer-debt bundles, and state *-pro-se.
-version: 0.1.3
-version: 0.1.2
+version: 0.1.4
 ---
 
 # Consumer Credit Monitoring & Strategy
