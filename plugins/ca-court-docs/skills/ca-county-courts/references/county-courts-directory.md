@@ -263,53 +263,58 @@ and trade secret claims.
 
 **Website**: **https://www.alameda.courts.ca.gov**
 **Population**: ~1.7 million (includes Oakland, Berkeley, Fremont)
+**Dedicated skill**: `ca-alameda` (full detail; verified 2026-12-19)
 
 ### Main courthouse
 
 | Item | Detail |
 |------|--------|
-| **René C. Davidson Courthouse** | 1225 Fallon St., Oakland 94612 |
-| **Civil Division clerk** | (510) 267-6930 |
-| **Hours** | Mon-Fri 8:30 a.m.-4:00 p.m. |
+| **René C. Davidson Courthouse** | 1225 Fallon St., Oakland 94612 (civil clerk Room 109) |
+| **Civil clerk** | (510) 267-6911 |
+| **Clerk hours** | Mon-Thu 8:30 a.m.-3:00 p.m.; Fri 8:30 a.m.-2:00 p.m. (drop box until 4:00 p.m.) |
 
-### Branch locations
+### Other locations (civil-relevant)
 
-| Branch | Address | Civil types |
+| Location | Address | Civil types |
 |--------|---------|-------------|
-| George E. McDonald Hall of Justice | 24405 Amador St., Hayward 94544 | Unlimited / limited civil (Hayward prefix: HG) |
-| Wiley W. Manuel Courthouse | 661 Washington St., Oakland 94607 | Criminal; some civil |
-| Fremont Hall of Justice | 39439 Paseo Padre Pkwy., Fremont 94538 | Limited civil |
-| Berkeley Courthouse | 2120 Martin Luther King Jr. Way, Berkeley 94704 | Limited civil, small claims |
+| Oakland Administration Building | 1221 Oak St., Oakland 94612 | Civil Direct Calendar and Complex depts. 14-25 |
+| Hayward Hall of Justice | 24405 Amador St., Hayward 94544 | Civil; Dept. 511 master calendar (UD, small claims, civil harassment); all family law |
+| Berkeley Courthouse | 2120 Martin Luther King Jr. Way, Berkeley 94704 | Probate, conservatorships, guardianships |
+| George E. McDonald Hall of Justice | 2233 Shore Line Dr., Alameda 94501 | Civil settlement conferences |
+| Wiley W. Manuel Courthouse | 661 Washington St., Oakland 94607 | Mainly criminal / traffic |
+
+Fremont Hall of Justice and East County Hall of Justice (Dublin)
+now hear criminal and traffic only.
 
 ### eFiling
 
-- **Platform**: File & ServeXpress (NOT Tyler Odyssey)
-- **Portal**: **https://www.fileandservexpress.com/**
-- **Important difference**: Alameda uses File & ServeXpress,
-  same vendor as San Francisco — distinct from the Tyler
-  Odyssey platform used by most other California counties
+- **Platform**: eCourt (Journal Technologies), filed through any
+  court-approved EFSP: **https://www.alameda.courts.ca.gov/e-filing-service-providers**
+- Mandatory for represented parties in all civil case types
+  (Local Rule 3.27); File & ServeXpress is not on the approved list
 
 ### Case numbers
 
-| Location | Prefix | Example |
+| Era | Format | Example |
 |----------|--------|---------|
-| René C. Davidson (Oakland) | `RG` + 2-digit year + seq. | `RG24123456` |
-| Hayward | `HG` + 2-digit year + seq. | `HG24123456` |
+| eCourt (since Oct. 12, 2021) | 2-digit year + `CV` + seq. | `25CV154211` |
+| Legacy | `RG` (Oakland) / `HG` (Hayward) + year + seq. | `RG21012345` |
 
 ### Tentative rulings
 
-Posted by 1:30 p.m. day before at alameda.courts.ca.gov.
-Dept. 1 (law and motion). Contest by 4:00 p.m. to Dept. 1
-clerk.
+Local Rule 3.30(d): generally available by 4:00 p.m. two court
+days before the hearing and no later than 3:00 p.m. the court day
+before, on the eCourt Public Portal. Contest through the portal
+and notify all parties by 4:00 p.m. the court day before.
 
 ### Local rules
 
 Alameda County Superior Court Local Rules at:
-**alameda.courts.ca.gov/rules/**
+**https://www.alameda.courts.ca.gov/general-information/local-rules-forms**
 
-**ADR note**: Alameda has an active ADR program; early
-mediation is strongly encouraged at the first CMC. The ACTJ
-(Alameda County Towards Justice) provides ADR services.
+**ADR note**: Local Rules 3.700-3.760 encourage ADR; parties may
+use any provider; the court's mediator list is on the eCourt
+Public Portal.
 
 ---
 
@@ -460,7 +465,7 @@ Fresno County Superior Court Local Rules at:
 | Riverside | 4100 Main St., Riverside | Tyler Odyssey | Dept.-specific | `YYYYCV` |
 | San Bernardino | 247 W. 3rd St., SB | Tyler Odyssey (eFileSB) | 3:00 p.m. | `CIVDS` / `CIVRS` |
 | Santa Clara | 161-191 N. First, San Jose | Tyler Odyssey | 2:00 p.m. | `YYYY-CV-` |
-| Alameda | 1225 Fallon St., Oakland | **File & ServeXpress** | 1:30 p.m. | `RG` / `HG` |
+| Alameda | 1225 Fallon St., Oakland | eCourt (Journal Technologies) via approved EFSPs | 3:00 p.m. day before (latest) | `YYCV` (legacy `RG` / `HG`) |
 | Sacramento | 720 9th St., Sacramento | Tyler Odyssey | 2:00 p.m. | `34-YYYY-` |
 | Contra Costa | 1020 Ward St., Martinez | Tyler Odyssey | 2:00 p.m. | `C24-` |
 | Fresno | 1100 Van Ness Ave., Fresno | Tyler Odyssey | Dept.-specific | `YYCECG` |

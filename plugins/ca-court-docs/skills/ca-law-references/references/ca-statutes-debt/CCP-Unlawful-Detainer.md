@@ -16,11 +16,11 @@
 - [Cal. Code Civ. Proc. § 1161.2 — Sealed records pending judgment](#sec-ccp-1161-2)
 - [Cal. Code Civ. Proc. § 1162 — Service of notice to quit](#sec-ccp-1162)
 - [Cal. Code Civ. Proc. § 1166 — Complaint — required allegations](#sec-ccp-1166)
-- [Cal. Code Civ. Proc. § 1167 — Summons — 5-day response](#sec-ccp-1167)
+- [Cal. Code Civ. Proc. § 1167 — Summons — 10-court-day response](#sec-ccp-1167)
 - [Cal. Code Civ. Proc. § 1170 — Answer and verification](#sec-ccp-1170)
 - [Cal. Code Civ. Proc. § 1170.5 — Trial setting — 20-day rule](#sec-ccp-1170-5)
 - [Cal. Code Civ. Proc. § 1170.7 — Summary judgment in UD actions](#sec-ccp-1170-7)
-- [Cal. Code Civ. Proc. § 1171 — Set-off / counterclaim limits](#sec-ccp-1171)
+- [Cal. Code Civ. Proc. § 1171 — Jury trial — issues of fact](#sec-ccp-1171)
 - [Cal. Code Civ. Proc. § 1174 — Judgment for plaintiff](#sec-ccp-1174)
 - [Cal. Code Civ. Proc. § 1179 — Relief from forfeiture](#sec-ccp-1179)
 
@@ -179,7 +179,7 @@ Source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawC
 > _(empty extraction)_
 
 <a id="sec-ccp-1167"></a>
-## Cal. Code Civ. Proc. § 1167 — Summons — 5-day response
+## Cal. Code Civ. Proc. § 1167 — Summons — 10-court-day response
 
 Source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=1167.
 
@@ -243,7 +243,7 @@ A motion for summary judgment may be made at any time after the answer is filed 
 *(Added by Stats. 1982, Ch. 1620, Sec. 3.)*
 
 <a id="sec-ccp-1171"></a>
-## Cal. Code Civ. Proc. § 1171 — Set-off / counterclaim limits
+## Cal. Code Civ. Proc. § 1171 — Jury trial — issues of fact
 
 Source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=1171.
 

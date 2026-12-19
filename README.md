@@ -21,7 +21,7 @@ A Claude Code / Cowork marketplace of plugins for preparing U.S. court documents
 |---|---|
 | [`wa-court-docs`](plugins/wa-court-docs/README.md) | Washington — GR 14; 6 venues + 6 subject bundles + CPA + CEMA + federal W.D. Wash. pro se venue; 33 skills |
 | [`or-court-docs`](plugins/or-court-docs/README.md) | Oregon — UTCR 2.010; Multnomah + Washington Co + roll-up; consumer-debt (no-interrogatories quirk); 21 skills |
-| [`ca-court-docs`](plugins/ca-court-docs/README.md) | California — CRC 2.100-2.119; LASC + SFSC + roll-up; consumer-debt; 21 skills |
+| [`ca-court-docs`](plugins/ca-court-docs/README.md) | California — CRC 2.100-2.119; LASC + SFSC + Alameda + roll-up; state appeals + federal N.D. Cal. / Ninth Circuit; consumer-debt, landlord-tenant, disability-rights; 26 skills |
 | [`co-court-docs`](plugins/co-court-docs/README.md) | Colorado — C.R.C.P. 10 + CJD 11-01; Denver + Arapahoe + roll-up; consumer-debt + family-law; 22 skills |
 | [`in-court-docs`](plugins/in-court-docs/README.md) | Indiana — T.R. 5(E); Marion + Lake + roll-up; consumer-debt + family-law; 23 skills |
 | [`ny-court-docs`](plugins/ny-court-docs/README.md) | New York — 22 NYCRR § 202.5 / NYSCEF; 5 flagship Supreme Courts + District / City / Justice / Family / Housing courts; 5 subject bundles; 35 skills |
@@ -81,7 +81,7 @@ Anthropic's [`claude-for-legal`](https://github.com/anthropics/claude-for-legal)
 |---|---|---|---|
 | `wa-court-docs` | 93 RCW chapters / 3,266 sections / ~5.5 MB | 1,233 rules / 35 sets / 4.6 MB | shared (20 + 4 + 8 chapters) |
 | `or-court-docs` | 35 ORS chapters / 5.6 MB | 7 rule sets / 2.3 MB | shared |
-| `ca-court-docs` | 32 files (CCP / Civ / Evid / Fam / Prob / Lab / B&P / Fin / Comm) | 9 CRC titles / 17 files | shared |
+| `ca-court-docs` | 38 files (CCP / Civ / Evid / Fam / Prob / Lab / B&P / Fin / Comm / Gov) | 9 CRC titles / 18 files | shared |
 | `co-court-docs` | 14 articles / 2.0 MB | 80 files (72 CJDs + 6 paywall stubs) | shared |
 | `in-court-docs` | 27 articles incl. full IC 31 family-law coverage (IGA SPA-blocked; stubs + API-key fallback) | 7 rule sets / 2.1 MB | shared |
 | `ny-court-docs` | 36 NY consolidated-laws targets / ~2.9 MB verbatim via NYSENATE API (CPLR 15 articles + GOB + GBS + RPAPL + RPL + UCC + DRL + FCT + EPT + GCN + BNK) | 20 rule sets via `pull_ny_court_rules.py`: 15 Parts of 22 NYCRR pulled verbatim / ~1.2 MB (Parts 100 / 104 / 125 / 130 / 202 incl. § 202.70 Comm Div / 205 / 206 / 207 / 208 incl. § 208.42 Housing / 210 / 212 / 214 / 216 / 220 / 221) + 5 pointer stubs (Part 1200 Rules of Prof Conduct, Tanbook, NYC Civil Court directives, Nassau / Suffolk DC local rules) | shared |
@@ -125,7 +125,7 @@ claude-legal/
 │   │       └── online-sources.md          # canonical human-facing URLs
 │   ├── wa-court-docs/                # Washington (33 skills — 6 venues incl. wa-family-court + 6 subject bundles + wa-cpa + wa-cema + federal W.D. Wash. pro se venue)
 │   ├── or-court-docs/                # Oregon (21 skills)
-│   ├── ca-court-docs/                # California (21 skills)
+│   ├── ca-court-docs/                # California (26 skills)
 │   ├── co-court-docs/                # Colorado (22 skills — incl. co-family-law)
 │   ├── in-court-docs/                # Indiana (23 skills — adds in-family-court + in-family-law)
 │   ├── ny-court-docs/                # New York (35 skills — 5 flagship Supreme Court venues + 2 dedicated Long Island District Courts + 2 NYC Civil/Housing Court skills + upstate City Courts + Justice Courts + Family Court + 5 subject bundles)

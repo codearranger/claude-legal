@@ -28,7 +28,10 @@ and consumer-debt defense. One MD per chapter / topic.
 | [CCP-Exemptions.md](CCP-Exemptions.md) | §§ 703.140 + 704.010-995 | Exemptions — homestead ($300K-$600K per AB 1885), motor vehicle, tools of trade, deposit account, retirement |
 | [CCP-Trial-New-JNOV.md](CCP-Trial-New-JNOV.md) | §§ 657-663a | New trial / JNOV / motion to vacate — § 657 grounds, § 659 notice of intent (15-day), § 660 hearing & 75-day jurisdictional rule, § 663 motion to vacate |
 | [CCP-Writs.md](CCP-Writs.md) | §§ 1085-1097 | Writs of mandate (traditional + administrative) and prohibition — § 1085 traditional mandate, § 1094.5 administrative mandate |
-| [CCP-Unlawful-Detainer.md](CCP-Unlawful-Detainer.md) | §§ 1159-1179 | Unlawful detainer — § 1161 forfeiture grounds, § 1167 5-day answer, § 1170.5 trial-priority 20-day rule, § 1174 judgment, § 1179 stay & relief |
+| [CCP-Unlawful-Detainer.md](CCP-Unlawful-Detainer.md) | §§ 1159-1179 | Unlawful detainer — § 1161 forfeiture grounds, § 1167 10-court-day response (AB 2347), § 1170.5 trial-priority 20-day rule, § 1174 judgment, § 1179 stay & relief |
+| [CCP-Unlawful-Detainer-Supplement.md](CCP-Unlawful-Detainer-Supplement.md) | §§ 715.020, 1161.3, 1174.2, 1174.21 | UD supplement: writ-of-possession 5-day lockout period, abuse/violence protections, habitability defense in nonpayment UD, § 1942.4 fee shifting |
+| [CCP-Appeals.md](CCP-Appeals.md) | §§ 901-923 | Appealability (§ 904.1 unlimited / § 904.2 limited / § 904.5 small claims), automatic stay (§ 916), undertakings (§§ 917.1, 917.4), discretionary and reviewing-court stays (§§ 918, 923) |
+| [CCP-Accessibility-Pleading.md](CCP-Accessibility-Pleading.md) | §§ 425.50-425.55 | Construction-related accessibility claims: heightened pleading, verification, high-frequency-litigant rules |
 | [CCP-Arbitration.md](CCP-Arbitration.md) | §§ 1280-1294.2 | California Arbitration Act — § 1281.2 petition to compel, § 1281.97 forfeiture for non-payment (consumer/employment), § 1286.2 grounds to vacate award |
 
 ### Civil Code
@@ -41,7 +44,15 @@ and consumer-debt defense. One MD per chapter / topic.
 | [CivCode-Atty-Fees.md](CivCode-Atty-Fees.md) | § 1717 | Reciprocal attorney's fees on contracts |
 | [CivCode-Contracts.md](CivCode-Contracts.md) | §§ 1549-1692 | Contract formation — § 1550 essential elements, § 1624 statute of frauds, § 1636-1654 interpretation, § 1670.5 unconscionability, § 1689 rescission |
 | [CivCode-Damages.md](CivCode-Damages.md) | §§ 3274-3359 | Damages framework — § 3300 contract damages, § 3333 tort damages, § 3294 punitive damages, § 3343 fraud-of-the-vendor measure, § 3358 maximum-recovery cap |
+| [CivCode-Landlord-Tenant.md](CivCode-Landlord-Tenant.md) | §§ 789.3, 1940-1954.53 | Residential landlord-tenant: habitability (§§ 1941-1942.4), retaliation (§ 1942.5), termination notices (§§ 1946, 1946.1), Tenant Protection Act just cause + rent cap (§§ 1946.2, 1947.12), deposits (§ 1950.5), entry (§ 1954), Costa-Hawkins (§§ 1954.52-1954.53) |
+| [CivCode-Unruh-DPA.md](CivCode-Unruh-DPA.md) | §§ 51-55.57 | Unruh Civil Rights Act (§§ 51, 51.5, 52), Disabled Persons Act (§§ 54-55), construction-related accessibility claims, CASp stay and early evaluation conference (§§ 55.3-55.57) |
 | [CivCode-Song-Beverly.md](CivCode-Song-Beverly.md) | §§ 1790-1795.8 | Song-Beverly Consumer Warranty Act — implied warranties, lemon-law presumption (§ 1793.22), civil penalty for willful violation |
+
+### Government Code
+
+| File | Citation | Subject |
+|---|---|---|
+| [GovCode-FEHA.md](GovCode-FEHA.md) | §§ 11135, 12926-12965 | FEHA disability provisions: definitions (§ 12926 "limits" standard), findings (§ 12926.1), employment accommodation and interactive process (§ 12940), housing (§ 12955), CRD filing deadlines and right-to-sue (§§ 12960, 12965), state-funded programs (§ 11135) |
 
 ### Business & Professions Code
 

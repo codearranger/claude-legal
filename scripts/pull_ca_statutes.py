@@ -400,13 +400,91 @@ CCP_UNLAWFUL_DETAINER = [
     ("CCP", "1161.2", "Sealed records pending judgment"),
     ("CCP", "1162",   "Service of notice to quit"),
     ("CCP", "1166",   "Complaint — required allegations"),
-    ("CCP", "1167",   "Summons — 5-day response"),
+    ("CCP", "1167",   "Summons — 10-court-day response"),
     ("CCP", "1170",   "Answer and verification"),
     ("CCP", "1170.5", "Trial setting — 20-day rule"),
     ("CCP", "1170.7", "Summary judgment in UD actions"),
-    ("CCP", "1171",   "Set-off / counterclaim limits"),
+    ("CCP", "1171",   "Jury trial — issues of fact"),
     ("CCP", "1174",   "Judgment for plaintiff"),
     ("CCP", "1179",   "Relief from forfeiture"),
+]
+
+CCP_UD_SUPPLEMENT = [
+    ("CCP", "715.020", "Writ of possession — levying officer execution; 5-day period"),
+    ("CCP", "1161.3",  "Abuse or violence — termination protections and UD defense"),
+    ("CCP", "1174.2",  "Habitability defense in nonpayment UD"),
+    ("CCP", "1174.21", "Fees against landlord liable under Civ. Code § 1942.4"),
+]
+
+CCP_APPEALS = [
+    ("CCP", "901",   "Review of judgments and orders; Judicial Council rules"),
+    ("CCP", "902",   "Party aggrieved may appeal"),
+    ("CCP", "904",   "Appealable judgments and orders — general"),
+    ("CCP", "904.1", "Appealable judgments and orders — unlimited civil (Court of Appeal)"),
+    ("CCP", "904.2", "Appealable judgments and orders — limited civil (appellate division)"),
+    ("CCP", "904.5", "Small claims appeals"),
+    ("CCP", "906",   "Scope of review on appeal"),
+    ("CCP", "916",   "Automatic stay on perfecting appeal"),
+    ("CCP", "917.1", "Money judgments — undertaking required to stay"),
+    ("CCP", "917.4", "Real property possession or sale — undertaking required to stay"),
+    ("CCP", "918",   "Discretionary trial-court stay"),
+    ("CCP", "923",   "Reviewing court's power to stay; writ of supersedeas"),
+]
+
+CCP_ACCESSIBILITY_PLEADING = [
+    ("CCP", "425.50", "Construction-related accessibility claim — pleading, verification, high-frequency litigant caption"),
+    ("CCP", "425.55", "High-frequency litigant — findings and definition"),
+]
+
+CIV_LANDLORD_TENANT = [
+    ("CIV", "789.3",   "Utility shutoff / lockout / removal of property"),
+    ("CIV", "1940.2",  "Landlord harassment to influence tenant to vacate"),
+    ("CIV", "1941",    "Landlord duty to make premises tenantable"),
+    ("CIV", "1941.1",  "Untenantable dwelling — affirmative standard characteristics"),
+    ("CIV", "1942",    "Repair and deduct; vacate remedy"),
+    ("CIV", "1942.4",  "No rent demand while cited substandard conditions unabated"),
+    ("CIV", "1942.5",  "Retaliation"),
+    ("CIV", "1946",    "Termination of periodic tenancy — notice"),
+    ("CIV", "1946.1",  "Residential 30/60-day termination notices"),
+    ("CIV", "1946.2",  "Tenant Protection Act — just cause for termination"),
+    ("CIV", "1946.7",  "Termination by victim of domestic violence or crime"),
+    ("CIV", "1947.12", "Tenant Protection Act — rent cap"),
+    ("CIV", "1950.5",  "Residential security deposits"),
+    ("CIV", "1950.6",  "Application screening fees"),
+    ("CIV", "1954",    "Landlord entry"),
+    ("CIV", "1954.52", "Costa-Hawkins — vacancy decontrol exemptions"),
+    ("CIV", "1954.53", "Costa-Hawkins — initial rental rate"),
+]
+
+CIV_UNRUH_DPA = [
+    ("CIV", "51",    "Unruh Civil Rights Act — equal accommodations; ADA violation is a violation"),
+    ("CIV", "51.5",  "Business-establishment discrimination, boycott, blacklist"),
+    ("CIV", "52",    "Unruh remedies — actual damages, treble, $4,000 minimum, fees"),
+    ("CIV", "54",    "Disabled Persons Act — right to use streets, public places"),
+    ("CIV", "54.1",  "Disabled Persons Act — full and equal access; housing; reasonable accommodation/modification"),
+    ("CIV", "54.2",  "Guide, signal, and service dogs"),
+    ("CIV", "54.3",  "DPA remedies — actual damages, treble, $1,000 minimum; election of remedies"),
+    ("CIV", "55",    "Injunctive relief; prevailing-party attorney's fees"),
+    ("CIV", "55.3",  "Demand letter / complaint advisory and answer form"),
+    ("CIV", "55.31", "Demand letter contents; no demand for money"),
+    ("CIV", "55.32", "Attorney demand letter duties; CCDA reporting"),
+    ("CIV", "55.51", "Construction-Related Accessibility Standards Compliance Act — title and scope"),
+    ("CIV", "55.52", "Definitions — CASp, qualified defendant, construction-related accessibility standard"),
+    ("CIV", "55.53", "CASp inspection reports, notice, and certificates"),
+    ("CIV", "55.54", "Advisory notice to defendant; stay and early evaluation conference"),
+    ("CIV", "55.55", "Written settlement offers and fee awards"),
+    ("CIV", "55.56", "Statutory damages — particular occasion, deterrence, reduced minimums"),
+    ("CIV", "55.57", "Applicability — claims filed on or after January 1, 2009"),
+]
+
+GOV_FEHA = [
+    ("GOV", "11135",   "State-funded programs and activities — nondiscrimination"),
+    ("GOV", "12926",   "FEHA definitions — disability, reasonable accommodation, undue hardship"),
+    ("GOV", "12926.1", "Legislative findings — independence from ADA; limits vs. substantially limits"),
+    ("GOV", "12940",   "Unlawful employment practices — accommodation and interactive process"),
+    ("GOV", "12955",   "Unlawful housing practices"),
+    ("GOV", "12960",   "CRD complaint filing deadlines"),
+    ("GOV", "12965",   "CRD civil actions; right-to-sue notice; one-year suit deadline"),
 ]
 
 CCP_ARBITRATION = [
@@ -686,6 +764,12 @@ FILES: list[tuple[str, str, list[tuple[str, str, str]]]] = [
     ("CCP-Trial-New-JNOV",         "New trial / JNOV / vacate (CCP §§ 657-663a)",      CCP_TRIAL_NEW),
     ("CCP-Writs",                  "Mandamus and writs (CCP §§ 1085-1097)",            CCP_WRITS),
     ("CCP-Unlawful-Detainer",      "Unlawful detainer (CCP §§ 1159-1179)",             CCP_UNLAWFUL_DETAINER),
+    ("CCP-Unlawful-Detainer-Supplement", "Unlawful detainer supplement (CCP §§ 715.020, 1161.3, 1174.2, 1174.21)", CCP_UD_SUPPLEMENT),
+    ("CCP-Appeals",                "Appeals and stays (CCP §§ 901-923)",               CCP_APPEALS),
+    ("CCP-Accessibility-Pleading", "Construction-related accessibility claim pleading and high-frequency litigants (CCP §§ 425.50-425.55)", CCP_ACCESSIBILITY_PLEADING),
+    ("CivCode-Landlord-Tenant",    "Residential landlord-tenant (Civ. Code §§ 789.3, 1940-1954.53)", CIV_LANDLORD_TENANT),
+    ("CivCode-Unruh-DPA",          "Unruh Civil Rights Act, Disabled Persons Act, and construction-related accessibility claims (Civ. Code §§ 51-55.57)", CIV_UNRUH_DPA),
+    ("GovCode-FEHA",               "Fair Employment and Housing Act disability provisions and Gov. Code § 11135 (Gov. Code §§ 11135, 12926-12965)", GOV_FEHA),
     ("CCP-Arbitration",            "California Arbitration Act (CCP §§ 1280-1294.2)",  CCP_ARBITRATION),
     ("CivCode-Contracts",          "Contract formation (Civ. Code §§ 1549-1692)",      CIV_CONTRACTS),
     ("CivCode-Damages",            "Damages framework (Civ. Code §§ 3274-3359)",       CIV_DAMAGES),
@@ -866,6 +950,7 @@ CODE_DISPLAY = {
     "FAM": "Cal. Fam. Code",
     "PROB": "Cal. Prob. Code",
     "LAB": "Cal. Lab. Code",
+    "GOV": "Cal. Gov. Code",
 }
 
 
