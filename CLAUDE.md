@@ -14,7 +14,7 @@ The `claude-legal` **marketplace** — a Claude Code / Cowork marketplace of cou
 
 - **`or-court-docs`** — Oregon. UTCR 2.010 formatting; Multnomah + Washington County Circuit Court + populous-counties roll-up; consumer-debt bundle (ORS 697 / UTPA); 21 skills. Key quirk: no written interrogatories without court order.
 
-- **`ca-court-docs`** — California. CRC 2.100-2.119 formatting; LASC + SFSC + populous-counties roll-up; consumer-debt bundle (Rosenthal Act / FDBPA / CDCLA); 21 fully-authored skills.
+- **`ca-court-docs`** — California. CRC 2.100-2.119 formatting; LASC + SFSC + Alameda + populous-counties roll-up; state upper courts (`ca-appeals`: Appellate Division, Court of Appeal First District, Supreme Court) + federal N.D. Cal. / Ninth Circuit pro se (`ca-cand-pro-se`); consumer-debt (Rosenthal Act / FDBPA / CDCLA), landlord-tenant (Tenant Protection Act, UD, Alameda County rent ordinances), and disability-rights (Unruh / DPA / CASp / FEHA, layered on federal ADA) bundles; 26 skills.
 
 - **`co-court-docs`** — Colorado. C.R.C.P. 10 + CJD 11-01 formatting (two-block caption with case-number/division/courtroom box); Denver + Arapahoe + roll-up; consumer-debt + family-law bundles; 22 skills.
 
@@ -62,7 +62,7 @@ Per-plugin detail (full skills list, venues, subject bundles, reference corpora,
 | `claude-legal-immigration-laws` | 12 | 2 (EOIR + USCIS forums) | — | INA / 8 CFR / FAM verbatim; case law on-demand; notario-fraud warnings; severe-consequence gates | [README](plugins/claude-legal-immigration-laws/README.md) |
 | `wa-court-docs` | 33 | 6 + federal W.D. Wash. pro se | consumer-debt, family-law, landlord-tenant, personal-injury, employment, commercial-disputes + wa-cpa + wa-cema | GR 14; community property; RCW 7.105 CPO; thin-skill architecture pioneer | [README](plugins/wa-court-docs/README.md) |
 | `or-court-docs` | 21 | 2 + roll-up | consumer-debt | UTCR 2.010; **no interrogatories** without court order | [README](plugins/or-court-docs/README.md) |
-| `ca-court-docs` | 21 | 2 + roll-up | consumer-debt | CRC 2.100-2.119; tentative-ruling regime; 35-special-rog cap; CDCLA licensing | [README](plugins/ca-court-docs/README.md) |
+| `ca-court-docs` | 26 | LASC + SFSC + Alameda + roll-up + state appeals + federal N.D. Cal. / 9th Cir. | consumer-debt, landlord-tenant, disability-rights | CRC 2.100-2.119; tentative-ruling regime; 35-special-rog cap; CDCLA licensing; UD 10-court-day response; Unruh $4,000 minimum | [README](plugins/ca-court-docs/README.md) |
 | `co-court-docs` | 22 | 2 + roll-up | consumer-debt, family-law | C.R.C.P. 10 + CJD 11-01; two-block caption; Frances Xavier Cabrini Day replaces Columbus Day | [README](plugins/co-court-docs/README.md) |
 | `in-court-docs` | 23 | 2 + roll-up + family | consumer-debt, family-law | T.R. 5(E); *Jarboe* SJ standard; T.R. 59 as appeal prerequisite; no licensing regime | [README](plugins/in-court-docs/README.md) |
 | `ny-court-docs` | 35 | 5 Supreme + 2 District + NYC Civil/Housing + City/Justice + Family + roll-up | consumer-debt, landlord-tenant, personal-injury, employment, commercial-disputes | 22 NYCRR § 202.5-b NYSCEF; CCFA 3-yr SOL; scaffold law § 240(1); "-against-" separator | [README](plugins/ny-court-docs/README.md) |
@@ -84,7 +84,7 @@ Each plugin's `README.md` carries full corpus detail (scope, pull mechanics, acc
 | `claude-legal-immigration-laws` | `immigration-statutes/` (INA), `immigration-regulations/` (8 CFR + 22 CFR), `foreign-affairs-manual/` (FAM verbatim), `court-rules/` (EOIR stubs) | `pull_ina.py`, `pull_immigration_cfr.py`, `pull_fam.py`, `pull_eoir_manuals.py` | fam.state.gov AIA-chases omitted TLS intermediate; EOIR manuals = pointer stubs (JS-rendered + Akamai-gated) |
 | `wa-court-docs` | `court-rules/` (1,233 rules / 35 sets), `wa-rcw-debt/` (93 RCW chapters / 3,266 sections) | `pull_court_rules.py`, `pull_wa_rcw.py` | courts.wa.gov PDFs; app.leg.wa.gov; open |
 | `or-court-docs` | `court-rules/` (7 rule sets / ~2.4 MB), `or-ors-debt/` (35 ORS chapters / ~5.6 MB) | `pull_oregon_rules.py`, `pull_oregon_ors.py` | oregonlegislature.gov HTML/PDF; OJD SharePoint REST API; open |
-| `ca-court-docs` | `court-rules/` (CRC Titles 1-10 verbatim + local rules), `ca-statutes-debt/` (33 files / ~724 KB — 19 files are hand-authored curated content; `pull_ca_statutes.py` skips any existing file lacking its verbatim marker unless `--overwrite-curated` is passed) | `pull_ca_court_rules.py`, `pull_ca_statutes.py` | courts.ca.gov / leginfo.legislature.ca.gov; open; `pull_ca_statutes.py` runs in quarterly workflow with curated-file guard |
+| `ca-court-docs` | `court-rules/` (CRC Titles 1-10 verbatim + local rules), `ca-statutes-debt/` (39 files — 19 files are hand-authored curated content; `pull_ca_statutes.py` skips any existing file lacking its verbatim marker unless `--overwrite-curated` is passed) | `pull_ca_court_rules.py`, `pull_ca_statutes.py` | courts.ca.gov / leginfo.legislature.ca.gov; open; `pull_ca_statutes.py` runs in quarterly workflow with curated-file guard |
 | `co-court-docs` | `court-rules/` (72 CJDs verbatim + 6 paywalled-rule stubs; ~1.3 MB), `co-statutes-debt/` (14 C.R.S. articles / ~2.0 MB) | `pull_co_court_rules.py`, `pull_co_statutes.py` | coloradojudicial.gov CJD PDFs open; C.R.C.P./CRE/C.A.R. text paywall-gated (stubs) |
 | `in-court-docs` | `court-rules/` (7 rule sets / ~2.1 MB), `in-statutes-debt/` (27 articles incl. full IC 31) | `pull_indiana_rules.py`, `pull_indiana_statutes.py` | rules.incourts.gov PDFs open; iga.in.gov API key-gated (stubs without `IGA_API_KEY`) |
 | `ny-court-docs` | `court-rules/` (15 verbatim 22 NYCRR Parts + 5 stubs; ~1.2 MB), `ny-statutes-debt/` (36 consolidated-laws targets / ~2.9 MB) | `pull_ny_court_rules.py`, `pull_ny_statutes.py` | nycourts.gov Cloudflare-gated (curl_cffi + optional `NY_RULES_PROXY`; stubs on CF interstitial); NYSENATE API key-gated (`NYSENATE_API_KEY`; stubs without key) |
@@ -344,7 +344,7 @@ plugins/wa-court-docs/              # 33 skills
   scripts/case-calendar.py          # CR 6 deadline arithmetic
   evals/
 plugins/or-court-docs/              # 21 skills; same shape as wa-court-docs
-plugins/ca-court-docs/              # 21 skills; fully-authored CA-specific content (CRC 2.100-2.119)
+plugins/ca-court-docs/              # 26 skills; fully-authored CA-specific content (CRC 2.100-2.119) incl. Alameda, appeals, federal N.D. Cal., landlord-tenant, disability rights
 plugins/co-court-docs/              # 22 skills (21 standard + co-family-law)
 plugins/in-court-docs/              # 23 skills (adds in-family-court + in-family-law)
 plugins/ny-court-docs/              # 35 skills (5 Supreme Courts + 2 Long Island DCs + NYC Civil/Housing + City/Justice + Family + roll-up + 5 subject bundles)

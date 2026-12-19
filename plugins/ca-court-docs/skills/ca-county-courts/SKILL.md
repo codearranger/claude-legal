@@ -9,7 +9,7 @@ description: >
   motion calendar", "tentative ruling", or case venue in those
   counties. For Los Angeles use `ca-lasc`; for San Francisco use
   `ca-sfsc`. Layer on `ca-statewide-format`.
-version: 0.1.1
+version: 0.1.2
 ---
 
 # California county superior courts (non-LA / non-SF)
@@ -65,7 +65,7 @@ courts use a **patchwork of eFiling vendors**:
 | Riverside | Tyler (Odyssey eFileCA) | riverside.courts.ca.gov |
 | San Bernardino | Tyler (Odyssey eFileCA) via eFileSB | efiling.sb-court.org |
 | Santa Clara | Tyler (Odyssey eFileCA) | scscourt.org/online-services/ |
-| Alameda | File & ServeXpress | fileandservexpress.com |
+| Alameda | eCourt (Journal Technologies) via any court-approved EFSP | alameda.courts.ca.gov/e-filing-service-providers |
 | Sacramento | Tyler (Odyssey eFileCA) | saccourt.ca.gov/efiling |
 | Contra Costa | Tyler (Odyssey eFileCA) | cc-courts.org |
 | Fresno | Tyler (Odyssey eFileCA) | fresnosuperiorcourt.org |
@@ -188,23 +188,29 @@ rules of each court; the statewide rule 3.1308 sets the floor.
 
 ### Alameda County Superior Court
 
+See the dedicated **`ca-alameda`** skill for full detail.
+
 - **Main courthouse**: René C. Davidson Courthouse, 1225 Fallon
-  St., Oakland 94612 (unlimited civil, probate, family)
-- Also: George E. McDonald Hall of Justice (Hayward), 24405
-  Amador St., Hayward 94544 (civil); Wiley W. Manuel
-  Courthouse (Oakland; criminal and some civil)
-- **Civil clerk**: (510) 267-6930 (René C. Davidson)
-- **eFiling**: File & ServeXpress — different from most other
-  California counties; portal:
-  **https://www.fileandservexpress.com/**; account required;
-  mandatory for unlimited civil represented parties
-- **Case numbers**: `RG` prefix (René C. Davidson, general civil,
-  e.g., `RG24123456`); `HG` prefix (Hayward)
-- **Tentative rulings**: posted on alameda.courts.ca.gov;
-  Dept. 1 (law and motion) posts tentatives by 1:30 p.m. day
-  before; contest by 4:00 p.m. to Dept. 1 clerk
-- **Local rules**: Alameda County Superior Court Local Rules
-  at alameda.courts.ca.gov/rules/
+  St., Oakland 94612 (civil clerk Room 109; civil direct calendar
+  depts. in the adjacent Administration Building, 1221 Oak St.)
+- Also: Hayward Hall of Justice, 24405 Amador St., Hayward 94544
+  (civil, Dept. 511 UD / small claims master calendar, all family
+  law); Berkeley Courthouse (probate); Wiley W. Manuel Courthouse
+  (Oakland; mainly criminal / traffic)
+- **Civil clerk**: (510) 267-6911
+- **eFiling**: eCourt (Journal Technologies) through any
+  court-approved EFSP listed at
+  **https://www.alameda.courts.ca.gov/e-filing-service-providers**;
+  mandatory for represented parties in all civil case types
+  (Local Rule 3.27)
+- **Case numbers**: `YYCV` + sequence since the Oct. 2021 eCourt
+  launch (e.g., `25CV154211`); legacy `RG` (Oakland) / `HG`
+  (Hayward) numbers on older cases
+- **Tentative rulings**: Local Rule 3.30(d): generally by 4:00
+  p.m. two court days before, no later than 3:00 p.m. the court
+  day before; view and contest on the eCourt Public Portal by
+  4:00 p.m. the court day before (notify all parties)
+- **Local rules**: alameda.courts.ca.gov/general-information/local-rules-forms
 - **ADR**: Alameda has a robust ADR program — early mediation
   is strongly encouraged at the first CMC
 
@@ -267,7 +273,7 @@ rules of each court; the statewide rule 3.1308 sets the floor.
 | Riverside | `YYYYCVNNNNNN` | `2024CV00012345` |
 | San Bernardino | `CIVDS` / `CIVRS` / `CIVVS` | `CIVDS2412345` |
 | Santa Clara | `YYYY-CV-NNNNNN` | `2024-CV-123456` |
-| Alameda | `RG` + year + seq. | `RG24123456` |
+| Alameda | `YY` + `CV` + seq. (eCourt, since Oct. 2021); legacy `RG` / `HG` | `25CV154211` |
 | Sacramento | `34-YYYY-NNNNNNN-CU` | `34-2024-00012345-CU-OR` |
 | Contra Costa | `C` + year + seq. | `C24-012345` |
 | Fresno | `YYCECG` + seq. | `24CECG01234` |

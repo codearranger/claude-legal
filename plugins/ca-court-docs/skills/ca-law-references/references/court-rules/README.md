@@ -38,6 +38,7 @@
 | [LASC-Local-Rules.md](LASC-Local-Rules.md) | Los Angeles (LASC) | Mandatory e-filing, tentative rulings (posted 8:30 a.m.), working copies, IDC (some depts.), CMC and trial confirmation conference, discovery, complex litigation | ~260 |
 | [SFSC-Local-Rules.md](SFSC-Local-Rules.md) | San Francisco (SFSC) | Phone meet-and-confer required, ADR rules (4.1–4.12), tentative rulings (Depts. 501/502 posted 3:00 p.m.), law and motion reservation system | ~210 |
 | [OCSC-Local-Rules.md](OCSC-Local-Rules.md) | Orange County (OCSC) | Mandatory IDC before discovery motions, tentative rulings (posted 1:30 p.m.), working copies, complex litigation (Depts. 40/42) | ~200 |
+| [Alameda-Local-Rules.md](Alameda-Local-Rules.md) | Alameda County Superior Court | Local Rules effective July 1, 2026: 36 rules quoted verbatim (1.9 venue by case type, 1.90 remote proceedings, Title 3 civil incl. 3.30 tentative rulings and 3.600-3.650 evictions, Title 8 appellate division) plus labeled summaries | Hand-authored (verbatim excerpts) |
 | [Other-County-Local-Rules.md](Other-County-Local-Rules.md) | San Diego, Santa Clara, Alameda, Riverside, San Bernardino, Sacramento, Contra Costa, Fresno | Notable distinctions, tentative ruling times, IDC requirements, URL pointers for 8 counties | ~320 |
 
 ### Professional Conduct

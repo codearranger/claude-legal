@@ -62,21 +62,24 @@ California has 58 superior courts, one per county. This file surveys the eight n
 
 ## 3. Alameda County Superior Court (ACSC)
 
-- **Local Rules URL:** https://www.alameda.courts.ca.gov/courts/forms/local-rules
-- **e-Filing:** https://efiling.alameda.courts.ca.gov/
-- **Main civil courthouse:** Rene C. Davidson Courthouse, 1225 Fallon St., Oakland, CA 94612; Hayward Hall of Justice (Hayward)
+- **Full excerpts:** `Alameda-Local-Rules.md` (Local Rules eff. July 1, 2026, pulled 2026-12-19)
+- **Local Rules URL:** https://www.alameda.courts.ca.gov/general-information/local-rules-forms
+- **e-Filing:** eCourt (Journal Technologies) via court-approved EFSPs, https://www.alameda.courts.ca.gov/e-filing-service-providers
+- **Main civil courthouses:** René C. Davidson Courthouse, 1225 Fallon St., Oakland, CA 94612 (with the adjacent Administration Building, 1221 Oak St.); Hayward Hall of Justice, 24405 Amador St., Hayward, CA 94544
 
 ### Notable Features
 
-**Two main courthouses.** The Rene C. Davidson Courthouse in Oakland handles most unlimited civil cases. The Hayward Hall of Justice handles cases filed in the southern Alameda area.
+**Direct calendar plus a Hayward master calendar.** Unlimited and certain limited civil cases are assigned to a single Direct Calendar Judge for all purposes (Local Rule 3.120), and later papers must carry the "ASSIGNED FOR ALL PURPOSES TO" block under the case number (Local Rule 3.140). Unlawful detainers and civil cases not assigned to a direct calendar judge are heard in the Department 511 master calendar at the Hayward Hall of Justice (Local Rules 3.30(a), 3.600).
 
-**Department 22 — Law and Motion.** ACSC handles all law and motion in unlimited civil cases through Department 22 (Oakland). A hearing date must be reserved before filing the motion.
+**Hearing reservations.** Hearing dates are reserved on the eCourt Public Portal's Court Reservation System (Local Rule 3.30(b)); ex parte slots come from the courtroom. Courtesy copies are due to the courtroom clerk by noon the court day after filing (Local Rule 3.30(c)).
 
-**Tentative rulings.** Department 22 posts tentative rulings on the Alameda courts website. The deadline to request oral argument is typically 4:00 p.m. the court day before.
+**Tentative rulings.** Generally available by 4:00 p.m. two court days before the hearing and no later than 3:00 p.m. the court day before (Local Rule 3.30(d)). To contest, notify the court (portal "Click to Contest this Ruling") and all parties by 4:00 p.m. the court day before.
 
-**Complex litigation.** Complex cases assigned to the Complex Civil Litigation Department (check current department designation on the court's website).
+**Complex litigation.** Complex cases are assigned for all purposes to designated complex departments (Local Rules 3.250-3.260; Depts. 18 and 21 per the Aug. 2026 judicial directory).
 
-**Meet-and-confer.** ACSC strictly enforces the CRC and CCP meet-and-confer requirements. Declarations of meet and confer must specifically describe the substance of discussions, not merely state that a letter was sent.
+**Discovery.** Informal discovery conferences are available after statutory meet-and-confer efforts (Local Rule 3.31).
+
+**Remote proceedings.** Evidentiary hearings and non-criminal trials are remote by default; non-evidentiary hearings are in person unless CCP 367.75 permits otherwise (Local Rule 1.90).
 
 ---
 
@@ -183,7 +186,7 @@ California has 58 superior courts, one per county. This file surveys the eight n
 | OCSC | Orange | occourts.org/general-public/local-rules/ | 1:30 p.m. | Yes (most depts.) |
 | SDSC | San Diego | sdcourt.ca.gov (local rules PDF) | 2:30 p.m. | Some departments |
 | SCSC | Santa Clara | scscourt.org/court_divisions/civil/civil_rules.shtml | 2:00 p.m. | Encouraged |
-| ACSC | Alameda | alameda.courts.ca.gov | Check dept. | No (some depts.) |
+| ACSC | Alameda | alameda.courts.ca.gov/general-information/local-rules-forms | 3:00 p.m. (latest; often 4:00 p.m. two court days before) | Optional (LR 3.31) |
 | RIVC | Riverside | riverside.courts.ca.gov/localrules/ | 3:00 p.m. | Check dept. |
 | SBSC | San Bernardino | sb-court.org | Check dept. | Check dept. |
 | SACSC | Sacramento | saccourt.ca.gov/general-info/local-rules.aspx | 2:00 p.m. | No |

@@ -15,7 +15,7 @@ description: >
   CCP §§ 1032 and 1033.5, local rules, general civil key cases,
   California Style Manual citation conventions, and online-sources
   catalog.
-version: 0.2.0
+version: 0.3.0
 ---
 
 # California Law References — General Civil Practice
@@ -64,8 +64,16 @@ Ask: *what is the user trying to establish procedurally?*
   vacation, collateral source) → start with
   `references/key-cases.md`
 - **Subject-matter law** (FDCPA, Rosenthal Act, UCL, CLRA, FDBPA,
-  landlord-tenant, family, PI) → use the relevant subject-matter
-  skill (e.g., `ca-consumer-debt` for debt collection)
+  landlord-tenant, disability rights, family, PI) → use the relevant
+  subject-matter skill (e.g., `ca-consumer-debt` for debt collection,
+  `ca-landlord-tenant` for evictions and tenancies,
+  `ca-disability-rights` for Unruh / DPA / FEHA / ADA-layered claims).
+  Verbatim statute text for those bundles lives in
+  `references/ca-statutes-debt/`: `CivCode-Landlord-Tenant.md`,
+  `CCP-Unlawful-Detainer.md` + `CCP-Unlawful-Detainer-Supplement.md`,
+  `CivCode-Unruh-DPA.md`, `CCP-Accessibility-Pleading.md`,
+  `GovCode-FEHA.md`, and `CCP-Appeals.md` (appealability and stays,
+  used by `ca-appeals`)
 
 ## California civil rules
 
@@ -195,8 +203,11 @@ management, ex parte applications, discovery motions, and ADR.
   Presiding Department for civil case management
 - **OCSC** (Orange County Superior Court) — occourts.org;
   complex litigation department
+- **Alameda** (Alameda County Superior Court) — Local Rules
+  excerpted verbatim in `references/court-rules/Alameda-Local-Rules.md`;
+  venue specifics in the `ca-alameda` skill
 - **Other populous counties** — San Diego, Riverside, San
-  Bernardino, Sacramento, Santa Clara, Alameda, Contra Costa,
+  Bernardino, Sacramento, Santa Clara, Contra Costa,
   Fresno, etc.
 
 See `references/local-rules.md` for the high-volume courts, local
