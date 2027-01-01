@@ -1,27 +1,23 @@
 # UTCR — Uniform Trial Court Rules
 
-> **Source:** https://www.courts.oregon.gov/rules/UTCR/2025_UTCR_including_amendments_effective_2026-03-09.pdf
-> **Fetched:** 2026-05-14
+> **Source:** https://www.courts.oregon.gov/rules/UTCR/2026_UTCR_including_amendments_effective_2027-01-01.pdf
+> **Fetched:** 2027-01-01
 > **Format:** verbatim conversion of the official PDF source
 
 ---
 
-UNIFORM TRIAL COURT RULES
+  UNIFORM TRIAL COURT RULES
 
-                       Effective
-                     August 1, 2025
+                         Effective
+                       August 1, 2026
 
- (Including Correction to UTCR 8.060 and UTCR 24.030 (effective
-  September 29, 2025); Out-of-Cycle Amendment of UTCR 1.110,
-   3.170, 5.140, 6.050, 6.080, 6.120, 13.090, 15.020, and 21.140
-   (effective January 1, 2026); Out-of-Cycle Amendment of UTCR
-21.020 and 21.070 (effective February 19, 2026); and Out-of-Cycle
-          Adoption of UTCR 4.130 (effective March 9, 2026))
+(Including Out-of-Cycle Amendment of UTCR 19.010, 19.020, and 19.050
+                       (effective January 1, 2027)
 
-    This document has no copyright and may be reproduced.
+       This document has no copyright and may be reproduced.
 
-                               2025 UNIFORM TRIAL COURT RULES
-                                                    CONTENTS
+                             2026 UNIFORM TRIAL COURT RULES
+                                        CONTENTS
 
                                                                                                                        Page
 
@@ -43,10 +39,10 @@ CHAPTER 1 —General Provisions ................................................
   1.140       REQUESTS FOR EXTENDED RETENTION OF COURT RECORDS .... 1.10
   1.160       SUBMITTING DOCUMENTS FOR FILING WITH COURTS; LOCAL
               SLR ......................................................................................................... 1.12
-  1.170       COURT WEBSITES; HOURS OF COURT OPERATION ........................ 1.12
+  1.170       COURT WEBSITES; HOURS OF COURT OPERATION........................ 1.12
   1.200       INFORMATION ON FREE OR LOW-COST LOCAL LEGAL
               SERVICES .............................................................................................. 1.12
-  1.210       APPLICATION OF UTCRS TO LICENSED PARALEGALS .................... 1.12
+  1.210       APPLICATION OF UTCR TO LICENSED PARALEGALS ...................... 1.12
 
 CHAPTER 2 —Standards for Pleadings and Documents ....................................... 2.1
   2.010       FORM OF DOCUMENTS .......................................................................... 2.1
@@ -55,10 +51,10 @@ CHAPTER 2 —Standards for Pleadings and Documents .............................
   2.050       ATTORNEY FEES ON WRITTEN INSTRUMENTS .................................. 2.7
   2.060       ENTERING JUDGMENT ON FACE OF NEGOTIABLE
               INSTRUMENT ........................................................................................... 2.7
+
+2026 UTCR                                                    i
+
   2.070       NOTICE IN PLEADINGS ........................................................................... 2.7
-
-UTCR 8/1/2025                                                i
-
   2.080       COMMUNICATION WITH COURT............................................................ 2.7
   2.090       FILINGS FOR CONSOLIDATED CASES .................................................. 2.8
   2.100       PROTECTED PERSONAL INFORMATION, NOT CONTACT
@@ -80,9 +76,9 @@ CHAPTER 3 —Decorum in Proceedings ............................................
   3.030       MANNER OF ADDRESS ........................................................................... 3.1
   3.040       ADVICE TO CLIENTS AND WITNESSES OF COURTROOM
               FORMALITIES .......................................................................................... 3.1
-  3.050       PROPER POSITION OF PARTIES BEFORE COURT .............................. 3.1
+  3.050       PROPER POSITION OF PARTIES BEFORE COURT.............................. 3.1
   3.060       DEFENDANT IN CRIMINAL TRIAL ........................................................... 3.2
-  3.070       PERSONS PERMITTED WITHIN BAR OF COURT .................................. 3.2
+  3.070       PERSONS PERMITTED WITHIN BAR OF COURT.................................. 3.2
   3.080       PROCEDURE FOR SWEARING WITNESSES......................................... 3.2
   3.090       UNDUE RECOGNITION OR FAMILIARITY BY JUDGE ........................... 3.3
   3.100       PROPER USE OF COURT CHAMBERS .................................................. 3.3
@@ -93,11 +89,12 @@ CHAPTER 3 —Decorum in Proceedings ............................................
   3.140       RESIGNATION OF ATTORNEYS ............................................................. 3.3
   3.150       NO REACTION TO JURY VERDICT......................................................... 3.4
   3.160       EXPLANATION OF PROCEEDINGS TO JURORS .................................. 3.4
-  3.170       ASSOCIATION OF OUT-OF-STATE COUNSEL (PRO HAC VICE) ......... 3.5
-  3.180       ELECTRONIC RECORDING AND WRITING............................................ 3.8
-  3.190       CIVIL ARRESTS (Repealed) ................................................................... 3.11
+  3.170       ASSOCIATION OF OUT-OF-STATE COUNSEL (PRO HAC VICE) ......... 3.4
 
-UTCR 8/1/2025                                               ii
+2026 UTCR                                                   ii
+
+  3.180       ELECTRONIC RECORDING AND WRITING............................................ 3.7
+  3.190       CIVIL ARRESTS (Repealed) ................................................................... 3.11
 
 CHAPTER 4 —Proceedings in Criminal Cases ........................................................ 4.1
   4.010       TIME FOR FILING PRETRIAL MOTIONS IN CRIMINAL CASES ............. 4.1
@@ -110,15 +107,15 @@ CHAPTER 4 —Proceedings in Criminal Cases .....................................
   4.080       APPEARANCE AT CRIMINAL PROCEEDINGS BY MEANS OF
               SIMULTANEOUS ELECTRONIC TRANSMISSION .................................. 4.3
   4.090       ELECTRONIC CITATIONS ....................................................................... 4.4
-  4.100       CRIME VICTIMS’ RIGHTS – PROSECUTOR’S NOTIFICATION AND
-              CRIME VICTIMS’ RIGHTS VIOLATION CLAIM ........................................ 4.6
+  4.100       CRIME VICTIMS’ RIGHTS—PROSECUTOR’S NOTIFICATION AND
+              CRIME VICTIMS’ RIGHTS VIOLATION CLAIM ........................................ 4.5
   4.110       DEFENDANT MOTION FOR REIMBURSEMENT .................................... 4.6
   4.120       MOTIONS TO REDUCE OR MODIFY OUTSTANDING COURT-
-              ORDERED FINANCIAL OBLIGATIONS.................................................... 4.7
+              ORDERED FINANCIAL OBLIGATIONS.................................................... 4.6
   4.130       CAPTION REQUIREMENT FOR REFILED CHARGING
               INSTRUMENTS ........................................................................................ 4.7
 
-CHAPTER 5 —Proceedings in Civil Cases ............................................................... 5.1
+CHAPTER 5 —Proceedings in Civil Cases............................................................... 5.1
   5.010       CONFERRING ON MOTIONS UNDER ORCP 21, 23, 36–46, AND
               55 .............................................................................................................. 5.1
   5.020       AUTHORITIES IN MOTIONS AND OTHER REQUIREMENTS ................ 5.1
@@ -133,14 +130,14 @@ CHAPTER 5 —Proceedings in Civil Cases ........................................
   5.070       MOTION FOR LEAVE TO AMEND PLEADING ........................................ 5.3
   5.080       DECLARATION FOR ATTORNEY FEES, COSTS, AND
               DISBURSEMENTS ................................................................................... 5.4
-  5.090       NOTICE TO COURT IN WATER RIGHTS CASES; NOTICE TO
-              COURT IN CASES SUBJECT TO ORS 31.250 AND 31.272,
-              REGARDING COMMENCING AN ACTION AGAINST A HEALTH
-              CARE PROVIDER OR A HEALTH CARE FACILITY ................................ 5.4
-  5.100       SUBMISSION OF PROPOSED ORDERS OR JUDGMENTS ................... 5.4
 
-UTCR 8/1/2025                                                 iii
+2026 UTCR                                                     iii
 
+  5.090         NOTICE TO COURT IN WATER RIGHTS CASES; NOTICE TO
+                COURT IN CASES SUBJECT TO ORS 31.250 AND 31.272,
+                REGARDING COMMENCING AN ACTION AGAINST A HEALTH
+                CARE PROVIDER OR A HEALTH CARE FACILITY ................................ 5.4
+  5.100         SUBMISSION OF PROPOSED ORDERS OR JUDGMENTS ................... 5.4
   5.110         CLASS ACTIONS ...................................................................................... 5.6
   5.120         NOTICE TO THE DEPARTMENT OF JUSTICE, CRIME VICTIMS’
                 ASSISTANCE SECTION, OF PUNITIVE DAMAGES ............................... 5.7
@@ -157,7 +154,7 @@ CHAPTER 6 —Trials ............................................................
   6.020         COURT NOTIFICATION ON SETTLEMENT OR CHANGE OF PLEA ...... 6.1
   6.030         POSTPONEMENT OF TRIAL ................................................................... 6.2
   6.040         RESOLVING SCHEDULING CONFLICTS ................................................ 6.3
-  6.050         SUBMISSION OF TRIAL MEMORANDA AND TRIAL EXHIBITS ............. 6.4
+  6.050         SUBMISSION OF TRIAL MEMORANDA AND TRIAL EXHIBITS ............. 6.3
   6.060         PROPOSED JURY INSTRUCTIONS AND VERDICT FORMS ................. 6.4
   6.070         JURY INSTRUCTIONS ............................................................................. 6.5
   6.080         MARKING EXHIBITS ................................................................................ 6.5
@@ -166,18 +163,19 @@ CHAPTER 6 —Trials ............................................................
   6.110         SPECIAL AND GENERAL FINDINGS IN SEPARATE DOCUMENT ........ 6.6
   6.120         DISPOSITION OF EXHIBITS .................................................................... 6.6
   6.130         WAIVER OF JURY TRIAL IN CIVIL CASES ............................................. 6.7
-  6.140         PROCEDURES FOR USE OF HAZARDOUS SUBSTANCE .................... 6.8
+  6.140         PROCEDURES FOR USE OF HAZARDOUS SUBSTANCE .................... 6.7
   6.150         WEAPONS AND DANGEROUS INSTRUMENTS IN THE
-                COURTROOM .......................................................................................... 6.9
+                COURTROOM .......................................................................................... 6.8
   6.160         CONTROLLED SUBSTANCES IN THE COURTROOM ........................... 6.9
-  6.170         JUROR HANDLING OF CONTROLLED, HAZARDOUS, OR
-                INFECTIOUS SUBSTANCES, AND CHEMICALS .................................. 6.10
-  6.180         WEAPONS AND HAZARDOUS SUBSTANCES IN THE COURT
-                FACILITIES ............................................................................................. 6.10
-  6.190         EVIDENCE SUBMITTED IN AN ELECTRONIC FORMAT ...................... 6.10
-  6.200         PRETRIAL SETTLEMENT CONFERENCES .......................................... 6.10
 
-UTCR 8/1/2025                                               iv
+2026 UTCR                                                  iv
+
+ 6.170       JUROR HANDLING OF CONTROLLED, HAZARDOUS, OR
+             INFECTIOUS SUBSTANCES, AND CHEMICALS .................................... 6.9
+ 6.180       WEAPONS AND HAZARDOUS SUBSTANCES IN THE COURT
+             FACILITIES ............................................................................................... 6.9
+ 6.190       EVIDENCE SUBMITTED IN AN ELECTRONIC FORMAT ...................... 6.10
+ 6.200       PRETRIAL SETTLEMENT CONFERENCES .......................................... 6.10
 
 CHAPTER 7 —Case Management and Calendaring ................................................ 7.1
  7.010       PLEAS, NEGOTIATIONS, DISCOVERY, AND TRIAL DATES IN
@@ -185,12 +183,12 @@ CHAPTER 7 —Case Management and Calendaring ...................................
  7.020       SETTING TRIAL DATE IN CIVIL CASES .................................................. 7.2
  7.030       COMPLEX CASES .................................................................................... 7.3
  7.040       NOTIFY COURT OF SETTLEMENTS AND OTHER MATTERS............... 7.3
- 7.050       EFFECT OF BANKRUPTCY PETITION .................................................... 7.4
+ 7.050       EFFECT OF BANKRUPTCY PETITION.................................................... 7.3
  7.060       AMERICANS WITH DISABILITIES ACT (ADA) ACCOMMODATION ....... 7.4
  7.070       FOREIGN LANGUAGE INTERPRETERS ................................................. 7.5
- 7.080       INTERPRETERS’ REQUESTS FOR INFORMATION ............................... 7.6
+ 7.080       INTERPRETERS’ REQUESTS FOR INFORMATION ............................... 7.5
  7.090       EXPRESSION OF MILK ............................................................................ 7.6
- 7.100       DISQUALIFICATION MOTIONS UNDER ORS 14.260(7) ......................... 7.6
+ 7.100       DISQUALIFICATION MOTIONS UNDER ORS 14.260(7)......................... 7.6
 
 CHAPTER 8 —Domestic Relations Proceedings ..................................................... 8.1
  8.010       ACTIONS FOR DISSOLUTION OF MARRIAGE, SEPARATE
@@ -206,45 +204,48 @@ CHAPTER 8 —Domestic Relations Proceedings ....................................
  8.070       STANDARDIZED PARENTING PLANS .................................................... 8.7
  8.080       STATUTORY RESTRAINING ORDER TO PREVENT DISSIPATION
              OF ASSETS IN CERTAIN DOMESTIC RELATIONS ACTIONS ............... 8.7
- 8.090       CERTIFICATE REGARDING PENDING CHILD SUPPORT
-             PROCEEDINGS AND/OR EXISTING CHILD SUPPORT ORDERS
-             AND/OR JUDGMENTS ............................................................................. 8.7
- 8.100       PROCEDURE FOR WAIVER OF MARRIAGE FEE UNDER ORS
-             106.120 ..................................................................................................... 8.8
- 8.110       LIMITED SCOPE REPRESENTATION (Repealed) .................................. 8.9
- 8.120       INFORMAL DOMESTIC RELATIONS TRIAL ............................................ 8.9
+
+2026 UTCR                                                  v
+
+ 8.090      CERTIFICATE REGARDING PENDING CHILD SUPPORT
+            PROCEEDINGS AND/OR EXISTING CHILD SUPPORT ORDERS
+            AND/OR JUDGMENTS ............................................................................. 8.7
+ 8.100      PROCEDURE FOR WAIVER OF MARRIAGE FEE UNDER
+            ORS 106.120............................................................................................. 8.8
+ 8.110      LIMITED SCOPE REPRESENTATION (Repealed) .................................. 8.9
+ 8.120      INFORMAL DOMESTIC RELATIONS TRIAL ............................................ 8.9
 
 CHAPTER 9 —Probate and Adoption Proceedings................................................. 9.1
- 9.010       MAILING PROBATE MATERIALS TO THE COURT (Repealed) .............. 9.1
+ 9.010      MAILING PROBATE MATERIALS TO THE COURT (Repealed) .............. 9.1
+ 9.020      APPROVAL OF BONDS ........................................................................... 9.1
+ 9.030      ADDRESSES AND TELEPHONE NUMBERS REQUIRED ...................... 9.1
+ 9.040      SETTLEMENT OF PERSONAL INJURY CLAIMS IN PROBATE
+            CASES ...................................................................................................... 9.1
+ 9.050      RESTRICTED ACCOUNTS ...................................................................... 9.2
+ 9.060      FEES IN ESTATES, GUARDIANSHIPS AND
+            CONSERVATORSHIPS ............................................................................ 9.2
+ 9.070      SUMMARY DETERMINATION OF CLAIM UNDER
+            ORS 115.145(1)(a) AND ORS 115.165 ..................................................... 9.2
+ 9.080      ORAL OBJECTIONS IN PROTECTIVE PROCEEDINGS AND
+            NOTICE OF FREE AND LOW-COST LEGAL SERVICES ........................ 9.3
+ 9.090      CAPTIONING FILINGS IN PROBATE AND PROTECTIVE
+            PROCEEDINGS ........................................................................................ 9.3
+ 9.160      FORM OF ACCOUNTINGS ...................................................................... 9.3
+ 9.170      FIDUCIARY DISCLOSURE IN ACCOUNTINGS ....................................... 9.6
+ 9.180      VOUCHERS AND DEPOSITORY STATEMENTS .................................... 9.7
+ 9.190      RETURN OF VOUCHERS AND DEPOSITORY STATEMENTS .............. 9.7
+ 9.200      AUDIT OF ACCOUNTING AND RELATED DOCUMENTS ....................... 9.8
+ 9.300      APPOINTMENT OF GUARDIANS IN ADOPTIONS .................................. 9.8
+ 9.310      PRESENTATION OF ADOPTION JUDGMENTS ...................................... 9.8
+ 9.320      CHANGE OF NAME AND CHANGE OF SEX PROCEEDINGS
+            (Repealed)................................................................................................. 9.8
+ 9.330      GUARDIAN’S REPORT IN MINOR GUARDIANSHIPS ............................ 9.8
+ 9.400      APPOINTMENT OF COURT VISITOR...................................................... 9.9
+ 9.410      PROTECTIVE PROCEEDING—CONFIDENTIAL INFORMATION
+            ORDER ..................................................................................................... 9.9
 
-UTCR 8/1/2025                                              v
+2026 UTCR                                                 vi
 
-  9.020       APPROVAL OF BONDS ........................................................................... 9.1
-  9.030       ADDRESSES AND TELEPHONE NUMBERS REQUIRED ...................... 9.1
-  9.040       SETTLEMENT OF PERSONAL INJURY CLAIMS IN PROBATE
-              CASES ...................................................................................................... 9.1
-  9.050       RESTRICTED ACCOUNTS ...................................................................... 9.2
-  9.060       FEES IN ESTATES, GUARDIANSHIPS AND
-              CONSERVATORSHIPS ............................................................................ 9.2
-  9.070       SUMMARY DETERMINATION OF CLAIM UNDER ORS
-              115.145(1)(a) AND ORS 115.165 ............................................................. 9.2
-  9.080       ORAL OBJECTIONS IN PROTECTIVE PROCEEDINGS AND
-              NOTICE OF FREE AND LOW-COST LEGAL SERVICES ........................ 9.3
-  9.090       CAPTIONING FILINGS IN PROBATE AND PROTECTIVE
-              PROCEEDINGS ........................................................................................ 9.3
-  9.160       FORM OF ACCOUNTINGS ...................................................................... 9.3
-  9.170       FIDUCIARY DISCLOSURE IN ACCOUNTINGS ....................................... 9.6
-  9.180       VOUCHERS AND DEPOSITORY STATEMENTS .................................... 9.7
-  9.190       RETURN OF VOUCHERS AND DEPOSITORY STATEMENTS .............. 9.7
-  9.200       AUDIT OF ACCOUNTING AND RELATED DOCUMENTS ....................... 9.8
-  9.300       APPOINTMENT OF GUARDIANS IN ADOPTIONS .................................. 9.8
-  9.310       PRESENTATION OF ADOPTION JUDGMENTS ...................................... 9.8
-  9.320       CHANGE OF NAME AND CHANGE OF SEX PROCEEDINGS
-              (Repealed)................................................................................................. 9.8
-  9.330       GUARDIAN’S REPORT IN MINOR GUARDIANSHIPS ............................ 9.8
-  9.400       APPOINTMENT OF COURT VISITOR ...................................................... 9.9
-  9.410       PROTECTIVE PROCEEDING – CONFIDENTIAL INFORMATION
-              ORDER ..................................................................................................... 9.9
   9.420       COURT VISITOR’S REPORT ................................................................... 9.9
 
 CHAPTER 10 —Proceedings Relating to Vehicle Laws and Driving Privilege
@@ -256,33 +257,33 @@ CHAPTER 10 —Proceedings Relating to Vehicle Laws and Driving Privilege
   10.040      SETTLEMENT OF THE RECORD .......................................................... 10.2
   10.050      PETITIONER’S MEMORANDUM OF POINTS AND AUTHORITIES ...... 10.2
   10.060      OPPOSING PARTY’S RESPONSE ........................................................ 10.3
-
-UTCR 8/1/2025                                               vi
-
-  10.070       SETTING HEARING DATE ..................................................................... 10.3
-  10.080       ORAL ARGUMENT AT HEARING .......................................................... 10.3
-  10.090       ENTRY OF JUDGMENT ......................................................................... 10.4
+  10.070      SETTING HEARING DATE ..................................................................... 10.3
+  10.080      ORAL ARGUMENT AT HEARING .......................................................... 10.3
+  10.090      ENTRY OF JUDGMENT ......................................................................... 10.4
 
 CHAPTER 11 —Juvenile Court Proceedings ......................................................... 11.1
-  11.010       APPLICATION FOR COURT-APPOINTED COUNSEL .......................... 11.1
-  11.020       COMPENSATION AND APPOINTMENT OF COURT-APPOINTED
-               COUNSEL ............................................................................................... 11.1
-  11.040       ADMISSION OR STIPULATION TO JURISDICTION; DISMISSAL......... 11.1
-  11.060       PREDISPOSITION INVESTIGATION ..................................................... 11.1
-  11.070       TEMPORARY SUSPENSION OF VISITATION RIGHTS WHEN
-               TERMINATION PETITION FILED ........................................................... 11.2
-  11.100       SUBMISSION OF PROPOSED ORDERS OR JUDGMENTS IN
-               DEPENDENCY AND TERMINATION OF PARENTAL RIGHTS
-               CASES .................................................................................................... 11.2
-  11.110       SUBMISSION OF EXHIBITS ................................................................... 11.3
-  11.120       MAINTENANCE OF EXHIBITS ............................................................... 11.4
-  11.130       NEW DEPENDENCY PETITION ALLEGATIONS, WHEN CHILD IS A
-               WARD ..................................................................................................... 11.4
-  11.140       DEPENDENCY JUDGMENTS OF JURISDICTION AND
-               DISPOSITION ......................................................................................... 11.5
+  11.010      APPLICATION FOR COURT-APPOINTED COUNSEL .......................... 11.1
+  11.020      COMPENSATION AND APPOINTMENT OF COURT-APPOINTED
+              COUNSEL ............................................................................................... 11.1
+  11.040      ADMISSION OR STIPULATION TO JURISDICTION; DISMISSAL......... 11.1
+  11.050      TIME REQUIRED FOR HOLDING DISPOSITIONAL HEARING
+              (Repealed)............................................................................................... 11.1
+  11.060      PREDISPOSITION INVESTIGATION ..................................................... 11.1
+  11.070      TEMPORARY SUSPENSION OF VISITATION RIGHTS WHEN
+              TERMINATION PETITION FILED ........................................................... 11.2
+  11.100      SUBMISSION OF PROPOSED ORDERS OR JUDGMENTS IN
+              DEPENDENCY AND TERMINATION OF PARENTAL RIGHTS
+              CASES .................................................................................................... 11.2
+  11.110      SUBMISSION OF EXHIBITS ................................................................... 11.4
+  11.120      MAINTENANCE OF EXHIBITS ............................................................... 11.4
+  11.130      NEW DEPENDENCY PETITION ALLEGATIONS, WHEN CHILD IS A
+              WARD ..................................................................................................... 11.5
+  11.140      DEPENDENCY JUDGMENTS OF JURISDICTION AND
+              DISPOSITION ......................................................................................... 11.5
 
-CHAPTER 12 —Mediation ........................................................................................ 12.1
-  REPORTER’S NOTE .............................................................................................. 12.1
+2026 UTCR                                                  vii
+
+CHAPTER 12 —Mediation........................................................................................ 12.1
   12.010       APPLICABILITY ...................................................................................... 12.1
   12.020       DEFINITIONS .......................................................................................... 12.2
   12.030       DETERMINING AUTHORITY, DETERMINING MEDIATOR
@@ -297,16 +298,13 @@ CHAPTER 12 —Mediation ........................................................
                OBLIGATIONS ........................................................................................ 12.7
   12.080       QUALIFICATION AS AN APPROVED DOMESTIC RELATIONS
                FINANCIAL MEDIATOR, ONGOING OBLIGATIONS ............................. 12.9
-
-UTCR 8/1/2025                                               vii
-
   12.090       INDEPENDENT QUALIFICATION REVIEW ......................................... 12.10
   12.100       BASIC MEDIATION CURRICULUM ...................................................... 12.11
   12.110       DOMESTIC RELATIONS CUSTODY AND PARENTING MEDIATION
                CURRICULUM ...................................................................................... 12.12
   12.120       DOMESTIC RELATIONS FINANCIAL MEDIATION TRAINING ............ 12.13
   12.130       COURT-SYSTEM TRAINING ................................................................ 12.13
-  12.140       CONTINUING EDUCATION REQUIREMENTS .................................... 12.15
+  12.140       CONTINUING EDUCATION REQUIREMENTS .................................... 12.14
 
 CHAPTER 13 —Arbitration ...................................................................................... 13.1
   13.010       APPLICATION OF CHAPTER ................................................................. 13.1
@@ -319,45 +317,51 @@ CHAPTER 13 —Arbitration ......................................................
   13.070       EXEMPTION FROM ARBITRATION ....................................................... 13.3
   13.080       ASSIGNMENT TO ARBITRATOR ........................................................... 13.3
   13.090       ARBITRATORS ....................................................................................... 13.3
-  13.100       AUTHORITY OF ARBITRATORS ........................................................... 13.4
+  13.100       AUTHORITY OF ARBITRATORS ........................................................... 13.3
   13.110       ARBITRATOR’S OATH ........................................................................... 13.4
-  13.120       COMPENSATION OF ARBITRATOR ..................................................... 13.5
+
+2026 UTCR                                                  viii
+
+  13.120       COMPENSATION OF ARBITRATOR ..................................................... 13.4
   13.130       RESTRICTIONS ON COMMUNICATION BETWEEN ARBITRATOR,
-               PARTIES, AND ATTORNEYS ................................................................. 13.5
-  13.140       DISCOVERY ........................................................................................... 13.6
+               PARTIES, AND ATTORNEYS................................................................. 13.5
+  13.140       DISCOVERY ........................................................................................... 13.5
   13.150       SUBPOENA ............................................................................................ 13.6
   13.160       SCHEDULING OF THE HEARING.......................................................... 13.6
-  13.170       PREHEARING STATEMENT OF PROOF .............................................. 13.7
+  13.170       PREHEARING STATEMENT OF PROOF .............................................. 13.6
   13.180       CONDUCT OF HEARING ....................................................................... 13.7
-  13.190       CERTAIN DOCUMENTS ADMISSIBLE .................................................. 13.8
-  13.200       ABSENCE OF PARTY AT HEARING...................................................... 13.9
+  13.190       CERTAIN DOCUMENTS ADMISSIBLE .................................................. 13.7
+  13.200       ABSENCE OF PARTY AT HEARING...................................................... 13.8
   13.210       FORM AND CONTENT OF AWARD ....................................................... 13.9
   13.220       FILING OF AN AWARD ......................................................................... 13.10
   13.240       JUDGMENT ON AWARD ...................................................................... 13.10
-  13.250       REQUEST FOR TRIAL DE NOVO ........................................................ 13.11
-
-UTCR 8/1/2025                                              viii
-
+  13.250       REQUEST FOR TRIAL DE NOVO ........................................................ 13.10
   13.260       PROCEDURE AT TRIAL DE NOVO ..................................................... 13.11
-  13.280       TRIAL DOCKET .................................................................................... 13.12
-  13.300       PRETRIAL SETTLEMENT CONFERENCES AND ARBITRATION ...... 13.12
+  13.280       TRIAL DOCKET .................................................................................... 13.11
+  13.300       PRETRIAL SETTLEMENT CONFERENCES AND ARBITRATION ...... 13.11
 
 CHAPTER 14 —Reference Judges.......................................................................... 14.1
-  This chapter reserved for future use. ....................................................................... 14.1
+  This chapter is reserved for future use. ................................................................... 14.1
 
 CHAPTER 15 —Small Claims .................................................................................. 15.1
   15.010       SMALL CLAIMS FORMS ........................................................................ 15.1
   15.020       DISMISSAL OF SMALL CLAIMS FOR WANT OF PROSECUTION ....... 15.1
-  15.030       CONSUMER DEBT COLLECTION – SMALL CLAIMS ........................... 15.2
+  15.030       CONSUMER DEBT COLLECTION—SMALL CLAIMS............................ 15.2
 
 CHAPTER 16 —Violations ....................................................................................... 16.1
-  This chapter reserved for future use. ....................................................................... 16.1
+  This chapter is reserved for future use. ................................................................... 16.1
 
 CHAPTER 17 —Local Parking Violations ............................................................... 17.1
-  REPORTER’S NOTE .............................................................................................. 17.1
+  17.010       ELECTRONIC FILING OF PARKING COMPLAINTS (Repealed) ........... 17.1
 
 CHAPTER 18 —Forcible Entry and Detainer (FED) Actions ................................. 18.1
-  This chapter reserved for future use. ....................................................................... 18.1
+  18.010       DEFINITION ............................................................................................ 18.1
+  18.020       CAPTION ................................................................................................ 18.1
+
+2026 UTCR                                                  ix
+
+  18.030       FORM OF COMPLAINT .......................................................................... 18.1
+  18.040       FORM OF ORDER OR JUDGMENT ....................................................... 18.1
 
 CHAPTER 19 —Contempt Proceedings ................................................................. 19.1
   19.010       SCOPE, CONSTRUCTION, APPLICATION ........................................... 19.1
@@ -369,63 +373,59 @@ CHAPTER 19 —Contempt Proceedings .............................................
                REMEDIAL PROCEEDINGS................................................................... 19.3
 
 CHAPTER 20 —Voluntary Arbitration..................................................................... 20.1
-  This chapter reserved for future use ........................................................................ 20.1
+  This chapter is reserved for future use. ................................................................... 20.1
 
 CHAPTER 21 —Filing and Service by Electronic Means; Electronic Files of
             the Court ........................................................................................ 21.1
   21.010       DEFINITIONS .......................................................................................... 21.1
   21.020       LOCAL RULES OF COURT NOT PERMITTED ...................................... 21.2
   21.030       FILERS .................................................................................................... 21.2
-
-UTCR 8/1/2025                                                ix
-
   21.040       FORMAT OF DOCUMENTS TO BE FILED ELECTRONICALLY ............ 21.2
   21.050       PAYMENT OF FEES ............................................................................... 21.4
-  21.060       FILES OF THE COURT ........................................................................... 21.4
+  21.060       FILES OF THE COURT........................................................................... 21.4
   21.070       SPECIAL FILING REQUIREMENTS ....................................................... 21.5
   21.080       ELECTRONIC FILING AND ELECTRONIC FILING DEADLINES........... 21.8
-  21.090       ELECTRONIC SIGNATURES ............................................................... 21.11
+  21.090       ELECTRONIC SIGNATURES ............................................................... 21.10
   21.100       ELECTRONIC SERVICE ....................................................................... 21.12
-  21.110       HYPERLINKS ........................................................................................ 21.14
+  21.110       HYPERLINKS ........................................................................................ 21.13
   21.120       RETENTION OF DOCUMENTS BY FILERS AND CERTIFICATION
                OF ORIGINAL SIGNATURES (Repealed) ............................................ 21.14
   21.130       PROTECTED INFORMATION .............................................................. 21.14
   21.140       MANDATORY ELECTRONIC FILING ................................................... 21.14
 
-CHAPTER 22 —Enterprise Content Management System .................................... 22.1
-  This chapter reserved for future use ........................................................................ 22.1
+CHAPTER 22 —Enterprise Content Management System.................................... 22.1
+  This chapter is reserved for future use. ................................................................... 22.1
+
+2026 UTCR                                                    x
 
 CHAPTER 23 —Oregon Complex Litigation Court ................................................ 23.1
-  23.010       OREGON COMPLEX LITIGATION COURT ........................................... 23.1
-  23.020       ASSIGNMENT OF CASES TO THE OCLC ............................................. 23.1
-  23.030       REMOVAL OF CASES FROM THE OCLC ............................................. 23.2
-  23.040       CASE MANAGEMENT ............................................................................ 23.2
-  23.050       CASE MANAGEMENT CONFERENCE; CASE MANAGEMENT
-               ORDER ................................................................................................... 23.3
-  23.060       SETTLEMENTS AND DISCONTINUANCES .......................................... 23.4
+  23.010      OREGON COMPLEX LITIGATION COURT ........................................... 23.1
+  23.020      ASSIGNMENT OF CASES TO THE OCLC............................................. 23.1
+  23.030      REMOVAL OF CASES FROM THE OCLC ............................................. 23.2
+  23.040      CASE MANAGEMENT ............................................................................ 23.2
+  23.050      CASE MANAGEMENT CONFERENCE; CASE MANAGEMENT
+              ORDER ................................................................................................... 23.3
+  23.060      SETTLEMENTS AND DISCONTINUANCES .......................................... 23.4
 
 CHAPTER 24 —Post-Conviction Relief .................................................................. 24.1
-  24.010       POST-CONVICTION RELIEF – CASE INITIATION; DEFENDANT’S
-               MOTION, DEMURRER, OR ANSWER ................................................... 24.1
-  24.020       SCHEDULING IN COMPLEX CASES WITH APPOINTED COUNSEL ... 24.2
-  24.030       RELIANCE ON UNDERLYING CIRCUIT COURT CRIMINAL CASE ...... 24.2
-  24.040       EXHIBITS ................................................................................................ 24.3
-  24.050       ADDITIONAL MOTIONS, BRIEFING, AND EXHIBITS............................ 24.3
-  24.060       DISCLOSURE OF WITNESSES PURSUANT TO ORS 138.615 ............ 24.4
-  24.070       APPEARANCE AT HEARINGS AND TRIAL ........................................... 24.4
-  24.080       CONTINUANCES .................................................................................... 24.4
-  24.090       PRESIDING POST-CONVICTION JUDGE ............................................. 24.5
+  24.010      POST-CONVICTION RELIEF—CASE INITIATION; DEFENDANT’S
+              MOTION, DEMURRER, OR ANSWER ................................................... 24.1
+  24.020      SCHEDULING IN COMPLEX CASES WITH APPOINTED COUNSEL ... 24.2
+  24.030      RELIANCE ON UNDERLYING CIRCUIT COURT CRIMINAL CASE ...... 24.2
+  24.040      EXHIBITS ................................................................................................ 24.3
+  24.050      ADDITIONAL MOTIONS, BRIEFING, AND EXHIBITS............................ 24.3
+  24.060      DISCLOSURE OF WITNESSES PURSUANT TO ORS 138.615 ............ 24.4
+  24.070      APPEARANCE AT HEARINGS AND TRIAL ........................................... 24.4
+  24.080      CONTINUANCES .................................................................................... 24.4
+  24.090      PRESIDING POST-CONVICTION JUDGE ............................................. 24.5
+  24.100      TRIALS .................................................................................................... 24.5
+  24.110      CHALLENGES TO COURT-APPOINTED COUNSEL............................. 24.5
 
-UTCR 8/1/2025                                               x
-
- 24.100   TRIALS .................................................................................................... 24.5
- 24.110   CHALLENGES TO COURT-APPOINTED COUNSEL............................. 24.5
-
-UTCR 8/1/2025                                           xi
+2026 UTCR                                                   xi
 
 CHAPTER 1—General Provisions
 
-1.010       SCOPE OF THESE RULES
+1.010      SCOPE OF THESE RULES
 
 (1)   Effective October 1, 1985, these rules apply uniformly to all proceedings and
       actions in circuit court except those proceedings and actions specified in
@@ -433,21 +433,22 @@ CHAPTER 1—General Provisions
       specifically provided by these rules.
 
 (2)   These rules shall be construed so as to achieve consistency with statutory
-      provisions and to promote the just, speedy, and inexpensive determination of every
-      proceeding and action as well as the efficient use of judicial time and resources.
+      provisions and to promote the just, speedy, and inexpensive determination of
+      every proceeding and action as well as the efficient use of judicial time and
+      resources.
 
 (3)   Chapters 2 to 13 of the UTCR do not apply to small claims or violations or parking
       violations, except that:
 
-      (a)   UTCR 7.050 applies to all cases that may be subject to a federal bankruptcy
-            stay, including small claims cases.
+      (a) UTCR 7.050 applies to all cases that may be subject to a federal bankruptcy
+          stay, including small claims cases.
 
-      (b)   Supplementary Local Rules relating to these subjects are placed in chapters
-            as provided by UTCR 1.080(3).
+      (b) Supplementary Local Rules relating to these subjects are placed in chapters
+          as provided by UTCR 1.080(4).
 
 (4)   These rules apply to attorneys and to persons representing themselves.
 
-1.020       AMENDMENT OF THESE RULES; EFFECTIVE DATE
+1.020      AMENDMENT OF THESE RULES; EFFECTIVE DATE
 
 (1)   The UTCR may be amended by order of the Chief Justice.
 
@@ -455,32 +456,28 @@ CHAPTER 1—General Provisions
       year, unless otherwise ordered by the Chief Justice.
 
 (3)   Proposed amendments to the UTCR will be posted on the Oregon Judicial
-      Department website
-      (www.courts.oregon.gov/programs/utcr/Pages/currentrules.aspx) and will allow no
-      less than a 49-day period for public comment, unless otherwise ordered by the
-      Chief Justice.
+      Department website (www.courts.oregon.gov/utcr) and will allow no less than a 49-
+      day period for public comment, unless otherwise ordered by the Chief Justice.
 
 (4)   Once approved by the Chief Justice, the final rules with any amendments which
       are adopted will be posted on the Oregon Judicial Department website
-      (www.courts.oregon.gov/programs/utcr/Pages/currentrules.aspx) no less than 49
-      days before their effective date, unless otherwise ordered by the Chief Justice.
+      (www.courts.oregon.gov/utcr) no less than 49 days before their effective date,
+      unless otherwise ordered by the Chief Justice.
 
 (5)   When either of the time limits set forth in subsections (3) and (4) of this rule have
       been waived by order of the Chief Justice, the amendment shall be posted for
       public comment as soon after adoption as is practicable, and the amendment shall
-
-UTCR 8/1/2025                                      1.1
-(including out-of-cycle amendment of UTCR 1.110)
-
       be placed on the agenda of the next regularly scheduled UTCR Committee
       meeting.
+
+2026 UTCR                                   1.1
 
 (6)   The UTCR Reporter may correct typographical errors, grammatical errors,
       inaccurate citations, and inaccurate website addresses if the correction does not
       change the substance of the rule. The UTCR Reporter shall give appropriate
       notice of corrections to the public.
 
-1.030       TRANSITION TO THESE RULES
+1.030      TRANSITION TO THESE RULES
 
 (1)   On their effective date, these rules, and any amendments, shall apply to all actions
       and proceedings pending on or commenced after that date, except to the extent
@@ -494,64 +491,62 @@ UTCR 8/1/2025                                      1.1
       may order that an action or proceeding pending on that date be governed by the
       previous SLR or practice of the court.
 
-1.040       LOCAL RULES OF COURT NOT PERMITTED; EXCEPTION
+1.040      LOCAL RULES OF COURT NOT PERMITTED; EXCEPTION
 
 No circuit court may make or enforce any local rule except as provided in UTCR 1.030,
 1.050, and 1.060.
 
-1.050       PROMULGATION OF SLR; REVIEW OF SLR; ENFORCEABILITY OF
-            LOCAL PRACTICES
+1.050      PROMULGATION OF SLR; REVIEW OF SLR; ENFORCEABILITY OF
+           LOCAL PRACTICES
 
 (1)   Promulgation of Supplementary Local Rules (SLR)
 
-      (a)   Pursuant to ORS 3.220, a court may make and enforce local rules consistent
-            with and supplementary to these rules for the purpose of giving full effect to
-            these rules and for the prompt and orderly dispatch of the business of the
-            court.
+      (a) Pursuant to ORS 3.220, a court may make and enforce local rules consistent
+          with and supplementary to these rules for the purpose of giving full effect to
+          these rules and for the prompt and orderly dispatch of the business of the
+          court.
 
-      (b)   A court must incorporate into its SLR any local practice, procedure, form, or
-            other requirement (“local practice”) with which the court expects or requires
-            parties and attorneys to comply. A court may not adopt SLR that duplicate or
-            conflict with the constitutions, statutes, ORCP, UTCR, Chief Justice Orders,
-            Supreme Court Orders, disciplinary rules for attorneys, judicial canons, or
-            Oregon Rules of Appellate Procedure (ORAP). A court may not adopt SLR
-            that establish internal operating procedures of the court or trial court
+      (b) A court must incorporate into its SLR any local practice, procedure, form, or
+          other requirement (“local practice”) with which the court expects or requires
+          parties and attorneys to comply. A court may not adopt SLR that duplicate or
+          conflict with the constitutions, statutes, ORCP, UTCR, Chief Justice Orders,
+          Supreme Court Orders, disciplinary rules for attorneys, judicial canons, or
+          Oregon Rules of Appellate Procedure (ORAP). A court may not adopt SLR
+          that establish internal operating procedures of the court or trial court
+          administrator that do not create requirements or have potential consequences
+          for parties or attorneys.
 
-UTCR 8/1/2025                                      1.2
-(including out-of-cycle amendment of UTCR 1.110)
-
-            administrator that do not create requirements or have potential consequences
-            for parties or attorneys.
+2026 UTCR                                   1.2
 
       (c)   Every court must promulgate an SLR governing the scheduling and
             notification of parties for criminal trials, show cause hearings, and motions. A
             temporary rule may be issued for a specified period of time with Chief Justice
             approval if the procedures are under revision or study by the affected court.
 
-      (d)   Each court must post all forms required by SLR on its website and must
-            include the link to that forms page in its SLR. SLR and related forms shall
-            contain cross-references to one another. A court may attach to its SLR all
-            forms that the SLR requires, for convenience. Chief Justice approval is not
-            required to amend any form required by SLR.
+      (d) Each court must post all forms required by SLR on its website and must
+          include the link to that forms page in its SLR. SLR and related forms shall
+          contain cross-references to one another. A court may attach to its SLR all
+          forms that the SLR requires, for convenience. Chief Justice approval is not
+          required to amend any form required by SLR.
 
 (2)   Review of SLR
 
-      (a)   The presiding judge must give written notice of proposed new rules and
-            proposed changes to existing rules to the president(s) of the bar
-            association(s) in the affected judicial district and allow the bar association(s)
-            to provide public comment to the presiding judge. The presiding judge must
-            give the written notice at least 49 days before the date of submission of the
-            SLR to the Office of the State Court Administrator (OSCA) pursuant to
-            subsection (b).
+      (a) The presiding judge must give written notice of proposed new rules and
+          proposed changes to existing rules to the president(s) of the bar
+          association(s) in the affected judicial district and allow the bar association(s)
+          to provide public comment to the presiding judge. The presiding judge must
+          give the written notice at least 49 days before the date of submission of the
+          SLR to the Office of the State Court Administrator (OSCA) pursuant to
+          subsection (b).
 
-      (b)   On or before September 1 of each year, the presiding judge or designee must
-            submit to OSCA a complete set of SLR, including proposed new rules and
-            proposed changes to existing rules, if any. The submission must include a
-            written explanation of each proposed new rule and each proposed change of
-            an existing rule. Absent a showing of good cause, proposed new rules and
-            proposed changes to existing rules will be considered by the UTCR
-            Committee and the Chief Justice or designee not more often than once each
-            year.
+      (b) On or before September 1 of each year, the presiding judge or designee must
+          submit to OSCA a complete set of SLR, including proposed new rules and
+          proposed changes to existing rules, if any. The submission must include a
+          written explanation of each proposed new rule and each proposed change of
+          an existing rule. Absent a showing of good cause, proposed new rules and
+          proposed changes to existing rules will be considered by the UTCR
+          Committee and the Chief Justice or designee not more often than once each
+          year.
 
       (c)   SLR submitted to OSCA must show proposed changes as follows: new
             wording and new rules must be in bold and underlined and have braces
@@ -561,17 +556,17 @@ UTCR 8/1/2025                                      1.2
             pursuant to subsection (g), changes shall not be indicated in the manner
             required by this subsection.
 
-      (d)   The UTCR Committee will conduct an annual review of existing rules,
-            proposed new rules, and proposed changes to existing rules. The UTCR
-            Committee may suggest rule changes to a presiding judge, and recommend
-            disapprovals to the Chief Justice, regarding existing rules, proposed new
-            rules, and proposed changes to existing rules.
+      (d) The UTCR Committee will conduct an annual review of existing rules,
+          proposed new rules, and proposed changes to existing rules. The UTCR
+          Committee may suggest rule changes to a presiding judge, and recommend
+          disapprovals to the Chief Justice, regarding existing rules, proposed new
+          rules, and proposed changes to existing rules.
 
-UTCR 8/1/2025                                      1.3
-(including out-of-cycle amendment of UTCR 1.110)
+      (e) The Chief Justice or designee shall issue any disapprovals on or before
+          December 15 of the same year. If a local rule is disapproved, notice of that
 
-      (e)   The Chief Justice or designee shall issue any disapprovals on or before
-            December 15 of the same year. If a local rule is disapproved, notice of that
+2026 UTCR                                    1.3
+
             action shall be given to the presiding judge of the judicial district submitting
             the rule.
 
@@ -580,15 +575,15 @@ UTCR 8/1/2025                                      1.3
             judge must address in the final SLR any disapprovals made by the Chief
             Justice. Subsection (a) does not apply to these changes or disapprovals.
 
-      (g)   Judicial districts must file with OSCA a final certified electronic copy of their
-            SLR in PDF and send a copy to the president(s) of the bar association(s) in
-            the affected judicial district. The final certified electronic copy must be
-            received by OSCA no later than January 1 of the next year. Those SLR
-            become effective on February 1 of the next year. SLR filed after January 1
-            become effective 30 days after the date received by OSCA.
+      (g) Judicial districts must file with OSCA a final certified electronic copy of their
+          SLR in PDF and send a copy to the president(s) of the bar association(s) in
+          the affected judicial district. The final certified electronic copy must be
+          received by OSCA no later than January 1 of the next year. Those SLR
+          become effective on February 1 of the next year. SLR filed after January 1
+          become effective 30 days after the date received by OSCA.
 
-      (h)   The Chief Justice may waive the time limits established in this section upon a
-            showing of good cause.
+      (h) The Chief Justice may waive the time limits established in this section upon a
+          showing of good cause.
 
       (i)   The UTCR Reporter may authorize correction of typographical errors,
             grammatical errors, inaccurate citations, and inaccurate website addresses if
@@ -602,21 +597,18 @@ UTCR 8/1/2025                                      1.3
       attorney a reasonable opportunity to cure the violation by complying with the local
       practice.
 
-REPORTER’S NOTE (08/01/2023): Any form required by SLR that is provided by the
+Reporter’s Note (August 1, 2023): Any form required by SLR that is provided by the
 court is done so for convenience but is not part of the SLR.
 
-1987 Commentary:
+1987 Commentary: Subsection (2) renumbered as paragraph (1)(c) as of August 1,
+1994: This subsection requires a court to promulgate local rules governing the
+scheduling and notification of counsel for trials, show cause hearings, and for motions.
+The purpose of this subsection is to give counsel, everywhere in the state, notice of how
+critical case events are scheduled by each local court. The purpose of this subsection,
+therefore, is not to promote any particular calendaring procedure, but rather to eliminate
+unwritten rules of court.
 
-Subsection (2) renumbered as paragraph (1)(c) as of August 1, 1994: This subsection
-requires a court to promulgate local rules governing the scheduling and notification of
-counsel for trials, show cause hearings, and for motions. The purpose of this
-subsection is to give counsel, everywhere in the state, notice of how critical case events
-are scheduled by each local court. The purpose of this subsection, therefore, is not to
-promote any particular calendaring procedure, but rather to eliminate unwritten rules of
-court.
-
-UTCR 8/1/2025                                      1.4
-(including out-of-cycle amendment of UTCR 1.110)
+2026 UTCR                                     1.4
 
 1.060      NUMBERING OF COURT RULES
 
@@ -663,35 +655,46 @@ UTCR shall be numbered as follows:
       number, the revision date applicable to the set of SLR, the judicial district number,
       and the name of the court.
 
-UTCR 8/1/2025                                      1.5
-(including out-of-cycle amendment of UTCR 1.110)
+2026 UTCR                                   1.5
 
-(3)   A court that wishes to have a chapter dedicated to alternative dispute resolution
-      (ADR) must use chapter 12 for all rules pertaining to the court’s ADR program. All
-      other SLR must be numbered as closely as possible to and in the same chapter as
-      related UTCR, without using numbers reserved for UTCR. The following chapter
-      numbers are reserved for the placement of SLR related to the subjects described
-      for the chapter numbers:
+(3)   SLR shall be numbered as follows:
 
-      (a)   Chapter 12, SLR relating to mediation.
+      (a) SLR must be numbered as closely as possible to and in the same chapter as
+          related UTCR. As an example, if a court adopted SLR to carry out the
+          scheduling provisions of UTCR 7.010, an appropriate number would be
+          SLR 7.011.
 
-      (b)   Chapter 14, SLR relating to reference judges.
+      (b) SLR numbers must fall between multiples of 10, for example, .015 or .021,
+          not .010, to ensure they do not use numbers reserved for UTCR, which use
+          only multiples of 10 for numbering.
+
+      (c)   Specific SLR numbers required by the UTCR must be used, for example,
+            UTCR 1.160(2) (filing of documents); 3.180(11) (electronic recording and
+            writing); 6.200(4) (pretrial settlement conferences); and 13.010 (arbitration
+            proceedings.
+
+(4)   A court that wishes to have a chapter dedicated to alternative dispute resolution
+      (ADR) must use chapter 12 for all rules pertaining to the court’s ADR program.
+      The following chapter numbers are reserved for the placement of SLR related to
+      the subjects described for the chapter numbers:
+
+      (a) Chapter 12, SLR relating to mediation.
+
+      (b) Chapter 14, SLR relating to reference judges.
 
       (c)   Chapter 15, SLR relating to small claims.
 
-      (d)   Chapter 16, SLR relating to violations.
+      (d) Chapter 16, SLR relating to violations.
 
-      (e)   Chapter 17, SLR relating to local parking violations.
+      (e) Chapter 17, SLR relating to local parking violations.
 
       (f)   Chapter 18, SLR relating to Forcible Entry and Detainer (FED) actions.
 
-      (g)   Chapter 20, SLR relating to voluntary arbitration.
+      (g) Chapter 20, SLR relating to voluntary arbitration.
 
-1991 Commentary:
-
-For purposes of UTCR 1.080(3) the committee did not intend that SLR required by
-UTCR 1.050(1)(c) be placed in chapter 1 but intended that such SLR be placed in
-chapter 7 or other chapters related to the particular subject.
+1991 Commentary: For purposes of UTCR 1.080(4) the committee did not intend that
+SLR required by UTCR 1.050(1)(c) be placed in chapter 1 but intended that such SLR
+be placed in chapter 7 or other chapters related to the particular subject.
 
 1.090       SANCTIONS
 
@@ -702,25 +705,24 @@ chapter 7 or other chapters related to the particular subject.
       court, on its own motion or that of a party after opportunity for a hearing, may do
       any of the following:
 
-      (a)   Assess against the noncompliant party or attorney or both reasonable costs,
-            expenses and attorney fees incurred by a party, attorney, or the court.
+2026 UTCR                                    1.6
 
-      (b)   Otherwise award reasonable costs, expenses and attorney fees incurred by a
-            party, attorney, or the court.
+      (a) Assess against the noncompliant party or attorney or both reasonable costs,
+          expenses and attorney fees incurred by a party, attorney, or the court.
+
+      (b) Otherwise award reasonable costs, expenses and attorney fees incurred by a
+          party, attorney, or the court.
 
       (c)   Strike the offending pleading or other document.
 
-      (d)   Treat as established an allegation or claim.
+      (d) Treat as established an allegation or claim.
 
-UTCR 8/1/2025                                      1.6
-(including out-of-cycle amendment of UTCR 1.110)
-
-1.100      RELIEF FROM APPLICATION OF COURT RULES
+1.100       RELIEF FROM APPLICATION OF COURT RULES
 
 Relief from application of these rules or SLR in an individual case may be given by a
 judge on good cause shown if necessary to prevent hardship or injustice.
 
-1.110      DEFINITIONS
+1.110       DEFINITIONS
 
 As used in these rules:
 
@@ -752,17 +754,16 @@ As used in these rules:
       includes the typed name preceded by an “s/” in the space where the signature
       would otherwise appear.
 
-        Example of a signature block with “s/”:
-              s/ John Q. Attorney
-              JOHN Q. ATTORNEY
-              OSB #
-              Email address
-              Attorney for Plaintiff Smith Corporation, Inc.
+2026 UTCR                                   1.7
+
+           Example of a signature block with “s/”:
+               s/ John Q. Attorney
+               JOHN Q. ATTORNEY
+               OSB #
+               Email address
+               Attorney for Plaintiff Smith Corporation, Inc.
 
 (7)   “Original Signature” means a handwritten signature on a printed document.
-
-UTCR 8/1/2025                                      1.7
-(including out-of-cycle amendment of UTCR 1.110)
 
 (8)   “Party” means a litigant or the litigant’s attorney.
 
@@ -777,31 +778,34 @@ UTCR 8/1/2025                                      1.7
 (11) “Trial Court Administrator” means the court administrator, the administrative officer
      of the records section of the court, and where appropriate, the trial court clerk.
 
-1.120       DISBURSING MONIES; MOTION AND ORDER
+1.120      DISBURSING MONIES; MOTION AND ORDER
 
 (1)   The trial court administrator will not disburse monies without order of the court in
       any instance where the trial court administrator is unable to determine any of the
       following:
 
-      (a)   The amount to be disbursed including, but not limited to, instances where the
-            trial court administrator is required to calculate interest, past payments, or
-            proceeds remaining from a sale.
+      (a) The amount to be disbursed including, but not limited to, instances where the
+          trial court administrator is required to calculate interest, past payments, or
+          proceeds remaining from a sale.
 
-      (b)   The specific party or parties to whom the trial court administrator is to
-            disburse monies.
+      (b) The specific party or parties to whom the trial court administrator is to
+          disburse monies.
 
 (2)   In any instance described under subsection (1), the trial court administrator must
       give notice to the presiding judge and to any parties the trial court administrator
       can reasonably determine might have an interest in the monies. The following
       apply to notice under this subsection:
 
-      (a)   Notice must be in writing.
+      (a) Notice must be in writing.
 
-      (b)   Notice must include all the following to the extent possible: an indication that
-            it is being given under this section, the amount of the money in question,
-            identification of the source from which the trial court administrator received
-            the money, a copy of any document received with the money, a description of
-            the circumstances of receiving the money, identification of any case to which
+      (b) Notice must include all the following to the extent possible: an indication that
+          it is being given under this section, the amount of the money in question,
+          identification of the source from which the trial court administrator received
+          the money, a copy of any document received with the money, a description of
+          the circumstances of receiving the money, identification of any case to which
+
+2026 UTCR                                     1.8
+
             the trial court administrator can determine the monies may be related, and a
             description of the reasons for not disbursing monies.
 
@@ -809,18 +813,15 @@ UTCR 8/1/2025                                      1.7
             notice, the time of giving notice, the manner of giving notice, and the persons
             to whom notice was given.
 
-UTCR 8/1/2025                                      1.8
-(including out-of-cycle amendment of UTCR 1.110)
-
 (3)   At any time the trial court administrator does not disburse monies for reasons
       described under subsection (1) of this section or for any other reason, the court or
       any person with an interest in the money may submit a motion for an order to
       disburse the monies. The following apply to a motion under this subsection:
 
-      (a)   Notice of the motion must be given to persons which the submitting party
-            reasonably determines might have an interest in the money.
+      (a) Notice of the motion must be given to persons which the submitting party
+          reasonably determines might have an interest in the money.
 
-      (b)   The motion must indicate that it is being submitted under this section.
+      (b) The motion must indicate that it is being submitted under this section.
 
       (c)   The motion must include all the following: an explanation of the party’s
             interest in the money, supporting mathematical calculations showing the
@@ -829,10 +830,10 @@ UTCR 8/1/2025                                      1.8
             address of the person to whom the monies should be disbursed, a proposed
             order to disburse.
 
-      (d)   If the person filing the motion has previously appeared in the proceeding, no
-            fee is required for filing the motion. If the person filing the motion has not
-            previously appeared in the proceeding, the person must pay the first
-            appearance fee required by statute.
+      (d) If the person filing the motion has previously appeared in the proceeding, no
+          fee is required for filing the motion. If the person filing the motion has not
+          previously appeared in the proceeding, the person must pay the first
+          appearance fee required by statute.
 
 (4)   If the court determines money is to be disbursed, the court must enter an order to
       disburse directing specific amounts of money held by the trial court administrator to
@@ -843,94 +844,91 @@ UTCR 8/1/2025                                      1.8
       trust account and follow the established accounting procedures until the trial court
       administrator receives the order to disburse.
 
-1990 Commentary (statutory citations updated August 1, 2014):
-
-Situations to which this section applies include, but are not limited to, a trial court
-administrator receiving and being unable to disburse monies under ORS 18.422(3),
-18.872(2), 18.950, 87.475(3), or 88.100.
+1990 Commentary (statutory citations updated August 1, 2014): Situations to which this
+section applies include, but are not limited to, a trial court administrator receiving and
+being unable to disburse monies under ORS 18.422(3), 18.872(2), 18.950, 87.475(3), or
+88.100.
 
 1.130       TIME COMPUTATION
 
 ORCP 10 shall be followed in computing any time period prescribed by these rules.
 
-UTCR 8/1/2025                                      1.9
-(including out-of-cycle amendment of UTCR 1.110)
+2026 UTCR                                    1.9
 
-1.140       REQUESTS FOR EXTENDED RETENTION OF COURT RECORDS
+1.140      REQUESTS FOR EXTENDED RETENTION OF COURT RECORDS
 
 (1)   Notwithstanding the retention period established in the schedule adopted by the
       State Court Administrator under ORS 8.125, the following procedures allow
       persons to extend records retention as described:
 
-      (a)   AUTOMATIC EXTENSION. Any party to a case may request an automatic
-            extension of retention for records described in this paragraph that are related
-            to the person’s case. A trial court administrator will automatically grant a
-            request under this paragraph. The court will not discard records subject to
-            the request before one year from the date of entry of the request for
-            automatic extension in the register of actions. A party may submit a new
-            request under this paragraph prior to the expiration of a previous request. An
-            automatic extension of records retention under this paragraph can apply only
-            to the following records for the requestor’s case:
+      (a) AUTOMATIC EXTENSION. Any party to a case may request an automatic
+          extension of retention for records described in this paragraph that are related
+          to the person’s case. A trial court administrator will automatically grant a
+          request under this paragraph. The court will not discard records subject to
+          the request before one year from the date of entry of the request for
+          automatic extension in the register of actions. A party may submit a new
+          request under this paragraph prior to the expiration of a previous request. An
+          automatic extension of records retention under this paragraph can apply only
+          to the following records for the requestor’s case:
 
-            (i)    Records shown by the register maintained under ORS 7.020 as having
-                   been received by the court in the case, other documents maintained in
-                   the court file specifically established for the case, and the register of
-                   actions and judgment docket for that specific case.
+           (i)    Records shown by the register maintained under ORS 7.020 as having
+                  been received by the court in the case, other documents maintained in
+                  the court file specifically established for the case, and the register of
+                  actions and judgment docket for that specific case.
 
-            (ii)   The audio or video recordings and logs, court reporter notes or
-                   transcripts for that case which the court has and which are identified with
-                   the case number.
+           (ii)   The audio or video recordings and logs, court reporter notes or
+                  transcripts for that case which the court has and which are identified with
+                  the case number.
 
-      (b)   JUDICIAL EXTENSION. Any person may request a judicial extension of the
-            retention period for any records maintained by a court as described by this
-            paragraph. Granting a request under this paragraph is at the court’s
-            discretion. The court will not discard records for which an extension is
-            granted under this paragraph before the date certain set in the extension
-            order. Where an extension order under this paragraph does not establish a
-            specific date for extended retention, the extension runs for one year from the
-            date an order granting the extension is entered in the register of actions. A
-            request for a judicial extension under this paragraph can be made:
+      (b) JUDICIAL EXTENSION. Any person may request a judicial extension of the
+          retention period for any records maintained by a court as described by this
+          paragraph. Granting a request under this paragraph is at the court’s
+          discretion. The court will not discard records for which an extension is
+          granted under this paragraph before the date certain set in the extension
+          order. Where an extension order under this paragraph does not establish a
+          specific date for extended retention, the extension runs for one year from the
+          date an order granting the extension is entered in the register of actions. A
+          request for a judicial extension under this paragraph can be made:
 
-            (i)    For records not covered by paragraph (a) of this subsection.
+           (i)    For records not covered by paragraph (a) of this subsection.
 
-            (ii)   By a person seeking an extension for records subject to paragraph (a) of
-                   this subsection for a period longer than provided under paragraph (a).
+           (ii)   By a person seeking an extension for records subject to paragraph (a) of
+                  this subsection for a period longer than provided under paragraph (a).
 
-            (iii) By any person not allowed to request an automatic extension under
-                  paragraph (a) of this subsection.
+           (iii) By any person not allowed to request an automatic extension under
+                 paragraph (a) of this subsection.
 
 (2)   EVERY REQUEST under this rule must:
 
-      (a)   Be in writing, or where available, on the form specified by the court.
+      (a) Be in writing, or where available, on the form specified by the court.
 
-UTCR 8/1/2025                                  1.10
-(including out-of-cycle amendment of UTCR 1.110)
+2026 UTCR                                    1.10
 
-      (b)   Be submitted to the trial court administrator for the court where the records
-            are maintained.
+      (b) Be submitted to the trial court administrator for the court where the records
+          are maintained.
 
       (c)   Where the records subject to a request relate to a specific case, specify the
             case number and case title for the applicable case.
 
-      (d)   Indicate that the request is being made under this rule.
+      (d) Indicate that the request is being made under this rule.
 
 (3)   In addition to the requirements under subsection (2) of this rule, every request for
       an AUTOMATIC EXTENSION under this rule must:
 
-      (a)   Be accompanied by an affidavit.
+      (a) Be accompanied by an affidavit.
 
-      (b)   Specify the records described under paragraph (1)(a) of this rule to which the
-            request applies.
+      (b) Specify the records described under paragraph (1)(a) of this rule to which the
+          request applies.
 
       (c)   Be a separate request for each case.
 
 (4)   In addition to the requirements under subsection (2) of this rule, every request for a
       JUDICIAL EXTENSION under this rule must:
 
-      (a)   Be accompanied by a supporting affidavit giving the reason for the request.
+      (a) Be accompanied by a supporting affidavit giving the reason for the request.
 
-      (b)   Include a proposed order which provides a specific date to which the
-            extended retention will run.
+      (b) Include a proposed order which provides a specific date to which the
+          extended retention will run.
 
       (c)   If the request relates to records not described under paragraph (1)(a) of this
             rule, specify the records with sufficient detail for the court clerk to be able to
@@ -939,9 +937,9 @@ UTCR 8/1/2025                                  1.10
             request requires a clerk to perform substantial research to either identify the
             records or determine whether the records exist.
 
-      (d)   If the request relates to records described under paragraph (1)(a) of this rule,
-            specify the records described under paragraph (1)(a) of this rule to which the
-            request applies.
+      (d) If the request relates to records described under paragraph (1)(a) of this rule,
+          specify the records described under paragraph (1)(a) of this rule to which the
+          request applies.
 
 (5)   No fee will be charged for a request under this rule.
 
@@ -951,8 +949,7 @@ UTCR 8/1/2025                                  1.10
       retention period only to the extent granted under, according to the provisions of,
       and for the times established by this rule.
 
-UTCR 8/1/2025                                  1.11
-(including out-of-cycle amendment of UTCR 1.110)
+2026 UTCR                                    1.11
 
 1.160      SUBMITTING DOCUMENTS FOR FILING WITH COURTS; LOCAL SLR
 
@@ -969,7 +966,8 @@ UTCR 8/1/2025                                  1.11
 (4)   A court must accept a document submitted for filing that is substantially in the form
       of the corresponding document made available to the public on
       www.courts.oregon.gov/forms, if the proper fee is tendered when required and the
-      document is submitted for filing in compliance with all applicable statutes and rules.
+      document is submitted for filing in compliance with all applicable statutes and
+      rules.
 
 1.170      COURT WEBSITES; HOURS OF COURT OPERATION
 
@@ -990,14 +988,13 @@ Each judicial district must post in a conspicuous location information, includin
 telephone numbers, of any free or low-cost legal services and other relevant services
 available in the district and the nature of those services.
 
-1.210      APPLICATION OF UTCRS TO LICENSED PARALEGALS
+1.210      APPLICATION OF UTCR TO LICENSED PARALEGALS
 
 Unless the context requires otherwise, or unless otherwise stated, when these rules
 refer to an attorney, they also apply to a licensed paralegal representing a party within
 the scope of the Oregon Supreme Court Rules for Licensing Paralegals.
 
-UTCR 8/1/2025                                  1.12
-(including out-of-cycle amendment of UTCR 1.110)
+2026 UTCR                                   1.12
 
 CHAPTER 2—Standards for Pleadings and Documents
 
@@ -1018,47 +1015,45 @@ in this rule.
 (3)   Documents Must be Printed or Typed; Binding Documents; Use of Staples
       Generally Prohibited
 
-      (a)   All documents must be printed or typed, except that blanks in preprinted
-            forms may be completed in handwriting and notations by the trial court
-            administrator or judge may be made in handwriting.
+      (a) All documents must be printed or typed, except that blanks in preprinted
+          forms may be completed in handwriting and notations by the trial court
+          administrator or judge may be made in handwriting.
 
-      (b)   Pleadings and other documents submitted to the court for filing that are not
-            electronically filed must be bound by paperclip or binder clip and must not
-            contain staples. If the document includes an attachment, including a
-            documentary exhibit, an affidavit, or a declaration, then the attachment must
-            be bound in one packet to the document being filed by paperclip or binder
-            clip.
+      (b) Pleadings and other documents submitted to the court for filing that are not
+          electronically filed must be bound by paperclip or binder clip and must not
+          contain staples. If the document includes an attachment, including a
+          documentary exhibit, an affidavit, or a declaration, then the attachment must
+          be bound in one packet to the document being filed by paperclip or binder
+          clip.
 
       (c)   A document or document with attachments submitted to chambers must be
             stapled as one packet or otherwise bound as practical, depending on the size
             of the document and attachments.
 
-(4)   Spacing, Paging, and Numbered Lines
+(4)   Spacing and Paging
 
-      (a)   All pleadings, motions, and requested instructions must be double-spaced
-            and prepared with numbered lines.
+      (a) All pleadings, motions, and requested instructions must be double-spaced.
 
-      (b)   All other documents may be single-spaced and the lines need not be
-            numbered.
+      (b) All other documents may be single-spaced.
 
       (c)   On the first page of each pleading or similar document, two inches at the top
             of the page shall be left blank.
 
-      (d)   All documents, except exhibits and wills, shall be prepared with a one-inch
-            margin on each side.
+      (d) All documents, except exhibits and wills, shall be prepared with a one-inch
+          margin on each side.
 
-UTCR 8/1/2025                               2.1
+2026 UTCR                                   2.1
 
 (5)   Party Signatures and Electronic Court Signatures
 
-      (a)   The name of the party or attorney signing any pleading or motion must be
-            typed or printed immediately below the signature. All signatures must be
-            dated.
+      (a) The name of the party or attorney signing any pleading or motion must be
+          typed or printed immediately below the signature. All signatures must be
+          dated.
 
-      (b)   When a document to be conventionally filed contains the signature of the filer,
-            the filer may sign the document using either an original signature, an
-            electronic signature, or an authenticated signature, as those terms are
-            defined in UTCR 1.110.
+      (b) When a document to be conventionally filed contains the signature of the filer,
+          the filer may sign the document using either an original signature, an
+          electronic signature, or an authenticated signature, as those terms are
+          defined in UTCR 1.110.
 
       (c)   When a document to be conventionally filed contains the signature of
             someone other than the filer, the document may be signed using either an
@@ -1073,8 +1068,8 @@ UTCR 8/1/2025                               2.1
                    document until entry of a general judgment or other judgment or order
                    that conclusively disposes of the action.
 
-      (d)   The court may issue judicial decisions electronically and may affix a signature
-            by electronic means.
+      (d) The court may issue judicial decisions electronically and may affix a signature
+          by electronic means.
 
             (i)    The trial court administrator must maintain the security and control of the
                    means for affixing electronic court signatures.
@@ -1095,20 +1090,20 @@ UTCR 8/1/2025                               2.1
       within a paragraph must be designated by lower case letters, enclosed in
       parentheses, placed at the left margin of each subdivision.
 
-UTCR 8/1/2025                                   2.2
+2026 UTCR                                       2.2
 
 (8)   Exhibits
 
-      (a)   When an exhibit is appended to a filed document, each page of the exhibit
-            must be identified by the word “Exhibit” or “Ex” to appear at the bottom right-
-            hand side of the exhibit, followed by an Arabic numeral identifying the exhibit.
-            Each page number of the exhibit must appear in Arabic numerals immediately
-            below the exhibit number;
-            e.g.: “Exhibit 2
-                   Page 10”
+      (a) When an exhibit is appended to a filed document, each page of the exhibit
+          must be identified by the word “Exhibit” or “Ex” to appear at the bottom right-
+          hand side of the exhibit, followed by an Arabic numeral identifying the exhibit.
+          Each page number of the exhibit must appear in Arabic numerals immediately
+          below the exhibit number;
+          e.g.: “Exhibit 2
+                 Page 10”
 
-      (b)   Exhibits appended to a pleading may be incorporated by reference in a later
-            pleading.
+      (b) Exhibits appended to a pleading may be incorporated by reference in a later
+          pleading.
 
       (c)   Except where otherwise required by statute, an exhibit appended to a
             document must be limited to only material, including an excerpt from another
@@ -1118,18 +1113,18 @@ UTCR 8/1/2025                                   2.2
             specifically related. The court may require a party to file an additional excerpt
             or the complete document.
 
-      (d)   A party shall not file a nondocumentary exhibit without prior leave of the court.
-            A nondocumentary exhibit consisting of an electronic recording may be
-            transcribed and filed in documentary format consistent with this rule. If the
-            court grants leave to file a nondocumentary exhibit, the exhibit must be
-            conventionally filed on a medium, including appropriate software where
-            necessary, that allows the exhibit to be played or viewed on existing court
-            equipment. Nondocumentary exhibits may be returned to the custody of the
-            attorney for the submitting party pursuant to UTCR 6.120. The court may
-            charge a reasonable fee to restore or clean, pursuant to Judicial Department
-            policy and standards, court equipment used to play or view a
-            nondocumentary electronic exhibit. This rule does not apply to evidence
-            submitted in electronic format pursuant to UTCR 6.190.
+      (d) A party shall not file a nondocumentary exhibit without prior leave of the court.
+          A nondocumentary exhibit consisting of an electronic recording may be
+          transcribed and filed in documentary format consistent with this rule. If the
+          court grants leave to file a nondocumentary exhibit, the exhibit must be
+          conventionally filed on a medium, including appropriate software where
+          necessary, that allows the exhibit to be played or viewed on existing court
+          equipment. Nondocumentary exhibits may be returned to the custody of the
+          attorney for the submitting party pursuant to UTCR 6.120. The court may
+          charge a reasonable fee to restore or clean, pursuant to Judicial Department
+          policy and standards, court equipment used to play or view a
+          nondocumentary electronic exhibit. This rule does not apply to evidence
+          submitted in electronic format pursuant to UTCR 6.190.
 
 (9)   Information at Bottom of Each Page. The name of the document, and the page
       number expressed in Arabic numerals, must appear at the bottom left-hand side of
@@ -1137,8 +1132,8 @@ UTCR 8/1/2025                                   2.2
 
 (10) Caption
 
-      (a)   Each document submitted to the court for filing must include a caption located
-            near the top of the first page that identifies the following:
+      (a) Each document submitted to the court for filing must include a caption located
+          near the top of the first page that identifies the following:
 
             (i)    The court to which the document is being submitted for filing;
 
@@ -1146,7 +1141,7 @@ UTCR 8/1/2025                                   2.2
 
             (iii) An identification of the parties’ roles;
 
-UTCR 8/1/2025                                  2.3
+2026 UTCR                                      2.3
 
           (iv) The case number; and
 
@@ -1159,49 +1154,49 @@ UTCR 8/1/2025                                  2.3
                 document, for example, “Plaintiff Smith’s Motion for Stay” or “Defendant
                 MegaCorp’s Motion to Dismiss.”
 
-    (b)   The document title of each complaint or petition must indicate the type of
-          claim, such as “personal injury,” “breach of contract,” “specific performance,”
-          or “reformation of contract.” If more than one claim for relief is requested,
-          then the body of the pleading also must indicate the type of claim, at the
-          beginning of each claim for relief.
+    (b) The document title of each complaint or petition must indicate the type of
+        claim, such as “personal injury,” “breach of contract,” “specific performance,”
+        or “reformation of contract.” If more than one claim for relief is requested,
+        then the body of the pleading also must indicate the type of claim, at the
+        beginning of each claim for relief.
 
     (c)   Every motion directed at a pleading must show in the document title the name
           of the pleading against which it is directed.
 
 (11) Orders, Judgments, or Writs
 
-    (a)   The body of a proposed order, judgment, or writ must clearly state the
-          substance of the court’s ruling.
+    (a) The body of a proposed order, judgment, or writ must clearly state the
+        substance of the court’s ruling.
 
-    (b)   The judge’s signature portion of any order, judgment, or writ prepared for the
-          court must appear on a page containing at least two lines of the text. A
-          proposed order or judgment, or any other document that requires court
-          signature, must include, for the purpose of affixing a signature and signature
-          date, a blank space of not less than 1.5 inches and a blank line following the
-          last line of text.
+    (b) The judge’s signature portion of any order, judgment, or writ prepared for the
+        court must appear on a page containing at least two lines of the text. A
+        proposed order or judgment, or any other document that requires court
+        signature, must include, for the purpose of affixing a signature and signature
+        date, a blank space of not less than 1.5 inches and a blank line following the
+        last line of text.
 
           Example:
 
-                Petitioner’s motion for a stay is granted. The proceedings in this action
-          are held in abeyance pending further notification from petitioner of completion
-          of the conditions set out in this order.
+          Petitioner’s motion for a stay is granted. The proceedings in this action are
+          held in abeyance pending further notification from petitioner of completion of
+          the conditions set out in this order.
 
-                           (at least 1.5 inches of blank space following last line of text)
+                             (at least 1.5 inches of blank space following last line of text)
 
                           ____________________________________________
 
     (c)   If the order, judgment, or writ is prepared by a party, the name and identity of
           the party submitting the order must appear therein, preceded by the words
 
-UTCR 8/1/2025                              2.4
+2026 UTCR                                  2.4
 
-           “submitted by.” See the commentary to this subsection, located at the end of
-           this rule.
+          “submitted by.” See the commentary to this subsection, located at the end of
+          this rule.
 
-     (d)   A motion must be submitted as a separate document from any proposed form
-           of order deciding the motion. A motion submitted as a single document with
-           an order may not be filed unless the order has been ruled upon and signed by
-           a judge.
+     (d) A motion must be submitted as a separate document from any proposed form
+         of order deciding the motion. A motion submitted as a single document with
+         an order may not be filed unless the order has been ruled upon and signed by
+         a judge.
 
 (12) Citation of Oregon Cases
 
@@ -1228,56 +1223,53 @@ UTCR 8/1/2025                              2.4
      forms and exact copies of such forms may be used and submitted to courts without
      challenge under UTCR 2.010(4), (7), (10)(a)(v), or (10)(c).
 
-1993 Commentary to section (11)(c) (updated 08/01/2023):
-
+1993 Commentary to section (11)(c) (updated August 1, 2023):
 Self-represented Parties: Subsection (c) of section (11) requires that the author include
 their name (signature not required), followed by an identification of the author’s role in
 the proceeding (petitioner, respondent, plaintiff, or defendant).
-      Example: Submitted by:
-               C. D. Jones
-               Plaintiff
+Example:      Submitted by:
+              C. D. Jones
+              Plaintiff
 
 Attorneys: Subsection (c) of section (11) requires that the information include the
 author’s name (signature not required), followed by an identification of the party being
 represented, plaintiff or defendant.
-     Example: Submitted by:
-               A. B. Smith
-               Attorney for Plaintiff (or Defendant)
+Example:     Submitted by:
+             A. B. Smith
+             Attorney for Plaintiff (or Defendant)
 
-UTCR 8/1/2025                              2.5
+2026 UTCR                                  2.5
 
-An exception to this style would be in cases where there is more than one plaintiff or
-one defendant. In those situations, the author representing one defendant or plaintiff,
-but not all, should include the last name (full name when necessary for proper
+Exception: An exception to this style would be in cases where there is more than one
+plaintiff or one defendant. In those situations, the author representing one defendant or
+plaintiff, but not all, should include the last name (full name when necessary for proper
 identification) after the designation of plaintiff or defendant.
-     Example: Submitted by:
-                 A. B. Smith
-                 Attorney for Plaintiff Clarke
+Example:        Submitted by:
+                A. B. Smith
+                Attorney for Plaintiff Clarke
 
-1996 Commentary:
-
-The UTCR Committee strongly encourages the use of recycled paper and strongly
-recommends that all original pleadings, motions, requested instructions, copies, and
-service copies be on recycled paper having the highest available content of
-postconsumer waste.
+1996 Commentary: The UTCR Committee strongly encourages the use of recycled
+paper and strongly recommends that all original pleadings, motions, requested
+instructions, copies, and service copies be on recycled paper having the highest
+available content of postconsumer waste.
 
 2.020       CERTIFICATE OF SERVICE
 
 (1)   A certificate of service must include:
 
-      (a)   If the opposing party was served electronically by the court’s eFiling system
-            pursuant to UTCR 21.100, a statement that service was accomplished at the
-            party’s email address as recorded on the date of service in the eFiling
-            system.
+      (a) If the opposing party was served electronically by the court’s eFiling system
+          pursuant to UTCR 21.100, a statement that service was accomplished at the
+          party’s email address as recorded on the date of service in the eFiling
+          system.
 
-      (b)   If the opposing party was served by facsimile pursuant to ORCP 9 F, the
-            telephone number at which the party was served.
+      (b) If the opposing party was served by facsimile pursuant to ORCP 9 F, the
+          telephone number at which the party was served.
 
       (c)   If the opposing party was served by email pursuant to ORCP 9 G, the email
             address at which the party was served.
 
-      (d)   If the opposing party was served by any other means, the physical address or
-            postal address at which the party was served, as applicable.
+      (d) If the opposing party was served by any other means, the physical address or
+          postal address at which the party was served, as applicable.
 
 (2)   When a summons or other civil process is served by one other than a sheriff or
       deputy sheriff, the certificate of service must include the name, telephone number
@@ -1293,7 +1285,7 @@ postconsumer waste.
       to call the matter to the judge’s attention forthwith, in writing, with copies to the
       presiding judge, if any, and the Chief Justice.
 
-UTCR 8/1/2025                                  2.6
+2026 UTCR                                      2.6
 
 2.050      ATTORNEY FEES ON WRITTEN INSTRUMENTS
 
@@ -1314,19 +1306,17 @@ proof by affidavit or testimony.
 (2)   The trial court administrator shall return the original instrument only after filing a
       certified copy of the instrument.
 
-1987 Commentary:
-
-The rule is silent on the time when the judgment notation is to be entered on the face of
-the instrument. The rule permits the holding of documents submitted at the time the
-judgment is entered while delaying endorsement until after the court receives
-confirmation of the sheriff’s sale.
+1987 Commentary: The rule is silent on the time when the judgment notation is to be
+entered on the face of the instrument. The rule permits the holding of documents
+submitted at the time the judgment is entered while delaying endorsement until after the
+court receives confirmation of the sheriff’s sale.
 
 2.070      NOTICE IN PLEADINGS
 
 The title of a pleading, including a claim, counterclaim, cross claim, or third-party claim,
 must comply with UTCR 13.060 regarding arbitration; UTCR 5.090(1) regarding water
-rights cases; and UTCR 5.090(2) regarding claims subject to ORS 31.250 and 31.272 –
-actions against a health care practitioner or a health care facility.
+rights cases; and UTCR 5.090(2) regarding claims subject to ORS 31.250 and 31.272
+—actions against a health care practitioner or a health care facility.
 
 2.080      COMMUNICATION WITH COURT
 
@@ -1338,7 +1328,7 @@ actions against a health care practitioner or a health care facility.
 (2)   All written communication to the court shall refer to the title of the cause and the
       case number.
 
-UTCR 8/1/2025                                 2.7
+2026 UTCR                                     2.7
 
 2.090       FILINGS FOR CONSOLIDATED CASES
 
@@ -1361,34 +1351,34 @@ UTCR 8/1/2025                                 2.7
 
 (1)   Purpose
 
-      (a)   This rule establishes procedures for a person to identify and segregate
-            protected personal information when submitting a document to a court in a
-            case and to request the information be kept from inspection by the general
-            public.
+      (a) This rule establishes procedures for a person to identify and segregate
+          protected personal information when submitting a document to a court in a
+          case and to request the information be kept from inspection by the general
+          public.
 
-      (b)   This rule establishes a process for a court, when it grants a request under this
-            rule, to protect the segregated, protected personal information from
-            nonprotected information in a uniform way with an appropriate record.
+      (b) This rule establishes a process for a court, when it grants a request under this
+          rule, to protect the segregated, protected personal information from
+          nonprotected information in a uniform way with an appropriate record.
 
       (c)   UTCR 2.130 establishes separate procedures and processes for protecting
             personal information in proceedings brought under ORS chapters 25, 106,
-            107, 108, 109, and 110 or initiated under ORS 24.190, ORS 30.866, ORS
-            124.010, or ORS 163.763.
+            107, 108, 109, and 110 or initiated under ORS 24.190, ORS 30.866,
+            ORS 124.010, or ORS 163.763.
 
 (2)   Information Covered. As used in this rule:
 
-      (a)   “Protected Personal Information” means specific individual facts that, unless
-            segregated, would otherwise be in a submitted document to identify a person
-            submitting the document or another person beyond that person’s name or to
-            identify the financial activities of either and which the court is allowed or
-            required by law to keep confidential.
+      (a) “Protected Personal Information” means specific individual facts that, unless
+          segregated, would otherwise be in a submitted document to identify a person
+          submitting the document or another person beyond that person’s name or to
+          identify the financial activities of either and which the court is allowed or
+          required by law to keep confidential.
 
-      (b)   “Protected Personal Information” includes, but is not limited to:
+      (b) “Protected Personal Information” includes, but is not limited to:
 
             (i)   Social Security numbers, credit card numbers, bank or other financial
                   account numbers, bank or other financial account locations, driver
 
-UTCR 8/1/2025                                2.8
+2026 UTCR                                    2.8
 
                    license numbers, financial account access numbers, or similar
                    information that is used for financial transactions and can be kept
@@ -1408,37 +1398,37 @@ UTCR 8/1/2025                                2.8
 
       (c)   “Protected Personal Information” does not include entire documents, contact
             information, or, except as ordered by a court, information that is not both
-            personal and related to a person’s identity beyond their name or their financial
-            activities.
+            personal and related to a person’s identity beyond their name or their
+            financial activities.
 
-      (d)   “Contact Information” means: the name of a person submitting a document or
-            of a person on whose behalf a document is being submitted; telephone
-            numbers; personal or business addresses; email addresses; employer
-            identification and address; or similar facts that make it possible for another to
-            contact a person who is named in a document.
+      (d) “Contact Information” means: the name of a person submitting a document or
+          of a person on whose behalf a document is being submitted; telephone
+          numbers; personal or business addresses; email addresses; employer
+          identification and address; or similar facts that make it possible for another to
+          contact a person who is named in a document.
 
 (3)   Relationship to Other Law. The following all apply to this rule:
 
-      (a)   Parties to proceedings under ORS 107.085 or 107.485 must segregate all
-            Social Security numbers from all documents they submit related to the
-            proceedings in the manner provided by UTCR 2.130. These Social Security
-            numbers are confidential in the custody of the court as ORS 107.840
-            provides. Other than as this paragraph, UTCR 2.130, or SLR 2.101 of a court
-            provides, this rule is not the exclusive means for a court to protect personal
-            information from public inspection.
+      (a) Parties to proceedings under ORS 107.085 or 107.485 must segregate all
+          Social Security numbers from all documents they submit related to the
+          proceedings in the manner provided by UTCR 2.130. These Social Security
+          numbers are confidential in the custody of the court as ORS 107.840
+          provides. Other than as this paragraph, UTCR 2.130, or SLR 2.101 of a court
+          provides, this rule is not the exclusive means for a court to protect personal
+          information from public inspection.
 
-      (b)   All judicial districts must allow requests to segregate protected personal
-            information under this rule as a way to keep it separate from information
-            subject to public inspection. However, courts may use SLR to establish other
-            procedures related to identifying and protecting information courts are allowed
-            or required to keep confidential. But, SLR 2.101 is preserved for purposes of
-            a court to:
+      (b) All judicial districts must allow requests to segregate protected personal
+          information under this rule as a way to keep it separate from information
+          subject to public inspection. However, courts may use SLR to establish other
+          procedures related to identifying and protecting information courts are
+          allowed or required to keep confidential. But, SLR 2.101 is preserved for
+          purposes of a court to:
 
             (i)    Require use of forms or procedures under this rule as the exclusive way
                    to identify specific protected personal information so a court can
                    segregate the information and protect it from public inspection; and
 
-UTCR 8/1/2025                                  2.9
+2026 UTCR                                     2.9
 
             (ii)   Establish requirements supplemental to this rule as necessary to help
                    administer this rule.
@@ -1446,8 +1436,8 @@ UTCR 8/1/2025                                  2.9
       (c)   Nothing in this rule precludes a court from protecting information by
             appropriate court order.
 
-      (d)   Nothing in this rule affects or applies to procedures for identifying and
-            protecting contact information:
+      (d) Nothing in this rule affects or applies to procedures for identifying and
+          protecting contact information:
 
             (i)    Of crime victims that is submitted to courts for processing restitution
                    payments when restitution is sought and the information about a crime
@@ -1462,15 +1452,15 @@ UTCR 8/1/2025                                  2.9
       protected personal information from any submitted document or form that is used
       to give information to a court. To do so, a person must do the following:
 
-      (a)   Place in the document from which the protected personal information is being
-            segregated a written notation to the effect that the information is being
-            separately submitted under UTCR 2.100.
+      (a) Place in the document from which the protected personal information is being
+          segregated a written notation to the effect that the information is being
+          separately submitted under UTCR 2.100.
 
-      (b)   Complete a request in substantially the form provided at
-            www.courts.oregon.gov/forms. The request must describe generally the
-            protected personal information and set out the legal authority for protecting
-            the information. The request must include a declaration under penalty of
-            perjury, in substantially the same form as specified in ORCP 1E.
+      (b) Complete a request in substantially the form provided at
+          www.courts.oregon.gov/forms. The request must describe generally the
+          protected personal information and set out the legal authority for protecting
+          the information. The request must include a declaration under penalty of
+          perjury, in substantially the same form as specified in ORCP 1E.
 
       (c)   Complete an information sheet in substantially the form provided at
             www.courts.oregon.gov/forms to duplicate the protected personal information
@@ -1478,48 +1468,48 @@ UTCR 8/1/2025                                  2.9
             separate document, not as an attachment to the request prepared under
             UTCR 2.100(4)(b).
 
-      (d)   File the completed forms and attachments with the court along with, but not
-            attached to, the document from which the protected personal information is
-            segregated.
+      (d) File the completed forms and attachments with the court along with, but not
+          attached to, the document from which the protected personal information is
+          segregated.
 
-      (e)   For purposes of UTCR 2.080, mail or deliver to parties a copy of the request
-            only, and not the information sheet or any attachments to the information
-            sheet.
+      (e) For purposes of UTCR 2.080, mail or deliver to parties a copy of the request
+          only, and not the information sheet or any attachments to the information
+          sheet.
 
 (5)   More Than Once in a Case. If a court segregates specific protected personal
       information from a specific document under this rule:
 
-UTCR 8/1/2025                                2.10
+2026 UTCR                                    2.10
 
-      (a)   The court is under no obligation to look for or segregate the same protected
-            personal information from other documents in the file for that case or other
-            cases that were not specifically addressed by a request under this rule or
-            from any documents subsequently submitted to the court except when
-            procedures under this rule to segregate from the specific document are again
-            used.
+      (a) The court is under no obligation to look for or segregate the same protected
+          personal information from other documents in the file for that case or other
+          cases that were not specifically addressed by a request under this rule or
+          from any documents subsequently submitted to the court except when
+          procedures under this rule to segregate from the specific document are again
+          used.
 
-      (b)   As long as the specific protected personal information remains current, a
-            person need not submit a request and information sheet under this rule each
-            subsequent time the already segregated information would be submitted in
-            that case. The person may simply add a written notation to any document
-            subsequently submitted to the effect that the information has already been
-            submitted in that case under UTCR 2.100.
+      (b) As long as the specific protected personal information remains current, a
+          person need not submit a request and information sheet under this rule each
+          subsequent time the already segregated information would be submitted in
+          that case. The person may simply add a written notation to any document
+          subsequently submitted to the effect that the information has already been
+          submitted in that case under UTCR 2.100.
 
 (6)   Court Response. When a completed request is filed under this rule and the court
       grants the request to segregate, the court will do the following:
 
-      (a)   Maintain the Segregated Information Sheet and any attachments to it as not
-            subject to public inspection unless there is a question about the court’s legal
-            authority to keep the specific information from public inspection. The
-            requestor need not obtain the signature of a judge. As official custodian of
-            the case file under the OPRL, the trial court administrator will resolve any
-            question about whether, or the extent to which, information may be kept from
-            disclosure under this rule unless statute or court order expressly provides
-            otherwise. A request under this rule to keep information confidential,
-            segregated, or exempt from public inspection is not subject to challenge and
-            hearing except as specifically required by law.
+      (a) Maintain the Segregated Information Sheet and any attachments to it as not
+          subject to public inspection unless there is a question about the court’s legal
+          authority to keep the specific information from public inspection. The
+          requestor need not obtain the signature of a judge. As official custodian of
+          the case file under the OPRL, the trial court administrator will resolve any
+          question about whether, or the extent to which, information may be kept from
+          disclosure under this rule unless statute or court order expressly provides
+          otherwise. A request under this rule to keep information confidential,
+          segregated, or exempt from public inspection is not subject to challenge and
+          hearing except as specifically required by law.
 
-      (b)   Keep the request in the case file.
+      (b) Keep the request in the case file.
 
       (c)   Send notice confirming that a request is granted or denied only if the person
             includes a self-addressed, postage prepaid postcard that the court can use
@@ -1530,70 +1520,70 @@ UTCR 8/1/2025                                2.10
             Your request of                                (insert date of request) to
             segregate specific protected personal information from information the
             general public can inspect in the case file for case
-            number                  (insert case number) in the Circuit Court
-            for                           (insert county) County (the court will check and
+            number                 (insert case number) in the Circuit Court
+            for                          (insert county) County (the court will check and
             complete the appropriate following response before mailing):
 
-            □ Was granted on                          (court will insert date) and the
+            [ ] Was granted on                         (court will insert date) and the
             segregated information sheet you submitted will be maintained separately
-            from information available for public inspection.             (initial of
-            appropriate court employee)
+            from information available for public inspection.           (initial of appropriate
+            court employee)
 
-UTCR 8/1/2025                                2.11
+2026 UTCR                                    2.11
 
-            □ Was denied in part or entirely because (court will explain and provide
+            [ ] Was denied in part or entirely because (court will explain and provide
             contact information for further action):
-                                                                                             .”
+                                                                                           .”
 
 (7)   Limits on Protection. When the court grants a request under this rule, the court will
       protect the submitted Segregated Information Sheet from being placed where the
       general public can inspect it. However, the following limits apply to this
       confidentiality:
 
-      (a)   A person may inspect the information sheet or attachments that person
-            submitted.
+      (a) A person may inspect the information sheet or attachments that person
+          submitted.
 
-      (b)   A person other than the person who submitted the information sheet or
-            attachments may inspect the information sheet or attachments with a
-            currently effective release by the person whose information is protected. The
-            release must be signed by the person giving the release, dated, and establish
-            a period during which the release will be effective.
+      (b) A person other than the person who submitted the information sheet or
+          attachments may inspect the information sheet or attachments with a
+          currently effective release by the person whose information is protected. The
+          release must be signed by the person giving the release, dated, and establish
+          a period during which the release will be effective.
 
       (c)   Any person who has a right by law to inspect the information sheet or
             attachments may do so. This includes Oregon Judicial Department personnel
             who require the information for their work.
 
-      (d)   Courts will share the information sheets and attachments with other
-            government agencies as required or allowed by law, without court order or
-            application under subsection (8) of this rule, for purposes of the business of
-            those agencies. Those agencies are required to maintain the information as
-            confidential as provided under ORS 192.355(10).
+      (d) Courts will share the information sheets and attachments with other
+          government agencies as required or allowed by law, without court order or
+          application under subsection (8) of this rule, for purposes of the business of
+          those agencies. Those agencies are required to maintain the information as
+          confidential as provided under ORS 192.355(10).
 
-      (e)   Courts will share the information sheets and attachments with the entity
-            primarily responsible for providing support enforcement services under ORS
-            25.080 and under the requirements of 42 USC 666 without application under
-            subsection (8) of this rule in any case in which spouse or child support is
-            ordered.
+      (e) Courts will share the information sheets and attachments with the entity
+          primarily responsible for providing support enforcement services under
+          ORS 25.080 and under the requirements of 42 USC 666 without application
+          under subsection (8) of this rule in any case in which spouse or child support
+          is ordered.
 
 (8)   Inspecting or Copying Protected Personal Information
 
-      (a)   Except as specifically provided in subsection (7) of this rule, any person who
-            seeks to inspect or copy information segregated and kept from public
-            inspection under this rule must make the request by using a form substantially
-            like the Request to Inspect Redacted or Segregated Information Sheet
-            provided at www.courts.oregon.gov/forms and copy the requestor shown on
-            the request and parties to the case as required by UTCR 2.080. The Request
-            to Inspect must include a declaration under penalty of perjury, in substantially
-            the same form as specified in ORCP 1E. A court will only grant a request if
-            the person requesting has a right by law, including this rule, to see the
-            information. The court will indicate on the form its response to the request
-            and maintain a copy of all the request forms, with its response, in the case file
-            as a public record.
+      (a) Except as specifically provided in subsection (7) of this rule, any person who
+          seeks to inspect or copy information segregated and kept from public
+          inspection under this rule must make the request by using a form
+          substantially like the Request to Inspect Redacted or Segregated Information
+          Sheet provided at www.courts.oregon.gov/forms and copy the requestor
+          shown on the request and parties to the case as required by UTCR 2.080.
+          The Request to Inspect must include a declaration under penalty of perjury, in
+          substantially the same form as specified in ORCP 1E. A court will only grant
+          a request if the person requesting has a right by law, including this rule, to
+          see the information. The court will indicate on the form its response to the
+          request and maintain a copy of all the request forms, with its response, in the
+          case file as a public record.
 
-UTCR 8/1/2025                                2.12
+2026 UTCR                                   2.12
 
-      (b)   Any person inspecting information segregated and kept from public inspection
-            under this rule must not further disclose the information, except:
+      (b) Any person inspecting information segregated and kept from public inspection
+          under this rule must not further disclose the information, except:
 
             (i)    Within the course and scope of the client-attorney relationship, unless
                    limited or prohibited by court order;
@@ -1607,12 +1597,12 @@ UTCR 8/1/2025                                2.12
 
 (9)   Denied Requests. If a court denies a request under this rule:
 
-      (a)   For every piece of personal information on a Segregated Information Sheet,
-            the court will attach the request and form to the document from which the
-            information was segregated and place all in the case file.
+      (a) For every piece of personal information on a Segregated Information Sheet,
+          the court will attach the request and form to the document from which the
+          information was segregated and place all in the case file.
 
-      (b)   For only some of the personal information on a Segregated Information
-            Sheet, the court will:
+      (b) For only some of the personal information on a Segregated Information
+          Sheet, the court will:
 
             (i)    Create a copy of the form where the information to be protected is
                    redacted,
@@ -1629,31 +1619,31 @@ UTCR 8/1/2025                                2.12
 
 (1)   Purpose. This rule establishes:
 
-      (a)   Procedures for a person to identify and segregate protected personal
-            information when that information already exists in a document in a court
-            case file and to request the information be kept from inspection by the general
-            public.
+      (a) Procedures for a person to identify and segregate protected personal
+          information when that information already exists in a document in a court
+          case file and to request the information be kept from inspection by the
+          general public.
 
-      (b)   A process for a court, when it grants a request under this rule, to segregate
-            and protect personal information from nonprotected information in the case
-            file in a uniform way with an appropriate record.
+      (b) A process for a court, when it grants a request under this rule, to segregate
+          and protect personal information from nonprotected information in the case
+          file in a uniform way with an appropriate record.
 
 (2)   Information Covered. This rule may be followed to segregate and protect the same
       information already existing in a case file that could be segregated and protected
 
-UTCR 8/1/2025                                 2.13
+2026 UTCR                                     2.13
 
       at the time of submission under UTCR 2.100 and UTCR 2.130. The definitions in
       UTCR 2.100 apply to this rule.
 
 (3)   Relationship to Other Law. The following all apply to this rule:
 
-      (a)   This rule is not the exclusive means for a court to protect personal information
-            in case files from public inspection.
+      (a) This rule is not the exclusive means for a court to protect personal information
+          in case files from public inspection.
 
-      (b)   Courts may use SLR to establish other procedures related to identifying and
-            protecting information courts are allowed or required to keep confidential.
-            But, SLR 2.111 is preserved for purposes of a court to:
+      (b) Courts may use SLR to establish other procedures related to identifying and
+          protecting information courts are allowed or required to keep confidential.
+          But, SLR 2.111 is preserved for purposes of a court to:
 
             (i)    Require use of forms or procedures under this rule to identify specific
                    protected personal information so that a court can segregate the
@@ -1676,8 +1666,8 @@ UTCR 8/1/2025                                 2.13
       be segregated under this rule when the information is already in a document that
       has become part of a court case file. To do so, a person must do all the following:
 
-      (a)   Complete a request in substantially the form provided at
-            www.courts.oregon.gov/forms. The request must:
+      (a) Complete a request in substantially the form provided at
+          www.courts.oregon.gov/forms. The request must:
 
             (i)    Describe generally the protected personal information and set out the
                    legal authority for protecting the information.
@@ -1691,57 +1681,57 @@ UTCR 8/1/2025                                 2.13
             (iv) Be accompanied by a copy of that page sought to be redacted showing
                  specifically the protected personal information to be redacted.
 
-UTCR 8/1/2025                                 2.14
+2026 UTCR                                     2.14
 
-      (b)   Complete an information sheet in substantially the form provided at
-            www.courts.oregon.gov/forms to duplicate the protected personal information
-            sought to be segregated. The information sheet must be submitted as a
-            separate document, not as an attachment to the request prepared under
-            UTCR 2.110(4)(a).
+      (b) Complete an information sheet in substantially the form provided at
+          www.courts.oregon.gov/forms to duplicate the protected personal information
+          sought to be segregated. The information sheet must be submitted as a
+          separate document, not as an attachment to the request prepared under
+          UTCR 2.110(4)(a).
 
       (c)   File the completed forms and attachments with the court.
 
-      (d)   Pay the required fee set by Chief Justice Order.
+      (d) Pay the required fee set by Chief Justice Order.
 
-      (e)   For purposes of UTCR 2.080, mail or deliver to parties a copy of the request
-            only and not the information sheet or any attachments to the information
-            sheet.
+      (e) For purposes of UTCR 2.080, mail or deliver to parties a copy of the request
+          only and not the information sheet or any attachments to the information
+          sheet.
 
 (5)   Court Response. When a completed request is filed under this rule and granted by
       the court, the court will do the following:
 
-      (a)   Segregate and protect the specifically identified protected personal
-            information from the specific location in the specific document that is the
-            object of the request unless there is a question about the court’s legal
-            authority to keep the specific information from public inspection. The
-            requestor need not obtain the signature of a judge. As official custodian of
-            the case file under the OPRL, the trial court administrator will resolve any
-            question about whether, or the extent to which, information may be kept from
-            disclosure under this rule unless statute or court order expressly provides
-            otherwise. A request under this rule to keep information confidential,
-            segregated, or exempt from public inspection is not subject to challenge and
-            hearing except as specifically provided by law.
+      (a) Segregate and protect the specifically identified protected personal
+          information from the specific location in the specific document that is the
+          object of the request unless there is a question about the court’s legal
+          authority to keep the specific information from public inspection. The
+          requestor need not obtain the signature of a judge. As official custodian of
+          the case file under the OPRL, the trial court administrator will resolve any
+          question about whether, or the extent to which, information may be kept from
+          disclosure under this rule unless statute or court order expressly provides
+          otherwise. A request under this rule to keep information confidential,
+          segregated, or exempt from public inspection is not subject to challenge and
+          hearing except as specifically provided by law.
 
-      (b)   Separate and maintain the information sheet and any attachments as not
-            subject to public inspection. Once the information sheet is separated, place
-            the request in the case file.
+      (b) Separate and maintain the information sheet and any attachments as not
+          subject to public inspection. Once the information sheet is separated, place
+          the request in the case file.
 
       (c)   Replace any page from which the specific information is removed with a
             redacted copy of the page and keep the original, unmodified page with the
             information sheet and its attachments. Any substitute page from which the
             specific information is removed will include a notation of the date and
-            responsible individual and that the redacting was done under this rule. Courts
-            will separate information and redact documents under this rule according to
-            the State Court Administrator’s direction, or as otherwise specifically provided
-            by law.
+            responsible individual and that the redacting was done under this rule.
+            Courts will separate information and redact documents under this rule
+            according to the State Court Administrator’s direction, or as otherwise
+            specifically provided by law.
 
-      (d)   Send a notice confirming completion of work, that work cannot be completed
-            for some reason, or that a request is denied only if the person includes a self-
-            addressed, postage prepaid postcard that the court can use for that task. The
-            postcard must also include the following text to be filled in as indicated for the
-            court to mail:
+      (d) Send a notice confirming completion of work, that work cannot be completed
+          for some reason, or that a request is denied only if the person includes a self-
+          addressed, postage prepaid postcard that the court can use for that task.
+          The postcard must also include the following text to be filled in as indicated
+          for the court to mail:
 
-UTCR 8/1/2025                                2.15
+2026 UTCR                                  2.15
 
            “Dear                               (person requesting print your name here),
            Your request of                            (insert date of request) to segregate
@@ -1750,8 +1740,8 @@ UTCR 8/1/2025                                2.15
            the Circuit Court for                     (insert county) County (court will
            check and complete the appropriate following response):
 
-           [ ] Was completed on                                     (insert
-           date).          (initials of appropriate court employee)
+           [ ] Was completed on                              (insert date).        (initials
+           of appropriate court employee)
 
            [ ] Could not be completed because (explain and provide contact information
            for further action):
@@ -1782,29 +1772,29 @@ Unless otherwise mandated by statute or UTCR, a declaration under penalty of per
 in substantially the same form as specified in ORCP 1E, may be used in lieu of an
 affidavit required or allowed by these rules.
 
-UTCR 8/1/2025                              2.16
+2026 UTCR                                   2.16
 
 2.130       CONFIDENTIAL PERSONAL INFORMATION IN FAMILY LAW AND
             CERTAIN PROTECTIVE ORDER PROCEEDINGS
 
 (1)   Definitions. As used in this rule:
 
-      (a)   “Confidential Personal Information” means a party’s or a party’s child’s Social
-            Security number; date of birth; driver license number; any other names used,
-            now or in the past; and employer’s name, address, and telephone number.
+      (a) “Confidential Personal Information” means a party’s or a party’s child’s Social
+          Security number; date of birth; driver license number; any other names used,
+          now or in the past; and employer’s name, address, and telephone number.
 
-      (b)   “Confidential Information Form” (CIF) means a document substantially in the
-            form provided at www.courts.oregon.gov/forms.
+      (b) “Confidential Information Form” (CIF) means a document substantially in the
+          form provided at www.courts.oregon.gov/forms.
 
       (c)   “Inspect” means the ability to review and copy a CIF to the same extent as
             any other document contained in a court file.
 
 (2)   Mandatory Use of the CIF
 
-      (a)   When confidential personal information is required by statute or rule to be
-            included in any document filed in a proceeding initiated under ORS chapters
-            25, 106, 107, 108, 109, or 110, or initiated under ORS 24.190, ORS 30.866,
-            ORS 124.010, or ORS 163.763, the party providing the information:
+      (a) When confidential personal information is required by statute or rule to be
+          included in any document filed in a proceeding initiated under ORS chapters
+          25, 106, 107, 108, 109, or 110, or initiated under ORS 24.190, ORS 30.866,
+          ORS 124.010, or ORS 163.763, the party providing the information:
 
             (i)    Must file the information in a CIF;
 
@@ -1815,28 +1805,28 @@ UTCR 8/1/2025                              2.16
                   document filed with the court, but must not redact the information from a
                   court-certified document required to be filed by statute or rule.
 
-      (b)   This rule does not apply to:
+      (b) This rule does not apply to:
 
             (i)    The information required in a money award under ORS 18.042;
 
             (ii)   The former legal name of a party pursuant to a name change request
                    under ORS 107.105(1)(h); or
 
-            (iii) A document filed in an adoption proceeding initiated under ORS
-                  109.309.
+            (iii) A document filed in an adoption proceeding initiated under
+                  ORS 109.309.
 
-      (c)   Documents filed in a contempt action filed in a proceeding under ORS
-            chapters 25, 106, 107, 108, 109, or 110, or a proceeding initiated under
+      (c)   Documents filed in a contempt action filed in a proceeding under
+            ORS chapters 25, 106, 107, 108, 109, or 110, or a proceeding initiated under
             ORS 24.190, ORS 30.866, ORS 124.010, or ORS 163.763, are also subject
             to this rule.
 
-      (d)   A party must file a separate CIF for each person about whom the party is
-            required to provide confidential personal information.
+      (d) A party must file a separate CIF for each person about whom the party is
+          required to provide confidential personal information.
 
-UTCR 8/1/2025                                  2.17
+2026 UTCR                                      2.17
 
-      (e)   The confidential personal information of a minor child must be included in the
-            CIF of the party providing the information.
+      (e) The confidential personal information of a minor child must be included in the
+          CIF of the party providing the information.
 
 (3)   Amending the CIF. A party must file an amended CIF when filing a document
       requiring confidential personal information about any party that has changed or is
@@ -1851,9 +1841,9 @@ UTCR 8/1/2025                                  2.17
 
 (6)   Access and Confidentiality
 
-      (a)   A party may inspect a CIF that was filed by that party.
+      (a) A party may inspect a CIF that was filed by that party.
 
-      (b)   A party to a proceeding may inspect a CIF filed by another party:
+      (b) A party to a proceeding may inspect a CIF filed by another party:
 
             (i)    Upon filing an affidavit of consent, signed and dated by the party whose
                    information is to be inspected, that states the dates during which the
@@ -1868,25 +1858,25 @@ UTCR 8/1/2025                                  2.17
             an affidavit of consent, signed and dated by the party whose information is to
             be inspected, that states the dates during which the consent is effective.
 
-      (d)   Notwithstanding UTCR 2.120, a declaration under penalty of perjury may not
-            be used in lieu of an affidavit required by this subsection.
+      (d) Notwithstanding UTCR 2.120, a declaration under penalty of perjury may not
+          be used in lieu of an affidavit required by this subsection.
 
-      (e)   This rule does not limit a person’s legal right to inspect a CIF as otherwise
-            allowed by statute or rule.
+      (e) This rule does not limit a person’s legal right to inspect a CIF as otherwise
+          allowed by statute or rule.
 
       (f)   Oregon Judicial Department personnel may have access to a CIF when
             required for court business.
 
-      (g)   Courts will share a CIF with the entity primarily responsible for providing
-            support enforcement services under ORS 25.080 or 42 USC 666. A person
-            receiving information under this section must maintain its confidentiality as
-            required by ORS 25.260(2) and 192.355(10).
+      (g) Courts will share a CIF with the entity primarily responsible for providing
+          support enforcement services under ORS 25.080 or 42 USC 666. A person
+          receiving information under this section must maintain its confidentiality as
+          required by ORS 25.260(2) and 192.355(10).
 
-UTCR 8/1/2025                                2.18
+2026 UTCR                                    2.18
 
-      (h)   Courts will share a CIF with other government agencies as required or
-            allowed by law for agency business. Those agencies must maintain the
-            confidentiality of the information as required by ORS 192.355(10).
+      (h) Courts will share a CIF with other government agencies as required or
+          allowed by law for agency business. Those agencies must maintain the
+          confidentiality of the information as required by ORS 192.355(10).
 
       (i)   Any person inspecting a CIF must not further disclose the confidential
             personal information except:
@@ -1920,28 +1910,30 @@ UTCR 8/1/2025                                2.18
 
 (10) Motion or Request to Inspect a CIF
 
-      (a)   A party may file a motion and supporting affidavit for an order allowing
-            inspection of a CIF containing the confidential personal information of another
-            party. The court may grant the motion only after service on all parties and an
-            opportunity for objection and hearing.
+      (a) A party may file a motion and supporting affidavit for an order allowing
+          inspection of a CIF containing the confidential personal information of another
+          party. The court may grant the motion only after service on all parties and an
+          opportunity for objection and hearing.
 
-      (b)   Any person not a party to the proceeding may file a request and supporting
-            affidavit requesting inspection of a CIF. The person must serve the request
-            and supporting affidavit on all parties to the proceeding in the manner
-            prescribed for service of summons in a civil action or by certified mail, return
-            receipt requested. The court must allow the requesting person to inspect the
-            CIF if the court finds, after notice and an opportunity for a hearing, that the
-            requesting person is legally entitled to inspect the CIF, subject to subsection
-            (c) below.
+      (b) Any person not a party to the proceeding may file a request and supporting
+          affidavit requesting inspection of a CIF. The person must serve the request
+          and supporting affidavit on all parties to the proceeding in the manner
+          prescribed for service of summons in a civil action or by certified mail, return
+          receipt requested. The court must allow the requesting person to inspect the
+          CIF if the court finds, after notice and an opportunity for a hearing, that the
 
-UTCR 8/1/2025                                 2.19
+2026 UTCR                                     2.19
+
+          requesting person is legally entitled to inspect the CIF, subject to subsection
+          (c) below.
 
     (c)   The court must deny a motion or request to inspect a CIF if the court finds
           any of the following:
 
           (i)    A Finding of Risk and Order for Nondisclosure of Information has been
-                 entered by the Administrator of the Oregon Child Support Program under
-                 OAR 137-055-1160 for the party whose CIF is sought to be inspected.
+                 entered by the Administrator of the Oregon Child Support Program
+                 under OAR 137-055-1160 for the party whose CIF is sought to be
+                 inspected.
 
           (ii)   A restraining order or other protective order is in effect that protects the
                  party or the party’s children from the person requesting inspection of the
@@ -1951,8 +1943,8 @@ UTCR 8/1/2025                                 2.19
                 CIF is sought to be inspected would be jeopardized or unreasonably put
                 at risk by disclosure of the CIF to another person.
 
-    (d)   If the court grants a motion or request for an order allowing inspection of a
-          CIF,
+    (d) If the court grants a motion or request for an order allowing inspection of a
+        CIF,
 
           (i)    The court may limit the extent of disclosure and may enter such
                  protective orders as are necessary to balance the personal, privacy, and
@@ -1964,10 +1956,10 @@ UTCR 8/1/2025                                 2.19
 
 (11) Other Court Orders
 
-    (a)   This rule is not the exclusive means for a court to protect personal information
-          from public inspection.
+    (a) This rule is not the exclusive means for a court to protect personal information
+        from public inspection.
 
-    (b)   Nothing in this rule:
+    (b) Nothing in this rule:
 
           (i)    Precludes a court from protecting information by appropriate court order.
 
@@ -1981,7 +1973,7 @@ UTCR 8/1/2025                                 2.19
                 ORS 25.020(8)(d), 109.767(5), 110.575, 192.368, or any other rule or
                 law.
 
-UTCR 8/1/2025                                2.20
+2026 UTCR                                    2.20
 
 2.140       APPLICATION FOR WAIVER OR DEFERRAL OF FEES OR COURT
             COSTS
@@ -1993,20 +1985,20 @@ UTCR 8/1/2025                                2.20
 
 (2)   Access and Confidentiality
 
-      (a)   A party may inspect an application described in subsection (1) that was filed
-            by that party.
+      (a) A party may inspect an application described in subsection (1) that was filed
+          by that party.
 
-      (b)   No other party to a proceeding may inspect an application described in
-            subsection (1) filed by another party.
+      (b) No other party to a proceeding may inspect an application described in
+          subsection (1) filed by another party.
 
       (c)   This rule does not limit a person’s legal right to inspect an application
             described in subsection (1) as otherwise allowed by ORS 21.698 or other
             provision of law.
 
-      (d)   Oregon Judicial Department personnel may have access to an application
-            described in subsection (1) when required for court business.
+      (d) Oregon Judicial Department personnel may have access to an application
+          described in subsection (1) when required for court business.
 
-UTCR 8/1/2025                               2.21
+2026 UTCR                                  2.21
 
 CHAPTER 3—Decorum in Proceedings
 
@@ -2050,27 +2042,25 @@ cooperation.
 
 Parties must:
 
-UTCR 8/1/2025                                      3.1
-(including out-of-cycle amendment of UTCR 3.170)
-
 (1)   Rise from their positions at counsel table and remain standing while addressing the
       court or the jury, except during voir dire;
+
+2026 UTCR                                    3.1
 
 (2)   Not approach the bench except by permission; and
 
 (3)   Be allowed to move freely about the courtroom during trial unless otherwise
       instructed by the court.
 
-1991 Commentary:
-
-This 1991 change is not intended by the committee to transfer control of the conduct of
-the trial process from the trial judge to the litigants. The change is intended to facilitate
-the identification of exhibits by witnesses; the use of diagrams, photographs, and other
-exhibits by the examining attorney and witnesses; and to encourage the effective use of
-demonstrative evidence and exhibits in a manner facilitating the fact finder’s
-understanding of the evidence. The committee recognizes that there is the potential for
-abuse of this rule change, which may be distracting or disruptive of the proceedings,
-and thus the court retains the ability to maintain appropriate decorum and order.
+1991 Commentary: This 1991 change is not intended by the committee to transfer
+control of the conduct of the trial process from the trial judge to the litigants. The
+change is intended to facilitate the identification of exhibits by witnesses; the use of
+diagrams, photographs, and other exhibits by the examining attorney and witnesses;
+and to encourage the effective use of demonstrative evidence and exhibits in a manner
+facilitating the fact finder’s understanding of the evidence. The committee recognizes
+that there is the potential for abuse of this rule change, which may be distracting or
+disruptive of the proceedings, and thus the court retains the ability to maintain
+appropriate decorum and order.
 
 The committee recognizes that there are a number of factors which may affect the
 extent to which free movement is appropriate in a particular case. Without attempting to
@@ -2097,26 +2087,25 @@ court personnel and witnesses when called to the stand.
 The swearing of witnesses shall be conducted as a serious ceremony and not as a
 mere formality.
 
-UTCR 8/1/2025                                      3.2
-(including out-of-cycle amendment of UTCR 3.170)
+2026 UTCR                                   3.2
 
-3.090       UNDUE RECOGNITION OR FAMILIARITY BY JUDGE
+3.090      UNDUE RECOGNITION OR FAMILIARITY BY JUDGE
 
 Judges shall refrain from showing undue recognition of or familiarity with any person in
 the courtroom.
 
-3.100       PROPER USE OF COURT CHAMBERS
+3.100      PROPER USE OF COURT CHAMBERS
 
 Except when court business is being conducted, parties must not congregate in the
 court’s chambers or use the facilities or the court’s entryway between the chambers and
 the bench without the permission of the court.
 
-3.110       CONFERENCES IN CHAMBERS
+3.110      CONFERENCES IN CHAMBERS
 
 Conferences may be conducted in chambers and shall be conducted without litigants
 present unless required by the court, requested by a party, or otherwise required.
 
-3.120       COMMUNICATION WITH JURORS
+3.120      COMMUNICATION WITH JURORS
 
 (1)   Except as necessary during trial, and except as provided in subsection (2), parties,
       witnesses or court employees must not initiate contact with any juror concerning
@@ -2125,29 +2114,29 @@ present unless required by the court, requested by a party, or otherwise require
 (2)   After a sufficient showing to the court and on order of the court, a party may have
       contact with a juror in the presence of the court and opposing parties when:
 
-      (a)   There is a reasonable ground to believe that there has been a mistake in the
-            announcing or recording of a verdict; or
+      (a) There is a reasonable ground to believe that there has been a mistake in the
+          announcing or recording of a verdict; or
 
-      (b)   There is a reasonable ground to believe that a juror or the jury has been guilty
-            of fraud or misconduct sufficient to justify setting aside or modifying the
-            verdict or judgment.
+      (b) There is a reasonable ground to believe that a juror or the jury has been guilty
+          of fraud or misconduct sufficient to justify setting aside or modifying the
+          verdict or judgment.
 
-3.130       DISCLOSURE OF RELATED MATTERS WHEN SEEKING COURT ORDER
+3.130      DISCLOSURE OF RELATED MATTERS WHEN SEEKING COURT ORDER
 
 When a party seeks to obtain an order from a judge, the party must inform that judge of
 any ruling, hearing or application for a ruling or hearing before any other judge that
 concerns the subject of the order requested.
 
-3.140       RESIGNATION OF ATTORNEYS
-
-UTCR 8/1/2025                                      3.3
-(including out-of-cycle amendment of UTCR 3.170)
+3.140      RESIGNATION OF ATTORNEYS
 
 (1)   An application to resign, a notice of termination, or a notice of substitution made
-      pursuant to ORS 9.380 must contain the court contact information under UTCR
-      1.110 of the party and of the new attorney, if one is being substituted, and the date
-      of any scheduled trial or hearing. It must be served on that party and the opposing
-      party’s attorney. If no attorney has appeared for the opposing party, the
+      pursuant to ORS 9.380 must contain the court contact information under
+      UTCR 1.110 of the party and of the new attorney, if one is being substituted, and
+      the date of any scheduled trial or hearing. It must be served on that party and the
+
+2026 UTCR                                   3.3
+
+      opposing party’s attorney. If no attorney has appeared for the opposing party, the
       application must be served on the opposing party. A notice of withdrawal,
       termination, or substitution of attorney must be promptly filed.
 
@@ -2161,18 +2150,14 @@ UTCR 8/1/2025                                      3.3
       in open court. That attorney shall be deemed to be the attorney-of-record unless
       that attorney otherwise notifies the court.
 
-1987 Commentary:
+1987 Commentary: In subsection (3), a change of attorneys in a pending case requires
+notification to the opposing party and to the court. This rule makes no changes to
+ORCP procedures for taking a default judgment. It only addresses who will be
+considered the attorney of record in a case.
 
-In subsection (3), a change of attorneys in a pending case requires notification to the
-opposing party and to the court. This rule makes no changes to ORCP procedures for
-taking a default judgment. It only addresses who will be considered the attorney of
-record in a case.
-
-1991 Commentary:
-
-UTCR 3.140 is intended neither to establish new standards of professional responsibility
-nor to provide a method of discharging existing standards of professional responsibility.
-See Oregon Rule of Professional Conduct (ORPC) 1.16.
+1991 Commentary: UTCR 3.140 is intended neither to establish new standards of
+professional responsibility nor to provide a method of discharging existing standards of
+professional responsibility. See Oregon Rule of Professional Conduct (ORPC) 1.16.
 
 3.150      NO REACTION TO JURY VERDICT
 
@@ -2186,10 +2171,7 @@ In jury cases, after sustaining a dismissal of the case before verdict, the judg
 dismissing the jury, should, without discussion of the facts, briefly explain the procedure
 and why a verdict was unnecessary.
 
-UTCR 8/1/2025                                      3.4
-(including out-of-cycle amendment of UTCR 3.170)
-
-3.170       ASSOCIATION OF OUT-OF-STATE COUNSEL (PRO HAC VICE)
+3.170      ASSOCIATION OF OUT-OF-STATE COUNSEL (PRO HAC VICE)
 
 (1)   An attorney authorized to practice law before the highest court of record in any
       state or country (“out-of-state attorney”) may appear on behalf of a party in any
@@ -2197,70 +2179,71 @@ UTCR 8/1/2025                                      3.4
       body even though that attorney is not licensed to practice law in this state, if the
       attorney satisfies all of the following requirements:
 
-      (a)   Shows that the attorney is an attorney in good standing in another state or
-            country.
+2026 UTCR                                    3.4
 
-      (b)   Certifies that the attorney is not subject to pending disciplinary proceedings in
-            any other jurisdiction or provides a description of the nature and status of any
-            pending disciplinary proceedings.
+      (a) Shows that the attorney is an attorney in good standing in another state or
+          country.
+
+      (b) Certifies that the attorney is not subject to pending disciplinary proceedings in
+          any other jurisdiction or provides a description of the nature and status of any
+          pending disciplinary proceedings.
 
       (c)   Associates with an active attorney licensee in good standing of the Oregon
             State Bar (“local attorney”) who must participate meaningfully in the matter.
 
-      (d)   Certifies that the attorney will: comply with applicable statutes, law, and
-            procedural rules of the state of Oregon; be familiar with and comply with the
-            disciplinary rules of the Oregon State Bar; and submit to the jurisdiction of the
-            Oregon courts and the Oregon State Bar with respect to acts and omissions
-            occurring during the out-of-state attorney’s admission under this rule.
+      (d) Certifies that the attorney will: comply with applicable statutes, law, and
+          procedural rules of the state of Oregon; be familiar with and comply with the
+          disciplinary rules of the Oregon State Bar; and submit to the jurisdiction of the
+          Oregon courts and the Oregon State Bar with respect to acts and omissions
+          occurring during the out-of-state attorney’s admission under this rule.
 
-      (e)   If the attorney will engage in the private practice of law in this state, provides
-            a certificate of insurance covering the attorney’s activities in this state and
-            providing professional liability insurance substantially equivalent to the
-            Oregon State Bar Professional Liability Fund plan.
+      (e) If the attorney will engage in the private practice of law in this state, provides
+          a certificate of insurance covering the attorney’s activities in this state and
+          providing professional liability insurance substantially equivalent to the
+          Oregon State Bar Professional Liability Fund plan.
 
       (f)   Agrees, as a continuing obligation under this rule, to notify the trial court or
             administrative body promptly of any changes in the out-of-state attorney’s
             insurance or status.
 
-      (g)   If application will be for an appearance before a court, pays any fees required
-            by subsection (6) below for appearance under this rule. No fee is required if
-            application will be for an appearance before an administrative body.
+      (g) If application will be for an appearance before a court, pays any fees required
+          by subsection (6) below for appearance under this rule. No fee is required if
+          application will be for an appearance before an administrative body.
 
 (2)   The information required by subsection (1) of this rule must be presented as
       follows:
 
-      (a)   If application will be for an appearance before a court, to the Oregon State
-            Bar (Bar) in a form established by the Bar. The Bar may accomplish the
-            submission of information by requiring a certificate with attachments or other
-            means administratively convenient to the Bar. Upon receipt of all information
-            necessary under subsection (1) of this section and receipt of the fee required
-            by subsection (6) below, the Bar will acknowledge receipt in a form
-            determined by the Bar. In making the acknowledgment, the Bar may attach
+      (a) If application will be for an appearance before a court, to the Oregon State
+          Bar (Bar) in a form established by the Bar. The Bar may accomplish the
+          submission of information by requiring a certificate with attachments or other
+          means administratively convenient to the Bar. Upon receipt of all information
+          necessary under subsection (1) of this section and receipt of the fee required
+          by subsection (6) below, the Bar will acknowledge receipt in a form
+          determined by the Bar. In making the acknowledgment, the Bar may attach
+          copies or comment on any submitted material the Bar finds may be
+          appropriate for a court to consider with an application under this section. The
+          local attorney must then submit the Bar’s acknowledgment with any
+          information the Bar includes to the court by motion signed by the local
+          attorney requesting the court to grant application under this section. The
+          court may rely on the acknowledgment of the Bar as a basis to conclude that
+          all information required to be submitted and fees required to be paid for
+          granting an application under this section have been submitted and paid. Bar
+          records on materials it receives under this section will be available to a court
 
-UTCR 8/1/2025                                      3.5
-(including out-of-cycle amendment of UTCR 3.170)
+2026 UTCR                                     3.5
 
-            copies or comment on any submitted material the Bar finds may be
-            appropriate for a court to consider with an application under this section. The
-            local attorney must then submit the Bar’s acknowledgment with any
-            information the Bar includes to the court by motion signed by the local
-            attorney requesting the court to grant application under this section. The
-            court may rely on the acknowledgment of the Bar as a basis to conclude that
-            all information required to be submitted and fees required to be paid for
-            granting an application under this section have been submitted and paid. Bar
-            records on materials it receives under this section will be available to a court
-            on request for two years or such longer period as the Bar considers
-            administratively convenient.
+           on request for two years or such longer period as the Bar considers
+           administratively convenient.
 
-      (b)   If the application is for an appearance before an administrative body, to the
-            administrator of the agency before which the proceeding will occur or that
-            person’s designee or to any other appropriate officer, employee or designee
-            of that agency as set forth by procedures or rules established by that agency.
-            Application may be accomplished by an application certificate with
-            attachments or other means administratively convenient to and established by
-            the agency. Agency records on materials the agency or designee receives
-            under this section will be available to the Bar on request for two years or such
-            longer period as the agency considers administratively convenient.
+      (b) If the application is for an appearance before an administrative body, to the
+          administrator of the agency before which the proceeding will occur or that
+          person’s designee or to any other appropriate officer, employee or designee
+          of that agency as set forth by procedures or rules established by that agency.
+          Application may be accomplished by an application certificate with
+          attachments or other means administratively convenient to and established
+          by the agency. Agency records on materials the agency or designee receives
+          under this section will be available to the Bar on request for two years or such
+          longer period as the agency considers administratively convenient.
 
 (3)   The court or administrative body shall grant the application by order if the
       application satisfies the requirements of this rule, unless the court or administrative
@@ -2286,10 +2269,6 @@ UTCR 8/1/2025                                      3.5
       abbreviated procedures and requirements as Bar or body finds administratively
       convenient to limit unnecessary submission of duplicate information by an attorney
       who has already had application granted to appear in one proceeding and is
-
-UTCR 8/1/2025                                      3.6
-(including out-of-cycle amendment of UTCR 3.170)
-
       seeking to appear in other proceedings or to renew an application at the end of a
       current one-year grant for a case.
 
@@ -2299,55 +2278,56 @@ UTCR 8/1/2025                                      3.6
       application is sought to renew an application at the end of a current one-year grant
       for a case. The fee will not be refundable.
 
+2026 UTCR                                    3.6
+
 (7)   Subject to the following, the Bar or any administrative agency acting under this
-      section, may use electronic means to accomplish acts required or authorized under
-      this section:
+      section, may use electronic means to accomplish acts required or authorized
+      under this section:
 
-      (a)   The Bar shall provide acknowledgment under paragraph (2)(a) of this rule for
-            court purposes by electronic means only upon approval of the State Court
-            Administrator.
+      (a) The Bar shall provide acknowledgment under paragraph (2)(a) of this rule for
+          court purposes by electronic means only upon approval of the State Court
+          Administrator.
 
-      (b)   No administrative agency may provide electronic means of notifying the Bar
-            of a grant of application or revocation under this section without prior approval
-            of the Bar.
+      (b) No administrative agency may provide electronic means of notifying the Bar
+          of a grant of application or revocation under this section without prior approval
+          of the Bar.
 
 (8)   An applicant is not required to pay the fee established by subsection (6) of this
-      section if the applicant establishes to the satisfaction of the Bar that the applicant is
-      employed by a government body and will be representing that government body in
-      an official capacity in the proceeding that will be the subject of the application.
+      section if the applicant establishes to the satisfaction of the Bar that the applicant
+      is employed by a government body and will be representing that government body
+      in an official capacity in the proceeding that will be the subject of the application.
 
 (9)   An applicant is not required to associate with local counsel pursuant to subsection
       (1)(c) of this section or pay the fee established by subsection (6) of this section if
       the applicant establishes to the satisfaction of the Bar that:
 
-      (a)   The applicant seeks to appear in an Oregon court for the limited purpose of
-            participating in a child custody proceeding as defined by 25 USC §1903,
-            pursuant to the Indian Child Welfare Act of 1978, 25 USC §1901 et seq. and
-            the Oregon Indian Child Welfare Act, ORS 419B.600 et seq.);
+      (a) The applicant seeks to appear in an Oregon court for the limited purpose of
+          participating in a child custody proceeding as defined by 25 USC §1903,
+          pursuant to the Indian Child Welfare Act of 1978, 25 USC §1901 et seq. and
+          the Oregon Indian Child Welfare Act, ORS 419B.600 et seq.);
 
-      (b)   The applicant represents an Indian tribe, parent, or Indian custodian, as
-            defined by 25 USC §1903 and ORS 419B.603; and
+      (b) The applicant represents an Indian tribe, parent, or Indian custodian, as
+          defined by 25 USC §1903 and ORS 419B.603; and
 
       (c)   An Indian tribe as defined in 25 USC §1903 or ORS 419B.603(7) has affirmed
             the child’s eligibility for membership or citizenship in the tribe.
 
-NOTE: UTCR 3.170 is adopted by the Oregon Supreme Court under ORS 9.241 and
-may be modified only by order of that court.
-
-UTCR 8/1/2025                                      3.7
-(including out-of-cycle amendment of UTCR 3.170)
+Reporter’s Note: UTCR 3.170 is adopted by the Oregon Supreme Court under
+ORS 9.241 and may be modified only by order of that court.
 
 3.180       ELECTRONIC RECORDING AND WRITING
 
 (1)   As used in this rule:
 
-      (a)   “Electronic Recording” includes video recording, audio recording, and still
-            photography by cell phone, tablet, computer, camera, tape recorder, or any
-            other means. “Electronic recording” does not include “electronic writing.”
+      (a) “Electronic Recording” includes video recording, audio recording, and still
+          photography by cell phone, tablet, computer, camera, tape recorder, or any
+          other means. “Electronic recording” does not include “electronic writing.”
 
-      (b)   “Electronic Writing” means the taking of notes or otherwise writing by
-            electronic means and includes but is not limited to the use of word processing
-            software and the composition of texts, emails, and instant messages.
+      (b) “Electronic Writing” means the taking of notes or otherwise writing by
+          electronic means and includes but is not limited to the use of word processing
+          software and the composition of texts, emails, and instant messages.
+
+2026 UTCR                                    3.7
 
       (c)   “Electronic Transmission” means to send an electronic recording or writing,
             including but not limited to transmission by email, text, or instant message;
@@ -2356,19 +2336,19 @@ UTCR 8/1/2025                                      3.7
 (2)   Except with the express prior permission of the court, and except as provided in
       subsection (3) of this rule, a person may not:
 
-      (a)   Electronically record in any area of the courthouse under the control and
-            supervision of the court unless permitted by Supplementary Local Rule (SLR)
-            pursuant to subsection (11)(a) of this rule;
+      (a) Electronically record in any area of the courthouse under the control and
+          supervision of the court unless permitted by Supplementary Local Rule (SLR)
+          pursuant to subsection (11)(a) of this rule;
 
-      (b)   Electronically record any court proceeding;
+      (b) Electronically record any court proceeding;
 
       (c)   Electronically transmit any recording from within a courtroom during a
             proceeding;
 
-      (d)   Engage in electronic writing within a courtroom;
+      (d) Engage in electronic writing within a courtroom;
 
-      (e)   Electronically transmit any electronic writing from within a courtroom during a
-            proceeding; or
+      (e) Electronically transmit any electronic writing from within a courtroom during a
+          proceeding; or
 
       (f)   While remotely observing or participating in a proceeding, electronically
             transmit any electronic writing directly and specifically to a witness until the
@@ -2380,15 +2360,11 @@ UTCR 8/1/2025                                      3.7
 (4)   (a)   A request for permission to engage in electronic recording or writing must be
             made prior to the start of a proceeding. No fee may be charged.
 
-      (b)   The granting of permission to any person or entity to engage in electronic
-            recording or writing is subject to the court’s discretion, which may include
-            considerations of the need to preserve the solemnity, decorum, or dignity of
-
-UTCR 8/1/2025                                      3.8
-(including out-of-cycle amendment of UTCR 3.170)
-
-            the court; the protection of the parties, witnesses, or jurors; or whether the
-            requestor has demonstrated an understanding of all provisions of this rule.
+      (b) The granting of permission to any person or entity to engage in electronic
+          recording or writing is subject to the court’s discretion, which may include
+          considerations of the need to preserve the solemnity, decorum, or dignity of
+          the court; the protection of the parties, witnesses, or jurors; or whether the
+          requestor has demonstrated an understanding of all provisions of this rule.
 
       (c)   If the court grants all or part of the request,
 
@@ -2400,6 +2376,8 @@ UTCR 8/1/2025                                      3.8
                    audio recorder in the courtroom, and it may permit additional cameras
                    and electronic recording in any courtroom or during a remote proceeding
                    consistent with this rule.
+
+2026 UTCR                                      3.8
 
             (iii) The court may prescribe the location of and the manner of operating
                   electronic equipment within a courtroom. Artificial lighting is not
@@ -2416,9 +2394,9 @@ UTCR 8/1/2025                                      3.8
 
 (5)   Except as otherwise provided in this rule:
 
-      (a)   The court shall not wholly prohibit all electronic recording of a court
-            proceeding unless the court makes findings of fact on the record setting forth
-            substantial reasons that establish:
+      (a) The court shall not wholly prohibit all electronic recording of a court
+          proceeding unless the court makes findings of fact on the record setting forth
+          substantial reasons that establish:
 
             (i)    A reasonable likelihood that the electronic recording will interfere with
                    the rights of the parties to a fair trial or will affect the presentation of
@@ -2428,52 +2406,51 @@ UTCR 8/1/2025                                      3.8
                    electronic recording will interfere with the efficient administration of
                    justice.
 
-      (b)   “Wholly prohibit all electronic recording” means issuing an order prohibiting all
-            recording of a proceeding by all persons. The court’s denial of a particular
-            request under the factors in section (4)(b) does not constitute an order
-            prohibiting all recording by all persons and does not require findings of fact on
-            the record, even if the person whose request is denied is the only person who
-            has requested permission to record a proceeding.
-
-UTCR 8/1/2025                                      3.9
-(including out-of-cycle amendment of UTCR 3.170)
+      (b) “Wholly prohibit all electronic recording” means issuing an order prohibiting all
+          recording of a proceeding by all persons. The court’s denial of a particular
+          request under the factors in section (4)(b) does not constitute an order
+          prohibiting all recording by all persons and does not require findings of fact on
+          the record, even if the person whose request is denied is the only person who
+          has requested permission to record a proceeding.
 
 (6)   The court has discretion to limit electronic recording of particular components of
       the proceeding based on one or more of the following factors:
 
-      (a)   The limitation is necessary to preserve the solemnity, decorum, or dignity of
-            the court or to protect the parties, witnesses, or jurors;
+      (a) The limitation is necessary to preserve the solemnity, decorum, or dignity of
+          the court or to protect the parties, witnesses, or jurors;
 
-      (b)   The use of electronic recording equipment interferes with the proceedings;
+      (b) The use of electronic recording equipment interferes with the proceedings;
 
       (c)   The electronic recording of a particular witness would endanger the welfare of
             the witness or materially hamper the testimony of the witness; or
 
-      (d)   The requestor has not demonstrated an understanding of all provisions of this
-            rule.
+      (d) The requestor has not demonstrated an understanding of all provisions of this
+          rule.
+
+2026 UTCR                                       3.9
 
 (7)   Notwithstanding any other provision of this rule, the following may not be
       electronically recorded by any person at any time:
 
-      (a)   Proceedings in chambers.
+      (a) Proceedings in chambers.
 
-      (b)   Any notes or conversations intended to be private including but not limited to
-            attorneys and judges conferring at the bench and conferences involving
-            attorneys and their clients.
+      (b) Any notes or conversations intended to be private including but not limited to
+          attorneys and judges conferring at the bench and conferences involving
+          attorneys and their clients.
 
       (c)   Dissolution, juvenile, paternity, adoption, custody, visitation, support, civil
             commitment, trade secrets, and abuse, restraining, and stalking order
             proceedings.
 
-      (d)   Proceedings involving a sex crime, if the victim has requested that the
-            proceeding not be electronically recorded.
+      (d) Proceedings involving a sex crime, if the victim has requested that the
+          proceeding not be electronically recorded.
 
-      (e)   Voir dire.
+      (e) Voir dire.
 
       (f)   Any juror anywhere under the control and supervision of the court during the
             entire course of the trial in which the juror sits.
 
-      (g)   Recesses or any other time the court is off the record.
+      (g) Recesses or any other time the court is off the record.
 
 (8)   For the purpose of determining whether this rule or other requirements imposed by
       the court have been violated, or to ensure the effective administration of justice, a
@@ -2483,47 +2460,46 @@ UTCR 8/1/2025                                      3.9
       by the court and may be sealed if necessary for the further administration of
       justice.
 
-UTCR 8/1/2025                                  3.10
-(including out-of-cycle amendment of UTCR 3.170)
-
 (9)   If a person violates this rule or any other requirement imposed by the court, the
       court may order the person, and any organization with which the person is
       affiliated, to terminate electronic recording or electronic writing.
 
 (10) This rule does not:
 
-      (a)   Limit the court’s contempt powers;
+      (a) Limit the court’s contempt powers;
 
-      (b)   Operate to waive ORS 44.510 to 44.540 (media shield law); or
+      (b) Operate to waive ORS 44.510 to 44.540 (media shield law); or
 
       (c)   Apply to court personnel engaged in the performance of official duties.
 
 (11) A judicial district may, by SLR:
 
-      (a)   Designate areas outside a courtroom and under the control and supervision
-            of the court, including hallways or entrances, where electronic recording is
-            allowed without prior permission, unless otherwise ordered in a particular
-            instance.
+      (a) Designate areas outside a courtroom and under the control and supervision
+          of the court, including hallways or entrances, where electronic recording is
 
-      (b)   Adopt procedures to obtain permission for electronic recording or electronic
-            writing.
+2026 UTCR                                     3.10
 
-      (c)   SLR 3.181 is reserved for any SLR adopted under this subsection.
+           allowed without prior permission, unless otherwise ordered in a particular
+           instance.
 
-3.190       CIVIL ARRESTS (Repealed)
+     (b) Adopt procedures to obtain permission for electronic recording or electronic
+         writing.
 
-REPORTER’S NOTE: UTCR 3.190 was repealed to avoid conflict or duplication with
+     (c)   SLR 3.181 is reserved for any SLR adopted under this subsection.
+
+3.190      CIVIL ARRESTS (Repealed)
+
+Reporter’s Note: UTCR 3.190 was repealed to avoid conflict or duplication with
 ORS 181A.828.
 
-UTCR 8/1/2025                                  3.11
-(including out-of-cycle amendment of UTCR 3.170)
+2026 UTCR                                  3.11
 
 CHAPTER 4—Proceedings in Criminal Cases
 
-NOTE: Rules specifically relating to contempt proceedings are located in UTCR
-chapter 19.
+Reporter’s Note: Rules specifically relating to contempt proceedings are located in
+UTCR chapter 19.
 
-4.010       TIME FOR FILING PRETRIAL MOTIONS IN CRIMINAL CASES
+4.010      TIME FOR FILING PRETRIAL MOTIONS IN CRIMINAL CASES
 
 (1)   In the absence of a showing of good cause or a Supplementary Local Rule (SLR)
       to the contrary, motions for pretrial rulings on matters subject to ORS 135.037 and
@@ -2537,7 +2513,7 @@ chapter 19.
 (3)   If a party requests a pretrial hearing under subsection (2), absent good cause, the
       hearing must be held at least seven days prior to the trial date.
 
-4.030       PROCEDURE FOR ORDER OF TRANSPORTATION
+4.030      PROCEDURE FOR ORDER OF TRANSPORTATION
 
 (1)   Any motion that a person held in custody be transported from the place of
       confinement to a designated place must be accompanied by a separate proposed
@@ -2552,15 +2528,14 @@ chapter 19.
       to the place of confinement only after execution of an order of release signed by
       the judge presiding over the court proceeding.
 
-4.040       REMOTE APPEARANCE IN LIEU OF TRANSPORTATION
+4.040      REMOTE APPEARANCE IN LIEU OF TRANSPORTATION
 
 Upon agreement of the parties, when, as a result of negotiations, an in-custody
 defendant intends to resolve cases in more than one jurisdiction, any appearance
 required in a court, other than the court of jurisdiction in the county in which the
 defendant is in custody, shall be by remote means unless good cause is shown.
 
-UTCR 8/1/2025                                     4.1
-(including out-of-cycle adoption of UTCR 4.130)
+2026 UTCR                                    4.1
 
 4.050       ORAL ARGUMENT ON MOTIONS IN CRIMINAL CASES
 
@@ -2570,31 +2545,31 @@ UTCR 8/1/2025                                     4.1
       a statement whether official court reporting services are requested. The court
       must allow oral argument unless:
 
-      (a)   The motion requests a trial postponement; or
+      (a) The motion requests a trial postponement; or
 
-      (b)   The court receives documents that resolve the motion before the time set for
-            hearing.
+      (b) The court receives documents that resolve the motion before the time set for
+          hearing.
 
 (2)   Counsel for either the state or the defense may request that a motion not requiring
       testimony be heard by remote means. The following apply to a request for oral
       argument by remote means:
 
-      (a)   A request must be set out in the caption of the motion or response. If oral
-            argument by remote means is requested, the first paragraph of the motion or
-            response must include the names, email addresses, and telephone numbers
-            of all parties served with the request, the position of opposing counsel, and
-            whether the defendant has waived in writing the right to appear at the
-            hearing.
+      (a) A request must be set out in the caption of the motion or response. If oral
+          argument by remote means is requested, the first paragraph of the motion or
+          response must include the names, email addresses, and telephone numbers
+          of all parties served with the request, the position of opposing counsel, and
+          whether the defendant has waived in writing the right to appear at the
+          hearing.
 
-      (b)   A request by counsel for defense must be granted if counsel for defense
-            represents that the defendant agrees to a hearing by remote means and
-            provides a signed waiver of in-person appearance.
+      (b) A request by counsel for defense must be granted if counsel for defense
+          represents that the defendant agrees to a hearing by remote means and
+          provides a signed waiver of in-person appearance.
 
       (c)   A request by the state must be granted if both parties agree and counsel for
             the defense provides a written waiver from the defendant.
 
-      (d)   If the mode of hearing is by conference call, the requesting party must initiate
-            the conference call at its expense unless the court directs otherwise.
+      (d) If the mode of hearing is by conference call, the requesting party must initiate
+          the conference call at its expense unless the court directs otherwise.
 
 (3)   Subsection (2) does not apply if an applicable Chief Justice Order (CJO) or
       Presiding Judge Order (PJO) issued pursuant to such a CJO has the effect of
@@ -2605,26 +2580,25 @@ UTCR 8/1/2025                                     4.1
 
 (1)   All motions to suppress evidence:
 
-      (a)   Must cite any constitutional provision, statute, rule, case, or other authority
-            upon which it is based; and
+      (a) Must cite any constitutional provision, statute, rule, case, or other authority
+          upon which it is based; and
 
-UTCR 8/1/2025                                     4.2
-(including out-of-cycle adoption of UTCR 4.130)
+2026 UTCR                                    4.2
 
-      (b)   Must include in the motion document the moving party’s brief, which must
-            sufficiently apprise the court and the adverse party of the arguments relied
-            upon. If the evidence sought to be suppressed was obtained without a
-            warrant, it is sufficient for the moving party to so state.
+      (b) Must include in the motion document the moving party’s brief, which must
+          sufficiently apprise the court and the adverse party of the arguments relied
+          upon. If the evidence sought to be suppressed was obtained without a
+          warrant, it is sufficient for the moving party to so state.
 
 (2)   Any response to a motion to suppress:
 
-      (a)   Must, in the absence of a showing of good cause or an SLR to the contrary,
-            be served and filed, together with opposing affidavits, if any, upon which it is
-            based, not more than seven days after the motion to suppress has been filed;
+      (a) Must, in the absence of a showing of good cause or an SLR to the contrary,
+          be served and filed, together with opposing affidavits, if any, upon which it is
+          based, not more than seven days after the motion to suppress has been filed;
 
-      (b)   Must state the grounds thereof and, if the relief or order requested is not
-            opposed, wholly or in part, a specific statement of the extent to which it is not
-            opposed; and
+      (b) Must state the grounds thereof and, if the relief or order requested is not
+          opposed, wholly or in part, a specific statement of the extent to which it is not
+          opposed; and
 
       (c)   Must make specific reference to any affidavits relied on and must be
             accompanied by an opposition brief adequate reasonably to apprise the court
@@ -2635,10 +2609,8 @@ UTCR 8/1/2025                                     4.2
 
 (4)   Failure to file a written response shall not preclude a hearing on the merits.
 
-1991 Commentary:
-
-The Committee proposes these amendments to clarify its intent in originally adopting
-this rule that a written response not be required.
+1991 Commentary: The UTCR Committee proposes these amendments to clarify its
+intent in originally adopting this rule that a written response not be required.
 
 4.070       DISMISSAL OF CHARGES FOLLOWING SUCCESSFUL COMPLETION OF
             DIVERSION
@@ -2655,12 +2627,11 @@ must state the basis for the dismissal.
       in ORS 131.045, if the transmission complies with the requirements of
       ORS 131.045, 135.030, 135.360, 135.767, 137.040, and 137.545:
 
-UTCR 8/1/2025                                     4.3
-(including out-of-cycle adoption of UTCR 4.130)
+      (a) Telephone;
 
-      (a)   Telephone;
+      (b) Closed-circuit television; and
 
-      (b)   Closed-circuit television; and
+2026 UTCR                                    4.3
 
       (c)   Video conference, whether via internet or other platform.
 
@@ -2672,12 +2643,12 @@ UTCR 8/1/2025                                     4.3
 
 (1)   As used in this rule:
 
-      (a)   “Electronic Citation” means a violation complaint or a criminal citation
-            electronically filed in circuit court by a filing agency pursuant to ORS 153.770
-            or ORS 133.073.
+      (a) “Electronic Citation” means a violation complaint or a criminal citation
+          electronically filed in circuit court by a filing agency pursuant to ORS 153.770
+          or ORS 133.073.
 
-      (b)   “Filing Agency” means a law enforcement agency or a parking enforcement
-            agency filing an electronic citation.
+      (b) “Filing Agency” means a law enforcement agency or a parking enforcement
+          agency filing an electronic citation.
 
       (c)   “Trial Court Administrator” means the trial court administrator for the circuit
             court in which the electronic citation is filed.
@@ -2685,10 +2656,10 @@ UTCR 8/1/2025                                     4.3
 (2)   Requests for authorization to use electronic citations must be submitted to the
       Odyssey Change Control Workgroup (OCCW) for review. The OCCW must:
 
-      (a)   Submit the results of its review to the State Court Administrator, and
+      (a) Submit the results of its review to the State Court Administrator, and
 
-      (b)   Obtain approval from the State Court Administrator before authorizing use of
-            electronic citations.
+      (b) Obtain approval from the State Court Administrator before authorizing use of
+          electronic citations.
 
 (3)   The State Court Administrator may establish appropriate conditions and
       procedures to be followed by a court and its partners in an electronic citation
@@ -2704,36 +2675,35 @@ UTCR 8/1/2025                                     4.3
 (5)   A filing agency must satisfy all of the following requirements when filing an
       electronic citation in circuit court:
 
-UTCR 8/1/2025                                     4.4
-(including out-of-cycle adoption of UTCR 4.130)
+      (a) The filing agency must obtain from the trial court administrator written
+          approval before filing electronic citations.
 
-      (a)   The filing agency must obtain from the trial court administrator written
-            approval before filing electronic citations.
+      (b) For a violation complaint, the electronic citation information must include all of
+          the information required by ORS 153.770(2)(a).
 
-      (b)   For a violation complaint, the electronic citation information must include all of
-            the information required by ORS 153.770(2)(a).
+2026 UTCR                                     4.4
 
       (c)   For a criminal citation, the electronic citation information must include all of
             the information required by ORS 133.073(2)(a).
 
-      (d)   The electronic citation must contain a unique identification number for the law
-            enforcement or parking enforcement officer issuing the citation, the officer’s
-            name, the officer’s eSignature, and the identity of the agency employing the
-            officer.
+      (d) The electronic citation must contain a unique identification number for the law
+          enforcement or parking enforcement officer issuing the citation, the officer’s
+          name, the officer’s eSignature, and the identity of the agency employing the
+          officer.
 
-      (e)   The filing agency must number the electronic citation using a number series
-            approved by the trial court administrator.
+      (e) The filing agency must number the electronic citation using a number series
+          approved by the trial court administrator.
 
       (f)   The filing agency must assign to the citation a unique number that does not
             duplicate the number on any electronic citation previously filed by the filing
             agency.
 
-      (g)   A criminal citation with a form of complaint must not be filed until after the
-            district attorney has conducted the review required by ORS 133.069(2).
+      (g) A criminal citation with a form of complaint must not be filed until after the
+          district attorney has conducted the review required by ORS 133.069(2).
 
-      (h)   The filing agency must transmit to the circuit court an image of the electronic
-            citation for public inspection under ORS 153.770(2)(c) and ORS
-            133.073(2)(c).
+      (h) The filing agency must transmit to the circuit court an image of the electronic
+          citation for public inspection under ORS 153.770(2)(c) and
+          ORS 133.073(2)(c).
 
       (i)   If the circuit court in which the electronic citation is to be filed has a
             Supplementary Local Rule (SLR) on electronic citations, the filing agency
@@ -2754,14 +2724,13 @@ UTCR 8/1/2025                                     4.4
       additional information, judicial orders, judgments, and judicial signatures have
       been added, are the original and legal court record.
 
-UTCR 8/1/2025                                     4.5
-(including out-of-cycle adoption of UTCR 4.130)
-
-4.100       CRIME VICTIMS’ RIGHTS – PROSECUTOR’S NOTIFICATION AND CRIME
+4.100       CRIME VICTIMS’ RIGHTS—PROSECUTOR’S NOTIFICATION AND CRIME
             VICTIMS’ RIGHTS VIOLATION CLAIM
 
 (1)   The prosecuting attorney must file a notification of compliance as provided in
       ORS 147.510, in substantially the form provided at www.courts.oregon.gov/forms.
+
+2026 UTCR                                     4.5
 
 (2)   To allege a violation of a right granted by Article I, section 42 or 43, of the Oregon
       Constitution, a victim may file a claim in substantially the form provided at
@@ -2777,34 +2746,31 @@ UTCR 8/1/2025                                     4.5
       imposed by the court as a result of conviction and paid by the defendant to the
       court pursuant to a criminal judgment if:
 
-      (a)   The criminal judgment has been reversed or vacated by a reviewing court;
-            and
+      (a) The criminal judgment has been reversed or vacated by a reviewing court;
+          and
 
-      (b)   All opportunities to seek a criminal judgment through retrial on remand and
-            appeal are time barred or have been waived by the prosecutor.
+      (b) All opportunities to seek a criminal judgment through retrial on remand and
+          appeal are time barred or have been waived by the prosecutor.
 
 (3)   A defendant seeking reimbursement must file and serve on the prosecutor a
       motion in the criminal case that states:
 
-      (a)   Information showing that the criminal judgment has been reversed or vacated
-            by a reviewing court;
+      (a) Information showing that the criminal judgment has been reversed or vacated
+          by a reviewing court;
 
-      (b)   The name of the reviewing court, the reviewing court case number, and the
-            date of the reviewing court decision;
+      (b) The name of the reviewing court, the reviewing court case number, and the
+          date of the reviewing court decision;
 
       (c)   Information showing that all opportunities to seek a criminal judgment through
             retrial on remand and appeal are time barred or have been waived by the
             prosecutor; and
 
-      (d)   The itemized amounts that the defendant has paid to the court in costs, fines,
-            fees, and restitution.
+      (d) The itemized amounts that the defendant has paid to the court in costs, fines,
+          fees, and restitution.
 
 (4)   This rule does not apply to fees imposed by the court on a defendant independent
       of conviction or acquittal, including indigent defense application fees, contribution
       fees, and attorney’s fees.
-
-UTCR 8/1/2025                                     4.6
-(including out-of-cycle adoption of UTCR 4.130)
 
 4.120       MOTIONS TO REDUCE OR MODIFY OUTSTANDING COURT-ORDERED
             FINANCIAL OBLIGATIONS
@@ -2812,6 +2778,9 @@ UTCR 8/1/2025                                     4.6
 (1)   As used in this rule, “Reduction-Eligible Court-Ordered Financial Obligations”
       means any fines, fees, costs, or court-appointed attorney fees imposed by the
       court in a final criminal judgment of conviction or a judgment finding a person in
+
+2026 UTCR                                    4.6
+
       contempt of court that a defendant has failed to pay in full as ordered by the court.
       “Reduction-eligible court-ordered financial obligations” does not include
       compensatory fines imposed pursuant to ORS 137.101 or restitution awards as
@@ -2826,10 +2795,10 @@ UTCR 8/1/2025                                     4.6
       the prosecuting attorney by service or first-class mail. The motion must include the
       following:
 
-      (a)   The statutory or other legal authority for the motion;
+      (a) The statutory or other legal authority for the motion;
 
-      (b)   Information showing that the person’s circumstances satisfy the legal criteria
-            for the relief requested.
+      (b) Information showing that the person’s circumstances satisfy the legal criteria
+          for the relief requested.
 
 (3)   Any response to the motion must be served and filed not more than 28 days after
       notice under subsection (2) of this rule, or the date of filing the motion, whichever
@@ -2842,20 +2811,24 @@ UTCR 8/1/2025                                     4.6
       person’s unpaid fines, fees, or costs, the court shall enter an appropriate
       supplemental judgment.
 
-4.130       CAPTION REQUIREMENT FOR REFILED CHARGING INSTRUMENTS
+4.130      CAPTION REQUIREMENT FOR REFILED CHARGING INSTRUMENTS
 
-In addition to any other requirements imposed by statute or rule, if a prosecuting
-attorney files a charging instrument that initiates a criminal action and is based on
-charges previously dismissed without prejudice by the court, the caption of the charging
-instrument must include the phrase: “Refiling after prior dismissal without prejudice.”
+In addition to any other requirements imposed by statute or rule, when a prosecuting
+attorney files a charging instrument initiating a criminal action based on charges
+previously dismissed without prejudice by the court:
 
-UTCR 8/1/2025                                     4.7
-(including out-of-cycle adoption of UTCR 4.130)
+(1)   The caption must include the phrase: “Refiling after prior dismissal without
+      prejudice;” and
+
+(2)   The charging instrument must be filed as a new case and may not be filed into the
+      previously dismissed criminal case.
+
+2026 UTCR                                    4.7
 
 CHAPTER 5—Proceedings in Civil Cases
 
-NOTE: Rules specifically relating to contempt proceedings are located in UTCR
-chapter 19.
+Reporter’s Note: Rules specifically relating to contempt proceedings are located in
+UTCR chapter 19.
 
 5.010      CONFERRING ON MOTIONS UNDER ORCP 21, 23, 36–46, AND 55
 
@@ -2894,12 +2867,11 @@ chapter 19.
 
 In matters other than motions for summary judgment:
 
-UTCR 8/1/2025                                      5.1
-(including out-of-cycle amendment of UTCR 5.140)
-
 (1)   An opposing party may file a written memorandum of authorities in response to the
       matters raised in any motion not later than 14 days from the date of service or the
       date of filing of the motion, whichever is later.
+
+2026 UTCR                                      5.1
 
 (2)   A reply memorandum, if any, must be filed within seven days of the service or filing
       of the responding memorandum, whichever is later.
@@ -2922,14 +2894,14 @@ The presiding judge or designee shall hear and determine all motions.
 (2)   A party may request that a nonevidentiary hearing or a motion not requiring
       testimony be heard by remote means.
 
-      (a)   A request for a nonevidentiary hearing or oral argument by remote means
-            must be set out in the caption of the pleading, motion, response, or other
-            initiating document.
+      (a) A request for a nonevidentiary hearing or oral argument by remote means
+          must be set out in the caption of the pleading, motion, response, or other
+          initiating document.
 
-      (b)   If appearance or argument by remote means is requested, the first paragraph
-            of the pleading, motion, response, or other initiating document must include
-            the names, email addresses, and telephone numbers of all parties served
-            with the request. The request must be granted.
+      (b) If appearance or argument by remote means is requested, the first paragraph
+          of the pleading, motion, response, or other initiating document must include
+          the names, email addresses, and telephone numbers of all parties served
+          with the request. The request must be granted.
 
       (c)   If the mode of hearing is by conference call, the first party requesting
             conference call must initiate the conference call at its expense unless the
@@ -2941,14 +2913,12 @@ The presiding judge or designee shall hear and determine all motions.
 
 (4)   Subsection (2) does not apply if an applicable Chief Justice Order (CJO) or
       Presiding Judge Order (PJO) issued pursuant to such a CJO has the effect of
-
-UTCR 8/1/2025                                      5.2
-(including out-of-cycle amendment of UTCR 5.140)
-
       suspending the requirement that a party affirmatively request a hearing by remote
       means.
 
-5.060       STIPULATED AND EX PARTE MATTERS
+2026 UTCR                                    5.2
+
+5.060      STIPULATED AND EX PARTE MATTERS
 
 (1)   A judicial district may adopt a local rule regarding specific stipulated or ex parte
       matters for which the documents must be presented conventionally as defined in
@@ -2971,7 +2941,7 @@ UTCR 8/1/2025                                      5.2
       stipulated and ex parte matters may be personally presented anytime during court
       hours.
 
-5.070       MOTION FOR LEAVE TO AMEND PLEADING
+5.070      MOTION FOR LEAVE TO AMEND PLEADING
 
 (1)   Except as provided in section (2) of this rule, whenever a motion for leave to
       amend a pleading, including a motion to amend to assert a claim for punitive
@@ -2979,25 +2949,24 @@ UTCR 8/1/2025                                      5.2
       motion, the entire text of the proposed amended pleading. The text of the
       proposed amended pleading must be displayed in one of the following ways:
 
-      (a)   Any material to be added to the pleading must be underlined and in bold with
-            braces at each end, and any material to be deleted from the pleading must be
-            italicized with brackets at each end; or
+      (a) Any material to be added to the pleading must be underlined and in bold with
+          braces at each end, and any material to be deleted from the pleading must be
+          italicized with brackets at each end; or
 
-      (b)   The proposed changes may be shown using a word processing software’s
-            redlining feature.
+      (b) The proposed changes may be shown using a word processing software’s
+          redlining feature.
 
 (2)   If the motion to amend is for a pleading that was composed using preprinted forms
       that have been completed by filling in the blanks, the moving party may comply
       with this rule by making a copy of the filed pleading and formatting the text of the
       pleading in the following manner:
 
-UTCR 8/1/2025                                      5.3
-(including out-of-cycle amendment of UTCR 5.140)
+      (a) Any material to be added to the pleading must be interlineated and underlined
+          with braces at each end; and
 
-      (a)   Any material to be added to the pleading must be interlineated and underlined
-            with braces at each end; and
+      (b) Any material to be deleted from the pleading must have brackets at each end.
 
-      (b)   Any material to be deleted from the pleading must have brackets at each end.
+2026 UTCR                                    5.3
 
 5.080       DECLARATION FOR ATTORNEY FEES, COSTS, AND DISBURSEMENTS
 
@@ -3014,13 +2983,13 @@ in substantially the form provided at www.courts.oregon.gov/forms.
       water rights. If not stated in the caption of the original complaint that begins the
       court case, the notice shall be in the following form:
 
-      (a)   Be filed as a separate document.
+      (a) Be filed as a separate document.
 
-      (b)   Include the caption of the case and the case number.
+      (b) Include the caption of the case and the case number.
 
       (c)   Include a statement that the case involves water rights.
 
-      (d)   Be signed by the attorney or party.
+      (d) Be signed by the attorney or party.
 
 (2)   Notice to Court in Cases Subject to ORS 31.250 and 31.272, Regarding Actions
       Against a Health Care Provider or a Health Care Facility. A party must place the
@@ -3039,14 +3008,13 @@ in substantially the form provided at www.courts.oregon.gov/forms.
 (1)   Except as provided in subsection (3) of this rule, any proposed judgment or
       proposed order submitted to the court for signature must be:
 
-UTCR 8/1/2025                                      5.4
-(including out-of-cycle amendment of UTCR 5.140)
+      (a) Served on each attorney not less than three days prior to submission to the
+          court, or
 
-      (a)   Served on each attorney not less than three days prior to submission to the
-            court, or
+      (b) Accompanied by a stipulation by each attorney that no objection exists as to
+          the judgment or order, or
 
-      (b)   Accompanied by a stipulation by each attorney that no objection exists as to
-            the judgment or order, or
+2026 UTCR                                    5.4
 
       (c)   Served on a self-represented party not less than seven days prior to
             submission to the court and be accompanied by notice of the time period to
@@ -3056,12 +3024,12 @@ UTCR 8/1/2025                                      5.4
       submitted to the court must include, following the space for judicial signature, a
       dated and signed certificate that describes:
 
-      (a)   The manner and date of compliance with any applicable service requirement
-            under this rule; and
+      (a) The manner and date of compliance with any applicable service requirement
+          under this rule; and
 
-      (b)   The reason that the submission is ready for judicial signature or otherwise
-            states that any objection is ready for resolution, identifying the reason in
-            substantially the following form:
+      (b) The reason that the submission is ready for judicial signature or otherwise
+          states that any objection is ready for resolution, identifying the reason in
+          substantially the following form:
 
             “This proposed order or judgment is ready for judicial signature because:
             “1. [ ] Each party affected by this order or judgment has stipulated to the
@@ -3071,15 +3039,15 @@ UTCR 8/1/2025                                      5.4
                     or judgment, as shown by each party’s signature on the document
                     being submitted or by written confirmation of approval sent to me.
             “3. [ ] I have served a copy of this order or judgment on each party entitled to
-                    service, on date ___, and:
+                    service, on date _____, and:
                     “a. [ ] No objection has been served on me.
                     “b. [ ] I received objections that I could not resolve with a party despite
                             reasonable efforts to do so. I have filed a copy of the objections
                             I received and indicated which objections remain unresolved.
                     “c. [ ] After conferring about objections, [role and name of objecting
                             party] agreed to independently file any remaining objection.
-            “4. [ ] Service is not required pursuant to subsection (3) of this rule, or by
-                    statute, rule, or otherwise.
+            “4. [ ] Service is not required pursuant to subsection (3) of this rule, or by the
+                    following statute, rule, or otherwise: _____.
             “5. [ ] Each other party previously filed a waiver of appearance.
             “6. [ ] This is a proposed judgment that includes an award of punitive
                     damages and notice has been served on the Director of the Crime
@@ -3088,28 +3056,28 @@ UTCR 8/1/2025                                      5.4
 
 (3)   The requirements of subsection (1) of this rule do not apply to:
 
-UTCR 8/1/2025                                      5.5
-(including out-of-cycle amendment of UTCR 5.140)
+      (a) A proposed order or judgment presented in open court with the parties
+          present;
 
-      (a)   A proposed order or judgment presented in open court with the parties
-            present;
+      (b) A proposed order or judgment for which service is not required by statute,
+          rule, or otherwise, provided that the submitting party sets out the specific
+          legal basis for why service is not required;
 
-      (b)   A proposed order or judgment for which service is not required by statute,
-            rule, or otherwise;
+2026 UTCR                                     5.5
 
       (c)   A proposed order or judgment in a proceeding in which all other parties
             previously filed waivers of appearance;
 
-      (d)   A proposed judgment subject to UTCR 10.090;
+      (d) A proposed judgment subject to UTCR 10.090;
 
-      (e)   An uncontested probate or protective proceeding, or a petition for
-            appointment of a temporary fiduciary under ORS 125.605(2);
+      (e) An uncontested probate or protective proceeding, or a petition for
+          appointment of a temporary fiduciary under ORS 125.605(2);
 
       (f)   Matters certified to the court under ORS 25.515, ORS 25.550, ORS 25.552,
             and ORS 25.531, unless the proposed order or judgment is ready for judicial
             signature without hearing; and
 
-      (g)   A proposed order allowing attorney resignation under UTCR 3.140.
+      (g) A proposed order allowing attorney resignation under UTCR 3.140.
 
 (4)   The requirements of subsection (2) of this rule do not apply to a proposed order or
       judgment presented and signed in open court with the parties present.
@@ -3122,7 +3090,7 @@ UTCR 8/1/2025                                      5.5
 (6)   The certificate required under subsection (2) may be combined with any certificate
       of service required by another statute or rule.
 
-REPORTER’S NOTE (08/01/2021): This rule does not apply in the following types of
+Reporter’s Note (August 1, 2021): This rule does not apply in the following types of
 cases: criminal; proposed orders setting aside a record of arrest under ORS 137.225;
 contempt cases seeking punitive sanctions; juvenile under ORS chapter 419A, 419B, or
 419C; or violations, parking violations, or small claims (see UTCR 1.010(3)). Nothing in
@@ -3137,8 +3105,7 @@ ORCP 10.
 Rules relating to class actions may be found at Oregon Rule of Civil Procedure
 (ORCP) 32 and Oregon Rule of Appellate Procedure (ORAP) 12.15.
 
-UTCR 8/1/2025                                      5.6
-(including out-of-cycle amendment of UTCR 5.140)
+2026 UTCR                                   5.6
 
 5.120       NOTICE TO THE DEPARTMENT OF JUSTICE, CRIME VICTIMS’
             ASSISTANCE SECTION, OF PUNITIVE DAMAGES
@@ -3170,9 +3137,9 @@ UTCR 8/1/2025                                      5.6
       state pursuant to Oregon Rule of Civil Procedure (ORCP) 38 C, a party must
       submit to the court all of the following:
 
-      (a)   The foreign subpoena.
+      (a) The foreign subpoena.
 
-      (b)   An original and two copies of a fully completed subpoena that
+      (b) An original and two copies of a fully completed subpoena that
 
             (i)    Complies with the requirements of the ORCP, including ORCP 55; and
 
@@ -3184,11 +3151,10 @@ UTCR 8/1/2025                                      5.6
             substantially in the form provided at www.courts.oregon.gov/forms, stating
             that
 
-UTCR 8/1/2025                                      5.7
-(including out-of-cycle amendment of UTCR 5.140)
-
             (i)    The foreign subpoena was issued by a court of record of a state as
                    “state” is defined in ORCP 38 C(1)(b);
+
+2026 UTCR                                     5.7
 
             (ii)   The fully completed subpoena complies with the requirements of the
                    ORCP, including ORCP 55; and
@@ -3214,45 +3180,45 @@ UTCR 8/1/2025                                      5.7
       compel the witnesses to appear and testify. The petition must be supported by an
       affidavit or declaration that contains all of the following:
 
-      (a)   The name of the foreign jurisdiction in which the proceeding is pending.
+      (a) The name of the foreign jurisdiction in which the proceeding is pending.
 
-      (b)   The name of the court in which the proceeding is pending.
+      (b) The name of the court in which the proceeding is pending.
 
       (c)   The caption or other relevant title of the proceeding.
 
-      (d)   The case number assigned by the foreign jurisdiction to the proceeding.
+      (d) The case number assigned by the foreign jurisdiction to the proceeding.
 
-      (e)   The date of filing of the proceeding in the foreign jurisdiction.
+      (e) The date of filing of the proceeding in the foreign jurisdiction.
 
       (f)   A statement that the foreign jurisdiction has no process to issue a writ,
             mandate, commission, letter rogatory, or order to compel a witness to appear
             and give testimony if the witness is located outside its jurisdictional boundary.
 
-      (g)   A statement that the affiant or declarant seeks authorization from the court to
-            proceed upon notice or agreement to take the testimony of witnesses in this
-            state.
+      (g) A statement that the affiant or declarant seeks authorization from the court to
+          proceed upon notice or agreement to take the testimony of witnesses in this
+          state.
 
-      (h)   The identity of witnesses in this state to be compelled upon notice or
-            agreement to appear and testify.
-
-UTCR 8/1/2025                                      5.8
-(including out-of-cycle amendment of UTCR 5.140)
+      (h) The identity of witnesses in this state to be compelled upon notice or
+          agreement to appear and testify.
 
 (4)   In addition to the requirements in subsection (1), (2), and (3) of this rule, a party
       seeking a subpoena under subsection (1)(c) of this rule that is related to gender-
       affirming treatment or reproductive health care services that are permitted under
-      the laws of this state must submit a declaration pursuant to Oregon Laws 2023,
-      chapter 228, section 48 (House Bill 2002), that the subpoena relates to either:
 
-      (a)   An out-of-state action founded in tort, contract, or statute, for which a similar
-            claim would exist under the laws of this state, brought by a patient or the
-            patient’s authorized legal representative, for damages suffered by the patient;
-            or
+2026 UTCR                                    5.8
 
-      (b)   An out-of-state action founded in contract, and for which a similar claim would
-            exist under the laws of this state, brought or sought to be enforced by a party
-            with a contractual relationship with the person that is the subject of the
-            subpoena.
+      the laws of this state must submit a declaration pursuant to ORS 24.500, that the
+      subpoena relates to either:
+
+      (a) An out-of-state action founded in tort, contract, or statute, for which a similar
+          claim would exist under the laws of this state, brought by a patient or the
+          patient’s authorized legal representative, for damages suffered by the patient;
+          or
+
+      (b) An out-of-state action founded in contract, and for which a similar claim would
+          exist under the laws of this state, brought or sought to be enforced by a party
+          with a contractual relationship with the person that is the subject of the
+          subpoena.
 
 5.150       STREAMLINED CIVIL JURY CASES
 
@@ -3262,11 +3228,11 @@ UTCR 8/1/2025                                      5.8
       confer with the court to determine whether the designation is available. If it is
       available, a party seeking the designation must do all of the following:
 
-      (a)   Obtain the agreement of all other parties to designate the case as a
-            streamlined civil jury case.
+      (a) Obtain the agreement of all other parties to designate the case as a
+          streamlined civil jury case.
 
-      (b)   Submit a joint motion and an order to the presiding judge in substantially the
-            forms provided at www.courts.oregon.gov.
+      (b) Submit a joint motion and an order to the presiding judge in substantially the
+          forms provided at www.courts.oregon.gov.
 
 (2)   The decision to accept or reject a case for designation as a streamlined case is
       within the sole discretion of the presiding judge or designee. The judge will
@@ -3274,22 +3240,21 @@ UTCR 8/1/2025                                      5.8
       granting or denying the motion. If the judge grants the motion and designates the
       case as a streamlined case, the judge will:
 
-      (a)   Exempt or remove the case from mandatory arbitration, pursuant to ORS
-            36.405(2)(a) and (b), and from all court rules requiring mediation, arbitration,
-            and other forms of alternative dispute resolution.
+      (a) Exempt or remove the case from mandatory arbitration, pursuant to
+          ORS 36.405(2)(a) and (b), and from all court rules requiring mediation,
+          arbitration, and other forms of alternative dispute resolution.
 
-      (b)   Set a trial date certain no later than 180 days from the date of the order.
+      (b) Set a trial date certain no later than 180 days from the date of the order.
 
 (3)   (a)   Within 30 days of the date of the Order Designating a Streamlined Civil Jury
             Case, each party must provide to all other parties:
 
-UTCR 8/1/2025                                      5.9
-(including out-of-cycle amendment of UTCR 5.140)
+            (i)   The names and, if known, addresses and telephone numbers of all
+                  persons, other than expert witnesses, likely to have knowledge that the
+                  party may use to support its claims or defenses, unless the use would be
+                  solely for impeachment;
 
-            (i)    The names and, if known, addresses and telephone numbers of all
-                   persons, other than expert witnesses, likely to have knowledge that the
-                   party may use to support its claims or defenses, unless the use would be
-                   solely for impeachment;
+2026 UTCR                                   5.9
 
             (ii)   A copy of all unprivileged ORCP 43 A(1) documents and tangible things
                    that the party has in its possession, custody or control and may use to
@@ -3299,13 +3264,13 @@ UTCR 8/1/2025                                      5.9
             (iii) A copy of all insurance agreements and policies discoverable pursuant
                   to ORCP 36 B(2).
 
-      (b)   The parties may, and are encouraged to, file stipulations regarding the scope,
-            nature, and timing of discovery.
+      (b) The parties may, and are encouraged to, file stipulations regarding the scope,
+          nature, and timing of discovery.
 
       (c)   The parties must complete discovery no later than 14 days before trial.
 
-      (d)   The parties may request and the court may utilize streamlined procedures for
-            resolving any discovery dispute.
+      (d) The parties may request and the court may utilize streamlined procedures for
+          resolving any discovery dispute.
 
 (4)   No later than three days before trial, the parties must file stipulations regarding the
       admission of exhibits, the manner for submitting expert testimony, the use of
@@ -3322,26 +3287,25 @@ UTCR 8/1/2025                                      5.9
 (1)   A party seeking an order to file documents or materials under seal must file a
       motion with the court that specifies all of the following:
 
-      (a)   The statutory authority for sealing the documents or materials.
+      (a) The statutory authority for sealing the documents or materials.
 
-      (b)   The reasons for protecting the documents or materials from public inspection.
+      (b) The reasons for protecting the documents or materials from public inspection.
 
       (c)   A description of the documents or materials to be sealed.
 
 (2)   At the direction of the judge hearing the motion, the moving party must submit the
       documents to the court for in camera review.
 
-UTCR 8/1/2025                                  5.10
-(including out-of-cycle amendment of UTCR 5.140)
-
 (3)   The court’s order on the motion may include directions to the clerk’s office to do
       one of the following:
 
-      (a)   File the documents or materials, unsealed, in the court file.
+      (a) File the documents or materials, unsealed, in the court file.
 
-      (b)   File the documents or materials under seal in the court file.
+      (b) File the documents or materials under seal in the court file.
 
       (c)   Return the documents, unfiled, to the moving party.
+
+2026 UTCR                                    5.10
 
 (4)   When documents or materials are filed under seal, the filing party must present the
       clerk with a copy of the signed court order and submit the documents or materials
@@ -3350,7 +3314,7 @@ UTCR 8/1/2025                                  5.10
       addition, all documents ordered to be filed under seal must have the words “FILED
       UNDER SEAL BY COURT ORDER” located directly below the document title.
 
-5.170       LIMITED SCOPE REPRESENTATION
+5.170      LIMITED SCOPE REPRESENTATION
 
 (1)   Applicability. This rule applies to limited scope representation in civil cases subject
       to this chapter when an attorney intends to appear in court on behalf of a party.
@@ -3373,31 +3337,30 @@ UTCR 8/1/2025                                  5.10
       service requirement terminates as to the attorney when a Notice of Termination of
       Limited Scope Representation is filed and served, or when an attorney withdraws.
 
-5.180       CONSUMER DEBT COLLECTION
+5.180      CONSUMER DEBT COLLECTION
 
 (1)   Definitions. As used in this rule, unless otherwise indicated:
 
-      (a)   “Consumer” means a natural person who purchases or acquires property,
-            services, or credit for personal, family, or household purposes.
+      (a) “Consumer” means a natural person who purchases or acquires property,
+          services, or credit for personal, family, or household purposes.
 
-UTCR 8/1/2025                                  5.11
-(including out-of-cycle amendment of UTCR 5.140)
-
-      (b)   “Debt” means an obligation or alleged obligation that arises out of a consumer
-            transaction.
+      (b) “Debt” means an obligation or alleged obligation that arises out of a consumer
+          transaction.
 
 (2)   Debt Buyer Collection Actions
 
-      (a)   This subsection applies to an action for collection of a debt under
-            ORS 646A.670, when the plaintiff is either:
+      (a) This subsection applies to an action for collection of a debt under
+          ORS 646A.670, when the plaintiff is either:
 
-            (i)    A debt buyer as defined in ORS 646.639(1)(g); or
+           (i)   A debt buyer as defined in ORS 646.639(1)(g); or
+
+2026 UTCR                                   5.11
 
             (ii)   A debt collector suing on behalf of a debt buyer under
                    ORS 646.639(1)(h).
 
-      (b)   The following must be included in the initiating pleading in an action described
-            in subsection (a):
+      (b) The following must be included in the initiating pleading in an action described
+          in subsection (a):
 
             (i)    The title must contain the words “Debt Buyer Initiated Action to Collect
                    Consumer Debt (Subject to ORS 646A.670(1) and UTCR 5.180(2))”;
@@ -3419,31 +3382,27 @@ UTCR 8/1/2025                                  5.11
             that the case will be dismissed 30 days from the date the notice was sent,
             unless the plaintiff complies by that time.
 
-      (d)   If the plaintiff moves for a default judgment, the motion must include a
-            declaration, under penalty of perjury, that the initial pleading complied with
-            ORS 646A.670(1).
+      (d) If the plaintiff moves for a default judgment, the motion must include a
+          declaration, under penalty of perjury, that the initial pleading complied with
+          ORS 646A.670(1).
 
 (3)   Other Consumer Debt Collection Actions
 
-      (a)   This subsection applies to an action to collect a consumer debt when the
-            plaintiff is not a debt buyer or a collector acting on behalf of a debt buyer, as
-            described in subsection (2)(a).
+      (a) This subsection applies to an action to collect a consumer debt when the
+          plaintiff is not a debt buyer or a collector acting on behalf of a debt buyer, as
+          described in subsection (2)(a).
 
-UTCR 8/1/2025                                  5.12
-(including out-of-cycle amendment of UTCR 5.140)
+      (b) The following must be included in the initiating pleading in an action described
+          in subsection (a):
 
-     (b)   The following must be included in the initiating pleading in an action described
-           in subsection (a):
+            (i)    The title must contain the words “Action to Collect Consumer Debt
+                   (Subject to UTCR 5.180(3))”; and
 
-           (i)    The title must contain the words “Action to Collect Consumer Debt
-                  (Subject to UTCR 5.180(3))”; and
+            (ii)   The body must include a statement to the following effect: “See the
+                   Oregon Judicial Department website for information about debt
+                   collection cases (courts.oregon.gov).”
 
-           (ii)   The body must include a statement to the following effect: “See the
-                  Oregon Judicial Department website for information about debt collection
-                  cases (courts.oregon.gov).”
-
-UTCR 8/1/2025                                  5.13
-(including out-of-cycle amendment of UTCR 5.140)
+2026 UTCR                                     5.12
 
 CHAPTER 6—Trials
 
@@ -3452,31 +3411,29 @@ CHAPTER 6—Trials
 (1)   In any civil proceeding the court may, in its discretion, direct the parties to appear
       before the court for a conference to consider:
 
-      (a)   The simplification of the issues;
+      (a) The simplification of the issues;
 
-      (b)   The necessity or desirability of amendments to the pleadings;
+      (b) The necessity or desirability of amendments to the pleadings;
 
       (c)   The possibility of obtaining admissions of fact and of documents which will
             avoid unnecessary proof or delay;
 
-      (d)   The limitation of the number of expert witnesses;
+      (d) The limitation of the number of expert witnesses;
 
-      (e)   The advisability of a preliminary reference of issues to a master for findings to
-            be used as evidence when the trial is to be by jury;
+      (e) The advisability of a preliminary reference of issues to a master for findings to
+          be used as evidence when the trial is to be by jury;
 
       (f)   A reference in whole or in part;
 
-      (g)   The possible settlement of the case; and
+      (g) The possible settlement of the case; and
 
-      (h)   Such other matters as may aid in the disposition of the action.
+      (h) Such other matters as may aid in the disposition of the action.
 
 (2)   All conferences may be by personal appearance except that any party may
       request, or the court may arrange for, a conference by remote means.
 
-1991 Commentary:
-
-Settlement conferences are required as provided by each court by its SLR 6.012 and
-under UTCR 6.200.
+1991 Commentary: Settlement conferences are required as provided by each court by
+its SLR 6.012 and under UTCR 6.200.
 
 6.020       COURT NOTIFICATION ON SETTLEMENT OR CHANGE OF PLEA
 
@@ -3484,18 +3441,17 @@ under UTCR 6.200.
       a case will be dismissed or a change of plea entered.
 
 (2)   In all other cases, the parties must immediately notify the court of a decision to
-      settle, dismiss, or otherwise resolve a case. After receipt of the notice, a court may
-      require the parties to put the decision on the record, give written notice to the
+      settle, dismiss, or otherwise resolve a case. After receipt of the notice, a court
+      may require the parties to put the decision on the record, give written notice to the
       parties that the case will be dismissed unless an appropriate judgment is tendered
       to the court within 28 days, or both.
-
-UTCR 8/1/2025                                   6.1
-(including out-of-cycle amendments to UTCR 6.050, 6.080, and 6.120)
 
 (3)   If parties to a civil action fail to notify the court of a settlement before 12:00 p.m.
       (noon) of the last judicial day preceding a jury trial, or if the case settles after
       12:00 p.m. (noon) of such day, the court may assess on one or both parties the per
       diem fees and mileage costs of bringing in the jury panel for that particular trial.
+
+2026 UTCR                                      6.1
 
 6.030       POSTPONEMENT OF TRIAL
 
@@ -3505,60 +3461,57 @@ UTCR 8/1/2025                                   6.1
       certificate stating that the attorney has advised the client of the request and must
       set forth:
 
-      (a)   The date scheduled for trial;
+      (a) The date scheduled for trial;
 
-      (b)   The reason for the requested postponement;
+      (b) The reason for the requested postponement;
 
       (c)   The dates previously set for trial;
 
-      (d)   The date of each previous postponement; and
+      (d) The date of each previous postponement; and
 
-      (e)   Whether any parties to the proceeding object to the requested postponement.
+      (e) Whether any parties to the proceeding object to the requested postponement.
 
 (3)   If the motion to postpone is based upon a conflicting proceeding in another court, it
       must set forth, in addition to the information required by subsection (2) of this
       section:
 
-      (a)   The name of the court in which the conflict exists;
+      (a) The name of the court in which the conflict exists;
 
-      (b)   The date of the conflict;
+      (b) The date of the conflict;
 
       (c)   The date on which the other proceeding is to begin;
 
-      (d)   The case number and the date of filing of the conflicting case;
+      (d) The case number and the date of filing of the conflicting case;
 
-      (e)   The date on which the conflicting case was set for trial; and
+      (e) The date on which the conflicting case was set for trial; and
 
       (f)   The information required by UTCR 6.040(2).
 
 (4)   If a motion to postpone a civil trial is based upon stipulation of the parties:
 
-      (a)   The new trial date must be within the time periods set forth in UTCR 7.020(5);
+      (a) The new trial date must be within the time periods set forth in UTCR 7.020(5);
 
-      (b)   The motion must be filed at least 28 days before the date then set for trial;
+      (b) The motion must be filed at least 28 days before the date then set for trial;
 
       (c)   The motion must be signed by the attorneys of record;
 
-UTCR 8/1/2025                                   6.2
-(including out-of-cycle amendments to UTCR 6.050, 6.080, and 6.120)
+      (d) The motion must contain a certificate stating that the attorneys have advised
+          their clients of the stipulation and the clients agree to the postponement; and
 
-      (d)   The motion must contain a certificate stating that the attorneys have advised
-            their clients of the stipulation and the clients agree to the postponement; and
-
-      (e)   The motion must set forth the date scheduled for trial, the new trial date
-            requested, and that the new date is available on the court’s trial docket.
+      (e) The motion must set forth the date scheduled for trial, the new trial date
+          requested, and that the new date is available on the court’s trial docket.
 
 (5)   The motion may be decided by a summary determination without a hearing.
+
+2026 UTCR                                     6.2
 
 (6)   Motions to postpone are not subject to UTCR chapter 5, except UTCR 5.040 and
       5.060.
 
-1993 Commentary:
-
-The court has discretion to allow or deny any motion for postponement under ORCP 52
-and this rule, but the committee recommends that the court generally allow a motion
-under subsection (4) of this rule if the new trial date requested can be reasonably
-accommodated on the court’s docket.
+1993 Commentary: The court has discretion to allow or deny any motion for
+postponement under ORCP 52 and this rule, but the committee recommends that the
+court generally allow a motion under subsection (4) of this rule if the new trial date
+requested can be reasonably accommodated on the court’s docket.
 
 6.040       RESOLVING SCHEDULING CONFLICTS
 
@@ -3569,26 +3522,23 @@ accommodated on the court’s docket.
 
 (2)   In resolving scheduling conflicts, the following must be considered:
 
-      (a)   Statutory preference;
+      (a) Statutory preference;
 
-      (b)   The custodial status of a criminal defendant;
+      (b) The custodial status of a criminal defendant;
 
       (c)   The filing date of the case;
 
-      (d)   The dates on which the courts sent notices of the trial date;
+      (d) The dates on which the courts sent notices of the trial date;
 
-      (e)   The relative complexity of the cases;
+      (e) The relative complexity of the cases;
 
       (f)   The availability of a competent, prepared substitute attorney; and
 
-      (g)   The inconvenience to the parties, the witnesses, or the court.
+      (g) The inconvenience to the parties, the witnesses, or the court.
 
 (3)   If the scheduling conflict cannot be resolved by the affected presiding judges after
       consultation with each other, the conflict must be referred by them to the Chief
       Justice for summary resolution.
-
-UTCR 8/1/2025                                   6.3
-(including out-of-cycle amendments to UTCR 6.050, 6.080, and 6.120)
 
 6.050       SUBMISSION OF TRIAL MEMORANDA AND TRIAL EXHIBITS
 
@@ -3600,6 +3550,8 @@ UTCR 8/1/2025                                   6.3
 (3)   Trial exhibits must be delivered or submitted as ordered by the assigned judge and
       not filed with the court except as required by UTCR 11.110 or UTCR 24.040(3)(a).
 
+2026 UTCR                                   6.3
+
 6.060       PROPOSED JURY INSTRUCTIONS AND VERDICT FORMS
 
 (1)   A party must file any requested jury instruction or verdict form. The party must
@@ -3610,33 +3562,30 @@ UTCR 8/1/2025                                   6.3
       the opposing party.
 
 (3)   Requested instructions may include any Uniform Oregon Jury Instruction by
-      reference only to its instruction number and title: such as “Instruction No. 70.04 –
+      reference only to its instruction number and title: such as “Instruction No. 70.04—
       Lookout.” If the uniform instruction contains blanks or alternative choices, the
       appropriate material to complete the instruction must be supplied in the request.
 
 (4)   Requested jury instructions, including references to Uniform Oregon Jury
       Instructions, must be prepared as follows:
 
-      (a)   Requested uniform instructions must be identified in accordance with
-            UTCR 6.060(3).
+      (a) Requested uniform instructions must be identified in accordance with
+          UTCR 6.060(3).
 
-      (b)   Instructions, including uniform instructions, must be numbered consecutively,
-            beginning with the number “1” for the first requested instruction.
+      (b) Instructions, including uniform instructions, must be numbered consecutively,
+          beginning with the number “1” for the first requested instruction.
 
       (c)   Except for requested uniform instructions, not more than one proposed
             instruction must appear on each page.
 
-      (d)   If any requested jury instruction requires more than one page to be set out,
-            each of the pages must be numbered at the lower left-hand corner; the
-            number must contain the consecutively assigned requested jury instruction
-            number provided pursuant to subparagraph (b) of this paragraph, followed by
-            a hyphen, followed by the consecutive number for each page.
+      (d) If any requested jury instruction requires more than one page to be set out,
+          each of the pages must be numbered at the lower left-hand corner; the
+          number must contain the consecutively assigned requested jury instruction
+          number provided pursuant to subparagraph (b) of this paragraph, followed by
+          a hyphen, followed by the consecutive number for each page.
 
-      (e)   The designation of the party requesting the instruction must be typed on each
-            page.
-
-UTCR 8/1/2025                                   6.4
-(including out-of-cycle amendments to UTCR 6.050, 6.080, and 6.120)
+      (e) The designation of the party requesting the instruction must be typed on each
+          page.
 
       (f)   Below each requested instruction must be a statement citing the statute,
             decision or other legal authority which supports the requested instruction.
@@ -3648,6 +3597,8 @@ UTCR 8/1/2025                                   6.4
       without the name of the attorney or the name of the firm and must be submitted at
       commencement of trial and as otherwise allowed by the court.
 
+2026 UTCR                                    6.4
+
 6.070       JURY INSTRUCTIONS
 
 No identifying information relating to the parties or any other extraneous material,
@@ -3658,17 +3609,17 @@ including authorities, shall appear on submitted jury instructions.
 (1)   Before the commencement of the trial, parties must mark all exhibits in the
       following manner:
 
-      (a)   Plaintiff’s exhibits must be marked consecutively from 1 through 99.
+      (a) Plaintiff’s exhibits must be marked consecutively from 1 through 99.
 
-      (b)   Defendant’s exhibits must be marked consecutively from 101 through 199.
+      (b) Defendant’s exhibits must be marked consecutively from 101 through 199.
 
       (c)   On request, the court must assign additional blocks of numbers.
 
-      (d)   In cases involving multiple parties or large numbers of exhibits, the parties
-            shall agree on the assignment of the numbers. If the parties cannot reach
-            agreement, or if for any reason the numbering system cannot accommodate
-            the parties, then the court may direct the parties to use any other numbering
-            system not inconsistent with the intent of this section.
+      (d) In cases involving multiple parties or large numbers of exhibits, the parties
+          shall agree on the assignment of the numbers. If the parties cannot reach
+          agreement, or if for any reason the numbering system cannot accommodate
+          the parties, then the court may direct the parties to use any other numbering
+          system not inconsistent with the intent of this section.
 
 (2)   Upon request, the trial court administrator shall provide a party with appropriate
       stamps, labels or tags for exhibit marking.
@@ -3683,10 +3634,6 @@ including authorities, shall appear on submitted jury instructions.
 (5)   At the time of trial or hearing involving a covered offense, a party introducing an
       exhibit that contains biological evidence must provide the court in writing with the
       name, agency, mailing address, and telephone number for the custodian
-
-UTCR 8/1/2025                                   6.5
-(including out-of-cycle amendments to UTCR 6.050, 6.080, and 6.120)
-
       responsible for each exhibit that contains biological evidence. The attorney also
       must indicate whether the biological evidence was collected by the defense. For a
       trial, this information must be submitted with the list of premarked exhibits required
@@ -3694,33 +3641,33 @@ UTCR 8/1/2025                                   6.5
 
 (6)   For purposes of this rule, the following definitions apply:
 
-      (a)   “Biological Evidence” has the meaning given in ORS 133.705.
+      (a) “Biological Evidence” has the meaning given in ORS 133.705.
 
-      (b)   “Covered Offense” has the meaning given in ORS 133.705.
+      (b) “Covered Offense” has the meaning given in ORS 133.705.
 
       (c)   “Custodian” has the meaning given in ORS 133.705.
 
-1988 Commentary:
+2026 UTCR                                    6.5
 
-Subsection (4) cannot and does not change discovery rules as established for criminal
-cases by statute.
+1988 Commentary: Subsection (4) cannot and does not change discovery rules as
+established for criminal cases by statute.
 
-6.090       PEREMPTORY CHALLENGES IN CIVIL CASES
+6.090      PEREMPTORY CHALLENGES IN CIVIL CASES
 
 In civil trials, peremptory challenges must be taken in writing by secret ballot unless the
 parties stipulate to taking the challenges orally and the court agrees.
 
-6.100       EXAMINATION OF WITNESSES
+6.100      EXAMINATION OF WITNESSES
 
 Except for good cause shown, no more than one attorney for each party shall examine
 a witness or present argument on an issue.
 
-6.110       SPECIAL AND GENERAL FINDINGS IN SEPARATE DOCUMENT
+6.110      SPECIAL AND GENERAL FINDINGS IN SEPARATE DOCUMENT
 
 Special or general findings or conclusions must be included in a document separate
 from the judgment.
 
-6.120       DISPOSITION OF EXHIBITS
+6.120      DISPOSITION OF EXHIBITS
 
 (1)   Unless otherwise ordered or except as otherwise provided in ORS 133.707 and
       419A.255(1)(a), all exhibits shall be returned to the custody of the attorney for the
@@ -3729,10 +3676,6 @@ from the judgment.
       any exhibits have been returned must retain custody and control until final
       disposition of the case unless the exhibits are returned to the trial court pursuant to
       subsections (2) or (3) of this rule. Both documentary and nondocumentary exhibits
-
-UTCR 8/1/2025                                   6.6
-(including out-of-cycle amendments to UTCR 6.050, 6.080, and 6.120)
-
       submitted by parties not represented by an attorney shall be retained by the trial
       court, subject to subsection (4) of this rule.
 
@@ -3749,14 +3692,16 @@ UTCR 8/1/2025                                   6.6
       designated exhibits to the custody of the trial court for transmittal to the appellate
       court.
 
+2026 UTCR                                      6.6
+
 (4)   Exhibits not returned to the parties shall be processed as follows:
 
-      (a)   Such exhibits shall be retained by the trial court until the appeal period has
-            elapsed and there is a final disposition of the case.
+      (a) Such exhibits shall be retained by the trial court until the appeal period has
+          elapsed and there is a final disposition of the case.
 
-      (b)   After final disposition of the case, a notice shall be sent to the parties of
-            record that, unless they withdraw their respective exhibits within 30 days, the
-            exhibits will be disposed of by the court.
+      (b) After final disposition of the case, a notice shall be sent to the parties of
+          record that, unless they withdraw their respective exhibits within 30 days, the
+          exhibits will be disposed of by the court.
 
 (5)   Nothing contained in this rule shall prevent parties to any matter before the court
       from seeking the release or return of exhibits before the times specified in this rule.
@@ -3771,7 +3716,7 @@ UTCR 8/1/2025                                   6.6
 (8)   Exhibits submitted in juvenile cases are subject to the requirements in
       UTCR 11.120 and are exempted from the requirements of this rule.
 
-6.130       WAIVER OF JURY TRIAL IN CIVIL CASES
+6.130      WAIVER OF JURY TRIAL IN CIVIL CASES
 
 No waiver of trial by jury in civil cases in circuit court shall be deemed to have occurred
 unless the parties notify the court of such a waiver before 5:00 p.m. of the last judicial
@@ -3780,10 +3725,7 @@ court. Failure to timely notify the court of a waiver before the day of trial ma
 an assessment by the judge on one or both of the parties for the per diem fee and
 mileage costs of bringing in the jury panel for that trial.
 
-UTCR 8/1/2025                                   6.7
-(including out-of-cycle amendments to UTCR 6.050, 6.080, and 6.120)
-
-6.140       PROCEDURES FOR USE OF HAZARDOUS SUBSTANCE
+6.140      PROCEDURES FOR USE OF HAZARDOUS SUBSTANCE
 
 (1)   If a party intends to offer into evidence any hazardous substance at an evidentiary
       hearing or trial, the party must file a motion no later than 28 days prior to the
@@ -3798,26 +3740,28 @@ UTCR 8/1/2025                                   6.7
       immediately or over the course of time. A hazardous substance shall include any
       device or implement which carries, contains, or exhibits such characteristics.
 
+2026 UTCR                                    6.7
+
 (3)   The court, in its discretion, may issue an order concerning any of the following
       matters:
 
-      (a)   A jury view and/or photograph in lieu of transportation of the hazardous
-            substance to the courthouse;
+      (a) A jury view and/or photograph in lieu of transportation of the hazardous
+          substance to the courthouse;
 
-      (b)   Appointment of a custodian;
+      (b) Appointment of a custodian;
 
       (c)   Appointment of a disposition expert;
 
-      (d)   Appointment of a medical expert;
+      (d) Appointment of a medical expert;
 
-      (e)   The amount to be transported or viewed;
+      (e) The amount to be transported or viewed;
 
       (f)   The container in which the hazardous substance is to be stored;
 
-      (g)   The location and duration of handling and storage of the hazardous
-            substance;
+      (g) The location and duration of handling and storage of the hazardous
+          substance;
 
-      (h)   The disposition of the hazardous substance; and
+      (h) The disposition of the hazardous substance; and
 
       (i)   Other matters intended by the court to safeguard the public and the
             evidentiary record.
@@ -3825,13 +3769,8 @@ UTCR 8/1/2025                                   6.7
 (4)   Failure to file a timely motion under subsection (1) of this rule may be grounds for
       excluding any hazardous substance from the courthouse.
 
-1989 Commentary:
-
-To prevent hardship or injustice, relief from application of this rule in an individual case
-may be sought under UTCR 1.100.
-
-UTCR 8/1/2025                                   6.8
-(including out-of-cycle amendments to UTCR 6.050, 6.080, and 6.120)
+1989 Commentary: To prevent hardship or injustice, relief from application of this rule
+in an individual case may be sought under UTCR 1.100.
 
 6.150       WEAPONS AND DANGEROUS INSTRUMENTS IN THE COURTROOM
 
@@ -3840,50 +3779,46 @@ evidentiary hearing or trial, before bringing the items into the courtroom, the 
 
 (1)   For weapons:
 
-      (a)   All firearms, BB guns, and pellet guns intended to be offered in evidence must
-            be unloaded and either rendered inoperable or have a trigger guard installed.
+      (a) All firearms, BB guns, and pellet guns intended to be offered in evidence must
+          be unloaded and either rendered inoperable or have a trigger guard installed.
 
-      (b)   Guns and ammunition must be kept separate at all times.
+      (b) Guns and ammunition must be kept separate at all times.
 
       (c)   Knives, scissors, and any other sharp objects that could penetrate the skin
             must be sealed in puncture-proof containers, provided with secure and
             protective sheaths, or otherwise rendered harmless.
 
+2026 UTCR                                   6.8
+
 (2)   For other hazardous materials:
 
-      (a)   Hypodermic needles must be provided with covers over needle points and
-            sealed in a transparent puncture-proof bag.
+      (a) Hypodermic needles must be provided with covers over needle points and
+          sealed in a transparent puncture-proof bag.
 
-      (b)   An unbreakable, transparent tube that locks on one end must be provided for
-            safe handling and viewing of chemicals, pharmaceuticals, and biological
-            substances.
+      (b) An unbreakable, transparent tube that locks on one end must be provided for
+          safe handling and viewing of chemicals, pharmaceuticals, and biological
+          substances.
 
-1990 Commentary:
+1990 Commentary: The court should be mindful that the court may grant exception to
+the above for good cause shown under UTCR 1.100 and that the UTCR Committee
+intended that there be exceptions granted if any part of the rule would affect the
+mechanical operation when mechanical operation was an evidentiary issue.
 
-The court should be mindful that the court may grant exception to the above for good
-cause shown under UTCR 1.100 and that the Committee intended that there be
-exceptions granted if any part of the rule would affect the mechanical operation when
-mechanical operation was an evidentiary issue.
-
-6.160       CONTROLLED SUBSTANCES IN THE COURTROOM
+6.160      CONTROLLED SUBSTANCES IN THE COURTROOM
 
 (1)   Unless otherwise ordered by the court, only a representative sample of controlled
-      substances shall be brought into the courtroom to be presented as evidence. Such
-      sample must have been placed in a see-through, heat-sealed container prior to
-      coming into the custody of the court and must not be opened except by order of
+      substances shall be brought into the courtroom to be presented as evidence.
+      Such sample must have been placed in a see-through, heat-sealed container prior
+      to coming into the custody of the court and must not be opened except by order of
       the court. The remainder may be presented by photograph, videotape, or may be
       available for viewing by the jury in some secure setting.
 
 (2)   At all times between the receipt of the controlled substances and the return of
       controlled substances to the submitting party under UTCR 6.120 or destruction or
       transmittal of the controlled substances to the appellate courts, the controlled
-      substances shall be in the court’s evidence locker in the custody and possession of
-
-UTCR 8/1/2025                                   6.9
-(including out-of-cycle amendments to UTCR 6.050, 6.080, and 6.120)
-
-      a member of the court staff or in the custody of such appropriate law enforcement
-      agency as the court orders.
+      substances shall be in the court’s evidence locker in the custody and possession
+      of a member of the court staff or in the custody of such appropriate law
+      enforcement agency as the court orders.
 
 6.170      JUROR HANDLING OF CONTROLLED, HAZARDOUS, OR INFECTIOUS
            SUBSTANCES, AND CHEMICALS
@@ -3898,7 +3833,9 @@ Unless otherwise ordered by the court, no person except a law enforcement office
 possess in a court facility a firearm, knife, device, or hazardous substance capable of
 inflicting death or physical injury.
 
-6.190      EVIDENCE SUBMITTED IN AN ELECTRONIC FORMAT
+2026 UTCR                                  6.9
+
+6.190       EVIDENCE SUBMITTED IN AN ELECTRONIC FORMAT
 
 (1)   Any exhibit or testimony to be presented to the court in an electronic format shall
       be compatible with the court’s electronic equipment.
@@ -3917,60 +3854,58 @@ inflicting death or physical injury.
       the party’s evidence and in making its evidence compatible with the court’s
       electronic equipment or in using the party’s own equipment.
 
-6.200      PRETRIAL SETTLEMENT CONFERENCES
+6.200       PRETRIAL SETTLEMENT CONFERENCES
 
 (1)   Each judicial district may adopt an SLR 6.012, or an SLR in chapter 12 if that
       chapter is dedicated to alternative dispute resolution, providing for a uniform
       pretrial settlement conference procedure for use in all circuit court civil cases,
-      including dissolution of marriage and post-judgment modification proceedings. The
-      SLR shall be designed to most effectively meet the needs of the judges, attorneys,
-      and litigants in each district and to promote early pretrial settlements.
-
-UTCR 8/1/2025                                  6.10
-(including out-of-cycle amendments to UTCR 6.050, 6.080, and 6.120)
+      including dissolution of marriage and post-judgment modification proceedings.
+      The SLR shall be designed to most effectively meet the needs of the judges,
+      attorneys, and litigants in each district and to promote early pretrial settlements.
 
 (2)   Each SLR under this section, if adopted, should include the following provisions:
 
-      (a)   If one party requests a pretrial settlement conference, the settlement
-            conference must be held and must be conducted according to the procedure
-            set forth in the SLR. However, the pretrial settlement conference will not be
-            required if the opposing party demonstrates good cause why the settlement
-            conference should not be held.
+      (a) If one party requests a pretrial settlement conference, the settlement
+          conference must be held and must be conducted according to the procedure
+          set forth in the SLR. However, the pretrial settlement conference will not be
+          required if the opposing party demonstrates good cause why the settlement
+          conference should not be held.
 
-      (b)   Each party or representative of a corporation or insurance company who has
-            full authority to settle and compromise the litigation must personally appear at
-            the pretrial settlement conference; however, the judge may permit telephone
-            appearances for good cause.
+      (b) Each party or representative of a corporation or insurance company who has
+          full authority to settle and compromise the litigation must personally appear at
+          the pretrial settlement conference; however, the judge may permit telephone
+          appearances for good cause.
 
       (c)   Each settlement conference shall be scheduled to allow adequate time for
             meaningful settlement discussions. Additional settlement conferences may
             be scheduled by the judge or by agreement of all attorneys and parties.
 
-      (d)   The pretrial settlement conferences shall not delay the trial scheduling.
+      (d) The pretrial settlement conferences shall not delay the trial scheduling.
+
+2026 UTCR                                    6.10
 
 (3)   Each SLR under this UTCR section, if adopted, should specify:
 
-      (a)   Whether the settlement conference judge shall be permitted to act as trial
-            judge if the case does not settle.
+      (a) Whether the settlement conference judge shall be permitted to act as trial
+          judge if the case does not settle.
 
-      (b)   Whether a pretrial statement or other document must be submitted to the
-            judge prior to the pretrial settlement conference, when it should be submitted,
-            and whether it should be confidential or nonconfidential.
+      (b) Whether a pretrial statement or other document must be submitted to the
+          judge prior to the pretrial settlement conference, when it should be submitted,
+          and whether it should be confidential or nonconfidential.
 
       (c)   Whether and under what circumstances materials or notes prepared by the
             pretrial settlement judge may be placed in the trial court file in the event that
             the case does not settle.
 
-      (d)   The methods for reporting settlement and removing the case from the active
-            trial docket.
+      (d) The methods for reporting settlement and removing the case from the active
+          trial docket.
 
-      (e)   Whether a trial-setting conference shall be held prior to the pretrial settlement
-            conference.
+      (e) Whether a trial-setting conference shall be held prior to the pretrial settlement
+          conference.
 
 (4)   SLR 6.012 is reserved for SLR adopted under this UTCR section.
 
-UTCR 8/1/2025                                  6.11
-(including out-of-cycle amendments to UTCR 6.050, 6.080, and 6.120)
+2026 UTCR                                    6.11
 
 CHAPTER 7—Case Management and Calendaring
 
@@ -3984,46 +3919,42 @@ CHAPTER 7—Case Management and Calendaring
 (2)   Discovery and investigations must be concluded by a date as set by the court
       which is:
 
-      (a)   For defendants in custody, not less than 21 days after arraignment but, in any
-            event, not later than 21 days prior to the trial date; and
+      (a) For defendants in custody, not less than 21 days after arraignment but, in any
+          event, not later than 21 days prior to the trial date; and
 
-      (b)   For defendants who are not in custody, not less than 35 days after
-            arraignment, but not later than the 35th day prior to the trial date.
+      (b) For defendants who are not in custody, not less than 35 days after
+          arraignment, but not later than the 35th day prior to the trial date.
 
 (3)   Not later than the date set pursuant to subsection (2), trial counsel must report the
       following:
 
-      (a)   Whether a jury trial is requested;
+      (a) Whether a jury trial is requested;
 
-      (b)   The probable length of trial;
+      (b) The probable length of trial;
 
       (c)   The need for a pretrial hearing; and
 
-      (d)   Any other matter affecting the case.
+      (d) Any other matter affecting the case.
 
 (4)   Relief from the dates set pursuant to subsection (2) of this rule shall be granted for
       good cause shown.
 
-1988 Commentary:
+1988 Commentary: Relief from application of the deadlines set by this rule is subject to
+UTCR 1.100, as are all UTCR provisions.
 
-Relief from application of the deadlines set by this rule is subject to UTCR 1.100, as are
-all UTCR provisions.
-
-1990 Commentary:
-
-As used in this section, arraignment means the initial appearance of the defendant in
-the court having jurisdiction to dispose of the case.
+1990 Commentary: As used in this section, arraignment means the initial appearance
+of the defendant in the court having jurisdiction to dispose of the case.
 
 Relief from time set in this section is subject to UTCR 1.100, as are all UTCR
 provisions. The purpose of this rule, among others, is to give certainty in trial dockets.
 Therefore, the last date for entry of a plea will change with changes in trial dates.
 
-UTCR 8/1/2025                                7.1
-
 Section 4.010 of UTCR should be read in conjunction with this section. In this regard,
 the parties may request that the court decide any legal issue, including motions to
 suppress, before plea negotiations are concluded. Nothing requires the court to allow
 that request.
+
+2026 UTCR                                    7.1
 
 7.020       SETTING TRIAL DATE IN CIVIL CASES
 
@@ -4035,10 +3966,10 @@ that request.
       be dismissed against each unserved defendant for want of prosecution 28 days
       from the date of mailing of the notice unless one of the following occurs:
 
-      (a)   Proof of service is filed within the time period.
+      (a) Proof of service is filed within the time period.
 
-      (b)   Good cause to continue the case is shown to the court on motion supported
-            by affidavit and accompanied by a proposed order.
+      (b) Good cause to continue the case is shown to the court on motion supported
+          by affidavit and accompanied by a proposed order.
 
       (c)   The defendant has appeared.
 
@@ -4048,10 +3979,10 @@ that request.
       each nonappearing defendant for want of prosecution 28 days from the date of
       mailing of the notice unless one of the following occurs:
 
-      (a)   An order of default has been filed and entry of judgment has been applied for.
+      (a) An order of default has been filed and entry of judgment has been applied for.
 
-      (b)   Good cause to continue the case is shown to the court on motion supported
-            by affidavit and accompanied by a proposed order.
+      (b) Good cause to continue the case is shown to the court on motion supported
+          by affidavit and accompanied by a proposed order.
 
       (c)   The defendant has appeared.
 
@@ -4065,28 +3996,25 @@ that request.
 
 (6)   Parties have 14 days after the case is at issue or deemed at issue to:
 
-      (a)   Agree among themselves and with the presiding judge or designee on a trial
-            date within the time limit set forth above.
+      (a) Agree among themselves and with the presiding judge or designee on a trial
+          date within the time limit set forth above.
 
-UTCR 8/1/2025                                  7.2
-
-      (b)   Have a conference with the presiding judge or designee and set a trial date.
+      (b) Have a conference with the presiding judge or designee and set a trial date.
 
 (7)   If the parties do neither (a) nor (b) of (6) above, the calendar clerk will set the case
       for trial on a date that is convenient to the court.
 
-1987 Commentary:
+2026 UTCR                                      7.2
 
-Nothing in this rule precludes a court from issuing its trial notices prior to 91 days after
-filing of the complaint.
+1987 Commentary: Nothing in this rule precludes a court from issuing its trial notices
+prior to 91 days after filing of the complaint.
 
-1988 Commentary:
+1988 Commentary: It is recognized that some cases may not be appropriate for trial
+setting “in the ordinary course” of the court’s business. Special settings of trial dates in
+complex or other appropriate cases is permissible and may be initiated by any party or
+the court.
 
-It is recognized that some cases may not be appropriate for trial setting “in the ordinary
-course” of the court’s business. Special settings of trial dates in complex or other
-appropriate cases is permissible and may be initiated by any party or the court.
-
-7.030       COMPLEX CASES
+7.030      COMPLEX CASES
 
 (1)   Any party in a case may apply to the presiding judge to have the matter designated
       as a “complex case.”
@@ -4106,14 +4034,12 @@ appropriate cases is permissible and may be initiated by any party or the court.
       of filing unless, for good cause shown, the trial date is extended by the assigned
       judge.
 
-7.040       NOTIFY COURT OF SETTLEMENTS AND OTHER MATTERS
+7.040      NOTIFY COURT OF SETTLEMENTS AND OTHER MATTERS
 
 The parties shall report immediately to the court any resolution of any matter scheduled
 on the court’s docket.
 
-UTCR 8/1/2025                                 7.3
-
-7.050       EFFECT OF BANKRUPTCY PETITION
+7.050      EFFECT OF BANKRUPTCY PETITION
 
 (1)   Upon notice that proceedings in an action are subject to a federal bankruptcy stay,
       the court must stay the action until it is shown to the court’s satisfaction that the
@@ -4123,10 +4049,12 @@ UTCR 8/1/2025                                 7.3
       to the federal bankruptcy stay or a claim as it applies to the bankruptcy debtor and
       proceed with the remainder of the action if:
 
-      (a)   The action includes multiple claims or multiple parties; and
+      (a) The action includes multiple claims or multiple parties; and
 
-      (b)   It is shown to the court’s satisfaction that, as to one or more claims, the
-            federal bankruptcy stay has been terminated or is not applicable.
+2026 UTCR                                    7.3
+
+      (b) It is shown to the court’s satisfaction that, as to one or more claims, the
+          federal bankruptcy stay has been terminated or is not applicable.
 
 (3)   A court must not dismiss the action stayed under this rule solely because of the
       bankruptcy filing. Nothing in this rule limits a court’s ability to initiate the process to
@@ -4135,10 +4063,10 @@ UTCR 8/1/2025                                 7.3
       responds to the court notice concerning dismissal for want of prosecution by timely
       application to continue the action because bankruptcy proceedings are ongoing:
 
-      (a)   The ongoing bankruptcy proceedings constitute good cause to continue the
-            action for purposes of ORCP or statute; and
+      (a) The ongoing bankruptcy proceedings constitute good cause to continue the
+          action for purposes of ORCP or statute; and
 
-      (b)   The court must continue the action as a pending case.
+      (b) The court must continue the action as a pending case.
 
 (4)   Time periods established by UTCR 7.020 or by Supplementary Local Rule (SLR)
       for proceeding with an action are not applicable during the stay to that action or
@@ -4159,32 +4087,31 @@ UTCR 8/1/2025                                 7.3
 (1)   If an accommodation under the ADA is needed for an individual in a court
       proceeding, the party needing accommodation for the individual must notify the
       court in the manner required by the court as soon as possible, but no later than
-
-UTCR 8/1/2025                                  7.4
-
       four judicial days in advance of the proceeding. For good cause shown, the court
       may waive the four-day advance notice.
 
 (2)   Notification to the court must provide:
 
-      (a)   The name of the person needing accommodation;
+      (a) The name of the person needing accommodation;
 
-      (b)   The case number;
+      (b) The case number;
 
       (c)   Charges (if applicable);
 
-      (d)   The nature of the proceeding;
+      (d) The nature of the proceeding;
 
-      (e)   The person’s status in the proceeding;
+2026 UTCR                                       7.4
+
+      (e) The person’s status in the proceeding;
 
       (f)   The time, date, and estimated length of the proceeding;
 
-      (g)   Whether the proceeding is scheduled to be conducted in person at the
-            courthouse or by remote means, and, if by remote means, the type of remote
-            means proceeding (e.g., by telephone, particular mode of video conference,
-            etc.);
+      (g) Whether the proceeding is scheduled to be conducted in person at the
+          courthouse or by remote means, and, if by remote means, the type of remote
+          means proceeding (e.g., by telephone, particular mode of video conference,
+          etc.);
 
-      (h)   The type of disability needing accommodation; and
+      (h) The type of disability needing accommodation; and
 
       (i)   The type of accommodation, interpreter, or auxiliary aid needed or preferred.
 
@@ -4197,32 +4124,33 @@ UTCR 8/1/2025                                  7.4
 
 (2)   Notification to the court must include:
 
-      (a)   The name of the person needing an interpreter;
+      (a) The name of the person needing an interpreter;
 
-      (b)   The case number;
+      (b) The case number;
 
       (c)   Charges (if applicable);
 
-      (d)   The nature of the proceeding;
+      (d) The nature of the proceeding;
 
-      (e)   The person’s status in the proceeding;
+      (e) The person’s status in the proceeding;
 
       (f)   The time, date, and estimated length of the proceeding;
 
-UTCR 8/1/2025                                   7.5
+      (g) Whether the proceeding is scheduled to be conducted in person at the
+          courthouse or by remote means, and, if by remote means, the type of remote
+          means proceeding (e.g., by telephone, particular mode of video conference,
+          etc.); and
 
-      (g)   Whether the proceeding is scheduled to be conducted in person at the
-            courthouse or by remote means, and, if by remote means, the type of remote
-            means proceeding (e.g., by telephone, particular mode of video conference,
-            etc.); and
-
-      (h)   The language to be interpreted.
+      (h) The language to be interpreted.
 
 7.080       INTERPRETERS’ REQUESTS FOR INFORMATION
 
 If requested by a neutral court interpreter, parties in civil and criminal cases shall
 provide a list of specialized terminology expected to be used in the proceeding in which
 the interpreter will be providing services. The list shall be provided prior to the
+
+2026 UTCR                                       7.5
+
 commencement of the proceeding. The list shall be kept confidential by the interpreter
 and is not discoverable.
 
@@ -4234,29 +4162,27 @@ and is not discoverable.
 
 (2)   Notification to the court must provide:
 
-      (a)   The name of the person needing accommodation;
+      (a) The name of the person needing accommodation;
 
-      (b)   The case number;
+      (b) The case number;
 
       (c)   The nature of the proceeding;
 
-      (d)   The person’s status in the proceeding;
+      (d) The person’s status in the proceeding;
 
-      (e)   The time, date, and estimated length of the proceeding;
+      (e) The time, date, and estimated length of the proceeding;
 
       (f)   Whether the proceeding is scheduled to be conducted in person at the
             courthouse or by remote means, and, if by remote means, the type of remote
             means proceeding (e.g., by telephone, particular mode of video conference,
             etc.); and
 
-      (g)   The type of accommodation needed or preferred.
+      (g) The type of accommodation needed or preferred.
 
 7.100       DISQUALIFICATION MOTIONS UNDER ORS 14.260(7)
 
 (1)   A motion to disqualify a judge and supporting affidavit must be submitted in the
       manner described in ORS 14.260(1) through (6).
-
-UTCR 8/1/2025                                   7.6
 
 (2)   A challenged judge who believes that the disqualification motion, or a series of
       disqualification motions, filed under ORS 14.260(1) or ORS 14.270, effectively
@@ -4264,13 +4190,15 @@ UTCR 8/1/2025                                   7.6
       to ORS 14.260(7), may request a hearing by submitting a request for hearing form.
       The request for hearing form must:
 
-      (a)   Be submitted to the presiding judge (or the presiding judge’s designee, if the
-            presiding judge is the subject of the challenge) within two judicial days of the
-            filing of the disqualification motion;
+      (a) Be submitted to the presiding judge (or the presiding judge’s designee, if the
+          presiding judge is the subject of the challenge) within two judicial days of the
+          filing of the disqualification motion;
 
-      (b)   State that the request for hearing is being submitted under ORS 14.260(7),
-            regarding effective denial of judicial assignment to a criminal or juvenile
-            delinquency docket; and
+      (b) State that the request for hearing is being submitted under ORS 14.260(7),
+          regarding effective denial of judicial assignment to a criminal or juvenile
+          delinquency docket; and
+
+2026 UTCR                                       7.6
 
       (c)   Be served on each party to the case.
 
@@ -4302,7 +4230,7 @@ UTCR 8/1/2025                                   7.6
       supplemental affidavit must be filed within seven days after the due date for the
       supplemental affidavit.
 
-UTCR 8/1/2025                                7.7
+2026 UTCR                                   7.7
 
 CHAPTER 8—Domestic Relations Proceedings
 
@@ -4331,10 +4259,10 @@ CHAPTER 8—Domestic Relations Proceedings
       (USD) in the form specified at www.courts.oregon.gov/forms and serve it on the
       other party. A USD required by this subsection must be completed as follows:
 
-      (a)   In all such cases, the parties must complete the USD and Required
-            Attachments.
+      (a) In all such cases, the parties must complete the USD and required
+          attachments.
 
-      (b)   The parties must also complete the USD Supplement if:
+      (b) The parties must also complete the USD Supplement if:
 
             (i)    Spousal support is requested by either party; or
 
@@ -4349,65 +4277,63 @@ CHAPTER 8—Domestic Relations Proceedings
       the USD, an affidavit or a declaration under penalty of perjury that sets out the
       following information:
 
-      (a)   The name of the legal or physical custodian of the child(ren).
+      (a) The name of the legal or physical custodian of the child(ren).
 
-UTCR 8/1/2025                                 8.1
-(including correction to UTCR 8.060)
+2026 UTCR                                     8.1
 
-      (b)   The name and date of birth of each child for whom support services is being
-            sought.
+      (b) The name and date of birth of each child for whom support services is being
+          sought.
 
       (c)   A statement of the amount of public assistance being provided.
 
-      (d)   A statement of the value of food stamp benefits being provided.
+      (d) A statement of the value of food stamp benefits being provided.
 
-      (e)   A statement of whether medical insurance (Medicaid) is being provided.
+      (e) A statement of whether medical insurance (Medicaid) is being provided.
 
       (f)   A statement of any other known income of the physical custodian.
 
-      (g)   A statement concerning any special circumstances that might affect the
-            determination of support.
+      (g) A statement concerning any special circumstances that might affect the
+          determination of support.
 
 (6)   (a)   Unless a Supplementary Local Rule (SLR) provides to the contrary, the
             documents required to be filed under subsection (3) must be filed and served
             not less than 14 days before the trial on the merits unless both parties
             stipulate otherwise, but in any event before the beginning of trial.
 
-      (b)   Subject to the requirements of UTCR 8.040 or UTCR 8.050, when applicable,
-            and unless an SLR provides to the contrary, the documents required to be
-            filed under subsections (4) and (5) must be filed and served within 30 days of
-            service of a petition or other pleading that seeks child support or spousal
-            support on other than a temporary basis.
+      (b) Subject to the requirements of UTCR 8.040 or UTCR 8.050, when applicable,
+          and unless an SLR provides to the contrary, the documents required to be
+          filed under subsections (4) and (5) must be filed and served within 30 days of
+          service of a petition or other pleading that seeks child support or spousal
+          support on other than a temporary basis.
 
 (7)   No judgment under this chapter shall be signed, filed, or entered unless all relevant
       documents have been filed, including all of the following:
 
-      (a)   An affidavit or a declaration under penalty of perjury of completed service.
+      (a) An affidavit or a declaration under penalty of perjury of completed service.
 
-      (b)   An affidavit or a declaration under penalty of perjury of nonmilitary service
-            and the proposed order of default if the respondent is in default.
+      (b) An affidavit or a declaration under penalty of perjury of nonmilitary service
+          and the proposed order of default if the respondent is in default.
 
       (c)   The affidavit or declaration under penalty of perjury described in
             ORS 107.095(4), if the matter is uncontested.
 
-      (d)   A completed Oregon State Health Division Record of Dissolution of Marriage
-            form.
+      (d) A completed Oregon State Health Division Record of Dissolution of Marriage
+          form.
 
-      (e)   A USD as provided under subsection (4) of this rule.
+      (e) A USD as provided under subsection (4) of this rule.
 
       (f)   If child support is requested by either party, the Division of Child Support
             (DCS) worksheets described in UTCR 8.060.
 
-      (g)   A proposed judgment.
-
-UTCR 8/1/2025                                8.2
-(including correction to UTCR 8.060)
+      (g) A proposed judgment.
 
 (8)   Parties to proceedings under ORS 107.085 or 107.485 must follow UTCR 2.130 to
       segregate all Social Security numbers from documents the parties submit in the
       proceedings so the numbers will be protected as required by ORS 107.840.
 
-8.020       SUPPORT ORDERS
+2026 UTCR                                    8.2
+
+8.020      SUPPORT ORDERS
 
 (1)   Every proposed order or judgment providing for the support of any person under
       ORS chapters 25, 107, 108, 109, 110, or 419A, 419B, or 419C, or modifying any
@@ -4421,24 +4347,24 @@ UTCR 8/1/2025                                8.2
       ORS 25.010(1), in writing of any change in private health insurance enrollment
       status within 10 days of the change.
 
-8.030       JOINT PETITIONS AND STIPULATED JUDGMENTS FOR DISSOLUTION
-            OF MARRIAGE, SEPARATION, OR PROCEEDINGS UNDER ORS 109.103
+8.030      JOINT PETITIONS AND STIPULATED JUDGMENTS FOR DISSOLUTION
+           OF MARRIAGE, SEPARATION, OR PROCEEDINGS UNDER ORS 109.103
 
 (1)   In an action for dissolution of marriage or Registered Domestic Partnership,
-      separation, or as set out under ORS 109.103, the parties may file a joint petition for
-      relief and, regardless of whether a joint petition was filed, may submit a stipulated
-      general judgment.
+      separation, or as set out under ORS 109.103, the parties may file a joint petition
+      for relief and, regardless of whether a joint petition was filed, may submit a
+      stipulated general judgment.
 
 (2)   A joint petition filed under this rule requires payment of only one filing fee under
       ORS 21.155, payable by one initiating party.
 
-      (a)   If parties jointly file under this rule but do not submit a stipulated judgment, a
-            second filing fee under ORS 21.155 will be due from the other party before
-            any hearing or trial will be scheduled.
+      (a) If parties jointly file under this rule but do not submit a stipulated judgment, a
+          second filing fee under ORS 21.155 will be due from the other party before
+          any hearing or trial will be scheduled.
 
-      (b)   If a stipulated judgment entered under this rule becomes the subject of a
-            contested modification action, the moving party must pay the filing fee due
-            from a responding party under ORS 21.155.
+      (b) If a stipulated judgment entered under this rule becomes the subject of a
+          contested modification action, the moving party must pay the filing fee due
+          from a responding party under ORS 21.155.
 
 (3)   Parties with joint children under the age of 21 who both file a joint petition and
       submit a stipulated judgment must also send a copy of the joint petition and
@@ -4449,19 +4375,18 @@ UTCR 8/1/2025                                8.2
       appropriate completed stipulated general judgment and are not required to file a
       motion requesting entry of judgment.
 
-UTCR 8/1/2025                                 8.3
-(including correction to UTCR 8.060)
-
 (5)   A stipulated general judgment submitted under this rule must be accompanied by
       the following documents if not previously filed:
 
-      (a)   The affidavit or declaration required under ORS 107.095(4), which may be
-            included in the petition.
+      (a) The affidavit or declaration required under ORS 107.095(4), which may be
+          included in the petition.
 
-      (b)   If the judgment is for dissolution of either a marriage or a Registered
-            Domestic Partnership, a completed Oregon State Health Division Record of
-            Dissolution of Marriage, Annulment, or Registered Domestic Partnership
-            form.
+2026 UTCR                                    8.3
+
+      (b) If the judgment is for dissolution of either a marriage or a Registered
+          Domestic Partnership, a completed Oregon State Health Division Record of
+          Dissolution of Marriage, Annulment, or Registered Domestic Partnership
+          form.
 
       (c)   If the parties have joint children under the age of 21, the Division of Child
             Support (DCS) worksheets described in UTCR 8.060.
@@ -4492,25 +4417,23 @@ UTCR 8/1/2025                                 8.3
       ORS 107.095(1), each party must file a Uniform Support Declaration (USD), as
       follows:
 
-      (a)   The party seeking temporary support must include a USD as a documentary
-            exhibit to the motion.
+      (a) The party seeking temporary support must include a USD as a documentary
+          exhibit to the motion.
 
-      (b)   The opposing party must file a USD and serve it on the party seeking
-            temporary support. Unless an SLR provides to the contrary, the opposing
-
-UTCR 8/1/2025                                 8.4
-(including correction to UTCR 8.060)
-
-            party must file and serve the USD within 14 days of service of the motion
-            seeking temporary support.
+      (b) The opposing party must file a USD and serve it on the party seeking
+          temporary support. Unless an SLR provides to the contrary, the opposing
+          party must file and serve the USD within 14 days of service of the motion
+          seeking temporary support.
 
       (c)   Any USD must be completed as provided under UTCR 8.010(4), in the form
             specified at www.courts.oregon.gov/forms.
 
+2026 UTCR                                     8.4
+
 (4)   Exceptions to USD requirement:
 
-      (a)   A party seeking temporary support, or the opposing party, need not file a USD
-            under subsection (3) if:
+      (a) A party seeking temporary support, or the opposing party, need not file a USD
+          under subsection (3) if:
 
             (i)    The party is simultaneously filing a pleading under UTCR 8.010(4) that
                    incorporates a USD; or
@@ -4519,7 +4442,7 @@ UTCR 8/1/2025                                 8.4
                    UTCR 8.010(4) that incorporated a USD and the information therein has
                    not changed.
 
-      (b)   If an exception applies, the motion for temporary support must:
+      (b) If an exception applies, the motion for temporary support must:
 
             (i)    Under subsection (4)(a)(i), identify the accompanying pleading and state
                    that it includes a USD; or
@@ -4541,23 +4464,21 @@ UTCR 8/1/2025                                 8.4
       by either party, each party must complete and file a Uniform Support Declaration
       (USD), as set out below.
 
-      (a)   The party seeking modification to support must file a USD with the motion and
-            serve it under subsection (3) of this rule.
+      (a) The party seeking modification to support must file a USD with the motion and
+          serve it under subsection (3) of this rule.
 
-      (b)   If an order to show cause issues, the opposing party must file a USD and
-            serve it on the party seeking modification of support. Unless an SLR provides
-
-UTCR 8/1/2025                                   8.5
-(including correction to UTCR 8.060)
-
-            to the contrary, the USD must be filed and served within 30 days of service of
-            the order to show cause.
+      (b) If an order to show cause issues, the opposing party must file a USD and
+          serve it on the party seeking modification of support. Unless an SLR provides
+          to the contrary, the USD must be filed and served within 30 days of service of
+          the order to show cause.
 
       (c)   Any USD must be completed as provided under UTCR 8.010(4), in the form
             specified at www.courts.oregon.gov/forms.
 
-      (d)   A USD is not required from either party when the motion seeks to terminate
-            child support solely because the child is no longer legally entitled to support.
+      (d) A USD is not required from either party when the motion seeks to terminate
+          child support solely because the child is no longer legally entitled to support.
+
+2026 UTCR                                       8.5
 
 (3)   Initiating documents must be served by delivering a certified copy of each
       document and USD, if applicable, in the manner necessary to obtain jurisdiction.
@@ -4567,21 +4488,21 @@ UTCR 8/1/2025                                   8.5
       modification proceeding, the DCS or DA must be allowed to file and serve, in lieu
       of the USD, an affidavit which sets out the following information:
 
-      (a)   The name of the legal or physical custodian of the child(ren).
+      (a) The name of the legal or physical custodian of the child(ren).
 
-      (b)   The name and date of birth of each child for whom support modification is
-            being sought.
+      (b) The name and date of birth of each child for whom support modification is
+          being sought.
 
       (c)   A statement of the amount of public assistance being provided.
 
-      (d)   A statement of the value of food stamp benefits being provided.
+      (d) A statement of the value of food stamp benefits being provided.
 
-      (e)   A statement of whether medical insurance (Medicaid) is being provided.
+      (e) A statement of whether medical insurance (Medicaid) is being provided.
 
       (f)   A statement of any other known income of the physical custodian.
 
-      (g)   A statement concerning any special circumstances which might affect the
-            determination of support.
+      (g) A statement concerning any special circumstances which might affect the
+          determination of support.
 
 (5)   A party who files an ex parte temporary custody or parenting time order pursuant
       to ORS 107.139 must file a motion for permanent modification of custody or have
@@ -4595,10 +4516,6 @@ support/resources/forms as required by the following:
 
 (1)   If child support is requested by either party at the time of trial, the UTCR 8.010(3)
       statement of each party must include the worksheets. If child support is awarded,
-
-UTCR 8/1/2025                                 8.6
-(including correction to UTCR 8.060)
-
       the judgment must incorporate the worksheets as an exhibit evidencing the basis
       for the court’s award.
 
@@ -4610,6 +4527,9 @@ UTCR 8/1/2025                                 8.6
 (3)   In cases involving modification of a judgment, if modification of child support is
       requested at the time of hearing, each party must submit the worksheets to the
       court. If an award of child support is modified, the amending judgment must
+
+2026 UTCR                                   8.6
+
       incorporate the worksheets as an exhibit evidencing the basis for the court’s
       award.
 
@@ -4643,10 +4563,6 @@ UTCR 8/1/2025                                 8.6
 (1)   This rule applies to information about other pending child support orders,
       judgments, or proceedings, as required by ORS 107.085(3), 107.135(2)(b),
       107.431(2)(b), 108.110(4), 109.100(3), 109.103(3), 109.165(3), and 125.025(4)(b),
-
-UTCR 8/1/2025                                8.7
-(including correction to UTCR 8.060)
-
       in any motion or petition filed pursuant to ORS 107.085, 107.135, 107.431,
       108.110, 109.100, 109.103, 109.165, and 125.025.
 
@@ -4659,8 +4575,11 @@ UTCR 8/1/2025                                8.7
       a pending proceeding, the case number, and date of any existing order or
       judgment. That information may be included in the certificate described in
       subsection (2) or may be set out elsewhere in the motion or petition. If set out
-      elsewhere, the filer must specifically identify the information provided as involving a
-      pending child support proceeding, or an existing order or judgment.
+
+2026 UTCR                                   8.7
+
+      elsewhere, the filer must specifically identify the information provided as involving
+      a pending child support proceeding, or an existing order or judgment.
 
 (4)   The information required by subsections (2) and (3) of this rule must be completed
       in substantially the form provided at www.courts.oregon.gov/forms.
@@ -4671,11 +4590,11 @@ UTCR 8/1/2025                                8.7
       circuit, appellate, or tax court judge can perform weddings in certain
       circumstances, both persons wishing to be married must do all the following:
 
-      (a)   Complete a request in substantially the form provided at
-            www.courts.oregon.gov/forms.
+      (a) Complete a request in substantially the form provided at
+          www.courts.oregon.gov/forms.
 
-      (b)   Submit the completed form to a circuit court judge serving the county where
-            the wedding will be performed for review and appropriate action.
+      (b) Submit the completed form to a circuit court judge serving the county where
+          the wedding will be performed for review and appropriate action.
 
       (c)   If the request is granted by the judge under (b) of this subsection, give the
             copy of the signed waiver to the judge who will solemnize the ceremony.
@@ -4692,21 +4611,20 @@ UTCR 8/1/2025                                8.7
       order allowing the waiver and does not waive any other fees which may legally be
       charged related to the marriage or wedding.
 
-UTCR 8/1/2025                                8.8
-(including correction to UTCR 8.060)
-
 (4)   Upon receipt of a request for waiver under this rule, a judge will do all the following:
 
-      (a)   Review the request to determine whether the judge can make a determination
-            on the request. Only circuit court judges serving in the county where the
-            wedding will be performed can grant a waiver under this rule. A judge will
-            deny a request for a waiver under this rule if the request has been made to
-            any other judge within 30 days.
+      (a) Review the request to determine whether the judge can make a determination
+          on the request. Only circuit court judges serving in the county where the
+          wedding will be performed can grant a waiver under this rule. A judge will
+          deny a request for a waiver under this rule if the request has been made to
+          any other judge within 30 days.
 
-      (b)   Determine whether exigent circumstances exist allowing the judge to waive
-            the fee. The determination of exigent circumstances is at the sole discretion
-            of the judge, but can, by statute, specifically include indigency of the parties to
-            the marriage.
+      (b) Determine whether exigent circumstances exist allowing the judge to waive
+          the fee. The determination of exigent circumstances is at the sole discretion
+          of the judge, but can, by statute, specifically include indigency of the parties
+          to the marriage.
+
+2026 UTCR                                    8.8
 
       (c)   Sign the waiver form indicating the judge’s decision; give a copy of the
             completed, signed form to the parties to the impending marriage; and file a
@@ -4720,9 +4638,9 @@ UTCR 8/1/2025                                8.8
 
 8.110       LIMITED SCOPE REPRESENTATION (Repealed)
 
-REPORTER’S NOTE: UTCR 8.110 was repealed effective August 1, 2017.
-UTCR 5.170 (Limited Scope Representation) became effective that date and applies to
-domestic relations proceedings, so UTCR 8.110 was no longer needed.
+Reporter’s Note: UTCR 8.110 was repealed effective August 1, 2017. UTCR 5.170
+(Limited Scope Representation) became effective that date and applies to domestic
+relations proceedings, so UTCR 8.110 was no longer needed.
 
 8.120       INFORMAL DOMESTIC RELATIONS TRIAL
 
@@ -4740,24 +4658,22 @@ domestic relations proceedings, so UTCR 8.110 was no longer needed.
       ensure the parties agree to the items identified on the form provided at
       www.courts.oregon.gov/forms. This form must be accepted by all judicial districts.
       SLR 8.121 is reserved for the purpose of making such format mandatory in the
-
-UTCR 8/1/2025                                 8.9
-(including correction to UTCR 8.060)
-
       judicial district and for establishing a different time for filing the form that is more
       consistent with the case management and calendaring practices of the judicial
       district.
 
 (3)   The Informal Domestic Relations Trial will be conducted as follows:
 
-      (a)   At the beginning of an Informal Domestic Relations Trial the parties will be
-            asked to affirm that they understand the rules and procedures of the Informal
-            Domestic Relations Trial process, they are consenting to this process freely
-            and voluntarily, and they have not been threatened or promised anything for
-            agreeing to the Informal Domestic Relations Trial process.
+      (a) At the beginning of an Informal Domestic Relations Trial the parties will be
+          asked to affirm that they understand the rules and procedures of the Informal
+          Domestic Relations Trial process, they are consenting to this process freely
+          and voluntarily, and they have not been threatened or promised anything for
+          agreeing to the Informal Domestic Relations Trial process.
 
-      (b)   The court may ask the parties or their attorneys for a brief summary of the
-            issues to be decided.
+      (b) The court may ask the parties or their attorneys for a brief summary of the
+          issues to be decided.
+
+2026 UTCR                                    8.9
 
       (c)   The moving party will be allowed to speak to the court under oath concerning
             all issues in dispute. The party may not be questioned by an attorney, but
@@ -4765,24 +4681,24 @@ UTCR 8/1/2025                                 8.9
             or rule, for example, the applicable requirements of the Oregon Child Support
             Guidelines if child support is at issue.
 
-      (d)   The parties will not be subject to cross-examination. However, the court will
-            ask the nonmoving party or their attorney whether there are any other areas
-            the party wishes the court to inquire about. The court will inquire into these
-            areas if requested and if relevant to an issue to be decided by the court.
+      (d) The parties will not be subject to cross-examination. However, the court will
+          ask the nonmoving party or their attorney whether there are any other areas
+          the party wishes the court to inquire about. The court will inquire into these
+          areas if requested and if relevant to an issue to be decided by the court.
 
-      (e)   The process in subsections (3)(c) and (3)(d) is then repeated for the other
-            party.
+      (e) The process in subsections (3)(c) and (3)(d) is then repeated for the other
+          party.
 
       (f)   Expert reports will be received as exhibits. Upon the request of either party,
             the expert will be sworn and subjected to questioning by the parties, their
             attorneys, or the court.
 
-      (g)   The court will receive any exhibits offered by the parties. The court will
-            determine what weight, if any, to give each exhibit. The court may order the
-            record to be supplemented.
+      (g) The court will receive any exhibits offered by the parties. The court will
+          determine what weight, if any, to give each exhibit. The court may order the
+          record to be supplemented.
 
-      (h)   The parties or their attorneys will then be offered the opportunity to respond
-            briefly to the statements of the other party.
+      (h) The parties or their attorneys will then be offered the opportunity to respond
+          briefly to the statements of the other party.
 
       (i)   The parties or their attorneys will be offered the opportunity to make a brief
             legal argument.
@@ -4790,9 +4706,6 @@ UTCR 8/1/2025                                 8.9
       (j)   At the conclusion of the case, the court shall render judgment. The court may
             take the matter under advisement, but best efforts will be made to issue
             prompt judgments.
-
-UTCR 8/1/2025                                 8.10
-(including correction to UTCR 8.060)
 
       (k)   The court may modify these procedures as justice and fundamental fairness
             requires.
@@ -4807,14 +4720,13 @@ UTCR 8/1/2025                                 8.10
       trial commences. A change in the type of trial to be held may result in a change in
       the trial date.
 
-UTCR 8/1/2025                              8.11
-(including correction to UTCR 8.060)
+2026 UTCR                                    8.10
 
 CHAPTER 9—Probate and Adoption Proceedings
 
 9.010      MAILING PROBATE MATERIALS TO THE COURT (Repealed)
 
-REPORTER’S NOTE: UTCR 9.010 was repealed effective August 1, 2025.
+Reporter’s Note: UTCR 9.010 was repealed effective August 1, 2025.
 
 9.020      APPROVAL OF BONDS
 
@@ -4851,7 +4763,7 @@ prognosis. The petition and affidavit shall be filed as confidential documents i
 required by law. The court may require further information. Settlements on behalf of a
 protected person are subject to approval by the probate court.
 
-UTCR 8/1/2025                               9.1
+2026 UTCR                                   9.1
 
 9.050      RESTRICTED ACCOUNTS
 
@@ -4886,28 +4798,28 @@ UTCR 8/1/2025                               9.1
 
 (4)   All fiduciary and attorney fee applications and accountings in decedents’ estates,
       guardianships and conservatorships must be served in the manner and on the
-      persons described in ORS 116.093, 125.475, and acts amendatory thereof.
+      persons described in ORS 116.093, ORS 125.475, and acts amendatory thereof.
 
 9.070      SUMMARY DETERMINATION OF CLAIM UNDER ORS 115.145(1)(a) AND
            ORS 115.165
 
 A party requesting a summary determination of a claim under ORS 115.145(1)(a) and
-115.165 must:
+ORS 115.165 must:
 
 (1)   Indicate in the caption of the request that a summary determination is being
       requested; and
 
 (2)   Tender the appropriate fee with the request.
 
-UTCR 8/1/2025                                9.2
+2026 UTCR                                    9.2
 
 9.080      ORAL OBJECTIONS IN PROTECTIVE PROCEEDINGS AND NOTICE OF
            FREE AND LOW-COST LEGAL SERVICES
 
 (1)   Every court exercising probate jurisdiction must adopt a Supplementary Local Rule
       (SLR) designating the manner in which oral objections may be made under
-      ORS 125.075 to petitions or motions in protective proceedings. SLR number 9.081
-      is reserved for this purpose.
+      ORS 125.075 to petitions or motions in protective proceedings. SLR number
+      9.081 is reserved for this purpose.
 
 (2)   Every court exercising probate jurisdiction shall post, at the place where oral
       objections may be made pursuant to subsection (1) of this rule, information
@@ -4947,21 +4859,21 @@ Accountings substantially in the form provided at www.courts.oregon.gov/forms, a
 further explained in this rule, must be accepted by all judicial districts. Accountings in
 this format may be made mandatory by SLR. The accounting provisions of
 
-UTCR 8/1/2025                                9.3
+2026 UTCR                                    9.3
 
 ORS 116.083 and ORS 125.475 may not be waived by SLR. SLR 9.161 is reserved for
 purposes of making such format mandatory in the judicial district:
 
 (1)   Preliminary Information. The beginning of the accounting shall state:
 
-      (a)   The first and last date of the accounting period. For annual accountings, the
-            last day of the accounting period shall be within 30 days of the anniversary of
-            appointment.
+      (a) The first and last date of the accounting period. For annual accountings, the
+          last day of the accounting period shall be within 30 days of the anniversary of
+          appointment.
 
-      (b)   The beginning balance. For first accountings, the beginning balance must
-            match the balance reported in the inventory. For subsequent accountings,
-            the beginning balance must match the ending balance of the previous
-            accounting.
+      (b) The beginning balance. For first accountings, the beginning balance must
+          match the balance reported in the inventory. For subsequent accountings,
+          the beginning balance must match the ending balance of the previous
+          accounting.
 
       (c)   If no bond is required, the date of the court order waiving the bond or a
             reference to the statute exempting the fiduciary from filing a bond. If a bond
@@ -4993,14 +4905,14 @@ purposes of making such format mandatory in the judicial district:
       subsequently acquired shall be listed in this schedule if they are owned at any time
       during the accounting period.
 
-      (a)   This schedule shall have at least five columns.
+      (a) This schedule shall have at least five columns.
 
             (i)    Description of Asset. The first column shall describe each asset owned
                    by the estate or conservatorship at any time during the accounting
+
+2026 UTCR                                      9.4
+
                    period. The description of any asset that has been restricted pursuant to
-
-UTCR 8/1/2025                                  9.4
-
                    court order shall include the date and title of the order. The description
                    of any asset acquired or disposed of during the accounting period shall
                    include the date of acquisition or disposal. If an asset consists of a
@@ -5024,18 +4936,18 @@ UTCR 8/1/2025                                  9.4
             (v)    Current Value. If the asset is in existence at the end of the accounting
                    period, the fifth column shall state the current value.
 
-      (b)   The sums of the second through fifth columns shall be provided at the
-            bottoms of those columns.
+      (b) The sums of the second through fifth columns shall be provided at the
+          bottoms of those columns.
 
       (c)   The schedule may have additional information such as original cost, increase
             or decrease in value, the source of an acquisition or the reason for disposition
             of assets, and any other information which would aid in accounting for assets.
 
-      (d)   For the purpose of this schedule, total value of household goods and personal
-            belongings may be listed on one line.
+      (d) For the purpose of this schedule, total value of household goods and personal
+          belongings may be listed on one line.
 
-      (e)   For the purpose of this schedule, the side margins may be one-half inch and
-            font size may be no smaller than 10-point type.
+      (e) For the purpose of this schedule, the side margins may be one-half inch and
+          font size may be no smaller than 10-point type.
 
       (f)   A trust company acting as a fiduciary is exempt from the requirement to file
             an asset schedule as provided above. Instead, a trust company acting as a
@@ -5046,41 +4958,42 @@ UTCR 8/1/2025                                  9.4
 (3)   Receipts and Disbursements. The accounting of receipts and disbursements shall
       meet the following requirements for each depository account:
 
-      (a)   For each account, a list of all receipts in chronological order and a separate
-            list of all disbursements in chronological order, with the date and value of
+      (a) For each account, a list of all receipts in chronological order and a separate
+          list of all disbursements in chronological order, with the date and value of
+
+2026 UTCR                                     9.5
+
             each transaction provided. For each account, the total of each list of receipts
             and disbursements shall be provided at the end of each list.
 
-UTCR 8/1/2025                                  9.5
-
-      (b)   Each receipt into the account shall show the source and shall have a brief
-            explanation of the source or purpose of the entry. The first entry in the list of
-            receipts shall be the beginning balance for the account.
+      (b) Each receipt into the account shall show the source and shall have a brief
+          explanation of the source or purpose of the entry. The first entry in the list of
+          receipts shall be the beginning balance for the account.
 
       (c)   Each disbursement from the account shall show the payee or recipient and
             shall have a brief explanation of its purpose. If the disbursement is by check
-            or similar instrument, the name on the disbursement shall match the payee on
-            the instrument. The sum of the total disbursements plus the ending balance
-            in the account shall be shown.
+            or similar instrument, the name on the disbursement shall match the payee
+            on the instrument. The sum of the total disbursements plus the ending
+            balance in the account shall be shown.
 
-      (d)   A sale of real property shall be evidenced by a copy of the seller’s closing
-            statement from escrow or, if none is available, third-party documentation of
-            the details of the transaction.
+      (d) A sale of real property shall be evidenced by a copy of the seller’s closing
+          statement from escrow or, if none is available, third-party documentation of
+          the details of the transaction.
 
-      (e)   Any transfers between depository accounts shall be so labeled with reference
-            to the source or destination of the deposit or withdrawal.
+      (e) Any transfers between depository accounts shall be so labeled with reference
+          to the source or destination of the deposit or withdrawal.
 
       (f)   Any difference between the closing balance shown for the account in the
             accounting and the closing balance shown for the account in a depository
             statement filed in accordance with these rules shall be reconciled.
 
-      (g)   For the purpose of this schedule, the side margins may be one-half inch and
-            font size may be no smaller than 10-point type.
+      (g) For the purpose of this schedule, the side margins may be one-half inch and
+          font size may be no smaller than 10-point type.
 
-      (h)   A trust company acting as a fiduciary is exempt from the requirements of
-            UTCR 9.160(3)(a). Instead, a trust company acting as a fiduciary may
-            provide a chronological list of receipts and disbursements, with a total for the
-            amount of receipts and a total for the amount of disbursements.
+      (h) A trust company acting as a fiduciary is exempt from the requirements of
+          UTCR 9.160(3)(a). Instead, a trust company acting as a fiduciary may
+          provide a chronological list of receipts and disbursements, with a total for the
+          amount of receipts and a total for the amount of disbursements.
 
 (4)   Narrative. The accounting shall include a description of any changes in the assets
       of the estate or conservatorship or the financial life of the protected person not
@@ -5098,27 +5011,26 @@ transactions during the accounting period unless previously approved by the cour
 
 (1)   All gifts.
 
+2026 UTCR                                    9.6
+
 (2)   Transactions with a person or entity with whom the fiduciary has a relationship
       which could compromise or otherwise affect decisions made by the fiduciary. The
-
-UTCR 8/1/2025                                 9.6
-
       disclosure shall include, but is not limited to, payment for goods, services, rent,
       reimbursement of expenses, and any other like transactions.
 
 (3)   Any payment for goods or services provided either:
 
-      (a)   By a person who is not engaged in an established business of providing
-            similar goods or services to the general public; or
+      (a) By a person who is not engaged in an established business of providing
+          similar goods or services to the general public; or
 
-      (b)   At a rate higher than that ordinarily charged to the general public.
+      (b) At a rate higher than that ordinarily charged to the general public.
 
 (4)   Fiduciary advancements and reimbursements to the fiduciary or others shall be
       included in a separate exhibit with a narrative explanation for the purpose of each
       advancement or reimbursement, with written proof of the amount and purpose
       included with the accounting.
 
-9.180       VOUCHERS AND DEPOSITORY STATEMENTS
+9.180      VOUCHERS AND DEPOSITORY STATEMENTS
 
 (1)   Unless otherwise provided by statute, SLR, or order of the court, a voucher for
       each disbursement reported in the accounting must accompany the accounting as
@@ -5143,15 +5055,15 @@ UTCR 8/1/2025                                 9.6
       vouchers and depository statements may be filed confidentially, as permitted by
       law.
 
-9.190       RETURN OF VOUCHERS AND DEPOSITORY STATEMENTS
+9.190      RETURN OF VOUCHERS AND DEPOSITORY STATEMENTS
 
 Vouchers and depository statements submitted under UTCR 9.180 may, in the court’s
 discretion, be returned to a personal representative, conservator, guardian or attorney
+
+2026 UTCR                                    9.7
+
 of record at any time after expiration of the time for appeal or, if an appeal is taken, after
 final determination of the case. A person requesting return of vouchers or depository
-
-UTCR 8/1/2025                                9.7
-
 statements shall submit a self-addressed envelope with adequate postage with the
 documents filed.
 
@@ -5186,7 +5098,7 @@ personal appearance by the attorney or the adoptive parents.
 
 9.320      CHANGE OF NAME AND CHANGE OF SEX PROCEEDINGS (Repealed)
 
-REPORTER’S NOTE: UTCR 9.320 was repealed effective January 1, 2018.
+Reporter’s Note: UTCR 9.320 was repealed effective January 1, 2018.
 
 9.330      GUARDIAN’S REPORT IN MINOR GUARDIANSHIPS
 
@@ -5194,10 +5106,10 @@ Not later than 30 days following each anniversary of appointment, a guardian for
 minor shall file with the court a written report. The report must include a declaration
 under penalty of perjury in the form required by ORCP 1 E, or an unsworn declaration
 under ORS 194.800 to 194.835, if the declarant is physically outside of the boundaries
+
+2026 UTCR                                    9.8
+
 of the United States. Copies of the guardian’s report must be given to those persons
-
-UTCR 8/1/2025                                9.8
-
 specified in ORS 125.060(3). The guardian must file the report in substantially the form
 provided at www.courts.oregon.gov/forms unless the judicial district in which the report
 will be filed has adopted another form by SLR or by Presiding Judge Order.
@@ -5218,7 +5130,7 @@ will be filed has adopted another form by SLR or by Presiding Judge Order.
       Order or by SLR, qualifications and standards for visitors under ORS 125.165 and
       payment and reimbursement for visitor services under ORS 125.170.
 
-9.410      PROTECTIVE PROCEEDING – CONFIDENTIAL INFORMATION ORDER
+9.410      PROTECTIVE PROCEEDING—CONFIDENTIAL INFORMATION ORDER
 
 A person who petitions for, and obtains, a protective order under ORS 125.012 must
 serve a copy of the order on all parties to the proceeding.
@@ -5239,7 +5151,7 @@ serve a copy of the order on all parties to the proceeding.
       ORS 125.155(4), the court shall provide a copy of the report to the respondent or
       protected person within five days of the report being filed.
 
-UTCR 8/1/2025                               9.9
+2026 UTCR                                   9.9
 
 CHAPTER 10—Proceedings Relating to Vehicle Laws and Driving Privilege
 Suspensions
@@ -5281,7 +5193,7 @@ a copy of the final order of the DMV from which the appeal is taken.
       without an appeal being taken, the court will return the record to the agency, if
       submitted in paper form, unless the court otherwise directs.
 
-UTCR 8/1/2025                               10.1
+2026 UTCR                                   10.1
 
 10.030     FORM OF TRANSCRIPT OF ORAL PROCEEDINGS
 
@@ -5326,9 +5238,9 @@ so corrected, the record shall be deemed settled.
       under UTCR 10.010, must be filed with the trial court administrator no later than 14
       days after the date of settlement of the record.
 
-UTCR 8/1/2025                              10.2
+2026 UTCR                                  10.2
 
-10.060      OPPOSING PARTY’S RESPONSE
+10.060     OPPOSING PARTY’S RESPONSE
 
 The respondent may file a written memorandum of points and authorities in response to
 the matters raised in the petitioner’s memorandum, including proof of service on the
@@ -5337,7 +5249,7 @@ memorandum must refer to each point in the petitioner’s memorandum being
 addressed, and each point must be followed by a statement of authorities in support of
 the respondent’s position.
 
-10.070      SETTING HEARING DATE
+10.070     SETTING HEARING DATE
 
 (1)   Unless waived in writing by both parties, the court shall schedule the hearing within
       35 days of the filing of the petitioner’s memorandum of points and authorities or the
@@ -5346,13 +5258,13 @@ the respondent’s position.
 
 (2)   A party may request that the hearing be conducted by remote means.
 
-      (a)   A request must be in writing, be copied or served on the other party, and must
-            include the names, email addresses, and telephone numbers of all parties.
-            The request must be granted.
+      (a) A request must be in writing, be copied or served on the other party, and must
+          include the names, email addresses, and telephone numbers of all parties.
+          The request must be granted.
 
-      (b)   If the mode of hearing is by conference call, the first party requesting the
-            conference call must initiate the call at its expense unless the court directs
-            otherwise.
+      (b) If the mode of hearing is by conference call, the first party requesting the
+          conference call must initiate the call at its expense unless the court directs
+          otherwise.
 
 (3)   UTCR 10.090 and all applicable rules of decorum in proceedings must be
       observed by the parties and enforced by the court during a remote means
@@ -5363,7 +5275,7 @@ the respondent’s position.
       suspending the requirement that a party affirmatively request a hearing by remote
       means.
 
-10.080      ORAL ARGUMENT AT HEARING
+10.080     ORAL ARGUMENT AT HEARING
 
 (1)   At oral argument, the petitioner shall be entitled to open and close. Unless the
       court otherwise orders, the petitioner shall be limited to 10 minutes oral argument
@@ -5373,7 +5285,7 @@ the respondent’s position.
 (2)   No point raised by a party’s memorandum of points and authorities shall be
       deemed waived by the party’s failure to present the point in oral argument.
 
-UTCR 8/1/2025                                10.3
+2026 UTCR                                  10.3
 
 (3)   If a party fails to appear at the hearing, the court shall deem the cause as to that
       party submitted without oral argument. A party’s failure to appear shall not
@@ -5384,7 +5296,7 @@ UTCR 8/1/2025                                10.3
 The court shall enter its judgment within seven days of the hearing or, if no hearing is
 held, within seven days of the time provided for hearing in UTCR 10.070(1).
 
-UTCR 8/1/2025                               10.4
+2026 UTCR                                   10.4
 
 CHAPTER 11—Juvenile Court Proceedings
 
@@ -5421,7 +5333,7 @@ jurisdictional or dispositional hearing.
 
 11.050     TIME REQUIRED FOR HOLDING DISPOSITIONAL HEARING (Repealed)
 
-REPORTER’S NOTE: UTCR 11.050 was repealed effective August 1, 2013.
+Reporter’s Note: UTCR 11.050 was repealed effective August 1, 2013.
 
 11.060     PREDISPOSITION INVESTIGATION
 
@@ -5429,7 +5341,7 @@ REPORTER’S NOTE: UTCR 11.050 was repealed effective August 1, 2013.
       419C.300, it shall be made available to the parties at least seven days before the
       dispositional hearing, unless the parties stipulate to a shorter time.
 
-UTCR 8/1/2025                              11.1
+2026 UTCR                                  11.1
 
 (2)   If jurisdiction is contested, the court shall not read the report until after jurisdiction
       has been established.
@@ -5454,11 +5366,11 @@ court on good cause shown.
 (1)   Except as provided in subsection (3) of this rule, any proposed judgment or
       proposed order submitted to the court for signature must be:
 
-      (a)   Served on each counsel not less than three days prior to submission to the
-            court, or
+      (a) Served on each counsel not less than three days prior to submission to the
+          court, or
 
-      (b)   Accompanied by a statement by counsel that no objection exists as to the
-            judgment or order, or
+      (b) Accompanied by a statement by counsel that no objection exists as to the
+          judgment or order, or
 
       (c)   Served on a self-represented party not less than seven days prior to
             submission to the court and be accompanied by notice of the time period to
@@ -5468,16 +5380,17 @@ court on good cause shown.
       submitted to the court must include, following the space for judicial signature, a
       dated and signed certificate that describes:
 
-      (a)   The manner of compliance with any applicable service requirement under this
-            rule; and
+      (a) The manner of compliance with any applicable service requirement under this
+          rule; and
 
-      (b)   The reason that the submission is ready for judicial signature or otherwise
-            states that any objection is ready for resolution, identifying the reason in
-            substantially the following form:
+      (b) The reason that the submission is ready for judicial signature or otherwise
+          states that any objection is ready for resolution, identifying the reason in
+          substantially the following form:
 
-UTCR 8/1/2025                                 11.2
+2026 UTCR                                     11.2
 
             “This proposed order or judgment is ready for judicial signature because:
+
             “1. [ ] Each party, with the exception of an unrepresented child, has
                     stipulated to the order or judgment, as shown by each party’s
                     signature on the document being submitted.
@@ -5495,28 +5408,30 @@ UTCR 8/1/2025                                 11.2
 
 (3)   The requirements of subsection (1) of this rule do not apply to:
 
-      (a)   A proposed order or judgment presented in open court with the parties
-            present;
+      (a) A proposed order or judgment presented in open court with the parties
+          present;
 
-      (b)   A proposed order or judgment for which service is not required by statute,
-            rule, or otherwise;
+      (b) A proposed order or judgment for which service is not required by statute,
+          rule, or otherwise;
 
       (c)   A proposed order or judgment filed in a juvenile delinquency proceeding, and
 
-      (d)   Proposed orders for transport of in-custody parties.
+      (d) Proposed orders for transport of in-custody parties.
 
 (4)   The requirements of subsection (2) of this rule do not apply to:
 
-      (a)   A proposed order or judgment presented and signed in open court with the
-            parties present; and
+      (a) A proposed order or judgment presented and signed in open court with the
+          parties present; and
 
-      (b)   A proposed order or judgment filed in a juvenile delinquency proceeding.
+      (b) A proposed order or judgment filed in a juvenile delinquency proceeding.
 
 (5)   The certificate required under subsection (2) may be combined with any certificate
       of service required by another statute or rule.
 
-REPORTER’S NOTE (08/01/2017): Pursuant to UTCR 1.130, computation of Uniform
+Reporter’s Note (August 1, 2017): Pursuant to UTCR 1.130, computation of Uniform
 Trial Court Rule time requirements is subject to ORCP 10.
+
+2026 UTCR                                   11.3
 
 11.110      SUBMISSION OF EXHIBITS
 
@@ -5524,22 +5439,20 @@ Trial Court Rule time requirements is subject to ORCP 10.
       Judge Order by which all exhibits offered in juvenile cases will be submitted to the
       court.
 
-UTCR 8/1/2025                               11.3
-
 (2)   If the trial court requires counsel to submit exhibits through electronic filing under
       subsection (1), the following requirements apply:
 
-      (a)   The court shall maintain an exhibit log for each hearing or trial listing each
-            exhibit offered and whether or not it was received. The log shall be
-            maintained in the record of the case.
+      (a) The court shall maintain an exhibit log for each hearing or trial listing each
+          exhibit offered and whether or not it was received. The log shall be
+          maintained in the record of the case.
 
-      (b)   Each exhibit that is electronically filed must comply with the format
-            requirements of UTCR 21.040. The filer shall provide the party role, hearing
-            or trial date and exhibit number or numbers in the comment field. A party
-            may comply with the requirement in UTCR 21.040(4) that certain information
-            be contained in the document filed by including a cover page that provides
-            the required information with each electronic filing of an exhibit or group of
-            exhibits, if they are filed together.
+      (b) Each exhibit that is electronically filed must comply with the format
+          requirements of UTCR 21.040. The filer shall provide the party role, hearing
+          or trial date and exhibit number or numbers in the comment field. A party
+          may comply with the requirement in UTCR 21.040(4) that certain information
+          be contained in the document filed by including a cover page that provides
+          the required information with each electronic filing of an exhibit or group of
+          exhibits, if they are filed together.
 
       (c)   Exhibits shall be electronically filed on the day of the hearing or trial or by the
             end of the next judicial day.
@@ -5565,14 +5478,14 @@ UTCR 8/1/2025                               11.3
       and maps, if not oversized, and audio and video recordings. An oversized
       document is one larger than standard letter size or legal size.
 
+2026 UTCR                                     11.4
+
 11.130      NEW DEPENDENCY PETITION ALLEGATIONS, WHEN CHILD IS A WARD
 
 (1)   When a child is already a ward of the court under ORS 419B.100 and
       ORS 419B.328, any new petition containing allegations under ORS 419B.100 must
       be filed under the ward’s existing dependency case number, unless otherwise
       permitted under ORS 419B.118.
-
-UTCR 8/1/2025                                 11.4
 
 (2)   If there is more than one dependency case number for the ward for the current
       wardship episode, a petition filed under subsection (1) must be filed under the first
@@ -5581,10 +5494,10 @@ UTCR 8/1/2025                                 11.4
 (3)   In addition to the requirements of ORS 419B.809, ORS 419B.863, and
       ORS 419B.866, a petition filed under an existing wardship must:
 
-      (a)   Include in the document title the sequential number of the petition before the
-            word “PETITION,” e.g., “SECOND PETITION;” and
+      (a) Include in the document title the sequential number of the petition before the
+          word “PETITION,” e.g., “SECOND PETITION;” and
 
-      (b)   Include in the body of the petition:
+      (b) Include in the body of the petition:
 
             (i)    The date of the initial judgment establishing jurisdiction over the ward
                    during the current wardship episode;
@@ -5613,33 +5526,33 @@ UTCR 8/1/2025                                 11.4
       post-jurisdiction dependency petition filed during an existing wardship must
       include:
 
-      (a)   In the document title, in parentheses, the title of the petition or petitions it is
-            resolving, e.g., JUDGMENT OF JURISDICTION (SECOND PETITION);
+2026 UTCR                                     11.5
 
-      (b)   The bases of jurisdiction previously established during the existing wardship
-            that have not been dismissed;
+      (a) In the document title, in parentheses, the title of the petition or petitions it is
+          resolving, e.g., JUDGMENT OF JURISDICTION (SECOND PETITION);
+
+      (b) The bases of jurisdiction previously established during the existing wardship
+          that have not been dismissed;
 
       (c)   The date each basis of jurisdiction was established in a judgment of
             jurisdiction; and
 
-UTCR 8/1/2025                                  11.5
-
-      (d)   The date of the first judgment establishing jurisdiction over the ward during
-            the current wardship episode.
+      (d) The date of the first judgment establishing jurisdiction over the ward during
+          the current wardship episode.
 
 (3)   A separately entered judgment of disposition that is based on a post-jurisdiction
       dependency petition filed during an existing wardship must include the title of the
       petition it is based on in parentheses in the document title.
 
-UTCR 8/1/2025                               11.6
+2026 UTCR                                    11.6
 
 CHAPTER 12—Mediation
 
-REPORTER’S NOTE: Effective August 1, 2022, mediator qualifications formerly
-housed in Chief Justice Order (CJO) No. 05-028 were moved into UTCR chapter 12.
-Guidelines implementing UTCR 12.100 (formerly section 3.2) and UTCR 12.110
-(formerly section 3.3) can be found at www.courts.oregon.gov/rules/Pages/other.aspx
-under “Court-Connected Mediator Qualifications.”
+Reporter’s Note: Effective August 1, 2022, mediator qualifications formerly housed in
+Chief Justice Order (CJO) No. 05-028 were moved into UTCR chapter 12. Guidelines
+implementing UTCR 12.100 (formerly section 3.2) and UTCR 12.110 (formerly section
+3.3) can be found at www.courts.oregon.gov/rules/Pages/other.aspx under “Court-
+Connected Mediator Qualifications.”
 
 A mediator qualifications workgroup is currently meeting to consider proposed
 amendments to this chapter. Once the workgroup has completed its work, the UTCR
@@ -5654,10 +5567,10 @@ UTCR chapter 12:
 (1)   Establishes minimum qualifications, obligations, and mediator disclosures,
       including education, training, experience, and conduct requirements, applicable to:
 
-      (a)   General civil mediators as provided by ORS 36.200(1).
+      (a) General civil mediators as provided by ORS 36.200(1).
 
-      (b)   Domestic relations custody and parenting mediators as provided by
-            ORS 107.775(2).
+      (b) Domestic relations custody and parenting mediators as provided by
+          ORS 107.775(2).
 
       (c)   Domestic relations financial mediators as provided by ORS 107.755(4).
 
@@ -5667,18 +5580,18 @@ UTCR chapter 12:
 
 (3)   Does not:
 
-      (a)   In any way alter the requirements pertaining to personnel who perform
-            conciliation services under ORS 107.510 to 107.610.
+      (a) In any way alter the requirements pertaining to personnel who perform
+          conciliation services under ORS 107.510 to 107.610.
 
-      (b)   Allow mediation of proceedings under ORS 30.866, 107.700 to 107.735,
-            124.005 to 124.040, or 163.738, as provided in ORS 107.755(2).
+      (b) Allow mediation of proceedings under ORS 30.866, 107.700 to 107.735,
+          124.005 to 124.040, or 163.738, as provided in ORS 107.755(2).
 
       (c)   In any way establish any requirements for compensation of mediators.
 
-      (d)   Limit in any way the ability of mediators or qualified supervisors to be
-            compensated for their services.
+      (d) Limit in any way the ability of mediators or qualified supervisors to be
+          compensated for their services.
 
-UTCR 8/1/2025                                12.1
+2026 UTCR                                  12.1
 
 12.020     DEFINITIONS
 
@@ -5729,55 +5642,55 @@ As used in UTCR chapter 12:
 (13) “General Civil Mediation Supervisor” means a person who is qualified at the level
      described in UTCR 12.060.
 
-UTCR 8/1/2025                               12.2
+2026 UTCR                                   12.2
 
 (14) “Independent Qualification Review” means the process described in UTCR 12.090.
 
 (15) “Mediation” is defined at ORS 36.110.
 
-12.030      DETERMINING AUTHORITY, DETERMINING MEDIATOR
-            QUALIFICATIONS, OTHER RESPONSIBILITIES AND AUTHORITY
+12.030     DETERMINING AUTHORITY, DETERMINING MEDIATOR
+           QUALIFICATIONS, OTHER RESPONSIBILITIES AND AUTHORITY
 
 (1)   The determining authority:
 
-      (a)   Is the entity within a judicial district with authority to determine whether
-            applicants to become an approved mediator for courts within the judicial
-            district meet the qualifications as described in these rules and whether
-            approved mediators meet any continuing qualifications or obligations required
-            by these rules.
+      (a) Is the entity within a judicial district with authority to determine whether
+          applicants to become an approved mediator for courts within the judicial
+          district meet the qualifications as described in these rules and whether
+          approved mediators meet any continuing qualifications or obligations required
+          by these rules.
 
-      (b)   Is the presiding judge of the judicial district unless the presiding judge has
-            delegated the authority to be the determining authority as provided or allowed
-            by statute. Delegation under this paragraph may be made to an entity chosen
-            by the presiding judge to establish a mediation program as allowed by law or
-            statute. A delegation must be in writing and, if it places any limitations on the
-            presiding judge’s ultimate authority to review and change decisions made by
-            the delegatee, must be approved by the State Court Administrator before the
-            delegation can be made.
+      (b) Is the presiding judge of the judicial district unless the presiding judge has
+          delegated the authority to be the determining authority as provided or allowed
+          by statute. Delegation under this paragraph may be made to an entity
+          chosen by the presiding judge to establish a mediation program as allowed by
+          law or statute. A delegation must be in writing and, if it places any limitations
+          on the presiding judge’s ultimate authority to review and change decisions
+          made by the delegatee, must be approved by the State Court Administrator
+          before the delegation can be made.
 
 (2)   Authority over qualifications. Subject to the following, a determining authority, for
       good cause, may allow appropriate substitutions, or obtain waiver, for any of the
       minimum qualifications for an approved mediator.
 
-      (a)   Except as provided in paragraph (b) of this subsection, a determining
-            authority that allows a substitution must, as a condition of approval, require
-            the applicant to commit to a written plan to meet the minimum qualifications
-            within a specified reasonable period of time. A determining authority that is
-            not a presiding judge must notify the presiding judge of substitutions allowed
-            under this subsection.
+      (a) Except as provided in paragraph (b) of this subsection, a determining
+          authority that allows a substitution must, as a condition of approval, require
+          the applicant to commit to a written plan to meet the minimum qualifications
+          within a specified reasonable period of time. A determining authority that is
+          not a presiding judge must notify the presiding judge of substitutions allowed
+          under this subsection.
 
-      (b)   For good cause, a determining authority, other than the presiding judge for
-            the judicial district, may petition the presiding judge for a waiver of specific
-            minimum qualification requirements for a specific person to be an approved
-            mediator. A presiding judge may waive any of the qualifications to be an
-            approved mediator in an individual case with the approval of the State Court
-            Administrator.
+      (b) For good cause, a determining authority, other than the presiding judge for
+          the judicial district, may petition the presiding judge for a waiver of specific
+          minimum qualification requirements for a specific person to be an approved
+          mediator. A presiding judge may waive any of the qualifications to be an
+          approved mediator in an individual case with the approval of the State Court
+          Administrator.
 
 (3)   The determining authority may revoke a mediator’s approved status at the
       determining authority’s discretion, including in the event that the mediator no
       longer meets the requirements set forth in these rules.
 
-UTCR 8/1/2025                                12.3
+2026 UTCR                                   12.3
 
 (4)   The determining authority may authorize the use of an evaluation to be completed
       by the parties, for the purpose of monitoring program and mediator performance.
@@ -5787,9 +5700,9 @@ UTCR 8/1/2025                                12.3
       the court, the determining authority shall ensure that parties to a mediation have
       access to information on:
 
-      (a)   How mediators are assigned to cases.
+      (a) How mediators are assigned to cases.
 
-      (b)   The nature of the mediator’s affiliation with the court.
+      (b) The nature of the mediator’s affiliation with the court.
 
       (c)   The process, if any, that a party can use to comment on, or object to the
             assignment or performance of a mediator.
@@ -5823,31 +5736,31 @@ to 107.795, is required to:
 (3)   Inform the participants prior to or at the commencement of the mediation of each of
       the following:
 
-      (a)   The nature of mediation, the role and style of the mediator, and the process
-            that will be used;
+      (a) The nature of mediation, the role and style of the mediator, and the process
+          that will be used;
 
-UTCR 8/1/2025                                12.4
+2026 UTCR                                   12.4
 
-      (b)   The extent to which participation in mediation is voluntary and the ability of
-            the participants and the mediator to suspend or terminate the mediation;
+      (b) The extent to which participation in mediation is voluntary and the ability of
+          the participants and the mediator to suspend or terminate the mediation;
 
       (c)   The commitment of the participants to participate fully and to negotiate in
             good faith;
 
-      (d)   The extent to which disclosures in mediation are confidential, including during
-            private caucuses;
+      (d) The extent to which disclosures in mediation are confidential, including during
+          private caucuses;
 
-      (e)   Any potential conflicts of interest that the mediator may have, i.e., any
-            circumstances or relationships that may raise a question as to the mediator’s
-            impartiality and fairness;
+      (e) Any potential conflicts of interest that the mediator may have, i.e., any
+          circumstances or relationships that may raise a question as to the mediator’s
+          impartiality and fairness;
 
       (f)   The need for the informed consent of the participants to any decisions;
 
-      (g)   The right of the parties to seek independent legal advice, including review of
-            the proposed mediation agreement before execution;
+      (g) The right of the parties to seek independent legal advice, including review of
+          the proposed mediation agreement before execution;
 
-      (h)   In appropriate cases, the advisability of proceeding with mediation under the
-            circumstances of the particular dispute;
+      (h) In appropriate cases, the advisability of proceeding with mediation under the
+          circumstances of the particular dispute;
 
       (i)   The availability of public information about the mediator pursuant to
             UTCR 12.050; and
@@ -5875,43 +5788,43 @@ To become an approved general civil mediator, an individual must establish, to t
 satisfaction of the determining authority, that the individual meets or exceeds all the
 following qualifications and will continue to meet ongoing requirements as described:
 
-UTCR 8/1/2025                                12.5
+2026 UTCR                                   12.5
 
 (1)   Training. An applicant must have completed training, including all the following:
 
-      (a)   The basic mediation curriculum described in UTCR 12.100, or substantially
-            similar training; and
+      (a) The basic mediation curriculum described in UTCR 12.100, or substantially
+          similar training; and
 
-      (b)   Court-system training in UTCR 12.130, or substantially similar training or
-            education.
+      (b) Court-system training in UTCR 12.130, or substantially similar training or
+          education.
 
 (2)   Experience. An applicant must have:
 
-      (a)   Observed three actual mediations; and
+      (a) Observed three actual mediations; and
 
-      (b)   Participated as a mediator or co-mediator in at least three cases that have
-            been or will be filed in court, observed by a person qualified as a general civil
-            mediation supervisor under this section and performed to the supervisor’s
-            satisfaction.
+      (b) Participated as a mediator or co-mediator in at least three cases that have
+          been or will be filed in court, observed by a person qualified as a general civil
+          mediation supervisor under this section and performed to the supervisor’s
+          satisfaction.
 
 (3)   Continuing Education
 
-      (a)   During the first two calendar years beginning January 1 of the year after the
-            mediator’s approval by the determining authority, general civil mediators must
-            complete at least 12 hours of continuing education as follows:
+      (a) During the first two calendar years beginning January 1 of the year after the
+          mediator’s approval by the determining authority, general civil mediators must
+          complete at least 12 hours of continuing education as follows:
 
-            (i)    If the approved mediator’s basic mediation training was 36 hours or
-                   more, 12 hours of continuing education as described in UTCR 12.140.
+           (i)    If the approved mediator’s basic mediation training was 36 hours or
+                  more, 12 hours of continuing education as described in UTCR 12.140.
 
-            (ii)   If the approved mediator’s basic mediation training was between 30 and
-                   36 hours, then one additional hour of continuing education for every hour
-                   of training fewer than 36 (i.e., if basic mediation training was 30 hours,
-                   then 18 hours of continuing education; if the basic mediation training was
-                   32 hours, then 16 hours of continuing education).
+           (ii)   If the approved mediator’s basic mediation training was between 30 and
+                  36 hours, then one additional hour of continuing education for every hour
+                  of training fewer than 36 (i.e., if basic mediation training was 30 hours,
+                  then 18 hours of continuing education; if the basic mediation training
+                  was 32 hours, then 16 hours of continuing education).
 
-      (b)   Thereafter, as an ongoing obligation, an approved general civil mediator must
-            complete 12 hours of continuing education requirements every two calendar
-            years as described in UTCR 12.140.
+      (b) Thereafter, as an ongoing obligation, an approved general civil mediator must
+          complete 12 hours of continuing education requirements every two calendar
+          years as described in UTCR 12.140.
 
 (4)   Conduct. An applicant and, as an ongoing obligation, an approved general civil
       mediator must subscribe to the mediator ethics in UTCR 12.040.
@@ -5923,14 +5836,14 @@ UTCR 8/1/2025                                12.5
 (6)   Supervision. A qualified general civil mediation supervisor is an individual who
       has:
 
-      (a)   Met the qualifications of a general civil mediator as defined in this section,
-            and
+      (a) Met the qualifications of a general civil mediator as defined in this section;
+          and
 
-UTCR 8/1/2025                                 12.6
+2026 UTCR                                    12.6
 
-      (b)   Mediated at least 35 cases to conclusion or completed at least 350 hours of
-            mediation experience beyond the experience required of an approved general
-            civil mediator in this section.
+      (b) Mediated at least 35 cases to conclusion or completed at least 350 hours of
+          mediation experience beyond the experience required of an approved general
+          civil mediator in this section.
 
 12.070      QUALIFICATION AS AN APPROVED DOMESTIC RELATIONS CUSTODY
             AND PARENTING MEDIATOR, ONGOING OBLIGATIONS
@@ -5942,12 +5855,12 @@ ongoing requirements as described.
 
 (1)   Education. An applicant must possess at least one of the following:
 
-      (a)   A master’s or doctoral degree in counseling, psychiatry, psychology, social
-            work, marriage and family therapy, or mental health from an accredited
-            college or university.
+      (a) A master’s or doctoral degree in counseling, psychiatry, psychology, social
+          work, marriage and family therapy, or mental health from an accredited
+          college or university.
 
-      (b)   A law degree from an accredited law school with course work and/or
-            Continuing Legal Education credits in family law.
+      (b) A law degree from an accredited law school with course work and/or
+          Continuing Legal Education credits in family law.
 
       (c)   A master’s or doctoral degree in a subject relating to children and family
             dynamics, education, communication, or conflict resolution from an accredited
@@ -5955,39 +5868,39 @@ ongoing requirements as described.
             year full-time equivalent post-degree experience in providing social work,
             mental health, or conflict resolution services to families.
 
-      (d)   A bachelor’s degree in a behavioral science related to family relationships,
-            child development, or conflict resolution, with coursework in a behavioral
-            science, and at least seven years full-time equivalent post-bachelor’s
-            experience in providing social work, mental health, or conflict resolution
-            services to families.
+      (d) A bachelor’s degree in a behavioral science related to family relationships,
+          child development, or conflict resolution, with coursework in a behavioral
+          science, and at least seven years full-time equivalent post-bachelor’s
+          experience in providing social work, mental health, or conflict resolution
+          services to families.
 
 (2)   Training. An applicant must have completed training in each of the following
       areas:
 
-      (a)   The basic mediation curriculum in UTCR 12.100;
+      (a) The basic mediation curriculum in UTCR 12.100;
 
-      (b)   The domestic relations custody and parenting mediation curriculum in
-            UTCR 12.110; and
+      (b) The domestic relations custody and parenting mediation curriculum in
+          UTCR 12.110; and
 
       (c)   Court-system training in UTCR 12.130, or substantially similar training.
 
 (3)   Experience. An applicant must have completed one of the following types of
       experience:
 
-UTCR 8/1/2025                               12.7
+2026 UTCR                                   12.7
 
-      (a)   Participation in at least 20 cases including a total of at least 100 hours of
-            domestic relations mediation supervised by or co-mediated with a person
-            qualified as a domestic relations custody and parenting mediation supervisor
-            under this section. At least 10 cases and 50 hours of the supervised cases
-            must be in domestic relations custody and parenting mediation. At least three
-            of the domestic relations custody and parenting mediation cases must have
-            direct observation by the qualified supervisor; or
+      (a) Participation in at least 20 cases including a total of at least 100 hours of
+          domestic relations mediation supervised by or co-mediated with a person
+          qualified as a domestic relations custody and parenting mediation supervisor
+          under this section. At least 10 cases and 50 hours of the supervised cases
+          must be in domestic relations custody and parenting mediation. At least three
+          of the domestic relations custody and parenting mediation cases must have
+          direct observation by the qualified supervisor; or
 
-      (b)   At least two years full-time equivalent experience in any of the following:
-            mediation, direct therapy or counseling experience with an emphasis on
-            short-term problem solving, or as a practicing attorney handling a domestic
-            relations or juvenile caseload. Applicants must have:
+      (b) At least two years full-time equivalent experience in any of the following:
+          mediation, direct therapy or counseling experience with an emphasis on
+          short-term problem solving, or as a practicing attorney handling a domestic
+          relations or juvenile caseload. Applicants must have:
 
             (i)    Participated as a mediator or comediator in a total of at least 10 cases
                    including a total of at least 50 hours of domestic relations custody and
@@ -6011,17 +5924,17 @@ UTCR 8/1/2025                               12.7
 (7)   Supervision. A qualified domestic relations custody and parenting mediation
       supervisor is an individual who has:
 
-      (a)   Met the qualifications of a domestic relations custody and parenting mediator
-            as defined in UTCR 12.070;
+      (a) Met the qualifications of a domestic relations custody and parenting mediator
+          as defined in UTCR 12.070;
 
-      (b)   Completed at least 35 cases including a total of at least 350 hours of
-            domestic relations custody and parenting mediation beyond the experience
-            required of a domestic relations custody and parenting mediator in this
-            section; and
+      (b) Completed at least 35 cases including a total of at least 350 hours of
+          domestic relations custody and parenting mediation beyond the experience
+          required of a domestic relations custody and parenting mediator in this
+          section; and
 
       (c)   An understanding of court-connected domestic relations programs.
 
-UTCR 8/1/2025                                 12.8
+2026 UTCR                                     12.8
 
 12.080      QUALIFICATION AS AN APPROVED DOMESTIC RELATIONS FINANCIAL
             MEDIATOR, ONGOING OBLIGATIONS
@@ -6038,30 +5951,30 @@ requirements as described.
 (2)   Training. An applicant must have completed training in each of the following
       areas:
 
-      (a)   The basic mediation curriculum in UTCR 12.100;
+      (a) The basic mediation curriculum in UTCR 12.100;
 
-      (b)   The domestic relations custody and parenting mediation curriculum in
-            UTCR 12.110;
+      (b) The domestic relations custody and parenting mediation curriculum in
+          UTCR 12.110;
 
       (c)   Domestic relations financial mediation training in UTCR 12.120; and
 
-      (d)   Court-system training in UTCR 12.130, or substantially similar training.
+      (d) Court-system training in UTCR 12.130, or substantially similar training.
 
 (3)   Experience. An applicant must have completed one of the following types of
       experience:
 
-      (a)   Participation in at least 20 cases including a total of at least 100 hours of
-            domestic relations mediation supervised by or co-mediated with a person
-            qualified as a domestic relations financial mediation supervisor under this
-            section. At least 10 cases and 50 hours of the supervised cases in this
-            paragraph must be in domestic relations financial mediation. At least three of
-            the domestic relations financial mediation cases must have direct observation
-            by the qualified supervisor; or
+      (a) Participation in at least 20 cases including a total of at least 100 hours of
+          domestic relations mediation supervised by or co-mediated with a person
+          qualified as a domestic relations financial mediation supervisor under this
+          section. At least 10 cases and 50 hours of the supervised cases in this
+          paragraph must be in domestic relations financial mediation. At least three of
+          the domestic relations financial mediation cases must have direct observation
+          by the qualified supervisor; or
 
-      (b)   At least two years full-time equivalent experience in any of the following:
-            mediation, direct therapy or counseling experience with an emphasis on short
-            term problem solving, or as a practicing attorney handling a domestic
-            relations or juvenile caseload. Applicants must have:
+      (b) At least two years full-time equivalent experience in any of the following:
+          mediation, direct therapy or counseling experience with an emphasis on short
+          term problem solving, or as a practicing attorney handling a domestic
+          relations or juvenile caseload. Applicants must have:
 
             (i)    Participated as a mediator or co-mediator in a total of at least 10 cases
                    including a total of at least 50 hours of domestic relations financial
@@ -6072,7 +5985,7 @@ requirements as described.
 (4)   Continuing education. As an ongoing obligation, an approved domestic relations
       financial mediator must complete 24 hours of continuing education every two
 
-UTCR 8/1/2025                                 12.9
+2026 UTCR                                     12.9
 
       calendar years, beginning January 1 of the year after the mediator’s approval by
       the determining authority, as described in UTCR 12.140.
@@ -6087,20 +6000,20 @@ UTCR 8/1/2025                                 12.9
 (7)   Insurance. As an ongoing obligation, an approved domestic relations financial
       mediator shall have in effect at all times the greater of:
 
-      (a)   $100,000 in malpractice insurance or self-insurance with comparable
-            coverage; or
+      (a) $100,000 in malpractice insurance or self-insurance with comparable
+          coverage; or
 
-      (b)   Such greater amount of coverage as the determining authority requires.
+      (b) Such greater amount of coverage as the determining authority requires.
 
 (8)   Supervision. A qualified domestic relations financial mediation supervisor is an
       individual who has:
 
-      (a)   Met the qualifications of a domestic relations financial mediator as defined in
-            this section;
+      (a) Met the qualifications of a domestic relations financial mediator as defined in
+          this section;
 
-      (b)   Completed at least 35 domestic relations cases including a total of at least
-            350 hours of domestic relations financial mediation beyond the experience
-            required in this section; and
+      (b) Completed at least 35 domestic relations cases including a total of at least
+          350 hours of domestic relations financial mediation beyond the experience
+          required in this section; and
 
       (c)   Malpractice insurance coverage for the supervisory role in force.
 
@@ -6109,9 +6022,9 @@ UTCR 8/1/2025                                 12.9
 (1)   In programs where domestic relations financial mediators are independent
       contractors, the determining authority must appoint a panel consisting of at least:
 
-      (a)   A representative of the determining authority;
+      (a) A representative of the determining authority;
 
-      (b)   A domestic relations financial mediator; and
+      (b) A domestic relations financial mediator; and
 
       (c)   An attorney who practices domestic relations law locally.
 
@@ -6121,7 +6034,7 @@ UTCR 8/1/2025                                 12.9
       some minimum qualifications. The review panel shall report its recommendation to
       the determining authority in writing.
 
-UTCR 8/1/2025                               12.10
+2026 UTCR                                  12.10
 
 (3)   Nothing in this section affects the authority under UTCR 12.030 to make sole and
       final determinations about whether an applicant has fulfilled the requirements to be
@@ -6142,40 +6055,40 @@ Administrator. The basic mediation curriculum shall:
 
 (3)   Include instruction to help the trainee:
 
-      (a)   Gain an understanding of conflict resolution and mediation theory;
+      (a) Gain an understanding of conflict resolution and mediation theory;
 
-      (b)   Effectively prepare for mediation;
+      (b) Effectively prepare for mediation;
 
       (c)   Create a safe and comfortable environment for the mediation;
 
-      (d)   Facilitate effective communication between the parties and between the
-            mediator and the parties;
+      (d) Facilitate effective communication between the parties and between the
+          mediator and the parties;
 
-      (e)   Use techniques that help the parties solve problems and seek agreement;
+      (e) Use techniques that help the parties solve problems and seek agreement;
 
       (f)   Conduct the mediation in a fair and impartial manner;
 
-      (g)   Understand mediator confidentiality and ethical standards for mediator
-            conduct adopted by Oregon and national organizations; and
+      (g) Understand mediator confidentiality and ethical standards for mediator
+          conduct adopted by Oregon and national organizations; and
 
-      (h)   Conclude a mediation and memorialize understandings and agreements.
+      (h) Conclude a mediation and memorialize understandings and agreements.
 
 (4)   Be conducted by a lead trainer who has:
 
-      (a)   The qualifications of a general civil mediator as defined in UTCR 12.060,
-            except the requirement in UTCR 12.060(1)(a) to have completed the basic
-            mediation curriculum;
+      (a) The qualifications of a general civil mediator as defined in UTCR 12.060,
+          except the requirement in UTCR 12.060(1)(a) to have completed the basic
+          mediation curriculum;
 
-      (b)   Mediated at least 35 cases to conclusion or completed at least 350 hours of
-            mediation experience beyond the experience required of a general civil
-            mediator in UTCR 12.060; and either
+      (b) Mediated at least 35 cases to conclusion or completed at least 350 hours of
+          mediation experience beyond the experience required of a general civil
+          mediator in UTCR 12.060; and either
 
-UTCR 8/1/2025                                12.11
+2026 UTCR                                    12.11
 
       (c)   Served as a trainer or an assistant trainer for the basic mediation curriculum
             outlined in this section at least three times; or
 
-      (d)   Have experience in adult education and mediation as follows:
+      (d) Have experience in adult education and mediation as follows:
 
             (i)    Served as a teacher for at least 1000 hours of accredited education or
                    training for adults; and
@@ -6198,31 +6111,31 @@ The domestic relations custody and parenting mediation curriculum shall:
 (3)   Provide instruction with the goal of creating competency sufficient for initial practice
       as a family mediator and must include the following topics:
 
-      (a)   General family mediation knowledge and skills;
+      (a) General family mediation knowledge and skills;
 
-      (b)   Knowledge and skill with families and children;
+      (b) Knowledge and skill with families and children;
 
       (c)   Adaptations and modifications for special case concerns; and
 
-      (d)   Specific family, divorce, and parenting information.
+      (d) Specific family, divorce, and parenting information.
 
 (4)   Be conducted by a lead trainer who has all of the following:
 
-      (a)   The qualifications of a domestic relations custody and parenting mediator as
-            defined in UTCR 12.070;
+      (a) The qualifications of a domestic relations custody and parenting mediator as
+          defined in UTCR 12.070;
 
-      (b)   Completed at least 35 cases including a total of at least 350 hours of
-            domestic relations custody and parenting mediation beyond the experience
-            required of a domestic relations custody and parenting mediator in
-            UTCR 12.070;
+      (b) Completed at least 35 cases including a total of at least 350 hours of
+          domestic relations custody and parenting mediation beyond the experience
+          required of a domestic relations custody and parenting mediator in
+          UTCR 12.070;
 
       (c)   Served as a mediation trainer or an assistant mediation trainer for the
             domestic relations custody and parenting mediation curriculum outlined in this
             section at least three times; and
 
-UTCR 8/1/2025                                12.12
+2026 UTCR                                   12.12
 
-      (d)   An understanding of court-connected domestic relations programs.
+      (d) An understanding of court-connected domestic relations programs.
 
 12.120      DOMESTIC RELATIONS FINANCIAL MEDIATION TRAINING
 
@@ -6230,14 +6143,14 @@ UTCR 8/1/2025                                12.12
       training or education that covers the topics relevant to the financial issues the
       mediator will be mediating, including:
 
-      (a)   Legal and financial issues in separation, divorce, and family reorganization in
-            Oregon, including property division, asset valuation, public benefits law,
-            domestic relations income tax law, child and spousal support, and joint and
-            several liability for family debt;
+      (a) Legal and financial issues in separation, divorce, and family reorganization in
+          Oregon, including property division, asset valuation, public benefits law,
+          domestic relations income tax law, child and spousal support, and joint and
+          several liability for family debt;
 
-      (b)   Basics of corporate and partnership law, retirement interests, personal
-            bankruptcy, ethics (including unauthorized practice of law), drafting, and legal
-            process (including disclosure problems); and
+      (b) Basics of corporate and partnership law, retirement interests, personal
+          bankruptcy, ethics (including unauthorized practice of law), drafting, and legal
+          process (including disclosure problems); and
 
       (c)   The needs of self-represented parties, the desirability of review by
             independent attorneys, recognizing the finality of a judgment, and methods to
@@ -6245,11 +6158,11 @@ UTCR 8/1/2025                                12.12
 
 (2)   Of the training required in subsection (1) of this section:
 
-      (a)   Twenty-four of the hours must be in an integrated training (a training designed
-            as a single cohesive curriculum that may be delivered over time);
+      (a) Twenty-four of the hours must be in an integrated training (a training designed
+          as a single cohesive curriculum that may be delivered over time);
 
-      (b)   Six hours must be in three role plays in financial mediation with trainer
-            feedback to the trainee; and
+      (b) Six hours must be in three role plays in financial mediation with trainer
+          feedback to the trainee; and
 
       (c)   Fifteen hours must be in training accredited by the Oregon State Bar.
 
@@ -6260,7 +6173,7 @@ not be limited to:
 
 (1)   At least six hours including, but not limited to, the following subject areas:
 
-      (a)   Instruction on the court system including, but not limited to:
+      (a) Instruction on the court system including, but not limited to:
 
             (i)    Basic legal vocabulary;
 
@@ -6270,7 +6183,7 @@ not be limited to:
 
             (iv) Availability of jury trials;
 
-UTCR 8/1/2025                                   12.13
+2026 UTCR                                       12.13
 
             (v)    Burdens of proof;
 
@@ -6285,21 +6198,21 @@ UTCR 8/1/2025                                   12.13
 
             (x)    Obligations under the Americans with Disabilities Act.
 
-      (b)   Information on the range of available administrative and other dispute
-            resolution processes.
+      (b) Information on the range of available administrative and other dispute
+          resolution processes.
 
       (c)   Information on the process that will be used to resolve the dispute if no
             agreement is reached, such as judicial or administrative adjudication or
             arbitration, including entitlement to jury trial and appeal, where applicable.
 
-      (d)   How the legal information described in this subsection is appropriately used
-            by a mediator in mediation, including avoidance of the unauthorized practice
-            of law.
+      (d) How the legal information described in this subsection is appropriately used
+          by a mediator in mediation, including avoidance of the unauthorized practice
+          of law.
 
 (2)   For mediators working in contexts other than small claims court, at least two
       additional hours including, but not limited to, all of the following:
 
-      (a)   Working with represented and unrepresented parties, including:
+      (a) Working with represented and unrepresented parties, including:
 
             (i)    The role of parties’ attorneys in the mediation process;
 
@@ -6310,20 +6223,20 @@ UTCR 8/1/2025                                   12.13
 
             (iv) Attorney fee issues.
 
-      (b)   Understanding motions, discovery, and other court rules and procedures;
+      (b) Understanding motions, discovery, and other court rules and procedures;
 
       (c)   Basic rules of evidence; and
 
-      (d)   Basic rules of contract and tort law.
-
-UTCR 8/1/2025                                 12.14
+      (d) Basic rules of contract and tort law.
 
 12.140      CONTINUING EDUCATION REQUIREMENTS
 
 (1)   Of the continuing education hours required of approved mediators every two
       calendar years:
 
-      (a)   If the mediator is an approved general civil mediator:
+2026 UTCR                                     12.14
+
+      (a) If the mediator is an approved general civil mediator:
 
             (i)    One hour must relate to confidentiality;
 
@@ -6333,8 +6246,8 @@ UTCR 8/1/2025                                 12.14
                   education classes required by his or her licensure unless such licensure
                   is not reasonably related to the practice of mediation.
 
-      (b)   If the mediator is an approved domestic relations custody and parenting or
-            domestic relations financial mediator:
+      (b) If the mediator is an approved domestic relations custody and parenting or
+          domestic relations financial mediator:
 
             (i)    Two hours must relate to confidentiality;
 
@@ -6354,25 +6267,25 @@ UTCR 8/1/2025                                 12.14
 (2)   Continuing education topics may include, but are not limited to, the following
       examples:
 
-      (a)   Those topics outlined in UTCR 12.100, 12.110, and 12.120;
+      (a) Those topics outlined in UTCR 12.100, 12.110, and 12.120;
 
-      (b)   Practical skills-based training in mediation or facilitation;
+      (b) Practical skills-based training in mediation or facilitation;
 
       (c)   Court processes;
 
-      (d)   Confidentiality laws and rules;
+      (d) Confidentiality laws and rules;
 
-      (e)   Changes in the subject matter areas of law in which the mediator practices;
+      (e) Changes in the subject matter areas of law in which the mediator practices;
 
       (f)   Mediation ethics;
 
-      (g)   Domestic violence;
+      (g) Domestic violence;
 
-UTCR 8/1/2025                                 12.15
-
-      (h)   Sexual assault;
+      (h) Sexual assault;
 
       (i)   Child abuse and elder abuse;
+
+2026 UTCR                                    12.15
 
       (j)   Gender, ethnic, and cultural diversity;
 
@@ -6382,70 +6295,71 @@ UTCR 8/1/2025                                 12.15
 
       (m) Communication;
 
-      (n)   Crisis intervention;
+      (n) Crisis intervention;
 
-      (o)   Program administration and service delivery;
+      (o) Program administration and service delivery;
 
-      (p)   Practices and procedures of state and local social service agencies; and
+      (p) Practices and procedures of state and local social service agencies; and
 
-      (q)   Safety issues for mediators.
+      (q) Safety issues for mediators.
 
 (3)   Continuing education shall be conducted by an individual or group qualified by
       practical or academic experience. For purposes of this section, an hour is defined
       as 60 minutes of instructional time or activity and may be completed in a variety of
       formats, including but not limited to:
 
-      (a)   Attendance at a live lecture or seminar;
+      (a) Attendance at a live lecture or seminar;
 
-      (b)   Attendance at an audio or video playback of a lecture or seminar with a group
-            where the group discusses the materials presented;
+      (b) Attendance at an audio or video playback of a lecture or seminar with a group
+          where the group discusses the materials presented;
 
       (c)   Listening or viewing audio, video, or internet presentations;
 
-      (d)   Receiving supervision as part of a training mentorship;
+      (d) Receiving supervision as part of a training mentorship;
 
-      (e)   Formally debriefing mediation cases with mediator supervisors and
-            colleagues following the mediation;
+      (e) Formally debriefing mediation cases with mediator supervisors and
+          colleagues following the mediation;
 
       (f)   Lecturing or teaching in qualified continuing education courses; and
 
-      (g)   Reading, authoring, or editing written materials submitted for publication that
-            have significant intellectual or practical content directly related to the practice
-            of mediation.
+      (g) Reading, authoring, or editing written materials submitted for publication that
+          have significant intellectual or practical content directly related to the practice
+          of mediation.
 
 (4)   Continuing education classes should enhance the participant’s competence as a
-      mediator and provide opportunities for mediators to expand upon existing skills and
-      explore new areas of practice or interest. To the extent that the mediator’s prior
-      training and experience do not include the topics listed above, the mediator should
-      emphasize those listed areas relevant to the mediator’s practice.
-
-UTCR 8/1/2025                                12.16
+      mediator and provide opportunities for mediators to expand upon existing skills
+      and explore new areas of practice or interest. To the extent that the mediator’s
+      prior training and experience do not include the topics listed above, the mediator
+      should emphasize those listed areas relevant to the mediator’s practice.
 
 (5)   Where applicable, continuing education topics should be coordinated with,
       reported to, and approved by the determining authority of each court at which the
       mediator is an approved mediator and reported at least every two calendar years
       via the electronic Court-Connected Mediator Continuing Education Credit Form
-      available on the Oregon Judicial Department’s webpage or other reporting form
-      authorized by the appropriate determining authority.
 
-UTCR 8/1/2025                             12.17
+2026 UTCR                                   12.16
+
+   available on the Oregon Judicial Department’s webpage or other reporting form
+   authorized by the appropriate determining authority.
+
+2026 UTCR                             12.17
 
 CHAPTER 13—Arbitration
 
 13.010      APPLICATION OF CHAPTER
 
-(1)   This UTCR chapter applies to arbitration under ORS 36.400 to 36.425 and Acts
+(1)   This UTCR chapter applies to arbitration under ORS 36.400 to 36.425 and acts
       amendatory thereof but, except as therein provided, does not apply to any of the
       following:
 
-      (a)   Arbitration by private agreement.
+      (a) Arbitration by private agreement.
 
-      (b)   Arbitration under any other statute.
+      (b) Arbitration under any other statute.
 
       (c)   Matters exempt by ORS 36.400.
 
-      (d)   Any civil action exempt from arbitration by action of a presiding judge under
-            ORS 36.405.
+      (d) Any civil action exempt from arbitration by action of a presiding judge under
+          ORS 36.405.
 
 (2)   Notwithstanding subsection (1), each judicial district may adopt a Supplementary
       Local Rule (SLR) requiring arbitration proceedings under ORS 742.505 and
@@ -6473,12 +6387,11 @@ CHAPTER 13—Arbitration
       given to the arbitrator by these rules, all issues shall be determined by the court of
       jurisdiction.
 
-UTCR 8/1/2025                                  13.1
-(including out-of-cycle amendment of UTCR 13.090)
-
 (2)   Until a case is assigned to the arbitrator, Oregon Rules of Civil Procedure (ORCP)
       apply. After a case is assigned to an arbitrator, these arbitration rules apply except
-      where an arbitration rule states that a ORCP applies.
+      where an arbitration rule states that an ORCP applies.
+
+2026 UTCR                                   13.1
 
 (3)   Once a case is assigned to arbitration, all motions against the pleadings, all
       motions for discovery, and all similar pretrial motions not then resolved will be
@@ -6502,12 +6415,12 @@ UTCR 8/1/2025                                  13.1
       ORS 36.405(1)(b)) will be assigned to arbitration unless one of the following
       occurs:
 
-      (a)   The title of a pleading contains the words “CLAIM NOT SUBJECT TO
-            MANDATORY ARBITRATION” in compliance with subsection (3) of this rule.
+      (a) The title of a pleading contains the words “CLAIM NOT SUBJECT TO
+          MANDATORY ARBITRATION” in compliance with subsection (3) of this rule.
 
-      (b)   Any party files a notice, prior to the assignment to arbitration, that the case is
-            not subject to mandatory arbitration. The notice must state grounds sufficient
-            to exempt the case from mandatory arbitration.
+      (b) Any party files a notice, prior to the assignment to arbitration, that the case is
+          not subject to mandatory arbitration. The notice must state grounds sufficient
+          to exempt the case from mandatory arbitration.
 
       (c)   The court orders the case removed from mandatory arbitration under
             ORS 36.405(2).
@@ -6521,15 +6434,13 @@ UTCR 8/1/2025                                  13.1
       SUBJECT TO MANDATORY ARBITRATION.” When a party places the “NOT
       SUBJECT” language in the title of the pleading, the party gives notice to the court
       and other parties that the case is exempted from mandatory arbitration either
-
-UTCR 8/1/2025                                  13.2
-(including out-of-cycle amendment of UTCR 13.090)
-
       clearly by statute or under these rules. This language must not be in the title of a
       pleading for any other purpose. A party’s signature on pleadings containing such
       language constitutes the party’s certificate of such notice under ORCP 17. In all
       other instances, the party will place the language in the title indicating the case is
       subject to mandatory arbitration.
+
+2026 UTCR                                    13.2
 
 13.070     EXEMPTION FROM ARBITRATION
 
@@ -6569,9 +6480,6 @@ from Arbitration.”
 
 (4)   As used in this rule, “attorney” does not include licensed paralegals.
 
-UTCR 8/1/2025                                  13.3
-(including out-of-cycle amendment of UTCR 13.090)
-
 13.100     AUTHORITY OF ARBITRATORS
 
 An arbitrator has the authority to do all of the following, but may exercise the authority
@@ -6580,6 +6488,9 @@ the assignment have been settled:
 
 (1)   Decide procedural issues arising before or during the arbitration hearing, except
       issues relating to arbitrability or the qualification of an arbitrator. The court may
+
+2026 UTCR                                    13.3
+
       entertain a challenge to the qualification of an arbitrator on grounds that could not
       be discovered prior to assignment of the arbitrator to the case.
 
@@ -6614,21 +6525,21 @@ the trial court administrator at the time of appointment:
       I solemnly affirm that I will faithfully and fairly hear and examine the matters in
       controversy and that I will make a just award to the best of my understanding.
 
-UTCR 8/1/2025                                  13.4
-(including out-of-cycle amendment of UTCR 13.090)
-
 13.120     COMPENSATION OF ARBITRATOR
 
 (1)   The arbitration commission shall establish a compensation schedule for arbitrators.
-      If the arbitrator suggests that extraordinary conditions justify a different fee, and the
-      parties concur, the fee may be adjusted accordingly. If the parties, or any of them,
-      do not concur, the arbitrator shall direct an inquiry to the court for determination of
-      the appropriate fee.
+      If the arbitrator suggests that extraordinary conditions justify a different fee, and
+      the parties concur, the fee may be adjusted accordingly. If the parties, or any of
+      them, do not concur, the arbitrator shall direct an inquiry to the court for
+      determination of the appropriate fee.
 
 (2)   Within 14 days of the appointment of the arbitrator, each party must tender to the
       arbitrator a pro rata share of the preliminary payment for the arbitrator. Any
       deposit in excess of the arbitrator’s actual fee will be refunded to the parties.
       Regardless of whether the arbitration hearing is conducted, the parties must pay a
+
+2026 UTCR                                    13.4
+
       proportionate share of the arbitrator’s fee. The arbitrator must submit to each party
       an itemized statement.
 
@@ -6663,9 +6574,6 @@ Neither an attorney nor a party may communicate with the arbitrator, regarding t
 merits of the case, except in the presence of, or on reasonable notice to, all other
 parties.
 
-UTCR 8/1/2025                                  13.5
-(including out-of-cycle amendment of UTCR 13.090)
-
 Except for Rules 1, 4.1 to 4.3, 4.5 to 4.10, and 5 of the Code of Judicial Conduct, all
 rules of professional conduct concerning bench and bar apply in the arbitration process.
 
@@ -6676,6 +6584,8 @@ all motions shall be determined by the arbitrator. The arbitrator shall balance 
 benefits of discovery against the burdens and expenses. The arbitrator shall consider
 the nature and complexity of the case, the amount of controversy, and the possibility of
 unfair surprise that may result if discovery is restricted.
+
+2026 UTCR                                     13.5
 
 13.150     SUBPOENA
 
@@ -6710,22 +6620,21 @@ hearing or for the production of documentary evidence at the hearing.
       process. The arbitrator is given the power to enforce the rules and will be required
       to maintain the schedule.
 
-UTCR 8/1/2025                                  13.6
-(including out-of-cycle amendment of UTCR 13.090)
-
-13.170      PREHEARING STATEMENT OF PROOF
+13.170     PREHEARING STATEMENT OF PROOF
 
 (1)   At least 14 days prior to the date of the arbitration hearing, each party must submit
       to the arbitrator and serve upon all other parties all the following:
 
-      (a)   A list of all exhibits to be offered showing or accompanied by a description of
-            the document and the name, address and telephone number of its author or
-            maker and complying with UTCR 13.190(2)(c). Each party, upon request,
-            must make any exhibits available for inspection and copying by other parties.
+      (a) A list of all exhibits to be offered showing or accompanied by a description of
+          the document and the name, address and telephone number of its author or
+          maker and complying with UTCR 13.190(2)(c). Each party, upon request,
+          must make any exhibits available for inspection and copying by other parties.
 
-      (b)   A list of witnesses the party intends to call at the arbitration hearing with their
-            addresses and telephone numbers and a statement of the matters about
-            which each witness will be called to testify.
+      (b) A list of witnesses the party intends to call at the arbitration hearing with their
+          addresses and telephone numbers and a statement of the matters about
+          which each witness will be called to testify.
+
+2026 UTCR                                    13.6
 
       (c)   An estimate as to the expected length of the hearing.
 
@@ -6743,10 +6652,10 @@ UTCR 8/1/2025                                  13.6
       reasonable control over the mode and order of interrogating witnesses and
       presenting evidence so as to do the following:
 
-      (a)   Make the interrogation and presentation effective for the ascertainment of the
-            facts.
+      (a) Make the interrogation and presentation effective for the ascertainment of the
+          facts.
 
-      (b)   Avoid needless consumption of time.
+      (b) Avoid needless consumption of time.
 
       (c)   Protect witnesses from harassment or undue embarrassment.
 
@@ -6759,29 +6668,28 @@ UTCR 8/1/2025                                  13.6
 (3)   The hearing may be recorded electronically or otherwise by any party or the
       arbitrator. The cost of such recording is not a recoverable item of cost.
 
-UTCR 8/1/2025                                  13.7
-(including out-of-cycle amendment of UTCR 13.090)
-
 13.190      CERTAIN DOCUMENTS ADMISSIBLE
 
 (1)   The documents listed in subsection (2) of this rule, if relevant, are admissible at an
       arbitration hearing, but only if:
 
-      (a)   The party offering the document has included in the prehearing statement of
-            proof a description of the document and the name, address and telephone
-            number of its author or maker, at least 14 days prior to the hearing; and
+      (a) The party offering the document has included in the prehearing statement of
+          proof a description of the document and the name, address and telephone
+          number of its author or maker, at least 14 days prior to the hearing; and
 
-      (b)   The party offering the document promptly has made available, after request,
-            to all other parties, all other documents from the same author or maker.
+      (b) The party offering the document promptly has made available, after request,
+          to all other parties, all other documents from the same author or maker.
+
+2026 UTCR                                    13.7
 
 (2)   The following documents are subject to this rule:
 
-      (a)   A bill, report, chart or record of a hospital, doctor, dentist, registered nurse,
-            licensed practical nurse, physical therapist, psychologist or other health care
-            provider on a letterhead or a printed bill.
+      (a) A bill, report, chart or record of a hospital, doctor, dentist, registered nurse,
+          licensed practical nurse, physical therapist, psychologist or other health care
+          provider on a letterhead or a printed bill.
 
-      (b)   A bill for drugs, medical appliances, or other related expenses on a letterhead
-            or a printed bill.
+      (b) A bill for drugs, medical appliances, or other related expenses on a letterhead
+          or a printed bill.
 
       (c)   A bill for, or an estimate of, property damage on a letterhead or a printed bill.
             In the case of an estimate, the party intending to offer the estimate must
@@ -6790,11 +6698,11 @@ UTCR 8/1/2025                                  13.7
             whether the estimated repairs were made in full or in part, attaching a copy to
             the receipted bill showing the items of repair and the amount paid.
 
-      (d)   A police, weather, wage loss, or traffic signal report or standard life
-            expectancy table.
+      (d) A police, weather, wage loss, or traffic signal report or standard life
+          expectancy table.
 
-      (e)   A photograph, x-ray, drawing, map, blueprint, or similar documentary
-            evidence.
+      (e) A photograph, x-ray, drawing, map, blueprint, or similar documentary
+          evidence.
 
       (f)   The written statement of any witnesses, including the written report of an
             expert witness which may include a statement of the expert’s qualifications,
@@ -6802,16 +6710,13 @@ UTCR 8/1/2025                                  13.7
             testifying in person, if it is made by affidavit or by declaration under penalty of
             perjury.
 
-      (g)   A document not specifically covered by any of the foregoing provisions, but
-            having equivalent circumstantial guarantees of trustworthiness, the admission
-            of which would serve the policies, purposes, and interests of justice.
+      (g) A document not specifically covered by any of the foregoing provisions, but
+          having equivalent circumstantial guarantees of trustworthiness, the admission
+          of which would serve the policies, purposes, and interests of justice.
 
 (3)   Any other party may subpoena the author or maker of a document admissible
       under this rule, at that party’s expense, and examine the author or maker as if
       under cross-examination.
-
-UTCR 8/1/2025                                  13.8
-(including out-of-cycle amendment of UTCR 13.090)
 
 13.200      ABSENCE OF PARTY AT HEARING
 
@@ -6821,6 +6726,8 @@ UTCR 8/1/2025                                  13.8
 
 (2)   If a defendant is absent, the arbitrator shall require the plaintiff to submit evidence
       sufficient to support an award.
+
+2026 UTCR                                     13.8
 
 (3)   In a case involving more than one defendant, the absence of a defendant does not
       preclude the arbitrator from assessing as part of the award damages against the
@@ -6842,16 +6749,16 @@ UTCR 8/1/2025                                  13.8
 
 (4)   The award must contain the caption of the case and all the following information:
 
-      (a)   The date of the hearing, if any.
+      (a) The date of the hearing, if any.
 
-      (b)   The prevailing party and the amount of relief awarded.
+      (b) The prevailing party and the amount of relief awarded.
 
       (c)   Whether any part of the award was based on the failure of any party to
             appear and the identity of that party.
 
-      (d)   The name and office address of the arbitrator.
+      (d) The name and office address of the arbitrator.
 
-      (e)   Provision for costs and for attorney fees where allowed under applicable law.
+      (e) Provision for costs and for attorney fees where allowed under applicable law.
 
       (f)   Interest in accordance with applicable law specifying the rate of interest and
             the date from which it accrues.
@@ -6860,9 +6767,6 @@ UTCR 8/1/2025                                  13.8
       send the award to the parties without filing with the court and shall establish
       procedures for determining attorney fees and costs.
 
-UTCR 8/1/2025                                  13.9
-(including out-of-cycle amendment of UTCR 13.090)
-
 (6)   In dissolution cases, the arbitrator shall send the award to the parties within 28
       days after the conclusion of the arbitration hearing and shall direct a party to
       prepare and submit a form of judgment. The arbitrator, upon request of any party,
@@ -6870,14 +6774,14 @@ UTCR 8/1/2025                                  13.9
       arbitrator shall then approve a form of judgment and file the award, along with the
       approved form of judgment, per UTCR 13.220.
 
-1988 Commentary:
+1988 Commentary: It is the intent of the UTCR Committee that UTCR 13.210(2) applies
+in dissolution cases.
 
-It is the intent of the Committee that UTCR 13.210(2) applies in dissolution cases.
+2026 UTCR                                    13.9
 
-1994 Commentary:
-
-The Committee intends that the arbitrator determine all costs to which the prevailing
-party may be entitled, including the prevailing fee and share of the arbitrator’s fee.
+1994 Commentary: The UTCR Committee intends that the arbitrator determine all costs
+to which the prevailing party may be entitled, including the prevailing fee and share of
+the arbitrator’s fee.
 
 13.220     FILING OF AN AWARD
 
@@ -6905,53 +6809,49 @@ If no request for trial de novo is filed within the time established by ORS 36.4
 judgment shall be prepared based on the arbitration decision and award and submitted
 to the court to be entered.
 
-UTCR 8/1/2025                                 13.10
-(including out-of-cycle amendment of UTCR 13.090)
-
-13.250      REQUEST FOR TRIAL DE NOVO
+13.250     REQUEST FOR TRIAL DE NOVO
 
 (1)   A party who qualifies under ORS 36.425(2) may obtain a trial de novo on the case
-      determined by completing the service, filing, payment of trial or jury fee and deposit
-      as required under ORS 36.425(2).
+      determined by completing the service, filing, payment of trial or jury fee and
+      deposit as required under ORS 36.425(2).
 
 (2)   In addition to the provisions under ORS 36.425 relating to a trial de novo, the
       following provisions apply:
 
-      (a)   In addition to filing a written notice of appeal and request for trial de novo with
-            the trial court administrator, the party must serve on the parties a copy of the
-            written notice of appeal and request for a trial de novo filed with the trial court
-            administrator, and proof of such service must be filed with the trial court
-            administrator.
+      (a) In addition to filing a written notice of appeal and request for trial de novo with
+          the trial court administrator, the party must serve on the parties a copy of the
+          written notice of appeal and request for a trial de novo filed with the trial court
+          administrator, and proof of such service must be filed with the trial court
+          administrator.
 
-      (b)   When cases are consolidated for arbitration and a party has filed an appeal
-            from the arbitration award in one or more of the consolidated cases, any other
-            party who otherwise qualifies under ORS 36.425(2) may serve and file with
-            the trial court administrator a request for trial de novo, with proof of service on
-            all other parties, within 20 days from the filing of the arbitration award or
-            within two judicial days after the service of the initial written request for trial de
-            novo, notwithstanding the lapse of 20 days from the filing of the arbitration
-            award.
+2026 UTCR                                    13.10
 
-      (c)   If the trial de novo request is withdrawn, or abandoned, such appealing party
-            must obtain permission of the court or there must be a stipulation of all parties
-            to the abandonment of the appeal and the terms thereof.
+     (b) When cases are consolidated for arbitration and a party has filed an appeal
+         from the arbitration award in one or more of the consolidated cases, any other
+         party who otherwise qualifies under ORS 36.425(2) may serve and file with
+         the trial court administrator a request for trial de novo, with proof of service on
+         all other parties, within 20 days from the filing of the arbitration award or
+         within two judicial days after the service of the initial written request for trial de
+         novo, notwithstanding the lapse of 20 days from the filing of the arbitration
+         award.
 
-      (d)   Cross appeal is not necessary to preserve issues raised in a counterclaim,
-            because the trial de novo encompasses all claims raised by any party in the
-            particular case appealed.
+     (c)   If the trial de novo request is withdrawn, or abandoned, such appealing party
+           must obtain permission of the court or there must be a stipulation of all parties
+           to the abandonment of the appeal and the terms thereof.
 
-      (e)   The court may assess statutory costs against a party who withdraws a
-            request for trial de novo.
+     (d) Cross appeal is not necessary to preserve issues raised in a counterclaim,
+         because the trial de novo encompasses all claims raised by any party in the
+         particular case appealed.
 
-13.260      PROCEDURE AT TRIAL DE NOVO
+     (e) The court may assess statutory costs against a party who withdraws a
+         request for trial de novo.
+
+13.260     PROCEDURE AT TRIAL DE NOVO
 
 The trial court administrator must seal any award if a trial de novo is requested. Neither
 judge nor jury will be informed of the arbitration result. The sealed arbitration award will
 not be opened until after the verdict is received and filed in a jury trial or until after the
 judge has rendered a decision in a court trial.
-
-UTCR 8/1/2025                                 13.11
-(including out-of-cycle amendment of UTCR 13.090)
 
 13.280     TRIAL DOCKET
 
@@ -6964,14 +6864,13 @@ of the court, the docket position should be modified.
 Cases assigned to arbitration or the pendency of an arbitration hearing does not
 exclude a case from participating in a court pretrial settlement conference.
 
-UTCR 8/1/2025                                 13.12
-(including out-of-cycle amendment of UTCR 13.090)
+2026 UTCR                                   13.11
 
 CHAPTER 14—Reference Judges
 
-This chapter reserved for future use.
+This chapter is reserved for future use.
 
-UTCR 8/1/2025                           14.1
+2026 UTCR                                  14.1
 
 CHAPTER 15—Small Claims
 
@@ -6980,31 +6879,32 @@ CHAPTER 15—Small Claims
 (1)   The following small claims documents shall be accepted, when the proper fee is
       tendered, by all judicial districts that accept small claims filings:
 
-      (a)   Small Claim and Notice of Small Claim substantially in the form of the
-            corresponding document made available to the public on
-            www.courts.oregon.gov/forms, to commence a small claims action pursuant
-            to ORS 46.425 and 46.445 or 30.642 – 30.650. In an action by an inmate,
-            the inmate must include the inmate’s identification number in the caption.
+      (a) Small Claim and Notice of Small Claim substantially in the form of the
+          corresponding document made available to the public on
+          www.courts.oregon.gov/forms, to commence a small claims action pursuant
+          to ORS 46.425 and 46.445 or ORS 30.642 to 30.650. In an action by an
+          inmate, the inmate must include the inmate’s identification number in the
+          caption.
 
-      (b)   Motion for Default Judgment and Defendant Status Declaration substantially
-            in the form of the corresponding document made available to the public on
-            www.courts.oregon.gov/forms, to request a default judgment pursuant to
-            ORS 46.475(2).
+      (b) Motion for Default Judgment and Defendant Status Declaration substantially
+          in the form of the corresponding document made available to the public on
+          www.courts.oregon.gov/forms, to request a default judgment pursuant to
+          ORS 46.475(2).
 
       (c)   Declaration of Noncompliance and Request for Judgment substantially in the
             form of the corresponding document made available to the public on
             www.courts.oregon.gov/forms, to request a judgment for failure to comply
             with a Small Claims Agreement.
 
-      (d)   Small Claims Judgment and Money Award substantially in the form of the
-            corresponding document made available to the public on
-            www.courts.oregon.gov/forms, as a form for use to enter judgment in a small
-            claims action under ORS 46.475(2), 46.485, and 46.488.
+      (d) Small Claims Judgment and Money Award substantially in the form of the
+          corresponding document made available to the public on
+          www.courts.oregon.gov/forms, as a form for use to enter judgment in a small
+          claims action under ORS 46.475(2), 46.485, and 46.488.
 
-      (e)   Defendant’s Response substantially in the form of the corresponding
-            document made available to the public on www.courts.oregon.gov/forms, as a
-            form for use to respond to a claim and notice of claim in a small claims action
-            pursuant to ORS 46.455.
+      (e) Defendant’s Response substantially in the form of the corresponding
+          document made available to the public on www.courts.oregon.gov/forms, as a
+          form for use to respond to a claim and notice of claim in a small claims action
+          pursuant to ORS 46.455.
 
       (f)   Small Claims Agreement substantially in the form of the corresponding
             document made available to the public on www.courts.oregon.gov/forms, as a
@@ -7019,8 +6919,7 @@ CHAPTER 15—Small Claims
 (1)   After service is made, the serving party must forthwith file the return or acceptance
       of service with the trial court administrator.
 
-UTCR 8/1/2025                                  15.1
-(including out-of-cycle amendment of UTCR 15.020)
+2026 UTCR                                  15.1
 
 (2)   If no return or acceptance of service is filed by the 63rd day after the filing of the
       complaint, the court may dismiss the case for want of prosecution.
@@ -7030,7 +6929,7 @@ UTCR 8/1/2025                                  15.1
       nonappearing defendant for want of prosecution unless the plaintiff has applied for
       a default judgment.
 
-15.030     CONSUMER DEBT COLLECTION – SMALL CLAIMS
+15.030     CONSUMER DEBT COLLECTION—SMALL CLAIMS
 
 (1)   If a small claims action qualifies as a debt-buyer collection action under
       UTCR 5.180(2)(a), then the requirements set out in UTCR 5.180(2) apply.
@@ -7038,76 +6937,110 @@ UTCR 8/1/2025                                  15.1
 (2)   If a small claims action qualifies as a consumer debt collection action under
       UTCR 5.180(3)(a), then the requirement set out in UTCR 5.180(3)(b) applies.
 
-UTCR 8/1/2025                                  15.2
-(including out-of-cycle amendment of UTCR 15.020)
+2026 UTCR                                    15.2
 
 CHAPTER 16—Violations
 
-This chapter reserved for future use.
+This chapter is reserved for future use.
 
-UTCR 8/1/2025                           16.1
+2026 UTCR                                  16.1
 
 CHAPTER 17—Local Parking Violations
 
-REPORTER’S NOTE: UTCR 17.010 was repealed out-of-cycle by Chief Justice Order
-No. 05-032, dated July 29, 2005, effective immediately.
+17.010   ELECTRONIC FILING OF PARKING COMPLAINTS (Repealed)
 
-UTCR 8/1/2025                        17.1
+Reporter’s Note: UTCR 17.010 was repealed out-of-cycle by Chief Justice Order No.
+05-032, dated July 29, 2005, effective immediately.
+
+2026 UTCR                              17.1
 
 CHAPTER 18—Forcible Entry and Detainer (FED) Actions
 
-This chapter reserved for future use.
+18.010     DEFINITION
 
-UTCR 8/1/2025                           18.1
+For purposes of this rule, “eviction action” means a forcible entry and detainer action
+that is brought under ORS chapter 90.
+
+18.020     CAPTION
+
+In the caption of a complaint filed in an eviction action, the plaintiff must indicate if the
+case is subject to ORS chapter 90 in substantially the following form:
+
+“[ ] Subject to the Residential Landlord and Tenant Act.”
+
+18.030     FORM OF COMPLAINT
+
+(1)   The plaintiff must indicate in the complaint if the case is subject to ORS chapter 90.
+
+(2)   A complaint in an eviction action that is subject to ORS chapter 90 must be in
+      substantially the form provided at www.courts.oregon.gov/forms.
+
+18.040     FORM OF ORDER OR JUDGMENT
+
+(1)   Any proposed order or judgment submitted to the court must include a finding as to
+      whether the action is subject to ORS chapter 90, in substantially the following form:
+
+      “[ ] This action is subject to the Residential Landlord and Tenant Act.”
+
+(2)   If multiple defendants are named in an action, the judgment must clearly describe
+      the judgment rendered as to each defendant.
+
+(3)   A judgment for forcible entry and detainer in an eviction action subject to ORS
+      chapter 90 must be in substantially the form provided at
+      www.courts.oregon.gov/forms.
+
+2026 UTCR                                    18.1
 
 CHAPTER 19—Contempt Proceedings
 
-NOTE: The rules in UTCR chapter 19 were adopted pursuant to ORS 33.145 by the
-Oregon Supreme Court. They were originally adopted as Temporary Oregon Contempt
-Rules (TOCR) by the Supreme Court on the 27th of September 1991, by Supreme
-Court Order No. 91-078. Although not originally adopted as UTCR, these rules were
-amended by the Supreme Court and added to the UTCR effective August 1, 1993, by
-Supreme Court Order No. 93-035. Even though added to the UTCR for purposes of
-citation, comment, and proposed changes, the rules in this UTCR chapter will continue
-to be changed only by action of the Supreme Court as provided under ORS 33.145.
+Reporter’s Note: The rules in UTCR chapter 19 were adopted pursuant to ORS 33.145
+by the Oregon Supreme Court. They were originally adopted as Temporary Oregon
+Contempt Rules (TOCR) by the Supreme Court on the 27th of September 1991, by
+Supreme Court Order No. 91-078. Although not originally adopted as UTCR, these
+rules were amended by the Supreme Court and added to the UTCR effective August 1,
+1993, by Supreme Court Order No. 93-035. Even though added to the UTCR for
+purposes of citation, comment, and proposed changes, the rules in this UTCR chapter
+will continue to be changed only by action of the Supreme Court as provided under
+ORS 33.145.
 
-19.010      SCOPE, CONSTRUCTION, APPLICATION
+19.010     SCOPE, CONSTRUCTION, APPLICATION
 
 (1)   The rules in this UTCR chapter govern contempt proceedings under ORS 33.015
       to 33.155 and are intended to promote efficient and fair resolution of contempt
-      proceedings. The rules in this chapter will be changed only by action of the entire
-      Supreme Court.
+      proceedings. Only the Oregon Supreme Court has authority to approve any
+      change to the rules in this chapter.
 
 (2)   The rules in this chapter do not preclude courts from exercising their inherent
       authority in contempt proceedings over matters not covered by rule or statute, so
       long as that exercise fosters efficient and fair resolution of the matter.
 
-19.020      INITIATING INSTRUMENT REQUIREMENTS AND MAXIMUM SANCTIONS
+19.020     INITIATING INSTRUMENT REQUIREMENTS AND MAXIMUM SANCTIONS
 
 (1)   In addition to any other requirements for initiating instruments, a complaint in a
       contempt proceeding under ORS 33.055 (remedial) or an accusatory instrument in
       a contempt proceeding under ORS 33.065 (punitive) must state or include, as
       applicable:
 
-      (a)   In the caption:
+      (a) In the caption:
 
-            (i)    The party seeking remedial or punitive sanctions must be designated as
-                   the plaintiff and the alleged contemnor must be designated as the
-                   defendant;
+           (i)    The party seeking remedial or punitive sanctions must be designated as
+                  the plaintiff, and the alleged contemnor must be designated as the
+                  defendant;
 
-            (ii)   The word “remedial” or “punitive,” as appropriate, and the words
-                   “violation of restraining order,” if appropriate; and
+           (ii)   The word “remedial” or “punitive,” as applicable, and the words “violation
+                  of restraining order,” as applicable; and
 
-            (iii) If arising from an existing circuit court case, the words “Related to [Court
-                  Name] Case No. [Case Number].”
+           (iii) If arising from an existing circuit court case, the words “Related to [Court
+                 Name] Case No. [Case Number].”
 
-      (b)   In the first paragraph:
+2026 UTCR                                      19.1
+(including out-of-cycle amendments to UTCR 19.010, 19.020, and 19.050)
+
+      (b) In the first paragraph:
 
             If arising from an existing circuit court case or from any other existing court
             case or agency proceeding, the court or agency name, the case or
             proceeding name and number, and the nature of that case.
-
-UTCR 8/1/2025                                19.1
 
       (c)   In the instrument or the body of the complaint:
 
@@ -7119,9 +7052,9 @@ UTCR 8/1/2025                                19.1
             (iii) If the party is seeking remedial sanctions, a notice substantially in the
                   form set out at ORCP 7.
 
-      (d)   If the party filing the initiating instrument is seeking a sanction of confinement,
-            the instrument or the body of the instrument must include a statement that
-            such sanction is being sought.
+      (d) If the party filing the initiating instrument is seeking a sanction of confinement,
+          the instrument or the body of the instrument must include a statement that
+          such sanction is being sought.
 
 (2)   Maximum Sanction Imposed. The court shall not impose a sanction greater than
       the sanction sought. A punitive sanction is presumed greater than a remedial
@@ -7141,12 +7074,15 @@ for punitive sanctions under ORS 33.065.
       rules in this chapter govern contempt proceedings under ORS 33.015 to 33.155.
       Except as otherwise provided in this chapter:
 
-      (a)   Oregon Rules of Civil Procedure (ORCP) and Oregon Rules of Appellate
-            Procedure (ORAP) apply respectively to original and appellate contempt
-            proceedings for remedial sanctions under ORS 33.055;
+      (a) Oregon Rules of Civil Procedure (ORCP) and Oregon Rules of Appellate
+          Procedure (ORAP) apply respectively to original and appellate contempt
+          proceedings for remedial sanctions under ORS 33.055;
 
-      (b)   UTCR that govern civil proceedings apply to original proceedings for remedial
-            sanctions under ORS 33.055;
+      (b) UTCR that govern civil proceedings apply to original proceedings for remedial
+          sanctions under ORS 33.055;
+
+2026 UTCR                                      19.2
+(including out-of-cycle amendments to UTCR 19.010, 19.020, and 19.050)
 
       (c)   UTCR and ORAP that govern criminal proceedings apply respectively to
             original and appellate contempt proceedings for punitive sanctions under
@@ -7156,17 +7092,15 @@ for punitive sanctions under ORS 33.065.
       sanctions, a court may determine that a specific rule of procedure would not foster
       the fair and efficient resolution of the contempt proceeding.
 
-UTCR 8/1/2025                                19.2
+      (a) When a court makes that determination, it may modify the specific rule or
+          adopt a different rule for all or part of the proceeding, so long as the modified
+          or new rule fosters the fair and efficient resolution of the proceeding. Under
+          this rule, the court may increase or decrease time limits or may limit or
+          exclude responsive pleadings, or both, and may also modify other rule
+          provisions.
 
-      (a)   When a court makes that determination, it may modify the specific rule or
-            adopt a different rule for all or part of the proceeding, so long as the modified
-            or new rule fosters the fair and efficient resolution of the proceeding. Under
-            this rule, the court may increase or decrease time limits or may limit or
-            exclude responsive pleadings, or both, and may also modify other rule
-            provisions.
-
-      (b)   The court must give all parties to the proceeding notice that describes the
-            modified or new rule. The notice must be in writing or on the record or both.
+      (b) The court must give all parties to the proceeding notice that describes the
+          modified or new rule. The notice must be in writing or on the record or both.
 
 19.050      EXCEPTIONS TO AND LIMITATIONS ON APPLICABLE ORCP IN
             REMEDIAL PROCEEDINGS
@@ -7177,33 +7111,51 @@ Notwithstanding UTCR 19.040, in contempt proceedings for remedial sanctions:
       the contempt matter, only the following claims may be joined with a contempt
       claim:
 
-      (a)   Claims that arise out of the order or judgment that the contemnor allegedly
-            violated;
+      (a) Claims that arise out of the order or judgment that the contempt defendant
+          allegedly violated;
 
-      (b)   Claims that involve facts and issues that would necessarily be determined in
-            the contempt proceeding; and
+      (b) Claims that involve facts and issues that would necessarily be determined in
+          the contempt proceeding; and
 
       (c)   Other claims for contempt arising out of a related matter.
 
-(2)   ORCP references to “complaint” include the initiating instrument in a contempt
-      proceeding.
+(2)   ORCP references to “complaint” include the contempt complaint, except as
+      otherwise provided in ORS 33.055 or in this chapter.
 
-(3)   ORCP applicable to juries and jury trials apply only when a statute or constitution
-      provides a specific right to jury trial in a contempt proceeding and a party claims
-      that right.
+(3)   The complaint must include the following documents as attachments:
+
+      (a) The underlying order or judgment that is the basis for the contempt allegation;
+
+      (b) A declaration or affidavit made under penalty of perjury and based on
+          personal knowledge that sets forth the specific acts alleged to constitute
+          willful disobedience of, resistance to, or obstruction of the court’s authority,
+          process, orders, or judgments under ORS 33.015(2)(b); and
+
+2026 UTCR                                      19.3
+(including out-of-cycle amendments to UTCR 19.010, 19.020, and 19.050)
+
+      (c)   If the contempt defendant was served with the underlying order or judgment,
+            proof of service of that document on the contempt defendant.
 
 (4)   A party may amend a pleading only on motion and with the court’s approval.
 
-(5)   The following ORCP do not apply: 3, 5, 21 C, 21 D, 21 E, 23 A, 24 A, 24 B, 25 A,
-      32, 54 A(1), 54 E, 66, 73, 81 A, 81 C, 82 A(3), 84, and 85.
+(5)   ORCP applicable to juries and jury trials apply only when a statute or constitution
+      provides a specific right to jury trial in a contempt proceeding and a party claims
+      that right.
 
-UTCR 8/1/2025                                19.3
+(6)   The following ORCP do not apply: 3, 5, 19, 21 C, 21 D, 21 E, 23 A, 24 A, 24 B, 25
+      A, 32, 54 A(1), 54 E, 66, 73, 81 A, 81 C, 82 A(3), 84, and 85. In addition, the
+      requirement in ORCP 69 for a filed motion and affidavit or declaration is
+      inapplicable.
+
+2026 UTCR                                      19.4
+(including out-of-cycle amendments to UTCR 19.010, 19.020, and 19.050)
 
 CHAPTER 20—Voluntary Arbitration
 
-This chapter reserved for future use.
+This chapter is reserved for future use.
 
-UTCR 8/1/2025                           20.1
+2026 UTCR                                  20.1
 
 CHAPTER 21—Filing and Service by Electronic Means; Electronic Files of
 the Court
@@ -7250,8 +7202,7 @@ The following definitions apply to this chapter:
       system through the Oregon Judicial Department’s website
       (www.courts.oregon.gov/services/online/Pages/iforms.aspx).
 
-UTCR 8/1/2025                                  21.1
-(including out-of-cycle amendment of UTCR 21.020, 21.070, and 21.140)
+2026 UTCR                                   21.1
 
 21.020      LOCAL RULES OF COURT NOT PERMITTED
 
@@ -7265,44 +7216,43 @@ and service of documents pursuant to such a CJO.
 
 (1)   Authorized Filers
 
-      (a)   Any person who completes an online registration form and obtains a login
-            under subsection (b) of this section is an authorized filer in the electronic filing
-            system.
+      (a) Any person who completes an online registration form and obtains a login
+          under subsection (b) of this section is an authorized filer in the electronic filing
+          system.
 
-      (b)   A filer must complete an online registration form to request a login for access
-            to the electronic filing system and must execute a user agreement. The filer
-            must provide information sufficient to establish the filer’s technical capacity to
-            send and receive electronic filings and court notices. On receipt of the
-            required information, the electronic filing system will send an email to the filer
-            with an activation link and login information.
+      (b) A filer must complete an online registration form to request a login for access
+          to the electronic filing system and must execute a user agreement. The filer
+          must provide information sufficient to establish the filer’s technical capacity to
+          send and receive electronic filings and court notices. On receipt of the
+          required information, the electronic filing system will send an email to the filer
+          with an activation link and login information.
 
 (2)   Conditions of Electronic Filing. To have access to the electronic filing system,
       each filer agrees to, and must:
 
-      (a)   Register for access to the electronic filing system;
+      (a) Register for access to the electronic filing system;
 
-      (b)   Comply with the registration conditions when using the electronic filing
-            system;
+      (b) Comply with the registration conditions when using the electronic filing
+          system;
 
       (c)   Maintain one or more operative email addresses at which the filer agrees to
             accept email notifications from the electronic filing system and electronic
             service of documents, provided that the filer has consented to electronic
             service in an action as provided in UTCR 21.100(2); and
 
-      (d)   Furnish required information for case processing.
+      (d) Furnish required information for case processing.
 
 21.040      FORMAT OF DOCUMENTS TO BE FILED ELECTRONICALLY
 
 (1)   A document submitted electronically to the court must be in the form of a Portable
       Document Format (PDF) or a Portable Document Format/A (PDF/A) file that does
-      not exceed 25 megabytes. A document that exceeds the size limit must be broken
-      down and submitted as separate files that do not exceed 25 megabytes each. A
+      not exceed 50 megabytes. A document that exceeds the size limit must be broken
+      down and submitted as separate files that do not exceed 50 megabytes each. A
       filer submitting separate files under this section must include in the Filing
-
-UTCR 8/1/2025                                  21.2
-(including out-of-cycle amendment of UTCR 21.020, 21.070, and 21.140)
-
       Comments field for each submission a description that clearly identifies the part of
+
+2026 UTCR                                    21.2
+
       the document that the file represents, for example, “Motion for Summary
       Judgment, part 1 of 2.”
 
@@ -7311,30 +7261,30 @@ UTCR 8/1/2025                                  21.2
       documentary exhibit, an affidavit, a declaration, a certificate of service, or another
       document, the electronic filing must be submitted as a unified single PDF file,
       rather than as separate electronically filed documents, to the extent practicable.
-      An electronic filing submitted under this section that exceeds 25 megabytes must
+      An electronic filing submitted under this section that exceeds 50 megabytes must
       comply with section (1) of this rule.
 
-      (a)   If an electronic filing consists of a motion or similar document and a
-            corresponding proposed order, judgment, or any other document that requires
-            court signature, the filer must submit the document requiring court signature
-            through the eFiling system as a separate electronically filed document from
-            the motion. A filer submitting separate documents under this subsection must
-            include in the Filing Comments field for each submission a description that
-            clearly identifies the filing, for example, “Motion for Summary Judgment” and
-            “Proposed Order Granting Motion for Summary Judgment.”
+      (a) If an electronic filing consists of a motion or similar document and a
+          corresponding proposed order, judgment, or any other document that
+          requires court signature, the filer must submit the document requiring court
+          signature through the eFiling system as a separate electronically filed
+          document from the motion. A filer submitting separate documents under this
+          subsection must include in the Filing Comments field for each submission a
+          description that clearly identifies the filing, for example, “Motion for Summary
+          Judgment” and “Proposed Order Granting Motion for Summary Judgment.”
 
-      (b)   If an electronic filing is filed in a case that is not confidential by statute or rule,
-            but includes an incorporated document that is confidential or otherwise
-            exempt from disclosure, the filer must submit the incorporated document
-            through the eFiling system as a separate electronically filed document. When
-            submitting a confidential document through the eFiling system under this
-            subsection, a filer must designate the document as confidential. A filer
-            submitting separate documents under this subsection must include in the
-            Filing Comments field for each submission a description that clearly identifies
-            the filing, for example, “Motion for Stay” and “Confidential Attachment to
-            Motion for Stay.” A filer otherwise eFiling any confidential document, or any
-            document in a case that is confidential by statute or rule, also must comply
-            with UTCR 21.070(6) and (7).
+      (b) If an electronic filing is filed in a case that is not confidential by statute or rule,
+          but includes an incorporated document that is confidential or otherwise
+          exempt from disclosure, the filer must submit the incorporated document
+          through the eFiling system as a separate electronically filed document. When
+          submitting a confidential document through the eFiling system under this
+          subsection, a filer must designate the document as confidential. A filer
+          submitting separate documents under this subsection must include in the
+          Filing Comments field for each submission a description that clearly identifies
+          the filing, for example, “Motion for Stay” and “Confidential Attachment to
+          Motion for Stay.” A filer otherwise eFiling any confidential document, or any
+          document in a case that is confidential by statute or rule, also must comply
+          with UTCR 21.070(6) and (7).
 
       (c)   The reference in section (2) to an affidavit and a declaration applies to only an
             affidavit or a declaration that is an incorporated document.
@@ -7346,19 +7296,18 @@ UTCR 8/1/2025                                  21.2
 (4)   When submitting an electronic filing that creates a new case or adds a party to an
       existing case,
 
-      (a)   A filer must enter into the “Add Party” screen the names of all known parties
-            or all parties being added; and
+      (a) A filer must enter into the “Add Party” screen the names of all known parties
+          or all parties being added; and
 
-UTCR 8/1/2025                                  21.3
-(including out-of-cycle amendment of UTCR 21.020, 21.070, and 21.140)
+      (b) A filer must enter party names in proper case, for example, “John Doe” and
+          not “JOHN DOE.”
 
-      (b)   A filer must enter party names in proper case, for example, “John Doe” and
-            not “JOHN DOE.”
+2026 UTCR                                     21.3
 
 (5)   The court may reject submitted documents that do not comply with these
       provisions as provided in UTCR 21.080(5).
 
-21.050      PAYMENT OF FEES
+21.050     PAYMENT OF FEES
 
 (1)   Payment Due on Filing. A filer must pay the filing fees for filing a document
       electronically at the time of electronic filing.
@@ -7370,16 +7319,16 @@ UTCR 8/1/2025                                  21.3
       of a required fee. The document will not be accepted for filing unless the court
       grants the fee waiver or deferral, or the required fee is paid.
 
-21.060      FILES OF THE COURT
+21.060     FILES OF THE COURT
 
 (1)   Electronic Filing
 
-      (a)   The electronic filing of a document is accomplished when a filer submits a
-            document electronically to the court, the electronic filing system receives the
-            document, and the court accepts the document for filing.
+      (a) The electronic filing of a document is accomplished when a filer submits a
+          document electronically to the court, the electronic filing system receives the
+          document, and the court accepts the document for filing.
 
-      (b)   When the court accepts the electronic document for filing, the electronic
-            document constitutes the court’s record of the document.
+      (b) When the court accepts the electronic document for filing, the electronic
+          document constitutes the court’s record of the document.
 
 (2)   Converting a Conventional Filing into an Electronic Format. The court may digitize,
       microfilm, record, scan, or otherwise reproduce a document that is filed
@@ -7391,27 +7340,26 @@ UTCR 8/1/2025                                  21.3
 (3)   Register of Actions. The following apply whether or not a document is
       electronically filed with the court:
 
-      (a)   For the purpose of ORS 7.020(1) and (2), the date that a document was filed
-            displays in the date column of the register of actions for the case in the court’s
-            electronic case management system.
+      (a) For the purpose of ORS 7.020(1) and (2), the date that a document was filed
+          displays in the date column of the register of actions for the case in the
+          court’s electronic case management system.
 
-      (b)   For the purpose of ORS 7.020(2), entry occurs on the date an event is
-            created in the register of actions.
+      (b) For the purpose of ORS 7.020(2), entry occurs on the date an event is
+          created in the register of actions.
 
-UTCR 8/1/2025                                  21.4
-(including out-of-cycle amendment of UTCR 21.020, 21.070, and 21.140)
+2026 UTCR                                  21.4
 
 21.070      SPECIAL FILING REQUIREMENTS
 
 (1)   Courtesy Copies and Other Copies
 
-      (a)   The court may require that a filer submit, in the manner and time specified by
-            the court, a copy of the document that was filed electronically and a copy of
-            the submission or acceptance email from the electronic filing system.
+      (a) The court may require that a filer submit, in the manner and time specified by
+          the court, a copy of the document that was filed electronically and a copy of
+          the submission or acceptance email from the electronic filing system.
 
-      (b)   When a filer submits a document for conventional filing or electronic filing, the
-            filer need not submit for filing additional copies of that document unless
-            otherwise required by the court.
+      (b) When a filer submits a document for conventional filing or electronic filing, the
+          filer need not submit for filing additional copies of that document unless
+          otherwise required by the court.
 
 (2)   Court Order Requiring Electronic Filing and Electronic Service. Except for any
       document that requires service under ORCP 7 or that requires personal service,
@@ -7423,101 +7371,99 @@ UTCR 8/1/2025                                  21.4
 (3)   Documents that Must be Filed Conventionally. The following documents must be
       filed conventionally, except as provided in subsection (8) of this rule:
 
-      (a)   An accusatory instrument that initiates a criminal action, except as otherwise
-            provided by ORS 133.073.
+      (a) An accusatory instrument that initiates a criminal action, except as otherwise
+          provided by ORS 133.073.
 
-      (b)   A petition that initiates a juvenile delinquency proceeding under
-            ORS 419C.250.
+      (b) A petition that initiates a juvenile delinquency proceeding under
+          ORS 419C.250.
 
       (c)   A document that initiates an extradition proceeding under ORS 133.743 to
             133.857.
 
-      (d)   An initiating instrument in a contempt proceeding seeking either remedial
-            sanctions under ORS 33.055 or punitive sanctions under ORS 33.065,
-            including documentation supporting that instrument.
+      (d) An initiating instrument in a contempt proceeding seeking either remedial
+          sanctions under ORS 33.055 or punitive sanctions under ORS 33.065,
+          including documentation supporting that instrument.
 
-      (e)   A notice of appeal from a justice court or municipal court judgment under
-            ORS 138.057 or ORS 157.020(1), a justice court order under
-            ORS 157.020(2), or a municipal court conviction under ORS 221.359.
+      (e) A notice of appeal from a justice court or municipal court judgment under
+          ORS 138.057 or ORS 157.020(1), a justice court order under
+          ORS 157.020(2), or a municipal court conviction under ORS 221.359.
 
       (f)   A foreign subpoena, with an accompanying original subpoena and two
             copies, submitted under UTCR 5.140(1).
 
-      (g)   A document filed under seal or subject to in camera inspection, including a
-            motion requesting that a simultaneously filed document be filed under seal or
-            subject to in camera inspection, except that a document may be electronically
-            filed in an adoption case.
+      (g) A document filed under seal or subject to in camera inspection, including a
+          motion requesting that a simultaneously filed document be filed under seal or
+          subject to in camera inspection, except that a document may be electronically
+          filed in an adoption case.
 
-UTCR 8/1/2025                                  21.5
-(including out-of-cycle amendment of UTCR 21.020, 21.070, and 21.140)
+2026 UTCR                                  21.5
 
-     (h)   Except as provided in UTCR 21.090(4), a document that is required by law to
-           be filed in original form, such as, but not limited to, an original will, a certified
-           document, or a document under official seal.
+   (h) Except as provided in UTCR 21.090(4), a document that is required by law to
+       be filed in original form, such as, but not limited to, an original will, a certified
+       document, or a document under official seal.
 
-           (i)    If applicable law requires an original document to be filed simultaneously
-                  with another document that is electronically filed, the filer must
-                  electronically file an image of the original document with the other
-                  electronically filed document and then conventionally file the original
-                  document within seven business days after submitting the electronic
-                  filing. An original document conventionally filed under this paragraph is
-                  deemed filed on the date of filing of the electronically filed image of the
-                  same document.
+         (i)    If applicable law requires an original document to be filed simultaneously
+                with another document that is electronically filed, the filer must
+                electronically file an image of the original document with the other
+                electronically filed document and then conventionally file the original
+                document within seven business days after submitting the electronic
+                filing. An original document conventionally filed under this paragraph is
+                deemed filed on the date of filing of the electronically filed image of the
+                same document.
 
-           (ii)   If the filer elects to electronically file an image of an original document as
-                  set out in paragraph (h)(i) of this subsection, the filer must include in the
-                  Filing Comments field a statement that the electronic filing submission
-                  includes an image of an original document and that the filer will
-                  conventionally file the original document within seven business days.
+         (ii)   If the filer elects to electronically file an image of an original document as
+                set out in paragraph (h)(i) of this subsection, the filer must include in the
+                Filing Comments field a statement that the electronic filing submission
+                includes an image of an original document and that the filer will
+                conventionally file the original document within seven business days.
 
-           (iii) If the filer elects to electronically file an image of an original document as
-                 set out in paragraph (h)(i) of this subsection, when conventionally filing
-                 the original document, the filer must include a notification to the court
-                 that the image was previously electronically filed.
+         (iii) If the filer elects to electronically file an image of an original document as
+               set out in paragraph (h)(i) of this subsection, when conventionally filing
+               the original document, the filer must include a notification to the court
+               that the image was previously electronically filed.
 
-     (i)   A negotiable instrument tendered under UTCR 2.060 for entry of notation of
-           judgment.
+   (i)   A negotiable instrument tendered under UTCR 2.060 for entry of notation of
+         judgment.
 
-     (j)   A document delivered to the court under ORCP 55(D)(8)(a).
+   (j)   A document delivered to the court under ORCP 55(D)(8)(a).
 
-     (k)   A petition filed by a family or household member that requests an extreme
-           risk protection order under ORS 166.527(1) and any supporting affidavit.
+   (k)   A petition filed by a family or household member that requests an extreme
+         risk protection order under ORS 166.527(1) and any supporting affidavit.
 
-     (l)   A petition or motion for waiver of the mandatory eFiling requirement, as set
-           out in UTCR 21.140(3).
+   (l)   A petition or motion for waiver of the mandatory eFiling requirement, as set
+         out in UTCR 21.140(3).
 
-     (m) Any stipulated or ex parte matter listed in SLR 2.501 in a Judicial District’s
-         Supplementary Local Rules, except that documents submitted under the
-         Family Abuse Prevention Act, the Elderly Persons and Persons with
-         Disabilities Abuse Prevention Act, and the sexual abuse restraining order
-         statutes (ORS 163.760 to 163.777) may be electronically submitted through
-         the electronic forms system, when those forms are available in that system.
+   (m) Any stipulated or ex parte matter listed in SLR 2.501 in a Judicial District’s
+       Supplementary Local Rules, except that documents submitted under the
+       Family Abuse Prevention Act, the Elderly Persons and Persons with
+       Disabilities Abuse Prevention Act, and the sexual abuse restraining order
+       statutes (ORS 163.760 to 163.777) may be electronically submitted through
+       the electronic forms system, when those forms are available in that system.
 
-     (n)   An undertaking that is accompanied by a deposit as security for the
-           undertaking.
+   (n) An undertaking that is accompanied by a deposit as security for the
+       undertaking.
 
-     (o)   A demonstrative or oversized exhibit.
+   (o) A demonstrative or oversized exhibit.
 
-UTCR 8/1/2025                                  21.6
-(including out-of-cycle amendment of UTCR 21.020, 21.070, and 21.140)
+2026 UTCR                                   21.6
 
-      (p)   Trial exhibits, which must be submitted or delivered as provided in
-            UTCR 6.050, except as provided in UTCR 11.110 or UTCR 24.040(3)(a), or
-            as directed or permitted by Chief Justice Order.
+      (p) Trial exhibits, which must be submitted or delivered as provided in
+          UTCR 6.050, except as provided in UTCR 11.110 or UTCR 24.040(3)(a), or
+          as directed or permitted by Chief Justice Order.
 
-      (q)   A nondocumentary exhibit filed pursuant to UTCR 2.010(8)(d).
+      (q) A nondocumentary exhibit filed pursuant to UTCR 2.010(8)(d).
 
       (r)   A victim’s request for a United States Citizenship and Immigration Services
             certification, and related documents, authorized by ORS 147.620.
 
 (4)   Consolidated Cases. Unless provided otherwise by court order or Supplementary
-      Local Rule adopted under UTCR 2.090, a party electronically filing a document that
-      is applicable to more than one case file must electronically file the document in
+      Local Rule adopted under UTCR 2.090, a party electronically filing a document
+      that is applicable to more than one case file must electronically file the document in
       each case using existing case numbers and captions.
 
 (5)   Expedited Filings
 
-      (a)   A filer who submits an expedited filing through the eFiling system:
+      (a) A filer who submits an expedited filing through the eFiling system:
 
             (i)    Must include the words “EXPEDITED CONSIDERATION REQUESTED”
                    in the Filing Comments field when submitting the filing; and
@@ -7526,55 +7472,53 @@ UTCR 8/1/2025                                  21.6
                    judicial district website, that an expedited filing has been eFiled in the
                    case.
 
-      (b)   A judicial district may adopt a Supplementary Local Rule that requires a filer
-            submitting an expedited filing through the eFiling system to separately notify
-            the court that an expedited filing has been submitted.
+      (b) A judicial district may adopt a Supplementary Local Rule that requires a filer
+          submitting an expedited filing through the eFiling system to separately notify
+          the court that an expedited filing has been submitted.
 
 (6)   Filings in Confidential Cases Made Confidential by Statute or Rule, and Other
       Confidential Filings
 
-      (a)   Confidential Case Type. Except as provided in subsection (b) of this section,
-            if a case is confidential by statute or rule, a filer submitting a document in the
-            case through the eFiling system must not designate the document as
-            confidential, because the case itself already is designated as confidential.
+      (a) Confidential Case Type. Except as provided in subsection (b) of this section,
+          if a case is confidential by statute or rule, a filer submitting a document in the
+          case through the eFiling system must not designate the document as
+          confidential, because the case itself already is designated as confidential.
 
-      (b)   Confidential Case Type, Confidential Document Type. Notwithstanding
-            subsection (a) of this section, and as additionally provided in section (7) of
-            this rule, if a particular document type is deemed confidential by statute or
-            rule within a case type deemed confidential by statute or rule, a filer
-            submitting such a document through the eFiling system must designate the
-            document as confidential.
+      (b) Confidential Case Type, Confidential Document Type. Notwithstanding
+          subsection (a) of this section, and as additionally provided in section (7) of
+          this rule, if a particular document type is deemed confidential by statute or
+          rule within a case type deemed confidential by statute or rule, a filer
+          submitting such a document through the eFiling system must designate the
+          document as confidential.
 
       (c)   Nonconfidential Case Type, Confidential Document Type. If a document that
             is confidential by statute, rule, or court order is being submitted in a case that
-
-UTCR 8/1/2025                                  21.7
-(including out-of-cycle amendment of UTCR 21.020, 21.070, and 21.140)
-
             is not confidential by statute or rule, a filer submitting such a document
             through the eFiling system must designate the document as confidential.
 
-      (d)   Nonconfidential Case Type, Nonconfidential Document Type. If a particular
-            document type is not deemed confidential by statute or rule, and the case
-            type is also not deemed confidential by statute or rule, a filer submitting such
-            a document through the eFiling system may not designate the document as
-            confidential.
+2026 UTCR                                     21.7
+
+      (d) Nonconfidential Case Type, Nonconfidential Document Type. If a particular
+          document type is not deemed confidential by statute or rule, and the case
+          type is also not deemed confidential by statute or rule, a filer submitting such
+          a document through the eFiling system may not designate the document as
+          confidential.
 
 (7)   Filings in Adoption Cases
 
-      (a)   Initiating documentation in an adoption case must be submitted as a unified
-            single PDF file, rather than as separate electronically filed documents, to the
-            extent practicable and except as otherwise provided in subsection (c) of this
-            section. An electronic filing submitted under this subsection that exceeds 25
-            megabytes must comply with UTCR 21.040(1).
+      (a) Initiating documentation in an adoption case must be submitted as a unified
+          single PDF file, rather than as separate electronically filed documents, to the
+          extent practicable and except as otherwise provided in subsection (c) of this
+          section. An electronic filing submitted under this subsection that exceeds 50
+          megabytes must comply with UTCR 21.040(1).
 
-      (b)   The petition and related exhibits required under ORS 109.315(3) and
-            109.385(9) must be filed as a unified single PDF. Filers in adoption
-            proceedings initiated under ORS 419B.529 must submit the initiating
-            document and related exhibits as a unified single PDF. When submitting a
-            filing identified in this subsection through the eFiling system, a filer must not
-            designate the filing as confidential, because the case type “adoption” already
-            is designated as confidential.
+      (b) The petition and related exhibits required under ORS 109.315(3) and
+          109.385(9) must be filed as a unified single PDF. Filers in adoption
+          proceedings initiated under ORS 419B.529 must submit the initiating
+          document and related exhibits as a unified single PDF. When submitting a
+          filing identified in this subsection through the eFiling system, a filer must not
+          designate the filing as confidential, because the case type “adoption” already
+          is designated as confidential.
 
       (c)   An Adoption Summary and Segregated Information Statement (ASSIS) and
             related exhibits filed under ORS 109.317(2), ORS 109.385(10), and
@@ -7596,14 +7540,14 @@ UTCR 8/1/2025                                  21.7
 (1)   A filer may use the electronic filing system at any time, except when the electronic
       filing system is temporarily unavailable.
 
-UTCR 8/1/2025                                  21.8
-(including out-of-cycle amendment of UTCR 21.020, 21.070, and 21.140)
-
 (2)   The filing deadline for any document filed electronically is 11:59:59 p.m. in the time
       zone where the court is located on the day the document must be filed.
 
 (3)   The court considers a document submitted for an electronic filing when the
       electronic filing system receives the document. The electronic filing system will
+
+2026 UTCR                                   21.8
+
       send an email to the filer that includes the date and time of receipt, unless the filer
       has elected through system settings not to receive the email.
 
@@ -7615,46 +7559,46 @@ UTCR 8/1/2025                                  21.8
       the electronic filing system sends an email to the filer, unless the filer has elected
       through system settings not to receive the email.
 
-      (a)   The provisions of this subsection do not apply to a proposed order or
-            judgment, or to any other document that requires court signature, that is
-            electronically filed.
+      (a) The provisions of this subsection do not apply to a proposed order or
+          judgment, or to any other document that requires court signature, that is
+          electronically filed.
 
-      (b)   When the court accepts a proposed order or judgment or any other document
-            that requires court signature through the electronic filing system, the
-            document is deemed submitted for judge review.
+      (b) When the court accepts a proposed order or judgment or any other document
+          that requires court signature through the electronic filing system, the
+          document is deemed submitted for judge review.
 
 (5)   If the court rejects a document submitted electronically for filing, the electronic filing
       system will send an email to the filer that explains why the court rejected the
       document, unless the filer has elected through system settings not to receive the
       email. The email will include a hyperlink to the document.
 
-      (a)   A filer who resubmits a document within three days of the date of rejection
-            under this section may request, as part of the resubmission, that the date of
-            filing of the resubmitted document relate back to the date of submission of the
-            original document to meet filing requirements. If the third day following
-            rejection is not a judicial day, then the filer may resubmit the filing with a
-            request under this subsection on the next judicial day. For purposes of this
-            subsection, resubmission means submission of the document through the
-            electronic filing system under section (3) of this rule or physical delivery of the
-            document to the court. A filer who resubmits a document under this
-            subsection must include:
+      (a) A filer who resubmits a document within three days of the date of rejection
+          under this section may request, as part of the resubmission, that the date of
+          filing of the resubmitted document relate back to the date of submission of the
+          original document to meet filing requirements. If the third day following
+          rejection is not a judicial day, then the filer may resubmit the filing with a
+          request under this subsection on the next judicial day. For purposes of this
+          subsection, resubmission means submission of the document through the
+          electronic filing system under section (3) of this rule or physical delivery of the
+          document to the court. A filer who resubmits a document under this
+          subsection must include:
 
-            (i)   A cover letter that sets out the date of the original submission and the
+           (i)    A cover letter that sets out the date of the original submission and the
                   date of rejection and that explains the reason for requesting that the date
                   of filing relate back to the original submission, with the words
                   “RESUBMISSION OF REJECTED FILING, RELATION-BACK DATE OF
                   FILING REQUESTED” in the subject line of the cover letter; and
 
-UTCR 8/1/2025                                  21.9
-(including out-of-cycle amendment of UTCR 21.020, 21.070, and 21.140)
+           (ii)   If an electronic resubmission, the words “RESUBMISSION OF
+                  REJECTED FILING, RELATION-BACK DATE OF FILING
+                  REQUESTED” in the Filing Comments field.
 
-            (ii)   If an electronic resubmission, the words “RESUBMISSION OF
-                   REJECTED FILING, RELATION-BACK DATE OF FILING
-                   REQUESTED” in the Filing Comments field.
+      (b) A responding party may object to a request under subsection (a) of this
+          section within the time limits as provided by law for the type of document
+          being filed. For the purpose of calculating the time for objection provided by
 
-      (b)   A responding party may object to a request under subsection (a) of this
-            section within the time limits as provided by law for the type of document
-            being filed. For the purpose of calculating the time for objection provided by
+2026 UTCR                                    21.9
+
             law under this subsection, if applicable, the date of filing is the date that the
             document was resubmitted to the court under subsection (a) of this section.
 
@@ -7664,9 +7608,9 @@ UTCR 8/1/2025                                  21.9
       upon satisfactory proof, permit the filing date of the document to relate back to the
       date that the eFiler first attempted to file the document to meet filing requirements.
 
-      (a)   A filer seeking relation-back of the filing date due to system unavailability or
-            transmission error described in this section must comply with the
-            requirements in subsection (5)(a) of this rule.
+      (a) A filer seeking relation-back of the filing date due to system unavailability or
+          transmission error described in this section must comply with the
+          requirements in subsection (5)(a) of this rule.
 
             (i)    The cover letter described in subsection (5)(a)(i) must include the date of
                    the original attempted submission and the date that the filer was notified
@@ -7684,8 +7628,8 @@ UTCR 8/1/2025                                  21.9
             (iii) The filer may include supporting exhibits that substantiate the system
                   malfunction together with the filer’s cover letter.
 
-      (b)   A responding party may object in the same manner and subject to the same
-            time calculations as in subsection (5)(b) of this rule.
+      (b) A responding party may object in the same manner and subject to the same
+          time calculations as in subsection (5)(b) of this rule.
 
       (c)   Technical problems with the filer’s equipment or attempted transmission of a
             document within the filer’s control will not generally excuse an untimely filing.
@@ -7695,13 +7639,12 @@ UTCR 8/1/2025                                  21.9
             under this subsection must comply with subsection (6)(a) of this rule and
             must, in the cover letter, explain why extraordinary circumstances exist.
 
-UTCR 8/1/2025                                 21.10
-(including out-of-cycle amendment of UTCR 21.020, 21.070, and 21.140)
-
 21.090      ELECTRONIC SIGNATURES
 
 (1)   The use of a filer’s login constitutes the signature of the filer for purposes of these
       rules and for any other purpose for which a signature is required.
+
+2026 UTCR                                    21.10
 
 (2)   When a document to be electronically filed contains the signature of the filer, the
       filer may sign the document using either an electronic signature, or an
@@ -7713,25 +7656,25 @@ UTCR 8/1/2025                                 21.10
       certifies by filing that, to the best of the filer’s knowledge after appropriate inquiry,
       the signature purporting to be that of the signer is in fact that of the signer.
 
-      (a)   If the document contains an authenticated signature, the filer must retain the
-            electronic document until entry of a general judgment or other judgment or
-            order that conclusively disposes of the action, unless the court orders
-            otherwise.
+      (a) If the document contains an authenticated signature, the filer must retain the
+          electronic document until entry of a general judgment or other judgment or
+          order that conclusively disposes of the action, unless the court orders
+          otherwise.
 
-      (b)   If the document contains an original signature, the printed document bearing
-            the original signature must be imaged and electronically filed in a format that
-            accurately reproduces the original signature and contents of the document,
-            and the filer must retain the document in the filer’s possession in its original
-            paper form for no less than 30 days, unless the court orders otherwise.
+      (b) If the document contains an original signature, the printed document bearing
+          the original signature must be imaged and electronically filed in a format that
+          accurately reproduces the original signature and contents of the document,
+          and the filer must retain the document in the filer’s possession in its original
+          paper form for no less than 30 days, unless the court orders otherwise.
 
 (4)   When more than one party joins in filing a document, the filer must show all of the
       parties who join by one of the following:
 
-      (a)   Submitting an imaged document containing the signatures of all parties
-            joining in the document;
+      (a) Submitting an imaged document containing the signatures of all parties
+          joining in the document;
 
-      (b)   A recitation in the document that all such parties consent or stipulate to the
-            document; or
+      (b) A recitation in the document that all such parties consent or stipulate to the
+          document; or
 
       (c)   Identifying in the document the signatures that are required and submitting
             each such party’s written confirmation no later than three days after the filing.
@@ -7740,31 +7683,27 @@ UTCR 8/1/2025                                 21.10
       public, the document must be electronically filed in a format that accurately
       reproduces the signatures and contents of the document.
 
-2011 Commentary:
+2011 Commentary: The UTCR Committee does not intend the requirement to include
+an email address in a signature block to constitute consent to receipt of service of
+documents by email. Electronic service of documents may only be accomplished as
+specified in UTCR 21.100.
 
-The Committee does not intend the requirement to include an email address in a
-signature block to constitute consent to receipt of service of documents by email.
-
-UTCR 8/1/2025                                 21.11
-(including out-of-cycle amendment of UTCR 21.020, 21.070, and 21.140)
-
-Electronic service of documents may only be accomplished as specified in
-UTCR 21.100.
+2026 UTCR                                    21.11
 
 21.100      ELECTRONIC SERVICE
 
 (1)   Consent to Electronic Service and Withdrawal of Consent
 
-      (a)   A filer who electronically appears in the action by filing a document through
-            the electronic filing system that the court has accepted is deemed to consent
-            to accept electronic service of any document filed by any other registered filer
-            in an action, except for any document that requires service under ORCP 7 or
-            that requires personal service.
+      (a) A filer who electronically appears in the action by filing a document through
+          the electronic filing system that the court has accepted is deemed to consent
+          to accept electronic service of any document filed by any other registered filer
+          in an action, except for any document that requires service under ORCP 7 or
+          that requires personal service.
 
-      (b)   A filer who is dismissed as a party from the action or withdraws as the
-            attorney of record in the action may withdraw consent to electronic service by
-            removing the filer’s contact information as provided in subsection (2)(a) of this
-            rule.
+      (b) A filer who is dismissed as a party from the action or withdraws as the
+          attorney of record in the action may withdraw consent to electronic service by
+          removing the filer’s contact information as provided in subsection (2)(a) of this
+          rule.
 
       (c)   Except as provided in subsection (b) of this section, a filer may withdraw
             consent to electronic service only upon court approval based on good cause
@@ -7772,48 +7711,48 @@ UTCR 21.100.
 
 (2)   Contact Information
 
-      (a)   At the time of preparing the filer’s first electronic filing in the action, a filer
-            described in section (1) of this rule must enter in the electronic filing system
-            the name and service email address of the filer, designated as a service
-            contact on behalf of an identified party in the action. If the filer withdraws
-            consent to electronic service under subsection (1)(b) or (1)(c) of this rule, then
-            the filer must remove the filer’s name and service email address as a
-            designated service contact for a party.
+      (a) At the time of preparing the filer’s first electronic filing in the action, a filer
+          described in section (1) of this rule must enter in the electronic filing system
+          the name and service email address of the filer, designated as a service
+          contact on behalf of an identified party in the action. If the filer withdraws
+          consent to electronic service under subsection (1)(b) or (1)(c) of this rule,
+          then the filer must remove the filer’s name and service email address as a
+          designated service contact for a party.
 
-      (b)   A filer described in subsection (1)(a) of this rule may enter in the electronic
-            filing system, as an other service contact in the action:
+      (b) A filer described in subsection (1)(a) of this rule may enter in the electronic
+          filing system, as an other service contact in the action:
 
             (i)    An alternative email address for the filer; and
 
             (ii)   The name and email address of any additional person whom the filer
                    wishes to receive electronic notification of documents electronically
-                   served in the action, as defined in UTCR 21.010(7). If an attorney enters
-                   a client’s name and contact information as an other service contact
-                   under this subsection, then the attorney is deemed to have consented
-                   for purposes of Rule of Professional Conduct 4.2 to delivery to the client
-                   of documents electronically served by other filers in the action.
-
-UTCR 8/1/2025                                 21.12
-(including out-of-cycle amendment of UTCR 21.020, 21.070, and 21.140)
+                   served in the action, as defined in UTCR 21.010(7). If an attorney
+                   enters a client’s name and contact information as an other service
+                   contact under this subsection, then the attorney is deemed to have
+                   consented for purposes of Rule of Professional Conduct 4.2 to delivery
+                   to the client of documents electronically served by other filers in the
+                   action.
 
       (c)   A filer is responsible for updating any contact information for any person
             whom the filer has entered in the electronic filing system as either a service
             contact for a party or as an other service contact in an action.
 
-      (d)   A filer may seek court approval to remove a person entered by another filer
-            as an other service contact in an action if the person does not qualify as an
-            other service contact under UTCR 21.010(7).
+2026 UTCR                                     21.12
+
+      (d) A filer may seek court approval to remove a person entered by another filer
+          as an other service contact in an action if the person does not qualify as an
+          other service contact under UTCR 21.010(7).
 
 (3)   Selecting Service Contacts and Other Service Contacts. When preparing an
       electronic filing submission with electronic service, a filer is responsible for
       selecting:
 
-      (a)   The appropriate service contacts in the action, for the purpose of
-            accomplishing electronic service as required by law of any document being
-            electronically filed; and
+      (a) The appropriate service contacts in the action, for the purpose of
+          accomplishing electronic service as required by law of any document being
+          electronically filed; and
 
-      (b)   The appropriate other service contacts in the action, if any, for the purpose of
-            delivering an electronic copy of any document being electronically filed.
+      (b) The appropriate other service contacts in the action, if any, for the purpose of
+          delivering an electronic copy of any document being electronically filed.
 
 (4)   Court Notification and Transmission Constituting Service. When the court accepts
       an electronic document for filing under UTCR 21.060(1)(a), the electronic filing
@@ -7832,15 +7771,12 @@ UTCR 8/1/2025                                 21.12
       Procedure and for filing a proof of service with the court for the following
       documents:
 
-      (a)   A document required to be filed conventionally under this chapter;
+      (a) A document required to be filed conventionally under this chapter;
 
-      (b)   A document that cannot be served electronically on a party who appeared in
-            the action; and
+      (b) A document that cannot be served electronically on a party who appeared in
+          the action; and
 
       (c)   A document subject to a protective order.
-
-UTCR 8/1/2025                                 21.13
-(including out-of-cycle amendment of UTCR 21.020, 21.070, and 21.140)
 
 21.110      HYPERLINKS
 
@@ -7850,6 +7786,9 @@ UTCR 8/1/2025                                 21.13
 
 (2)   A hyperlink to cited authority does not replace standard citation format. A filer
       must include the complete citation within the text of the document. Neither a
+
+2026 UTCR                                  21.13
+
       hyperlink, nor any site to which it refers, is part of the record. A hyperlink is simply
       a convenient mechanism for accessing material cited in a document filed
       electronically.
@@ -7861,7 +7800,7 @@ UTCR 8/1/2025                                 21.13
 21.120      RETENTION OF DOCUMENTS BY FILERS AND CERTIFICATION OF
             ORIGINAL SIGNATURES (Repealed)
 
-REPORTER’S NOTE: UTCR 21.120 was repealed effective March 27, 2020. See
+Reporter’s Note: UTCR 21.120 was repealed effective March 27, 2020. See
 UTCR 21.090 for retention and certification requirements.
 
 21.130      PROTECTED INFORMATION
@@ -7875,31 +7814,30 @@ law.
 (1)   An active licensee of the Oregon State Bar must file a document using the
       electronic filing system, instead of using conventional filing, unless:
 
-      (a)   The document is required to be conventionally filed under UTCR 21.070(3); or
+      (a) The document is required to be conventionally filed under UTCR 21.070(3); or
 
-      (b)   The filer has obtained a waiver under subsection (2) of this rule.
+      (b) The filer has obtained a waiver under subsection (2) of this rule.
 
 (2)   An active licensee of the Oregon State Bar may seek a waiver of the requirement
       in section (1) of this rule as follows:
 
-      (a)   The bar licensee must file one of the following:
+      (a) The bar licensee must file one of the following:
 
-            (i)   A petition for waiver in all cases in a specific judicial district for a specific
-                  period of time.
-
-UTCR 8/1/2025                                  21.14
-(including out-of-cycle amendment of UTCR 21.020, 21.070, and 21.140)
+            (i)    A petition for waiver in all cases in a specific judicial district for a specific
+                   period of time.
 
             (ii)   A motion in an existing case for waiver in that specific case.
 
-      (b)   A petition or motion must include an explanation describing good cause for
-            the waiver.
+      (b) A petition or motion must include an explanation describing good cause for
+          the waiver.
 
       (c)   A separate petition for waiver must be filed in each judicial district in which the
             person desires a waiver.
 
-      (d)   If the court grants a petition for waiver, the bar licensee obtaining the waiver
-            must
+2026 UTCR                                       21.14
+
+      (d) If the court grants a petition for waiver, the bar licensee obtaining the waiver
+          must
 
             (i)    File a copy of the court’s order in each case subject to the waiver; and
 
@@ -7907,9 +7845,9 @@ UTCR 8/1/2025                                  21.14
                    the caption of all documents conventionally filed during the duration of
                    the waiver.
 
-      (e)   If the court grants a motion for waiver, the bar licensee obtaining the waiver
-            must include the words “Exempt from eFiling per Waiver Granted [DATE]” in
-            the caption of all documents conventionally filed in the case.
+      (e) If the court grants a motion for waiver, the bar licensee obtaining the waiver
+          must include the words “Exempt from eFiling per Waiver Granted [DATE]” in
+          the caption of all documents conventionally filed in the case.
 
 (3)   If the electronic filing system is continuously unavailable for a period of more than
       24 hours, an active licensee of the Oregon State Bar may file documents using
@@ -7922,26 +7860,25 @@ UTCR 8/1/2025                                  21.14
       then court staff may, to the extent allowed by policy adopted by the presiding
       judge, take any of the following actions:
 
-      (a)   Direct the filer to the court’s kiosk to complete the filing electronically.
+      (a) Direct the filer to the court’s kiosk to complete the filing electronically.
 
-      (b)   Refuse to accept the document for filing.
+      (b) Refuse to accept the document for filing.
 
       (c)   Return the document to the filer as unfiled.
 
-      (d)   Refer the filing to a judge for consideration of sanctions under UTCR 1.090.
+      (d) Refer the filing to a judge for consideration of sanctions under UTCR 1.090.
 
-UTCR 8/1/2025                                 21.15
-(including out-of-cycle amendment of UTCR 21.020, 21.070, and 21.140)
+2026 UTCR                                    21.15
 
 CHAPTER 22—Enterprise Content Management System
 
-This chapter reserved for future use.
+This chapter is reserved for future use.
 
-UTCR 8/1/2025                           22.1
+2026 UTCR                                  22.1
 
 CHAPTER 23—Oregon Complex Litigation Court
 
-23.010      OREGON COMPLEX LITIGATION COURT
+23.010     OREGON COMPLEX LITIGATION COURT
 
 (1)   The criteria used for assignment of a case to the Oregon Complex Litigation Court
       (OCLC), pursuant to UTCR 23.020, may include, but are not limited to, the number
@@ -7957,38 +7894,38 @@ CHAPTER 23—Oregon Complex Litigation Court
 (4)   The OCLC will be managed by a panel of three circuit court presiding judges
       appointed by the Chief Justice of the Oregon Supreme Court.
 
-23.020      ASSIGNMENT OF CASES TO THE OCLC
+23.020     ASSIGNMENT OF CASES TO THE OCLC
 
 (1)   Assignment of a case to the OCLC requires agreement of the parties, the presiding
       judge or designee of the court with venue, and the managing panel of the OCLC.
 
 (2)   The following must occur for a case to be considered for assignment to the OCLC:
 
-      (a)   The parties and the presiding judge or designee of the court with venue must
-            confer to determine whether there is agreement to assign the case to the
-            OCLC and to determine the special needs, facts, and issues of the case.
+      (a) The parties and the presiding judge or designee of the court with venue must
+          confer to determine whether there is agreement to assign the case to the
+          OCLC and to determine the special needs, facts, and issues of the case.
 
-      (b)   The presiding judge or designee of the court with venue and the managing
-            panel of the OCLC must confer to discuss whether the case is appropriate for
-            assignment to the OCLC and to discuss the special needs, facts, and issues
-            of the case.
+      (b) The presiding judge or designee of the court with venue and the managing
+          panel of the OCLC must confer to discuss whether the case is appropriate for
+          assignment to the OCLC and to discuss the special needs, facts, and issues
+          of the case.
 
 (3)   If the agreement required by UTCR 23.020(1) is reached and the managing panel
       accepts a case into the OCLC, the parties must submit a stipulated order for
-      assignment of the case to the OCLC to the presiding judge or designee of the court
-      with venue over the case and to the managing panel of the OCLC.
+      assignment of the case to the OCLC to the presiding judge or designee of the
+      court with venue over the case and to the managing panel of the OCLC.
 
 (4)   Once a case is accepted into the OCLC, the managing panel of the OCLC will
       assign the case to a single OCLC judge.
 
 (5)   After assignment of the case to the OCLC judge, the parties must:
 
-      (a)   File all documents in the court with venue; and
+      (a) File all documents in the court with venue; and
 
-UTCR 8/1/2025                               23.1
+2026 UTCR                                  23.1
 
-      (b)   If directed by the OCLC judge, provide copies of all filed documents to that
-            judge in the manner that the judge directs.
+      (b) If directed by the OCLC judge, provide copies of all filed documents to that
+          judge in the manner that the judge directs.
 
 23.030      REMOVAL OF CASES FROM THE OCLC
 
@@ -8014,32 +7951,32 @@ UTCR 8/1/2025                               23.1
 (2)   Before the date set by the court for a case management conference, all parties
       must do all of the following:
 
-      (a)   Explore early resolution of the case and prepare a discovery plan.
+      (a) Explore early resolution of the case and prepare a discovery plan.
 
-      (b)   Confer concerning the matters to be raised at the conference.
+      (b) Confer concerning the matters to be raised at the conference.
 
       (c)   Attempt to reach agreement on as many of the issues as possible.
 
-      (d)   Report the results of their conference to the court at the case management
-            conference.
+      (d) Report the results of their conference to the court at the case management
+          conference.
 
 (3)   No later than 10 days prior to trial, unless the OCLC judge has ordered otherwise,
       the parties must do all of the following:
 
-      (a)   Confer and disclose to each other all exhibits, except impeachment exhibits.
+      (a) Confer and disclose to each other all exhibits, except impeachment exhibits.
 
-      (b)   Number all exhibits.
+      (b) Number all exhibits.
 
       (c)   Reach, to the extent possible, agreement on the admissibility of exhibits.
 
-      (d)   File with the court and provide to the OCLC judge a list of exhibits indicating
-            the status of each exhibit.
+      (d) File with the court and provide to the OCLC judge a list of exhibits indicating
+          the status of each exhibit.
 
-UTCR 8/1/2025                                23.2
+2026 UTCR                                   23.2
 
-      (e)   Reach, to the extent possible, agreement on foundation for other exhibits to
-            which they might have substantive objections. Any agreement must be noted
-            on the exhibit list filed with the court.
+      (e) Reach, to the extent possible, agreement on foundation for other exhibits to
+          which they might have substantive objections. Any agreement must be noted
+          on the exhibit list filed with the court.
 
 (4)   Upon compliance with UTCR 23.040(3)(a)–(e), the OCLC judge will confer with the
       parties to resolve any disputes on exhibits or other matters upon which a
@@ -8054,39 +7991,39 @@ UTCR 8/1/2025                                23.2
       other pretrial procedures to ensure the prompt resolution of the dispute. The case
       management conference may include discussion of the following:
 
-      (a)   The trial date.
+      (a) The trial date.
 
-      (b)   The need for additional parties.
+      (b) The need for additional parties.
 
       (c)   Time limits for filing of third-party complaints or bringing in additional parties.
 
-      (d)   Severance, consolidation, or coordination with other actions.
+      (d) Severance, consolidation, or coordination with other actions.
 
-      (e)   A discovery plan, including a schedule for the exchange of documents,
-            conducting discovery from third parties, use of common number systems for
-            documents production and exhibits identification, a schedule for conducting
-            depositions, the need for protective orders or other limitations allowed by
-            ORCP 36 C, and a date for the close of discovery.
+      (e) A discovery plan, including a schedule for the exchange of documents,
+          conducting discovery from third parties, use of common number systems for
+          documents production and exhibits identification, a schedule for conducting
+          depositions, the need for protective orders or other limitations allowed by
+          ORCP 36 C, and a date for the close of discovery.
 
       (f)   A time schedule for motion practice and date for submission of dispositive
             motions.
 
-      (g)   Mediation or settlement, and the identity of the assigned neutral facilitator. If
-            the case has not settled within 45 days of the trial date, the case may be
-            assigned for settlement conference to a judge other than the OCLC judge.
+      (g) Mediation or settlement, and the identity of the assigned neutral facilitator. If
+          the case has not settled within 45 days of the trial date, the case may be
+          assigned for settlement conference to a judge other than the OCLC judge.
 
-      (h)   Use of technology in discovery and at trial, such as electronic or physical
-            document depositories, videotaping of depositions, videoconferencing, and
-            teleconferencing.
+      (h) Use of technology in discovery and at trial, such as electronic or physical
+          document depositories, videotaping of depositions, videoconferencing, and
+          teleconferencing.
 
       (i)   A master list of contact information.
 
       (j)   The method of jury selection and resolution of disputes relating to forms for
             juror questionnaires, if any.
 
-      (k)   Scheduling of a Rule 104 hearing on scientific issues, if necessary.
+2026 UTCR                                     23.3
 
-UTCR 8/1/2025                                  23.3
+      (k)   Scheduling of a Rule 104 hearing on scientific issues, if necessary.
 
       (l)   Scheduling of further conferences.
 
@@ -8113,11 +8050,11 @@ UTCR 8/1/2025                                  23.3
 If a case in the OCLC is settled or dismissed, the parties must immediately inform the
 OCLC judge assigned to the case by telephone or email.
 
-UTCR 8/1/2025                              23.4
+2026 UTCR                                   23.4
 
 CHAPTER 24—Post-Conviction Relief
 
-24.010      POST-CONVICTION RELIEF – CASE INITIATION; DEFENDANT’S MOTION,
+24.010      POST-CONVICTION RELIEF—CASE INITIATION; DEFENDANT’S MOTION,
             DEMURRER, OR ANSWER
 
 (1)   (a)   Counsel appointed for petitioner has 120 days from the date of appointment to
@@ -8125,18 +8062,18 @@ CHAPTER 24—Post-Conviction Relief
             petition, or, if unable to plead a viable claim for relief or proceed on the original
             petition, an affidavit pursuant to ORS 138.590(5).
 
-      (b)   A motion for extension of time to file an amended petition, a notice that petitioner
-            will proceed on the original petition, or an affidavit pursuant to ORS 138.590(5)
-            shall be granted only upon demonstrated good cause.
+      (b) A motion for extension of time to file an amended petition, a notice that petitioner
+          will proceed on the original petition, or an affidavit pursuant to ORS 138.590(5)
+          shall be granted only upon demonstrated good cause.
 
       (c)   Counsel’s written notification to the court that the case will proceed on the
             original petition constitutes counsel’s ORCP 17 C certification of the original
             petition filed by petitioner when petitioner was self-represented.
 
-      (d)   Counsel must attach to the filing of an amended petition, an affidavit pursuant to
-            ORS 138.590(5), or a notice that petitioner will proceed on the original petition
-            proof of mailing demonstrating that said filing was mailed to petitioner prior to or
-            concurrent with the filing of such document with the court.
+      (d) Counsel must attach to the filing of an amended petition, an affidavit pursuant to
+          ORS 138.590(5), or a notice that petitioner will proceed on the original petition
+          proof of mailing demonstrating that said filing was mailed to petitioner prior to or
+          concurrent with the filing of such document with the court.
 
 (2)   (a)   (i)    For cases with court-appointed counsel, defendant shall not file an answer,
                    demurrer, or motion until petitioner has filed a notice that petitioner will
@@ -8150,10 +8087,10 @@ CHAPTER 24—Post-Conviction Relief
             (iii) Defendant may file a motion to dismiss as time-barred or successive at any
                   time after appointed counsel has appeared on the case.
 
-      (b)   If the petition is filed by counsel, or if petitioner files the petition pro se and does
-            not seek appointment of counsel, defendant has 30 days from the date the
-            petition is entered in the court register to file an answer, demurrer, or motion
-            against the pleadings.
+      (b) If the petition is filed by counsel, or if petitioner files the petition pro se and does
+          not seek appointment of counsel, defendant has 30 days from the date the
+          petition is entered in the court register to file an answer, demurrer, or motion
+          against the pleadings.
 
       (c)   A motion for extension of time to file an answer, any other motion, or demurrer
             shall be granted only upon demonstrated good cause.
@@ -8161,8 +8098,7 @@ CHAPTER 24—Post-Conviction Relief
 (3)   If defendant files a demurrer or motion against the pleadings, petitioner has 30 days
       to file a response.
 
-UTCR 8/1/2025                                   24.1
-(including correction to UTCR 24.030)
+2026 UTCR                                       24.1
 
 (4)   If petitioner files a response to defendant’s demurrer or motion against the pleadings,
       defendant has 20 days to file a reply.
@@ -8181,7 +8117,7 @@ UTCR 8/1/2025                                   24.1
       current request. If filed by petitioner’s counsel, a motion for an extension of a filing
       deadline must state that petitioner has been informed of the motion.
 
-24.020      SCHEDULING IN COMPLEX CASES WITH APPOINTED COUNSEL
+24.020     SCHEDULING IN COMPLEX CASES WITH APPOINTED COUNSEL
 
 In a post-conviction case that involves a complex underlying case, including, but not
 limited to, criminal homicide as defined in ORS 163.005 or aggravated murder as defined
@@ -8189,7 +8125,7 @@ in ORS 163.095, counsel for either party may request a scheduling conference wit
 60 days of appointed counsel’s appearance. At the conference, the court, in its discretion,
 may issue an order modifying any deadlines set forth in these rules.
 
-24.030      RELIANCE ON UNDERLYING CIRCUIT COURT CRIMINAL CASE
+24.030     RELIANCE ON UNDERLYING CIRCUIT COURT CRIMINAL CASE
 
 (1)   If petitioner intends to rely on the contents of the underlying circuit court criminal case
       file to support the allegations in the petition, then petitioner must so state in the
@@ -8199,17 +8135,16 @@ may issue an order modifying any deadlines set forth in these rules.
       petition, as part of evidence supporting the allegations, any document from the
       underlying case file.
 
-      (a)   This subsection applies only if the underlying criminal case was filed on or after
-            the date that the circuit court in which the conviction was entered began using
-            the Oregon eCourt Case Information system.
+      (a) This subsection applies only if the underlying criminal case was filed on or after
+          the date that the circuit court in which the conviction was entered began using
+          the Oregon eCourt Case Information system.
 
-      (b)   The date that each circuit court began using the Oregon eCourt Case
-            Information system is available at
-            www.courts.oregon.gov/services/online/Documents/OJCIN/OECI/DocumentAcc
-            essFAQs.pdf.
+      (b) The date that each circuit court began using the Oregon eCourt Case
+          Information system is available at
+          www.courts.oregon.gov/services/online/Documents/OJCIN/OECI/DocumentAcc
+          essFAQs.pdf.
 
-UTCR 8/1/2025                                24.2
-(including correction to UTCR 24.030)
+2026 UTCR                                    24.2
 
 24.040      EXHIBITS
 
@@ -8221,9 +8156,9 @@ UTCR 8/1/2025                                24.2
             exhibit, the earlier pleading with which it was filed, and the date that earlier
             pleading was filed.
 
-      (b)   Each exhibit submitted must be numbered sequentially with no duplication,
-            regardless of when the exhibit is submitted or what document the exhibit relates
-            to.
+      (b) Each exhibit submitted must be numbered sequentially with no duplication,
+          regardless of when the exhibit is submitted or what document the exhibit relates
+          to.
 
       (c)   An exhibit may not be submitted more than one time unless the filer is
             submitting a corrected exhibit.
@@ -8231,13 +8166,13 @@ UTCR 8/1/2025                                24.2
 (3)   Unless UTCR 24.030 or UTCR 21.070(3)(g) apply, all documentary exhibits must be
       submitted as follows:
 
-      (a)   If the filer is an authorized eFiler under UTCR 21.030(1)(a), the filer must submit
-            the exhibits electronically unless the exhibit is an audio or video recording or the
-            court orders otherwise. UTCR 21.040 applies to this subsection, except that
-            each exhibit must be submitted as a separate electronically filed document.
+      (a) If the filer is an authorized eFiler under UTCR 21.030(1)(a), the filer must submit
+          the exhibits electronically unless the exhibit is an audio or video recording or the
+          court orders otherwise. UTCR 21.040 applies to this subsection, except that
+          each exhibit must be submitted as a separate electronically filed document.
 
-      (b)   If the filer is not an authorized eFiler under UTCR 21.030(1)(a), the filer must
-            submit the documentary exhibits pursuant to UTCR 6.050(3).
+      (b) If the filer is not an authorized eFiler under UTCR 21.030(1)(a), the filer must
+          submit the documentary exhibits pursuant to UTCR 6.050(3).
 
 24.050      ADDITIONAL MOTIONS, BRIEFING, AND EXHIBITS
 
@@ -8256,15 +8191,14 @@ Unless otherwise ordered by the court:
 (4)   Not later than 10 days before trial, petitioner may respond to defendant’s memoranda
       and exhibits with a further memorandum and additional exhibits.
 
-UTCR 8/1/2025                                24.3
-(including correction to UTCR 24.030)
+2026 UTCR                                    24.3
 
-24.060      DISCLOSURE OF WITNESSES PURSUANT TO ORS 138.615
+24.060     DISCLOSURE OF WITNESSES PURSUANT TO ORS 138.615
 
 Unless otherwise ordered by the court for good cause shown, the disclosure of witness
 information required under ORS 138.615 must be made no later than 60 days before trial.
 
-24.070      APPEARANCE AT HEARINGS AND TRIAL
+24.070     APPEARANCE AT HEARINGS AND TRIAL
 
 (1)   Unless the court orders otherwise, a petitioner in custody shall appear by
       simultaneous electronic transmission.
@@ -8285,12 +8219,12 @@ information required under ORS 138.615 must be made no later than 60 days before
 
 (6)   Any party requiring the services of a court interpreter for a hearing or trial must
       request a court interpreter in accordance with UTCR 7.070 and any Supplementary
-      Local Rule enacted pursuant to that section. If a party fails to comply with UTCR
-      7.070 or any Supplementary Local Rule enacted pursuant to that section, the party is
-      responsible for obtaining court-certified interpreter services at the party’s own
+      Local Rule enacted pursuant to that section. If a party fails to comply with
+      UTCR 7.070 or any Supplementary Local Rule enacted pursuant to that section, the
+      party is responsible for obtaining court-certified interpreter services at the party’s own
       expense.
 
-24.080      CONTINUANCES
+24.080     CONTINUANCES
 
 (1)   Motions to continue a hearing or trial may be made to the judge presiding over the
       hearing or trial, or such other judge as may be designated by Supplementary Local
@@ -8299,25 +8233,24 @@ information required under ORS 138.615 must be made no later than 60 days before
 (2)   Any motion for continuance by a represented party must include a certification by the
       moving counsel that:
 
-      (a)   Counsel has conferred with opposing counsel and whether opposing counsel
-            objects or agrees to the motion; and
+      (a) Counsel has conferred with opposing counsel and whether opposing counsel
+          objects or agrees to the motion; and
 
-      (b)   If the motion is filed by petitioner’s counsel and is beyond one year from the
-            filing of the original petition, a statement that petitioner’s counsel has conferred
+      (b) If the motion is filed by petitioner’s counsel and is beyond one year from the
+          filing of the original petition, a statement that petitioner’s counsel has conferred
+          with petitioner and has authorization to request the continuance. If petitioner
 
-UTCR 8/1/2025                                24.4
-(including correction to UTCR 24.030)
+2026 UTCR                                   24.4
 
-           with petitioner and has authorization to request the continuance. If petitioner
            does not authorize the request, counsel must note petitioner’s objections
            together with counsel’s reason for requesting the continuance despite
            petitioner’s objections.
 
 24.090     PRESIDING POST-CONVICTION JUDGE
 
-By Supplementary Local Rule, a judicial district may assign a judge to serve as Presiding
-Post-Conviction Judge for purposes of pretrial case management. The Presiding Post-
-Conviction Judge may conduct status conferences, hear pretrial motions, and engage in
+By Supplementary Local Rule, a judicial district may assign a judge to serve as presiding
+post-conviction judge for purposes of pretrial case management. The presiding post-
+conviction judge may conduct status conferences, hear pretrial motions, and engage in
 other duties as provided by local rules enacted under this section.
 
 24.100     TRIALS
@@ -8335,7 +8268,6 @@ other duties as provided by local rules enacted under this section.
 24.110     CHALLENGES TO COURT-APPOINTED COUNSEL
 
 SLR 24.111 is reserved for judicial districts to adopt a local rule regarding challenges to
-court-appointed counsel (Church v. Gladden claims).
+court-appointed counsel (Church v. Gladden, 244 Or 308, 417 P2d 993 (1966), claims).
 
-UTCR 8/1/2025                               24.5
-(including correction to UTCR 24.030)
+2026 UTCR                                   24.5

@@ -1,7 +1,7 @@
 # ORAP — Oregon Rules of Appellate Procedure
 
-> **Source:** https://www.courts.oregon.gov/rules/ORAP/ORAP-2026-FullPermanentTempAmendments.pdf
-> **Fetched:** 2026-05-14
+> **Source:** https://www.courts.oregon.gov/rules/ORAP/ORAP-2027-FullPermanentAndTempAmendments.pdf
+> **Fetched:** 2027-01-01
 > **Format:** verbatim conversion of the official PDF source
 
 ---
@@ -14,20 +14,21 @@
                                 COURT OF APPEALS
 
                           Permanent Amendments Effective
-                                 January 1, 2025
+                                 January 1, 2027
 
-                                      Also includes:
+                                     Also includes:
 
-•   CJO 25-01, Order Adopting Temporary Amendments to Oregon Rules of Appellate
-    Procedure 5.50, 6.05, 6.10, 6.15, and 6.30 (effective January 2, 2025 through December
-    31, 2026);
-•   CJO 25-044 / CJO 25-07, Adopting Temporary Amendments to Oregon Rules of
-    Appellate Procedure 1.32, 1.35, 6.10, 8.15, 16.10, 16.45, and 16.60 (effective January 1,
-    2026 through December 31, 2026); and
-•   Editorial corrections to table of contents (October 8, 2025); to ORAP 2.35(4) (January 8,
-    2026); and deleting ORAP 6.25(1)(f) (January 29, 2026; see State v. F. E. D. J. L. R., 346
-    Or App 600, 600, ___ P3d ___ (January 28, 2026) (explaining that paragraph (1)(f)
-    expired of its own terms December 31, 2024)).
+•   CJO 26-02, Order Adopting Temporary Amendments to Oregon Rules of Appellate
+    Procedure 6.05, amendments regarding oral argument in the Court of Appeals (effective
+    October 16, 2026 through December 31, 2028);
+•   CJO 26-033 / CJO 26-01, Order Adopting Temporary Amendments to Oregon Rules of
+    Appellate Procedure, numerous amendments to conform rules to the changed internal
+    structure of the statewide appellate courts (effective September 1, 2026 through
+    December 31, 2028);
+•   CJO 26-057 / CJO 26-04, Order Adopting Temporary Amendments to Oregon Rules of
+    Appellate Procedure 3.43, to ensure that rule is consistent with the changed internal
+    structure of the statewide appellate courts (effective January 1, 2027, through December
+    31, 2028).
 
                                 OJD Publications Section
                                     1163 State Street
@@ -36,7 +37,7 @@
                            ORAP.committee@ojd.state.or.us
           https://www.courts.oregon.gov/courts/appellate/rules/Pages/orap.aspx
 
-                             Version date: January 29, 2026
+                            Version date: December 23, 2026
 
                 This document has no copyright and may be reproduced.
 
@@ -627,7 +628,7 @@ date of the next regularly adopted amendments to the Oregon Rules of Appellate P
 
 _________
 1
-  These rules were last regularly amended effective January 1, 2021.
+  These rules were last regularly amended effective January 1, 2025.
 2
  A temporary new rule or temporary amendment to an existing rule will be published in the
 Oregon Appellate Courts Advance Sheets and on the Oregon Rules of Appellate Procedure page
@@ -648,8 +649,8 @@ of the rules.
 
 otherwise requires:
 
-              (a)     "Administrator" means the Appellate Court Administrator or, as
-       appropriate, the Appellate Court Administrator's designee.1
+               (a)    "Administrator" means the State Court Administrator or, as appropriate,
+       the State Court Administrator's designee.1
 
               (b)     "Agreed narrative statement" means the parties' stipulated account of
        proceedings in lieu of a transcript or audio record.
@@ -676,7 +677,7 @@ otherwise requires:
               (j)     "Cassette" means the cartridge containing the audio or video recording.
 
               (k)     (i)     "Paper filing" means the delivery of a paper document to the
-              Administrator for filing via the United States Postal Service, commercial delivery
+              appellate court for filing via the United States Postal Service, commercial delivery
               service, or personal delivery.
 
                       (ii)   "Paper service" means the delivery of a copy of a document on
@@ -707,9 +708,9 @@ otherwise requires:
               (r)    "Notice of appeal" includes a petition for judicial review and a notice of
        cross-appeal.
 
-               (s)     "Optical disk" means compact disk (CD), digital versatile disk (DVD), or
-       comparable medium approved by the Administrator for use in filing an electronic version
-       of a transcript or other part of a trial court or agency record.
+              (s)      "Optical disk" means compact disk (CD), digital versatile disk (DVD), or
+       comparable medium approved by the appellate court for use in filing an electronic
+       version of a transcript or other part of a trial court or agency record.
 
                (t)    "Original" in reference to any thing to be served or filed shall mean the
        thing signed by the appropriate attorney or party and submitted for filing.
@@ -718,9 +719,9 @@ otherwise requires:
        in another jurisdiction, but not in Oregon, who appears by brief or argues the cause under
        ORAP 6.10(4) or ORAP 8.10(4).
 
-               (v)    "Petitioner" means a party who files a petition.
+              (v)     "Petitioner" means a party who files a petition.
 
-               (w)    "Respondent" means the party adverse to an appellant or a petitioner.
+              (w)     "Respondent" means the party adverse to an appellant or a petitioner.
 
                (x)    "Transcript" means a typewritten, printed, or electronic transcription of
        oral proceedings before a trial court or agency.
@@ -737,11 +738,12 @@ ________
   See ORS 8.120 regarding duties of the State Court Administrator to act as court administrator
 for the Supreme Court and Court of Appeals, and authority of the State Court Administrator to
 delegate powers, by written designation, to officers and employees of the Oregon Judicial
-Department. Effective January 11, 2018, the State Court Administrator delegated, by written
-designation, to the current Appellate Court Administrator the duties to act as court administrator
-for the Supreme Court and Court of Appeals.
+Department. Effective September 1, 2026, the State Court Administrator delegated, by written
+designation, to the Supreme Court Manager the duties to act as the Supreme Court Administrator
+and to the Court of Appeals Chief Counsel the duties to act as Court of Appeals Court
+Administrator.
 
-                                                 3                                       Chapter 1
+                                                3                                       Chapter 1
 
                                    Rule 1.20
                 ADMINISTRATIVE AUTHORITY TO REFUSE FILINGS;
@@ -788,10 +790,9 @@ is closed for the purpose of filing documents, closed to the extent ordered by t
 closed before the end of normal working hours during which documents may be filed. In any of
 those events, the period runs until the end of the next day the court is open.
 
-       (2)     When the period of time prescribed or allowed relates to serving a public officer
-
                                                   4                                         Chapter 1
 
+         (2)    When the period of time prescribed or allowed relates to serving a public officer
 or filing a document at a public office, and if the last day falls on a day when that particular
 office is closed before the end of or for all of the normal work day, the last day shall be excluded
 in computing the period of time within which service is to be made or the document is to be
@@ -807,7 +808,7 @@ facilities are open to file the brief or other thing.
        (4)   As used in this rule, "legal holiday" means legal holiday as defined in ORS
 187.010 and ORS 187.020.
 
-       (5)     The normal work day of the Appellate Court Records Section is 8:00 a.m. to 5:00
+       (5)     The normal workday of each appellate courts' records office is 8:00 a.m. to 5:00
 p.m.
 
 _________
@@ -832,20 +833,21 @@ actual telephone number or address available for public inspection.
     CONTACT INFORMATION; CHANGES IN CONTACT INFORMATION FOR
    ATTORNEY, OUT-OF-STATE ATTORNEY, AND SELF-REPRESENTED PARTY
 
-        (1)     An out-of-state attorney who appears by brief or argues the cause under ORAP
+       (1)    An out-of-state attorney who appears by brief or argues the cause under ORAP
 6.10(4) or ORAP 8.10(4) and any self-represented party must provide the court with the address
-for that attorney or party.
 
                                                   5                                       Chapter 1
 
-               (a)     A self-represented party or out-of-state attorney who provides the court
-       with an email address on a paper filed document or files a document using the appellate
-       eFiling system will receive court notifications by email. A self-represented litigant may
-       request notification by regular mail instead of email by filing a notice with the court..
+for that attorney or party.
 
-              (b)    An out-of-state attorney or self-represented party who provides the court
-       with an address or email address under subsection (1) of this rule must notify the court of
-       a change of address or email address.1
+                (a)     A self-represented party or out-of-state attorney who provides the court
+        with an email address on a paper filed document or files a document using the appellate
+        eFiling system will receive court notifications by email. A self-represented litigant may
+        request notification by regular mail instead of email by filing a notice with the court.
+
+               (b)    An out-of-state attorney or self-represented party who provides the court
+        with an address or email address under subsection (1) of this rule must notify the court of
+        a change of address or email address.1
 
        (2)      If an attorney for a party files a change of address with the Oregon State Bar, or if
 an out-of-state attorney or a self-represented party notifies the court of a change of mailing or
@@ -857,42 +859,41 @@ _____________
   See also ORAP 16.10(2)(a)(v), regarding an updated email address for an Oregon State Bar
 licensee who is a registered user of the appellate eFiling system.
 
-                                          Rule 1.35
-                                    FILING AND SERVICE
+                                           Rule 1.35
+                                     FILING AND SERVICE
 
-       (1)     Filing
+        (1)     Filing
 
-               (a)      Filing Defined: Delivery, Receipt, and Acceptance
+                (a)      Filing Defined: Delivery, Receipt, and Acceptance
 
-                       (i)   A person intending to file a document in the appellate court must
-               cause the document to be delivered to the Appellate Court Administrator.
+                        (i)   A person intending to file a document in an appellate court must
+                cause the document to be delivered to the court.
 
-                      (ii)    Delivery may be made as follows and otherwise as provided under
-               subsection (2) of this rule:
+                       (ii)    Delivery may be made as follows and otherwise as provided under
+                subsection (2) of this rule:
 
-                               (A)     Unless an exception applies under ORAP 16.30 or ORAP
-                        16.60(2), an active licensee of the Oregon State Bar must deliver any
-                        document for filing using the appellate eFiling system.
+                                (A)     Unless an exception applies under ORAP 16.30 or ORAP
+                         16.60(2), an active licensee of the Oregon State Bar must deliver any
+                         document for filing using the appellate eFiling system.
 
-                                (B)     Except as otherwise provided in ORAP 16.30 or 16.60(2),
-                        any other person may file any document by either the eFiling system or by
-                        paper filing. Paper filing should be made either by delivering the
-                        document via U.S. Postal Service or commercial delivery service to the
-                        Appellate Court Administrator, Appellate Court Records Section, 1163
-                        State Street, Salem, Oregon 97301-2563 or in person to the Appellate
-                        Court Administrator, Appellate Court Records Section, 1163 State Street,
-                        Salem, Oregon 97301-2563.
+                                 (B)     Except as otherwise provided in ORAP 16.30 or 16.60(2),
+                         any other person may file any document by either the eFiling system or by
+                         paper filing. Paper filing with an appellate court should be made either by
+                         delivering the document via U.S. Postal Service or commercial delivery
+                         service to the court's records office or by hand delivering the document to
+                         the court's records office. Each court's records office is located at 1163
+                         State Street, Salem, Oregon 97301-2563.1
 
-                                                  6                                        Chapter 1
+                                                   6                                       Chapter 1
 
        (iii) The Administrator or the Administrator's designee must endorse
 upon any document delivered for filing the day and month, and the year the
-Administrator received the document.
+appellate court received the document.
 
         (iv)   Filing is complete when the Administrator has accepted the
 document. Except as otherwise provided by law or these rules, when the
 Administrator has accepted a document for filing, the filing date relates back to
-the date the Administrator received the document for filing.
+the date the appellate courts received the document for filing.
 
         (v)     A correction to a previously filed document must be made by filing
 the entire corrected or amended document with the court. The caption of a
@@ -906,7 +907,7 @@ including but not limited to a notice of appeal; a petition for judicial review;
 petition for a writ of mandamus, habeas corpus or quo warranto; and a
 recommendation for discipline from the Oregon State Bar or the Commission on
 Judicial Fitness and Disability. As used in this rule, "initiating document" does
-not include a petition for review under ORAP 9.051 or a motion for extension of
+not include a petition for review under ORAP 9.052 or a motion for extension of
 the time to file a petition for review under ORAP 9.05.
 
         (ii)   Use of the appellate eFiling system to deliver and file documents
@@ -920,8 +921,8 @@ Service
           complete on the date of mailing or dispatch only if the document is mailed
           or dispatched accordance with ORS 19.260(1)(a). For filing to be
           complete on the date of mailing or dispatch, the person may also be
-          required to provide proof to the Administrator as prescribed by ORS
-          19.260(1)(b).2
+          required to provide proof to the appellate court as prescribed by ORS
+          19.260(1)(b).3
 
                   (B)     A person involuntarily confined in a state or local
           government facility may deliver an initiating document for filing via the
@@ -938,7 +939,7 @@ Service
                  of costs and disbursements, motion, or petition for review, is complete if
                  mailed via the U.S. Postal Service or dispatched via commercial delivery
                  service on or before the due date if the class of mail or delivery is
-                 calculated to result in the Administrator receiving the document within
+                 calculated to result in the appellate court receiving the document within
                  three calendar days.
 
               (iv)   Paper Filing Not Using U.S. Postal Service or Commercial
@@ -947,7 +948,7 @@ Service
                          If a person does not deliver a document for filing via the appellate
                  eFiling system, the U.S. Postal Service, or commercial delivery service as
                  provided in this paragraph, then the document is not deemed filed until the
-                 document is actually received by the Administrator.
+                 document is actually received by the appellate court.
 
               (v)     Delivery by email is not permitted unless specifically authorized
        elsewhere in these rules.
@@ -956,11 +957,11 @@ Service
 
        (a)      (i)    Except as provided in clause (2)(a)(ii) of this subsection, a party
        filing a document with the court must serve a true copy of the document on each
-       other party or attorney for a party to the case.3
+       other party or attorney for a party to the case.4
 
                 (ii)    A party filing a motion for waiver or deferral of court fees and
        costs under ORS 21.682 need not serve on any other party to the case a copy of
-       the motion or any accompanying documentation of financial eligibility.4 After the
+       the motion or any accompanying documentation of financial eligibility.5 After the
        court has ruled on the motion, if another party to the case requests a copy of the
        motion or documentation of financial eligibility for the purpose of challenging the
        court's ruling, the filing party must comply with the request but may redact
@@ -970,113 +971,122 @@ Service
        declaration showing the income, assets, and financial obligations of a party and
        the party's household.
 
-       (b)    Except as otherwise provided by law,5 a party may serve a document on
+       (b)    Except as otherwise provided by law,6 a party may serve a document on
 another person as provided in ORCP 9 or by commercial delivery service.
 
                (i)    If a party serves a copy of a document by the U.S. Postal Service
        or commercial delivery service, the class of service must be calculated to result in
        the person receiving the document within three calendar days.
 
-              (ii)    Electronic service via the eFiling system is permitted only on
-       authorized users of the eFiling system and only as provided in ORAP 16.45.
+                (ii)   Except for an initiating document, a party eFiling a document must
+       utilize electronic service via the eFiling system on authorized users of the eFiling
 
                                            8                                       Chapter 1
 
-                       (iii) Service by email or facsimile communication is permitted only as
-                provided in ORCP 9 F or G.
+              system as provided in ORAP 16.45.
 
-                (c)     Each service copy must include a certificate showing the date that the
-         party delivered the document for filing.
+                     (iii) Service by email or facsimile communication is permitted only as
+              provided in ORCP 9 F or G.
 
-                 (d)     Any document filed with the Administrator must contain either an
-         acknowledgment of service by the person served or proof of service in the form of a
-         statement of the date and manner of service, and the names and addresses of the persons
-         served, certified by the person who made service, except that:
+              (c)     Each service copy must include a certificate showing the date that the
+       party delivered the document for filing.
 
-                        (i)    If a person was served by the appellate eFiling system, the
-                certificate must state that service was accomplished at the person's email address
-                as recorded on the date of service in the appellate eFiling system and need not
-                include the person's email address or mailing address.
+               (d)     Any document filed with an appellate court must contain either an
+       acknowledgment of service by the person served or proof of service in the form of a
+       statement of the date and manner of service, and the names and addresses of the persons
+       served, certified by the person who made service, except that:
 
-                        (ii)    If a person was served by email or by facsimile communication,
-                the proof of service must state the email address or telephone number used to
-                serve the person, as applicable, and need not include the person's mailing address.
+                      (i)    If a person was served by the appellate eFiling system, the
+              certificate must state that service was accomplished at the person's email address
+              as recorded on the date of service in the appellate eFiling system and need not
+              include the person's email address or mailing address.
 
-                (e)     Service on Trial Court Administrators and Transcript Coordinators
+                      (ii)    If a person was served by email or by facsimile communication,
+              the proof of service must state the email address or telephone number used to
+              serve the person, as applicable, and need not include the person's mailing address.
 
-                        (i)    When a copy of a notice of appeal is required to be served on the
-                trial court administrator, service is sufficient if it is mailed or delivered to the
-                person serving in the capacity of trial court administrator for the county in which
-                the judgment or appealable order was entered.
+              (e)     Service on Trial Court Administrators and Transcript Coordinators
 
-                         (ii)   When a copy of a notice of appeal is required to be served on the
-                transcript coordinator, service is sufficient if it is mailed or delivered to the office
-                of the trial court administrator for the county in which the judgment or appealable
-                order was entered, addressed to "transcript coordinator."
+                     (i)      When a copy of a notice of appeal, or any other document filed, is
+              required to be served on the trial court administrator, service is sufficient if it is
+              mailed or delivered to the person serving in the capacity of trial court
+              administrator for the county in which the judgment or appealable order was
+              entered.
 
-                        (iii) An authorized user of the trial court electronic filing system may
-                serve a copy of a notice of appeal on the trial court administrator and the
-                transcript coordinator by using the "Courtesy Copies" email function of that
-                system. The email address for each judicial district's trial court administrator and
-                transcript coordinator are available on the judicial district's website.
+                     (ii)     When a copy of a notice of appeal, or any other document filed, is
+              required to be served on the transcript coordinator, service is sufficient if it is
+              mailed or delivered to the office of the trial court administrator for the county in
+              which the judgment or appealable order was entered, addressed to "transcript
+              coordinator."
+
+                      (iii) An authorized user of the trial court electronic filing system may
+              serve a copy of a notice of appeal, or any other document filed, on the trial court
+              administrator and the transcript coordinator by using the "Courtesy Copies" email
+              function of that system. The email address for each judicial district's trial court
+              administrator and transcript coordinator are available on the judicial district's
+              website.
 
 _________
 1
+  Filers should not submit both a paper and eFiled copy of a document unless such practice is
+provided for in the rules or a party is directed by the court to do so.
+
+                                                 9                                         Chapter 1
+
+2
   ORAP 1.35 defines "initiating document" for purposes of paper filing. For those purposes, the
 term does not include a petition for review under ORAP 9.05. ORAP 16.05 defines "initiating
 document" for purposes of eFiling and eService. For those purposes, the term does include a
 petition for review under ORAP 9.05. ORAP 16.05(7).
-2
-    As of January 1, 2024, ORS 19.260(1) provides:
-
-                                                   9                                          Chapter 1
-
-               "(1)(a) Filing a notice of appeal in the Court of Appeals or the Supreme Court
-       may be accomplished by mail or delivery. Regardless of the date of actual receipt by the
-       court to which the appeal is taken, the date of filing the notice is the date of mailing or
-       dispatch for delivery, if the notice is:
-
-               "(A) Mailed by any class of mail from the United States Postal Service and the
-       party filing the notice has proof from the United States Postal Service of the mailing date;
-       or
-
-               "(B) Mailed or dispatched via a commercial delivery service by a class of delivery
-       calculated to achieve delivery within three calendar days, and the party filing the notice
-       has proof from the commercial delivery service of the mailing or dispatch date.
-
-               "(b)(A) Proof of the date of mailing or dispatch under this subsection must be
-       certified by the party filing the notice and filed thereafter with the court to which the
-       appeal is taken. Any record of mailing or dispatch from the United States Postal Service
-       or the commercial delivery service showing the date that the party initiated mailing or
-       dispatch is sufficient proof of the date of mailing or dispatch. If the notice is received by
-       the court on or before the date by which the notice is required to be filed, the party filing
-       the notice is not required to file proof of mailing or dispatch.
-
-               "(B) If the notice is mailed via the United States Postal Service first class mail,
-       the date shown on the postmark affixed by the United States Postal Service constitutes
-       sufficient proof of mailing or dispatch under this subsection."
 3
+    As of January 1, 2025, ORS 19.260(1) provides:
+
+                 "(1)(a) Filing a notice of appeal in the Court of Appeals or the Supreme Court
+         may be accomplished by mail or delivery. Regardless of the date of actual receipt by the
+         court to which the appeal is taken, the date of filing the notice is the date of mailing or
+         dispatch for delivery, if the notice is:
+
+                 "(A) Mailed by any class of mail from the United States Postal Service and the
+         party filing the notice has proof from the United States Postal Service of the mailing date;
+         or
+
+                 "(B) Mailed or dispatched via a commercial delivery service by a class of delivery
+         calculated to achieve delivery within three calendar days, and the party filing the notice
+         has proof from the commercial delivery service of the mailing or dispatch date.
+
+                 "(b)(A) Proof of the date of mailing or dispatch under this subsection must be
+         certified by the party filing the notice and filed thereafter with the court to which the
+         appeal is taken. Any record of mailing or dispatch from the United States Postal Service
+         or the commercial delivery service showing the date that the party initiated mailing or
+         dispatch is sufficient proof of the date of mailing or dispatch. If the notice is received by
+         the court on or before the date by which the notice is required to be filed, the party filing
+         the notice is not required to file proof of mailing or dispatch.
+
+                 "(B) If the notice is mailed via the United States Postal Service first class mail,
+         the date shown on the postmark affixed by the United States Postal Service constitutes
+         sufficient proof of mailing or dispatch under this subsection."
+4
  Whenever these rules authorize or require service of a copy of any document on the Attorney
 General, the copy must be served at this address: Attorney General of the State of Oregon,
 Office of the Solicitor General, 400 Justice Building, 1162 Court Street, NE, Salem, Oregon
 97301-4096.
-4
+5
  See Chief Justice Order No. 18-024 (order adopted pursuant to ORS 21.682 prescribing
 standards and practices for waiver or deferral of court fees and costs) (available at
 https://cdm17027.contentdm.oclc.org/digital/collection/p17027coll10/id/263/rec/1 ).
-5
+6
  See, e.g., ORS 183.482(2), relating to cases arising under the Administrative Procedures Act,
 which requires service of petitions for judicial review by registered or certified mail, and ORS
 197.850(4), relating to judicial review of Land Use Board of Appeals orders, which requires
 service of petitions for judicial review by first class, registered, or certified mail.
 
+                                                  10                                         Chapter 1
+
                                   Rule 1.40
                 VERIFICATION; DECLARATIONS; ADOPTING ORCP 17
 
-       (1)     Except if specifically require by statute, no thing filed with the appellate court
+       (1)     Except if specifically required by statute, nothing filed with the appellate court
 need be verified.
-
-                                                 10                                        Chapter 1
 
         (2)     When a statute requires a paper filed with the appellate court to be verified, a
 verification shall consist of a statement:
@@ -1099,34 +1109,56 @@ understand it is made for use as evidence in court and is subject to penalty for
 in these rules, "declaration" means a declaration under penalty of perjury.
 
        (4)     Oregon Rule of Civil Procedure (ORCP) 17 is hereby adopted as a rule of
-appellate procedure applicable to the Supreme Court and Court of Appeals.1
+appellate procedure applicable to the appellate courts.1
+
+      (5)     In addition to the general certifications in ORCP 17 C, a person signing a
+document as required by ORCP 17 that is filed in an appellate court is certifying that the
+document does not contain any fabricated authority.
+
+                (a)    As used in the Oregon Rules of Appellate Procedure, "fabricated
+       authority" means legal or factual content that is fake, whether created by artificial
+       intelligence or otherwise, and includes but is not limited to a citation of law that does not
+       exist, a quotation that does not appear in the citation attributed to it, a proposition of law
+       that is not reasonably related to the citation attributed to it, or factual support that is
+       fictitious and does not have a basis in the record.2
+
+               (b)    This subsection does not apply to an attorney filing a supplemental pro se
+       brief prepared by the attorney’s client under ORAP 5.92.
 
 _________
+
+                                                 11                                        Chapter 1
+
 1
-  See ORAP 13.25 regarding the procedure for requesting sanctions under this subsection.
+    See ORAP 13.25 regarding the procedure for requesting sanctions under this subsection.
+2
+  See Ringo v. Colquhoun Design Studio, LLC, 345 Or App 301, 582 P3d 695 (2025) (imposing
+sanctions on an attorney for citation of fabricated authority and describing the negative impact
+AI is having on the court system and the rule of law); see also Powell v. Employment
+Department, 347 Or App 55, 586 P3d 1257 (2026) (imposing sanctions on a self-represented
+party for citation to fabricated authority that resulted from the party's reliance on online search
+engines and AI and describing the resulting prejudice to the opposing party and waste of judicial
+resources).
 
 See generally ORS 138.090 regarding the signing of notices of appeal in criminal cases, ORS
 19.250(1)(g) regarding the signing of notices of appeal in civil cases, and ORAP 5.05(3)(e)
 regarding the signing of briefs.
 
-                                         Rule 1.45
-                                   FORM REQUIREMENTS
+                                          Rule 1.45
+                                    FORM REQUIREMENTS
 
-       (1)     Any document intended for filing with an appellate court must be legible and
+       (1)       Any document intended for filing with an appellate court must be legible and
 include:
 
-               (a)      A caption containing the name of the court; the case number, if any, of the
-       action; the title of the document; and the names of the parties displayed on the front of
-       the document.
+                 (a)      A caption containing the name of the court; the case number, if any, of the
+         action; the title of the document; and the names of the parties displayed on the front of
+         the document.
 
-               (b)      The name, address, and telephone number of the party or the attorney for
-       the party, if the party is represented.
+                 (b)      The name, address, and telephone number of the party or the attorney for
+         the party, if the party is represented.
 
-       (2)   As provided in ORAP 1.35(1)(a)(v), the caption of a corrected or amended filing
+        (2)     As provided in ORAP 1.35(1)(a)(v), the caption of a corrected or amended filing
 must prominently display the word "CORRECTED" or "AMENDED," as applicable, and the
-
-                                                 11                                        Chapter 1
-
 entire corrected or amended document must be filed with the court.
 
          (3)     Except as otherwise provided in ORAP 5.05, parties may prepare any document
@@ -1134,27 +1166,30 @@ to be filed in an appellate court using either uniformly spaced type (such as pr
 typewriters) or proportionally spaced type (such as produced by commercial printers and many
 computer printers). Uniformly spaced type must not exceed 10 characters per inch (cpi) for both
 the text of the thing filed and footnotes. If proportionally spaced type is used, it must not be
-smaller than 13 point for both the text of the thing filed and footnotes. This subsection does not
-apply to the record on appeal or review.
+smaller than 13 point for both the text of the thing filed and footnotes. The text must be black,
+except hyperlinks, and include no color highlighting on any part of the text. This subsection
+does not apply to the record on appeal or review.
 
-       (4)     Parties using paper filing for any document are:
+         (4)     Parties using paper filing for any document are:
 
-               (a)    Encouraged to print on both sides of each sheet of paper of the document
-       being filed.
+                 (a)    Encouraged to print on both sides of each sheet of paper of the document
+         being filed.
 
-              (b)     Required to use recycled paper if recycled paper is readily available at a
-       reasonable price in the party's community. Parties also are encouraged to use paper
-       containing the highest available content of post-consumer waste, as defined in ORS
-       459A.500(3), that is recyclable in the office paper recycling program in the party's
-       community. The court will not decline to accept any filing on the ground that the filing
-       does not comply with paragraph (a) or (b) of this subsection.1
+                 (b)    Required to use recycled paper if recycled paper is readily available at a
 
-              (c)     Prohibited from using color highlighting on any part of the text.
+                                                 12                                        Chapter 1
+
+      reasonable price in the party's community. Parties also are encouraged to use paper
+      containing the highest available content of post-consumer waste, as defined in ORS
+      459A.500(3), that is recyclable in the office paper recycling program in the party's
+      community. The court will not decline to accept any filing on the ground that the filing
+      does not comply with paragraph (a) or (b) of this subsection.1
+
 _________
 1
   See ORS 7.250.
 
-                                               12                                         Chapter 1
+                                             13                                       Chapter 1
 
                                      2. NOTICE OF APPEAL
 
@@ -1203,7 +1238,7 @@ support jurisdiction.
        other parties who appeared in the trial court and on all parties identified in the notice of
        appeal as adverse parties.
 
-                                                  13                                         Chapter 2
+                                                  14                                         Chapter 2
 
                (b)    In any civil case in which the adverse party is a governmental unit and an
        attorney did not appear, either in writing or in person, on behalf of the governmental unit
@@ -1240,17 +1275,17 @@ support jurisdiction.
                       (ii)    The transcript coordinator, if any part of the record of oral
                proceedings in the trial court has been designated as part of the record on appeal.8
 
-      (11) A certificate of filing, specifying the date the notice of appeal was filed with the
-Administrator.
+       (11) A certificate of filing, specifying the date the notice of appeal was filed with the
+appellate court.
 
-       (12) A copy of the judgment, decree or order appealed from and of any other orders
+       (12) A copy of the judgment, decree, or order appealed from and of any other orders
 pertinent to appellate jurisdiction.
 
 _________
 * See UTCR 21.060(3)(b) (describing how to identify the entry date in a circuit court register of
 actions); Tax Court Rule 9 A (incorporating UTCR chapter 21 in Tax Court proceedings).
 
-                                                14                                         Chapter 2
+                                                15                                         Chapter 2
 
 1
  See ORAP 2.10 regarding filing separate notices of appeal when there are multiple judgments
@@ -1299,7 +1334,7 @@ consolidate the appellate cases.
 another party files a notice of appeal from a decision in the same trial court case, the
 Administrator may place the subsequent notice of appeal in the same appellate file as the first
 
-                                                   15                                       Chapter 2
+                                                   16                                       Chapter 2
 
 notice of appeal or may assign a new appellate case number to the subsequent notice of appeal,
 subject to the following:
@@ -1347,7 +1382,7 @@ appearance fee at the time of the appearance in the subsequent appeal.
        (4)     (a)    If two or more respondents appearing jointly submit a single brief or other
        first appearance, only one appearance fee is required.
 
-                                                 16                                         Chapter 2
+                                                 17                                         Chapter 2
 
               (b)    If a respondent concurs in a brief but does not join in submitting it, no
        appearance fee is required from the concurring respondent but the concurring respondent
@@ -1395,7 +1430,7 @@ served, and if a respondent intends to challenge the supplemental judgment on ap
        timely filed notice of cross-appeal, that respondent, within 30 days after entry of the
        supplemental judgment, shall serve and file a notice of cross-appeal.
 
-                                                 17                                         Chapter 2
+                                                 18                                         Chapter 2
 
 _________
 See generally ORS 19.270(1)(a) and ORS 20.220.
@@ -1436,7 +1471,7 @@ wishes to appeal from the subsequent order or judgment:
        or judgment.
 
                (b)    If the party who wishes to appeal is the cross-appellant in the pending
-       appeal, the cross-appellant shall serve and filed an amended notice of cross-appeal from
+       appeal, the cross-appellant shall serve and file an amended notice of cross-appeal from
        the subsequent order or judgment.
 
                 (c)     If the party who wishes to appeal is any other party to the case, that party
@@ -1444,7 +1479,7 @@ wishes to appeal from the subsequent order or judgment:
 
                (d)     Any such notice of appeal, amended notice of appeal, or amended notice
 
-                                                18                                         Chapter 2
+                                                19                                         Chapter 2
 
          of cross-appeal shall contain the appellate case number of the pending appeal and shall be
          served and filed within 30 days after entry of the subsequent order or judgment.2
@@ -1492,7 +1527,7 @@ See ORAP 7.50 regarding summary affirmance in juvenile cases.
                                      CASE TITLES;
                                  CHANGES TO CASE TITLES
 
-                                                 19                                       Chapter 2
+                                                 20                                       Chapter 2
 
        (1)     With respect to appeals from courts:
 
@@ -1541,7 +1576,7 @@ judicial review.
               (d)    A party who appears on appeal under paragraph (a) or (b) of this
        subsection may recover costs and attorney fees, if any, and is liable for costs and attorney
 
-                                                 20                                         Chapter 2
+                                                 21                                         Chapter 2
 
        fees, if any, the same as any party to an appeal.
 
@@ -1590,7 +1625,7 @@ See Appendix 2.25.
 purposes of appeal. Any party may file an objection to another party's motion for consolidation
 within 14 days after the filing of the motion. The appellate court, on motion of a party or on its
 
-                                                21                                       Chapter 2
+                                                22                                       Chapter 2
 
 own motion, may consolidate cases for oral argument, whether or not the cases have been
 consolidated for appeal.
@@ -1619,13 +1654,18 @@ the decision is appealable.
        it is a summary determination of appealability under ORS 19.235(3), then the
        determination is not subject to ORS 19.235(3) or this rule.
 
-        (4)     Unless a shorter period of time is ordered by the Court of Appeals or the Supreme
-Court, a petition for review of a summary determination by the Court of Appeals or a petition for
-reconsideration of a summary determination by the Supreme Court shall be filed within 14 days
-after the date of the appellate court's determination. The caption of the petition shall prominently
-display the words "Expedited Summary Determination of Appealability Pursuant to ORAP
-2.35(3)." The Supreme Court shall expedite its consideration of a petition for review or
-reconsideration of a summary determination of appealability.
+       (4)    (a)     Unless a shorter period of time is ordered by the Court of Appeals or the
+       Supreme Court, a petition for review of a summary determination by the Court of
+       Appeals or a petition for reconsideration of a summary determination by the Supreme
+       Court shall be filed within 14 days after the date of the appellate court's determination.
+       The caption of the petition shall prominently display the words "Expedited Summary
+       Determination of Appealability Pursuant to ORAP 2.35(3)." The Supreme Court shall
+       expedite its consideration of a petition for review or reconsideration of a summary
+       determination of appealability.
+
+               (b)     The caption of a motion for summary determination of appealability filed
+       in a direct appeal in the Supreme Court shall prominently display the words "Expedited
+       Summary Determination of Appealability Pursuant to ORAP 2.35(1)."
 
         (5)    If the appellate court has determined that the decision is not appealable and has
 dismissed the appeal, and the opportunity for review or reconsideration of that determination as
@@ -1634,13 +1674,12 @@ issue the appellate judgment.
 _________
 See generally ORS 19.235.
 
-                                  Rule 2.40
-              NOTICE OF APPEAL IN GUILTY OR NO CONTEST PLEA,
-              PROBATION OR SENTENCE SUSPENSION REVOCATION,
+                                                23                                       Chapter 2
 
-                                                22                                        Chapter 2
-
-                                AND RESENTENCING CASES
+                                   Rule 2.40
+               NOTICE OF APPEAL IN GUILTY OR NO CONTEST PLEA,
+               PROBATION OR SENTENCE SUSPENSION REVOCATION,
+                          AND RESENTENCING CASES
 
        (1)     Except as provided in subsections (2) and (3) of this rule, in addition to the notice
 of appeal requirements contained in ORAP 2.05, when a defendant in a criminal case appeals
@@ -1681,14 +1720,14 @@ or from an order or judgment
        appeal and motion for late appeal. The document shall be entitled "Notice of Appeal;
        Motion -- File Late Appeal" and shall contain a statement, if true in the case, to the effect
        that the delay in filing the notice of appeal was attributable to the need to identify a
+
+                                                24                                        Chapter 2
+
        colorable claim of error in the case. In the absence of opposition from the state filed
        within 14 days after filing of the combined notice of appeal and motion for delayed
        appeal, the motion shall be deemed to have been granted by the court.
 
        _________
-
-                                                23                                        Chapter 2
-
 1
  See ORS 138.005(3) defining "colorable claim of error." See Appendix 2.40 for illustrations of
 colorable claims of error.
@@ -1699,10 +1738,11 @@ colorable claims of error.
 
        (1)    Referral to Court of Appeals of Question of Authority to Decide Case
 
-       (a)     This subsection applies to an action or other proceeding against a public body
-       when a circuit court or other tribunal refers the question of its legal authority to decide
-       the case pursuant to ORS 14.165.
-               (b)    The court or other tribunal shall:
+               (a)    This subsection applies to an action or other proceeding against a public
+       body when a circuit court or other tribunal refers the question of its legal authority to
+       decide the case pursuant to ORS 14.165.
+
+              (b)     The court or other tribunal shall:
 
                        (i)    Issue a referral order entitled "REFERRAL ORDER PURSUANT
               TO ORS 14.165" stating the nature of the question of authority to decide the
@@ -1711,7 +1751,7 @@ colorable claims of error.
               tribunal requests that the matter be decided.
 
                      (ii)   Transmit the referral order and the record to the Court of Appeals
-              through the Administrator, and send a copy of the referral order to each party.
+              and send a copy of the referral order to each party.
 
                (c)     Any party wishing to address in the Court of Appeals the question of
        which court or other tribunal, if any, has authority to decide the action or proceeding may
@@ -1730,14 +1770,15 @@ colorable claims of error.
        Court of Appeals will enter a transfer order and send a copy of the order to each party.
        Pursuant to ORS 14.165(8), the person who filed the action or proceeding must comply
        with the provisions of ORS 14.165(8) to accomplish the transfer. At the request of the
+
+                                               25                                        Chapter 2
+
        court or other tribunal to which the case has been transferred, the Court of Appeals will
        transmit the record to the court or other tribunal.
 
               (f)     No filing fee or first appearance fee is due for a referral to the Court of
        Appeals for a summary determination under ORS 14.165 of the question of authority to
        decide a case.
-
-                                                24                                         Chapter 2
 
        (2)     Court of Appeals Determination that it is the Correct Forum
 
@@ -1778,15 +1819,14 @@ Court of Appeals decides that it is the appropriate court to decide a case refer
        may be allowed by the Court of Appeals. Any respondent shall pay the respondent's first
        appearance fee on the respondent's first appearance thereafter.
 
+                                                26                                        Chapter 2
+
               (d)     The Court of Appeals will give a party notice of any actions that the party
        must take to perfect the case in the Court of Appeals.
 
 _________
 * Regardless of the date that the case is deemed filed in the Court of Appeals for the purpose of
 determining the next event in the appellate process, see ORS 14.165(6) and (7) regarding
-
-                                                25                                        Chapter 2
-
 determining the timeliness of the filing of the action or proceeding.
 
 See generally ORS 14.165. See ORS 14.165(10) for a definition of "public body" and "tribunal."
@@ -1794,7 +1834,7 @@ See generally ORS 14.165. See ORS 14.165(10) for a definition of "public body" a
 With respect to cases subject to referral to the Court of Appeals under ORS 34.102(5), see ORAP
 4.74.
 
-                                                26                                   Chapter 2
+                                               27                                        Chapter 2
 
                                     3. RECORD ON APPEAL
 
@@ -1843,7 +1883,7 @@ follows:
 
                 (a)     If the trial court determines that the material be subject to inspection only
 
-                                                  27                                          Chapter 3
+                                                  28                                          Chapter 3
 
        by the parties or their attorneys, the trial court shall mark "confidential" on the envelope.
 
@@ -1891,7 +1931,7 @@ motion to the trial court for a ruling.
 to restricted inspection under this rule, the Administrator shall note on the envelope the date of
 the inspection and the person who inspected the material.
 
-                                                28                                         Chapter 3
+                                                29                                         Chapter 3
 
        (7)     A judge of the appellate court, the judge's legal and administrative staff, and the
 appellate court's legal and administrative staff may open and inspect any confidential or sealed
@@ -1940,7 +1980,7 @@ modify any erroneous term in the judgment under ORS 137.172; an amended judgment
 specifying the amount of restitution to be paid by the defendant under ORS 137.105; a modified
 judgment under ORS 137.754; and a judgment or new or amended judgment under ORS
 
-                                                  29                                          Chapter 3
+                                                  30                                          Chapter 3
 
 19.270(4).
 
@@ -1988,7 +2028,7 @@ See ORAP 3.63 regarding the trial court record in proceedings recorded by videot
 court file and shall securely fasten the index and file in a suitable cover or folder showing on the
 outside the title and trial court number of the case and the court and county from which the
 
-                                                   30                                          Chapter 3
+                                                   31                                          Chapter 3
 
 appeal is taken. The index may consist of a printout of the computer case register showing next
 to each entry the page in the trial court file at which each item will be found.
@@ -2036,7 +2076,7 @@ of that party's exhibits.
 photographs and maps, if not oversized, and audio and video recordings. An oversized document
 is one larger than standard letter size or legal size.
 
-                                                  31                                         Chapter 3
+                                                  32                                         Chapter 3
 
                                  Rule 3.30
              EXTENSION OF TIME FOR PREPARATION OF TRANSCRIPT
@@ -2058,7 +2098,9 @@ extension of time for the preparation of a transcript.
       (3)     A request for an extension of time shall include the amount of time sought, the
 number of previous extensions obtained and the reason for the extension of time.
 
-        (4)    If all or part of the need for an extension of time is the failure to make satisfactory
+        (4)    A parties' request for an extension of time shall show proof of service on the
+transcriber and, for the second or any subsequent request for extension of time, on the transcript
+coordinator. If all or part of the need for an extension of time is the failure to make satisfactory
 arrangements for payment of the transcript, the request shall so state. If a party makes a request
 for an extension of time under this rule, the party shall show why appropriate arrangements have
 not been made. The court in its discretion may deny the extension of time and direct that the
@@ -2069,7 +2111,7 @@ date on which the transcript was ordered, the number of days of proceedings desi
 appeal, the approximate number of pages of transcript to be prepared, and information about
 other transcripts due on appeal. The request shall be substantially in the form illustrated in
 Appendix 3.30 and shall show proof of service on the parties and, for the second or any
-subsequent request for extension of time, on the trial court administrator.
+subsequent request for extension of time, on the transcript coordinator.
 
          (6)     Any party may file an objection to a court reporter's or transcriber's request for an
 extension of time within 14 days after the request is filed. The objection must be served on all
@@ -2080,9 +2122,10 @@ transcriber and the parties will be notified; otherwise, the objection will be n
 the file.
 
 _________
-See generally ORS 19.395.
 
-                                                 32                                         Chapter 3
+                                                 33                                         Chapter 3
+
+See generally ORS 19.395.
 
                                         Rule 3.33
                                 PREPARATION, SERVICE,
@@ -2127,10 +2170,11 @@ oral proceedings reported by:
 
                (d)     If the transcript coordinator has not forwarded the notice of appeal to the
        court reporter(s) or has not forwarded the notice of appeal and a certified copy of the
+
+                                                34                                        Chapter 3
+
        audio or video tape recording to a transcriber before the transcript due date, the transcript
        coordinator shall notify the appellate court of that fact.
-
-                                                33                                        Chapter 3
 
         (3)     After making arrangements with the court reporter(s) or transcriber(s) as provided
 in subsection (2) of this rule, the transcript coordinator shall notify the appellate court and the
@@ -2174,61 +2218,60 @@ arrangements have been made to prepare a transcript to:
        certificate is not served and filed within that time, the court reporter or transcriber shall
        move for an extension of time.
 
-              (d)   Upon notice from the Administrator of the settlement of the transcript, file
-       with the Administrator an electronic version of the transcript in the form required by
-       ORAP 3.35(2) and, at the same time, file with the Administrator and serve on each party
-
-                                                34                                         Chapter 3
-
-       a certificate of filing of transcript.4 The certificate of filing must list the dates of all
-       proceedings transcribed, the volume numbers of the transcript(s), and the page numbers
-       specific to each transcript, and must be a separate document not included as part of the
-       electronic version of the transcript. Filing an electronic version of the transcript with the
-       Administrator is in lieu of filing a paper transcript and shall be in the form provided in
-       ORAP 3.35(2).
-
-       (5)    (a)    The court reporter or transcriber shall serve the appellant and the
-       respondent each with a copy of the transcript as follows:
-
-                       (i)     If a party is represented by an attorney, unless the attorney has
-               made other arrangements with the court reporter or transcriber, the court reporter
-               or transcriber shall serve the transcript in electronic form on the attorney at the
-               email address identified in the notice of appeal as required by ORAP 2.05(5). If a
-               party is not represented by an attorney, unless the party has made other
-               arrangements with the court reporter or transcriber, the court reporter or
-               transcriber shall serve a paper copy of the transcript on the party. In addition to or
-               in lieu of service by email or by paper copy, an attorney or party may make
-               arrangements with the court reporter or transcriber to provide a copy of the
-               transcript to that attorney or party on an optical disk or USB drive, or in other
-               comparable medium.
-
-                        (ii)    If two or more respondents not represented by attorneys must be
-               served by paper copy as provided in clause (5)(a)(i) of this rule, the court reporter
-               or transcriber shall provide one copy of the transcript to the trial court
-               administrator for use by all such respondents. The copy of the transcript provided
-               to the trial court administrator under this clause shall be in the medium (e.g.,
-               paper or optical disk) requested by the trial court.
-
-               (b)     If a party or attorney negotiates with a court reporter or transcriber to
-       provide the transcript in a medium, other than paper or email, provided by the court
-       reporter or transcriber, the court reporter or transcriber may request payment of no more
-       than $5.00 per optical disk, USB drive, or other comparable medium.
-
-               (c)      A party may specify in the party's designation of record or other request
-       for preparation of a transcript on appeal that the version of the transcript to be provided to
-       that party be prepared by reducing the pages of the transcript in such a manner as to fit up
-       to four pages of transcript onto a single 8-1/2 x 11 inch page or in the one page of
-       transcript per one standard page format. If a party not responsible for arranging for
-       preparation of a transcript is served with a transcript containing four reduced pages of
-       transcript on one standard page, that party may arrange with the court reporter or
-       transcriber, at the party's own expense, for preparation of a transcript in the one page of
-       transcript per one standard page format.5
-
-        (6)     The court reporter or transcriber may not charge for preparing more than one
-original transcript and may charge only at the rate for copying a transcript for any additional
+               (d)    Upon notice from the Administrator of the settlement of the transcript, file
 
                                                 35                                         Chapter 3
 
+with the Administrator an electronic version of the transcript in the form required by
+ORAP 3.35(2) and, at the same time, file with the Administrator and serve on each party
+a certificate of filing of transcript.4 The certificate of filing must list the dates of all
+proceedings transcribed, the volume numbers of the transcript(s), and the page numbers
+specific to each transcript, and must be a separate document not included as part of the
+electronic version of the transcript. Filing an electronic version of the transcript with the
+Administrator is in lieu of filing a paper transcript and shall be in the form provided in
+ORAP 3.35(2).
+
+(5)    (a)    The court reporter or transcriber shall serve the appellant and the
+respondent each with a copy of the transcript as follows:
+
+               (i)     If a party is represented by an attorney, unless the attorney has
+       made other arrangements with the court reporter or transcriber, the court reporter
+       or transcriber shall serve the transcript in electronic form on the attorney at the
+       email address identified in the notice of appeal as required by ORAP 2.05(5). If a
+       party is not represented by an attorney, unless the party has made other
+       arrangements with the court reporter or transcriber, the court reporter or
+       transcriber shall serve a paper copy of the transcript on the party. In addition to or
+       in lieu of service by email or by paper copy, an attorney or party may make
+       arrangements with the court reporter or transcriber to provide a copy of the
+       transcript to that attorney or party on an optical disk or USB drive, or in other
+       comparable medium.
+
+                (ii)    If two or more respondents not represented by attorneys must be
+       served by paper copy as provided in clause (5)(a)(i) of this rule, the court reporter
+       or transcriber shall provide one copy of the transcript to the trial court
+       administrator for use by all such respondents. The copy of the transcript provided
+       to the trial court administrator under this clause shall be in the medium (e.g.,
+       paper or optical disk) requested by the trial court.
+
+        (b)     If a party or attorney negotiates with a court reporter or transcriber to
+provide the transcript in a medium, other than paper or email, provided by the court
+reporter or transcriber, the court reporter or transcriber may request payment of no more
+than $5.00 per optical disk, USB drive, or other comparable medium.
+
+        (c)      A party may specify in the party's designation of record or other request
+for preparation of a transcript on appeal that the version of the transcript to be provided to
+that party be prepared by reducing the pages of the transcript in such a manner as to fit up
+to four pages of transcript onto a single 8-1/2 x 11 inch page or in the one page of
+transcript per one standard page format. If a party not responsible for arranging for
+preparation of a transcript is served with a transcript containing four reduced pages of
+transcript on one standard page, that party may arrange with the court reporter or
+transcriber, at the party's own expense, for preparation of a transcript in the one page of
+transcript per one standard page format.5
+
+                                         36                                         Chapter 3
+
+        (6)     The court reporter or transcriber may not charge for preparing more than one
+original transcript and may charge only at the rate for copying a transcript for any additional
 transcript that may be needed for an appeal or appeals:
 
                  (a)    When two or more cases are heard simultaneously in the circuit court from
@@ -2242,12 +2285,12 @@ _________
 2
     See Appendix 3.33-1 for form of certificate of preparation and service of a transcript.
 3
-    See footnote 2 to ORAP 1.35 for the service address of the Attorney General.
+    See footnote 4 to ORAP 1.35 for the service address of the Attorney General.
 4
     See Appendix 3.33-2 for form of certificate of filing of a transcript.
 5
- See ORAP 3.35(2)(d) regarding prohibition of the four pages of transcript per one standard
-page format in version of transcript filed with the court.
+ See ORAP 3.35(2)(d) regarding the prohibition of the four pages of transcript per one standard
+page format in the version of the transcript filed with the court.
 
                                             Rule 3.35
                                       FORM OF TRANSCRIPT
@@ -2273,9 +2316,10 @@ page format in version of transcript filed with the court.
 
                  (d)    Colloquy, parentheticals, and exhibit markings shall begin no more than
           15 spaces from the left margin. Text that carries on to the next line shall begin at the left
-          margin.
 
-                                                   36                                         Chapter 3
+                                                   37                                         Chapter 3
+
+margin.
 
        (e)      Quoted material shall begin no more than 15 spaces from the left margin.
 Text that carries on to the next line shall begin no more than 10 spaces from the left
@@ -2322,10 +2366,9 @@ and back.
 approximately equal size of not more than 200 pages each. Volumes shall be
 consecutively numbered on their covers.
 
-(2)       The electronic version of the transcript filed with the Administrator as required by
+                                           38                                        Chapter 3
 
-                                           37                                        Chapter 3
-
+     (2)     The electronic version of the transcript filed with the Administrator as required by
 ORAP 3.33(4)(c) shall be in the following form:
 
                 (a)     The electronic transcript shall be in Portable Document Format (PDF) that
@@ -2333,19 +2376,25 @@ ORAP 3.33(4)(c) shall be in the following form:
        of the transcript served on the parties shall correspond to the pagination of the electronic
        transcript filed with the court.
 
-              (b)     If the transcript exceeds 200 pages, the electronic transcript shall be
-       broken into separate PDF files of approximately equal length not to exceed 200 pages.
-       Regardless of whether a transcript consists of one or more PDF files, each file shall be
-       named in accordance with the file naming conventions set out in Appendix 3.35. If a
-       PDF file contains more than one proceeding date, the beginning of each proceeding shall
-       be bookmarked.
+                (b)     Absent good cause, a transcript shall be filed as a single PDF file. If the
+       proceedings were recorded by multiple transcribers, there may be as many PDF files as
+       there are transcribers. Regardless of whether a transcript consists of one or more PDF
+       files, each file shall be named in accordance with the file naming conventions set out in
+       Appendix 3.35. If a PDF file contains more than one proceeding date, the beginning of
+       each proceeding shall be bookmarked. The page numbering of each PDF transcript file
+       shall begin with the caption page counted as number 1, and every subsequent page shall
+       be consecutively numbered. Alternative numbering formats -- e.g., using Roman
+       numerals or starting each volume with page 1 -- may not be used. Although caption pages
+       must be included in the consecutive numbering, the page number need not be printed on
+       caption pages. All pages shall be included in the consecutive numbering, including but
+       not limited to caption pages and blank pages such that the page numbering is consistent
+       with the PDF numbering.
 
-               (c)     If the transcript is in two volumes or less, it may be filed by attaching the
-       electronic transcript to an email directed to appealsclerk@ojd.state.or.us. If the
-       Administrator determines that an electronic transcript must be rejected for security
-       reasons (e.g., virus or malware), the court reporter or transcriber shall resubmit the
-       transcript as directed by the Administrator. If the transcript is more than two volumes, it
-       shall be filed by optical disk.
+               (c)     A transcript may be filed by attaching the electronic transcript to an email
+       directed to appealsclerk@ojd.state.or.us. If the Administrator determines that an
+       electronic transcript must be rejected for security reasons (e.g., virus or malware), or
+       because the transcript file exceeds the size limits for transmitting by email, the court
+       reporter or transcriber shall resubmit the transcript as directed by the Administrator.
 
                 (d)     The electronic transcript shall comply with ORAP 3.35(1)(a), (c), (d), (e),
        (f), (g), and (h). The electronic transcript also shall comply with ORAP 3.35(1)(b), except
@@ -2365,16 +2414,15 @@ cases.
        transcript, the transcript is not deemed prepared until the last part of the transcript due on
        appeal is prepared.
 
-               (b)      A party desiring to correct or add to the transcript shall file a motion in the
-       trial court within 15 days after either the date that the certificate of preparation of the
-       transcript is filed with the Administrator or the date that any order holding the appeal in
-       abeyance for the appellate settlement program expires.1 The party must serve a copy of
-       the motion on the Administrator, the transcript coordinator, and the court reporter or
-       transcriber. An authorized user of the trial court electronic filing system may serve a copy
-       of the motion on the transcript coordinator by using the "Courtesy Copies" email function
+                                                39                                         Chapter 3
 
-                                                 38                                         Chapter 3
-
+                (b)      A party desiring to correct or add to the transcript shall file a motion in the
+        trial court within 15 days after either the date that the certificate of preparation of the
+        transcript is filed with the Administrator or the date that any order holding the appeal in
+        abeyance for the appellate settlement program expires.1 The party must serve a copy of
+        the motion on the Administrator, the transcript coordinator, and the court reporter or
+        transcriber. An authorized user of the trial court electronic filing system may serve a copy
+        of the motion on the transcript coordinator by using the "Courtesy Copies" email function
         of that system. The email address for each judicial district's transcript coordinator is
         available on the Oregon Judicial Department's website.
 
@@ -2414,16 +2462,16 @@ the transcript.
 
                 (b)     If a motion to correct or add to the transcript is filed and granted, the
         period for filing the appellant's opening brief shall begin the day after the Administrator
-        gives notice that the transcript has been settled.
+
+                                                  40                                          Chapter 3
+
+       gives notice that the transcript has been settled.
 
                 (c)     If a motion to correct or add to the transcript is filed and denied, the period
        for filing the appellant's opening brief shall begin the day after entry by the trial court
        administrator of the order settling the transcript.
 _________
 See generally ORS 19.370(5) to (7).
-
-                                                  39                                          Chapter 3
-
 1
   Under ORS 19.395, the appellate court, not the trial court, has the authority to extend the time
 in which to file a motion to correct or add to the transcript.
@@ -2438,8 +2486,48 @@ See ORS 19.370(6)(b) and ORAP 3.10(1) regarding the trial court administrator's 
 transmit to the Administrator a copy of the order denying a motion to correct or add to the
 transcript and settling the transcript.
 
-                                      Rule 3.45
-                            AGREED NARRATIVE STATEMENT
+                               Rule 3.43
+    TRANSFER OF PREVIOUSLY PREPARED TRANSCRIPTS BETWEEN APPEALS
+
+       (1)     A transcript may be transferred from one appellate case to a related case, if:
+
+               (a)     A party to the appeal or the court determines that the transcript is relevant
+       to the current appeal;
+
+               (b)     The transcript has been previously prepared and filed in a prior appellate
+       case; and
+
+               (c)     The transcript is currently in the custody of the appellate court.
+
+       (2)     Request to Transfer Transcripts
+
+               (a)     A party may request to transfer a previously prepared transcript:
+
+                       (i)     Within the designation of record included in the Notice of Appeal;
+               or
+
+                       (ii)    By filing a separate written notice.
+
+               (b)     A transcript coordinator may request the transfer of a previously prepared
+       transcript:
+
+                                                 41                                         Chapter 3
+
+                         (i)      Within a notice of transcriber assignment; or
+
+                         (ii)     By filing a separate written notice.
+
+                 (c)     Any notice requesting a transcript transfer must:
+
+                         (i)      Identify the prior appellate case in which the transcript was filed;
+
+                         (ii)     Specify the hearing dates of the transcript to be transferred; and
+
+                         (iii) Be served on all parties to the current appeal, as well as any
+                 transcript coordinator or assigned transcriber.
+
+                                           Rule 3.45
+                                 AGREED NARRATIVE STATEMENT
 
         If the parties agree to a narrative statement in lieu of or in addition to a transcript and the
 parties are able to reconstruct the statements and testimony of the judge, parties, counsel,
@@ -2451,12 +2539,12 @@ court, the appellant shall give notice thereof to the Administrator, showing the
 _________
 See ORS 19.380.
 
-                                       Rule 3.50
-                           RETURN OF RECORDS AND EXHIBITS
+                                            Rule 3.50
+                                RETURN OF RECORDS AND EXHIBITS
 
-        (1)     When the appellate judgment issues, the Administrator shall return the trial court
-or agency record, file, and exhibits to the trial court or agency, except the Administrator may
-retain the transcript on appeal from a trial court.
+       (1)      When the appellate judgment issues, the Administrator shall return the physical
+portion of the trial court or agency record, file, and exhibits to the trial court or agency, except
+the Administrator may retain the transcript on appeal from a trial court.
 
         (2)     Jurisdiction over exhibits not forwarded to the appellate court and, after issuance
 of the appellate judgment, over those returned to the trial court or agency by the appellate court
@@ -2464,14 +2552,13 @@ rests exclusively with the trial court or agency.
 _________
 See ORS 19.365(6); see also ORAP 3.55.
 
-                                    Rule 3.55
-                         WITHDRAWAL OF PAPERS OR EXHIBITS
+                                     Rule 3.55
+                          WITHDRAWAL OF PAPERS OR EXHIBITS
 
-       No one shall remove from the office of the Administrator or from the court any thing on
+          No one shall remove from the appellate court any thing on file with the appellate court
+except:
 
-                                                 40                                         Chapter 3
-
-file with the appellate court except:
+                                                   42                                         Chapter 3
 
        (1)     A judge or justice may do so for official business.
 
@@ -2517,7 +2604,7 @@ recording not previously transcribed that the appellate court determines necessa
 deliberation. The cost of transcription under this subsection shall be paid in the first instance by
 the parties to the appeal in such proportions as directed by the appellate court.
 
-                                                41                                         Chapter 3
+                                                43                                         Chapter 3
 
        (4)     (a)     If the trial court administrator has previously provided a copy of all or part
        of the audio or video record to a party, on appeal that party need not pay for and the trial
@@ -2560,7 +2647,7 @@ _________
 recording is delivered electronically; $10.00 if delivered on compact disc; or $9.00 + the actual
 cost of court-provided media if delivered on media other than compact disc.
 
-                                                 42                                         Chapter 3
+                                                 44                                         Chapter 3
 
                               4. JUDICIAL REVIEW OF
                        ADMINISTRATIVE AGENCY PROCEEDINGS
@@ -2607,7 +2694,7 @@ substantially in the form illustrated in Appendix 4.15-1 or Appendix 4.15-2 and 
               (b)     A designation of the parties in the judicial review proceeding before the
        appellate court, including their positions in the appellate court proceeding (e.g.,
 
-                                                43                                         Chapter 4
+                                                45                                         Chapter 4
 
          petitioner, respondent).
 
@@ -2646,7 +2733,7 @@ the order, rule, or ruling for which judicial review is sought.
                  (d)    any other person required by law to be served.4
 
         (4)    The petition shall include a certificate of filing specifying the date the petition for
-judicial review was filed with the Administrator.
+judicial review was filed with the appellate court.
 
 _________
 1
@@ -2655,9 +2742,9 @@ _________
   See ORAP 4.20 regarding transmitting and serving the agency by Secure File Transfer
 Protocol (SFTP).
 3
-    See footnote 2 to ORAP 1.35 for the service address of the Attorney General.
+    See footnote 4 to ORAP 1.35 for the service address of the Attorney General.
 
-                                                 44                                         Chapter 4
+                                                 46                                         Chapter 4
 
 4
  Nothing in ORAP 4.15(3) shall be construed to require service of briefs on an agency or the
@@ -2689,7 +2776,7 @@ review and service requirements; ORS 656.298 (same for workers' compensation cas
                (d)     "Electronic means" means optical disk1 or Secure File Transfer Protocol,
        or other similar electronic medium if approved by the Administrator.
 
-              (e) "Instructions" means the instructions, located on the Oregon Judicial
+              (e)     "Instructions" means the instructions, located on the Oregon Judicial
        Department website, for filing and serving the agency record via Secure File Transfer
        Protocol by electronic means.2
 
@@ -2705,7 +2792,7 @@ Protocol (SFTP), as provided in this rule.
                including any transcript, for use by the agency or tribunal and the form of the
                record substantially complies with this rule, the agency may submit the record in
 
-                                               45                                        Chapter 4
+                                               47                                        Chapter 4
 
        that form, subject to this rule.
 
@@ -2754,7 +2841,7 @@ to each document on the disk.
         (f)     The agency must assemble the record in this order: The agency file, the
 parties’ exhibits, and any transcript.
 
-                                          46                                      Chapter 4
+                                          48                                      Chapter 4
 
                (g)    If the agency is transmitting the record in paper form, the agency must
        securely fashion the index and record in a suitable cover or folder showing on the outside
@@ -2801,7 +2888,7 @@ ORS 183.482(4).
                        (i)     Delivery of the record in optical disk form to the Administrator for
                filing as provided in the Instructions; or
 
-                                               47                                        Chapter 4
+                                               49                                        Chapter 4
 
                 (ii)  Uploading the agency record to the Judicial Department’s SFTP
        site as provided in the Instructions, together with notification to the Administrator
@@ -2849,47 +2936,46 @@ with the agency for service by other means.
        information for the agency.3 If a party so notifies the agency, the agency must
        serve the record on the party in paper form within seven days.
 
-                                        48                                        Chapter 4
+                                        50                                        Chapter 4
 
-                (d)    If the record includes one or more confidential documents* as defined in
-       ORAP 3.07, the agency must serve the parties with a copy of the confidential document.
-       If the record includes one or more sealed documents as defined in ORAP 3.07, the
-       agency must not serve a copy of the sealed document on the parties.
+                  (d)    If the record includes one or more confidential documents* as defined in
+         ORAP 3.07, the agency must serve the parties with a copy of the confidential document.
+         If the record includes one or more sealed documents as defined in ORAP 3.07, the
+         agency must not serve a copy of the sealed document on the parties.
 
-               (e)    The agency must accompany the record as transmitted to the court with
-       proof of service of the record on each party, stating the manner in which each party was
-       served.
+                 (e)    The agency must accompany the record as transmitted to the court with
+         proof of service of the record on each party, stating the manner in which each party was
+         served.
 
-       (8)     Transmitting and Serving Corrected or Additional Agency Record
+         (8)     Transmitting and Serving Corrected or Additional Agency Record
 
-              (a)     The record is deemed settled when the time to move to correct the record
-       as provided in ORAP 4.22 has expired or the process under that rule has been completed.
+                (a)     The record is deemed settled when the time to move to correct the record
+         as provided in ORAP 4.22 has expired or the process under that rule has been completed.
 
-              (b)      If the agency or the court corrects or adds to any part of the record, the
-       agency must transmit to the Administrator and serve on the parties the corrected or
-       additional part of the record by one of the methods prescribed in this rule.
+                (b)      If the agency or the court corrects or adds to any part of the record, the
+         agency must transmit to the Administrator and serve on the parties the corrected or
+         additional part of the record by one of the methods prescribed in this rule.
 
-              (c)     The Administrator will notify the parties when the Administrator
-       determines that the record is settled.
+                (c)     The Administrator will notify the parties when the Administrator
+         determines that the record is settled.
 
-       (9)     Modified Record After Court Grants Leave to Present Additional Evidence
+         (9)     Modified Record After Court Grants Leave to Present Additional Evidence
 
         If the appellate court grants a party’s motion under ORS 183.482(5) for leave to present
 additional evidence, following proceedings before the agency, the agency must transmit to the
 Administrator and serve on the parties any additional record by one of the methods prescribed in
 this rule.
 
-       (10)    Disposition of Agency Record upon Issuance of Appellate Judgment
+         (10)    Disposition of Agency Record upon Issuance of Appellate Judgment
 
-               (a)    If the agency transmitted the record to the Administrator in paper form,
-       unless the court directs otherwise, when the Administrator issues the appellate judgment,
-       the Administrator will return the record to the agency.
+                 (a)    If the agency transmitted the record to the Administrator in paper form,
+         unless the court directs otherwise, when the Administrator issues the appellate judgment,
+         the Administrator will return the record to the agency.
 
-               (b)     If agency transmitted the record to the Administrator by electronic means,
-       the Administrator issues the appellate judgment, the Administrator will not return the
-       agency record to the agency. The Administrator will retain the electronic record for at
-       least six months; thereafter, unless the court grants a party’s request to retain the agency
-       record longer, the Administrator may delete the record from computer storage.
+                (b)    If agency transmitted the record to the Administrator by electronic means,
+         when the Administrator issues the appellate judgment, the Administrator will not return
+         the agency record to the agency. Unless the court grants a party’s request to retain the
+         agency record longer, the Administrator will delete the record from computer storage.
 
 _________
 1
@@ -2897,11 +2983,11 @@ _________
 2
   The Instructions are published at:
 <https://www.courts.oregon.gov/courts/appellate/rules/Pages/orap.aspx>.
-
-                                                49                                         Chapter 4
-
 3
- As provided in the SFTP Instructions, the agency will email notice to any party being served
+    As provided in the SFTP Instructions, the agency will email notice to any party being served
+
+                                                  51                                         Chapter 4
+
 with the record by SFTP when the record is ready to be downloaded. The Instructions describe
 how to access the SFTP website and download the record.
 
@@ -2945,7 +3031,7 @@ shall be captioned "In the Court of Appeals of the State of Oregon" or "In the S
 the State of Oregon," as appropriate, and shall be entitled "Motion for Review of Agency Order
 Under ORAP 4.22."
 
-                                                 50                                        Chapter 4
+                                                 52                                        Chapter 4
 
        (5)     (a)     If no party files a motion under subsection (1), the court will deem the
        record settled 15 days after it is filed, and the period for filing the petitioner's opening
@@ -2994,7 +3080,7 @@ order, shall be filed with the court.
          (3)      The filing by the agency of the new evidence and findings and order, or certificate
 that it elects to stand on its original findings and order, shall be accompanied by proof of service
 
-                                                 51                                          Chapter 4
+                                                 53                                          Chapter 4
 
 of copies of the new evidence, except exhibits unless otherwise provided by law, and the
 agency's new findings and order or certificate on all parties required to be served.
@@ -3041,7 +3127,7 @@ paragraph (2)(a) of this rule, and once the agency issues an order on reconsider
 Attorney General shall file a copy of the order on reconsideration with the Administrator within
 seven days after the agency issues the order.
 
-                                                 52                                        Chapter 4
+                                                 54                                        Chapter 4
 
        (5)    (a)     If a petitioner desires judicial review of an agency's order on
        reconsideration,
@@ -3072,7 +3158,7 @@ judicial review. The amended record on review shall be prepared pursuant to ORAP
        (7)     (a)     If the petitioner filed an opening brief before the withdrawal of the order
        for reconsideration, in addition to filing an amended petition for judicial review or notice
        of intent to proceed with judicial review as required by paragraph (5)(a) of this rule, the
-       petitioner shall give notice to the Administrator whether the petitioner intends to proceed
+       petitioner shall give notice to the appellate court whether the petitioner intends to proceed
        on the original opening brief.
 
                (b)      If the petitioner had not filed an opening brief or desires to file a
@@ -3087,9 +3173,9 @@ judicial review. The amended record on review shall be prepared pursuant to ORAP
 
 _________
 1
-  See ORS 183.482(6).
+ See ORS 183.482(6).
 
-                                                53                                         Chapter 4
+                                                55                                         Chapter 4
 
 2
     See ORS 144.335(7).
@@ -3120,11 +3206,11 @@ date set for argument.
        (6)     An agency intervening in a proceeding under this rule is a party only in the
 appellate courts and the agency's party status terminates upon issuance of the appellate judgment.
 
-                                                 54                                         Chapter 4
+                                                 56                                         Chapter 4
 
 This page left blank intentionally.
 
-               55                     Chapter 4
+               57                     Chapter 4
 
                                  B. JUDICIAL REVIEW OF
                                CERTAIN LAND USE DECISIONS
@@ -3134,7 +3220,7 @@ This page left blank intentionally.
 
        (1)     As used in ORAP 4.60 to 4.74:
 
-              (a)     "Agency" means the Land Use of Board of Appeals (LUBA), the Land
+              (a)     "Agency" means the Land Use Board of Appeals (LUBA), the Land
        Conservation and Development Commission (LCDC), the Columbia River Gorge
        Commission (CRGC), or a referee appointed by a local government under ORS
        197.375(2) to decide an appeal of an expedited land division matter under ORS 197.360
@@ -3174,7 +3260,7 @@ the Columbia River Gorge National Scenic Area Act, PL 99-663, is not expedited. 
 review of LCDC orders concerning designation of urban reserves under ORS 195.145(1)(b) or
 rural reserves under ORS 195.141); ORS 196.115(2)-(4) (judicial review of certain CRGC final
 
-                                                  56                                         Chapter 4
+                                                  58                                         Chapter 4
 
 actions or orders); ORS 197.375(8) (judicial review of referee decisions concerning expedited
 land divisions); and ORS 197.726(3) (judicial review of referee decisions concerning expedited
@@ -3218,7 +3304,7 @@ dispose of the record as provided in ORAP 4.20(10).
        (2)     On judicial review of a CRGC decision, briefing shall be completed according to
 the deadlines set out in ORAP 5.80.
 
-                                                 57                                         Chapter 4
+                                                 59                                         Chapter 4
 
                                         Rule 4.67
                                    LOCAL GOVERNMENT
@@ -3249,14 +3335,14 @@ ORAP 5.50 and ORAP 5.52.
        within 21 days after the filing of the petitioner's opening brief.
 
                (c)      A cross-respondent's answering brief shall be due seven days after the
-       filing of the cross-petitioner's opening brief. Notwithstanding ORAP 1.35(1)(d) and
-       (2)(b), a cross-respondent shall file and serve the cross-respondent's answering brief in
-       such a manner as to cause actual receipt of the brief by the Administrator and by all other
-       parties to the judicial review no later than one business day after the brief is due. If the
-       cross-respondent fails to file an answering brief on cross-petition within the time allowed
-       by this rule, the cross-petition will be submitted on cross-petitioner's brief and oral
-       argument, and cross-respondent will not be allowed to argue issues raised by the cross-
-       petition.
+       filing of the cross-petitioner's opening brief. Notwithstanding ORAP 1.35(1)(b)(iii) and
+       (2)(b)(i), a cross-respondent shall file and serve the cross-respondent's answering brief in
+       such a manner as to cause actual receipt of the brief by the appellate court and by all
+       other parties to the judicial review no later than one business day after the brief is due. If
+       the cross-respondent fails to file an answering brief on cross-petition within the time
+       allowed by this rule, the cross-petition will be submitted on cross-petitioner's brief and
+       oral argument, and cross-respondent will not be allowed to argue issues raised by the
+       cross-petition.
 
                (d)     No reply brief on cross-petition shall be permitted.
 
@@ -3264,7 +3350,7 @@ ORAP 5.50 and ORAP 5.52.
 the same as for judicial review of administrative proceedings, and briefing on cross-petitions
 shall be completed according to the deadlines set out in ORAP 5.80.
 
-                                                58                                        Chapter 4
+                                                60                                         Chapter 4
 
                                           Rule 4.70
                                      NO CONTINUANCES
@@ -3311,7 +3397,7 @@ matter needs to be decided within a certain time.
         (4)      If counsel for either party or the circuit judge or chairperson, as appropriate,
 desires to set forth legal points or authorities in support of a position, a memorandum of points
 
-                                                 59                                        Chapter 4
+                                                 61                                        Chapter 4
 
 and authorities shall accompany the file and cover letter and be transmitted to the Administrator
 with the file.
@@ -3326,23 +3412,23 @@ court to transfer a case to another court that has jurisdiction over the matter.
 _________
 See ORS 34.102(5).
 
-                                                60                                         Chapter 4
+                                                62                                         Chapter 4
 
 This page left blank intentionally.
 
-               61                     Chapter 4
+               63                     Chapter 4
 
                 5. PREPARATION AND FILING OF BRIEFS
 
-                                Rule 5.05
-                       SPECIFICATIONS FOR BRIEFS
+                                 Rule 5.05
+                        SPECIFICATIONS FOR BRIEFS
 
-(1)     (a)     Except as provided in paragraph (1)(c) of this subsection, an opening,
+(1)    (a)     Except as provided in paragraph (1)(c) of this subsection, an opening,
 answering, combined, or reply brief must comply with the word-count limitation in
 paragraph (1)(b) of this subsection.1 Headings, footnotes, and quoted material count
 toward the word-count limitation. The front cover, index of contents and appendices,
-index of authorities referred to, excerpt of record, appendices, certificate of service, any
-other certificates, and the signature block do not count toward the word-count limitation.
+index of authorities referred to, appendices, certificate of service, any other certificates,
+and the signature block do not count toward the word-count limitation.
 
        (b)   (i)      In the Supreme Court, except for cases subject to ORAP 12.10
        (automatic review of a death sentence):
@@ -3379,7 +3465,7 @@ other certificates, and the signature block do not count toward the word-count l
 
        (c)     If a party does not have access to a word-processing system that provides
 
-                                         62                                        Chapter 5
+                                          64                                         Chapter 5
 
        a word count, in the Supreme Court, an opening, answering, or combined brief is
        acceptable if it does not exceed 50 pages, and a reply brief is acceptable if it does not
@@ -3427,7 +3513,7 @@ conform to these requirements:
 
                 (a)    Briefs must be prepared such that, if printed:
 
-                                                 63                                        Chapter 5
+                                                 65                                        Chapter 5
 
                (i)     All pages would be a uniform size of 8-1/2 x 11 inches.
 
@@ -3452,33 +3538,32 @@ conform to these requirements:
        below each paragraph of quotation.
 
         (c)    Pages must be consecutively numbered at the top of the page within 3/8
-inch from the top of the page. Pages of an excerpt of record included with a brief must be
-numbered independently of the body of the brief, and each page number must be
-preceded by "ER," e.g., ER-1, ER-2, ER-3. Pages of appendices must be preceded by
-"App," e.g., App-1, App-2, App-3.
+inch from the top of the page. Pages of appendices must be preceded by "App," e.g.,
+App-1, App-2, App-3.
 
-        (d)    The front cover must set forth the full title of the case, the appropriate
+        (d)      The front cover must set forth the full title of the case, the appropriate
 party designations as the parties appeared below and as they appear on appeal, the case
 number assigned below, the case number assigned in the appellate court, designation of
 the party on whose behalf the brief is filed, the court from which the appeal is taken, the
 name of the judge thereof, and the litigant contact information required by ORAP 1.30.
 The lower right corner of the brief must state the month and year in which the brief was
-filed.4
+filed. If filed less than five business days before oral argument, the brief shall include in
+the caption the words "ORAL ARGUMENT SCHEDULED FOR [DATE]."4
 
        (e)     The last page of the brief must contain the name and signature of the
 author of the brief, the name of the law firm or firms, if any, representing the party, and
 the name of the party or parties on whose behalf the brief is filed.
 
-       (f)     If filed in paper form: 5
+       (f)     If filed in paper form:5
 
                (i)   The paper must be white bond, regular finish without glaze, and at
        least 20-pound weight.
 
-               (ii)    If both sides of the paper are used for text, the paper must be
+               (ii)   If both sides of the paper are used for text, the paper must be
+       sufficiently opaque to prevent the material on one side from showing through on
 
-                                           64                                      Chapter 5
+                                          66                                        Chapter 5
 
-                 sufficiently opaque to prevent the material on one side from showing through on
                  the other.
 
                         (iii) The brief must be bound either by binderclip or by staples.
@@ -3487,11 +3572,11 @@ the name of the party or parties on whose behalf the brief is filed.
           (4)    The court on its own motion may strike any brief that does not comply with this
 rule.
 
-          (5)    (a)     A party filing a brief in the appellate court must file one brief with the
-          Administrator* and serve one copy of the brief on every other party to the appeal, judicial
-          review, or other proceeding.
+          (5)     (a)    A party filing a brief in the appellate court must file one brief with the
+          appellate court* and serve one copy of the brief on every other party to the appeal,
+          judicial review, or other proceeding.
 
-                  (b)     The brief filed with the Administrator must contain proof of service on all
+                  (b)     The brief filed with the appellate court must contain proof of service on all
           parties served with a copy of the brief. The proof of service must be the last page of the
           brief or printed on or affixed to the inside of the back cover of the brief.
 
@@ -3508,10 +3593,10 @@ a combined reply and cross-answering brief.
 4
     See ORAP 5.95 regarding the title page of a brief containing confidential material.
 5
- See ORS 7.250 and ORAP 1.45(b) regarding use of recycled paper and printing on both sides
-of a page.
+  See ORS 7.250 and ORAP 1.45(4)(b) regarding use of recycled paper and printing on both
+sides of a page.
 
-* See ORAP 1.35(1)(a)(ii)(B) for the filing address of the Administrator.
+* See ORAP 1.35(1)(a) for the filing address of the appellate court.
 
 See Appendix 5.05-1.
 
@@ -3524,15 +3609,15 @@ See Appendix 5.05-1.
 jurisdiction that challenges the constitutionality of an Oregon statute or an Oregon constitutional
 provision shall, at the time the brief or petition is filed, provide the Attorney General1 with a
 copy of the brief or petition. The cover of the brief or petition shall state that the brief or petition
-
-                                                  65                                         Chapter 5
-
 includes a challenge to the constitutionality of a statute or constitutional provision and shall
+
+                                                   67                                        Chapter 5
+
 identify the statute or constitutional provision being challenged.
 
 _________
 1
-  See footnote 2 to ORAP 1.35 for the service address of the Attorney General.
+  See footnote 4 to ORAP 1.35 for the service address of the Attorney General.
 
                                   Rule 5.15
                       REFERENCES IN BRIEFS TO PARTIES
@@ -3540,8 +3625,8 @@ _________
 
         (1)    In the body of a brief, parties shall not be referred to as appellant and respondent,
 but as they were designated in the proceedings below, except that in domestic relations
-proceedings the parties shall be referred to as husband or wife, father or mother, or other
-appropriate specific designation.
+proceedings the parties shall be referred to as husband, wife, father, mother, or other appropriate
+specific designation.
 
         (2)    In the body of a brief on appeal in a criminal, post-conviction, or habeas corpus
 case or on judicial review of an order of the Board of Parole and Post-Prison Supervision that
@@ -3573,7 +3658,7 @@ either:
 
                "P Tr" for pretrial transcript;
 
-                                                 66                                        Chapter 5
+                                                 68                                        Chapter 5
 
                "Tr" for transcript;
 
@@ -3621,7 +3706,7 @@ administrative rule, so much of the provision as relevant shall be set forth ver
 citation. If lengthy, such matter should be appended or footnoted and need not be set out
 verbatim if it appears in another brief in the case and is cross-referenced appropriately.
 
-                                                 67                                        Chapter 5
+                                                 69                                        Chapter 5
 
                                       Rule 5.35
                           APPELLANT'S OPENING BRIEF: INDEX
@@ -3667,9 +3752,9 @@ of the nature and the jurisdictional basis of the action of the agency and of th
        (6)     A brief statement, without argument and in general terms, of questions presented
 on appeal.
 
-                                                  68                                         Chapter 5
+                                                  70                                         Chapter 5
 
-       (7)    A concise summary of the arguments appearing in the body of the brief.
+       (7)     A concise summary of the arguments appearing in the body of the brief.
 
        (8)     (a)     In those proceedings in which the Court of Appeals has discretion to try
        the cause anew on the record and the appellant seeks to have the court exercise that
@@ -3691,33 +3776,33 @@ on appeal.
        one or more factual findings anew on the record. These considerations, which are neither
        exclusive nor binding, are published to inform and assist the bar and the public.
 
-                    (i)    Whether the trial court made express factual findings, including
-              demeanor-based credibility findings.
+                     (i)    Whether the trial court made express factual findings, including
+               demeanor-based credibility findings.
 
-                     (ii)    Whether the trial court's decision comports with its express factual
-              findings or with uncontroverted evidence in the record.
+                      (ii)    Whether the trial court's decision comports with its express factual
+               findings or with uncontroverted evidence in the record.
 
-                      (iii) Whether the trial court was specifically alerted to a disputed
-              factual matter and the importance of that disputed factual matter to the trial court's
-              ultimate disposition of the case or to the assignment(s) of error raised on appeal.
+                       (iii) Whether the trial court was specifically alerted to a disputed
+               factual matter and the importance of that disputed factual matter to the trial court's
+               ultimate disposition of the case or to the assignment(s) of error raised on appeal.
 
-                     (iv)    Whether the factual finding(s) that the appellant requests the court
-              find anew is important to the trial court's ruling that is at issue on appeal (i.e.,
-              whether an appellate determination of the facts in appellant's favor would likely
-              provide a basis for reversing or modifying the trial court's ruling).
+                      (iv)    Whether the factual finding(s) that the appellant requests the court
+               find anew is important to the trial court's ruling that is at issue on appeal (i.e.,
+               whether an appellate determination of the facts in appellant's favor would likely
+               provide a basis for reversing or modifying the trial court's ruling).
 
-                       (v)     Whether the trial court made an erroneous legal ruling, reversal or
-              modification of which would substantially alter the admissible contents of the
-              record (e.g., a ruling on the admissibility of evidence), and determination of
-              factual issues on the altered record in the Court of Appeals, rather than remand to
-              the trial court for reconsideration, would be judicially efficient.
+                        (v)     Whether the trial court made an erroneous legal ruling, reversal or
+               modification of which would substantially alter the admissible contents of the
+               record (e.g., a ruling on the admissibility of evidence), and determination of
+               factual issues on the altered record in the Court of Appeals, rather than remand to
+               the trial court for reconsideration, would be judicially efficient.
 
-       (9)    A concise summary, without argument, of all the facts of the case material to
+        (9)     A concise summary, without argument, of all the facts of the case material to
 determination of the appeal. The summary shall be in narrative form with references to the
-
-                                                69                                        Chapter 5
-
 places in the transcript, narrative statement, audio record, record, or excerpt where such facts
+
+                                                71                                        Chapter 5
+
 appear.
 
         (10) In a dissolution proceeding or a proceeding involving modification of a
@@ -3751,7 +3836,9 @@ on appeal.
         (1)     Assignments of error are required in all opening briefs of appellants and cross-
 appellants. No matter claimed as error will be considered on appeal unless the claim of error was
 preserved in the lower court and is assigned as error in the opening brief in accordance with this
-rule, provided that the appellate court may, in its discretion, consider a plain error.1
+rule, provided that the appellate court may, in its discretion, consider a plain error.1 The court
+may decline to consider any assignment of error that requires the court to search the record to
+find the error or to determine if the claim of error properly was raised and preserved.
 
         (2)    Each assignment of error must be separately stated under a numbered heading.
 The arrangement and form of assignments of error, together with reference to pages of the
@@ -3760,31 +3847,32 @@ record, should conform to the illustrations in Appendix 5.45.
         (3)     Each assignment of error must identify precisely the legal, procedural, factual, or
 other ruling that is being challenged.
 
-       (4)    (a)     Each assignment of error must demonstrate that the question or issue
-       presented by the assignment of error timely and properly was raised and preserved in the
-       lower court. The court may decline to consider any assignment of error that requires the
+        (4)   Each assignment of error must demonstrate that the question or issue presented by
+the assignment of error timely and properly was raised and preserved in the lower court or
 
-                                                70                                         Chapter 5
+                                                72                                         Chapter 5
 
-       court to search the record to find the error or to determine if the error properly was raised
-       and preserved. Under the subheading "Preservation of Error":
+explain why the court nonetheless may review the assignment of error with citations to
+applicable authority.2
 
-                      (i)      Each assignment of error, as appropriate, must specify the stage in
-               the proceedings when the question or issue presented by the assignment of error
-               was raised in the lower court, the method or manner of raising it, and the way in
-               which it was resolved or passed on by the lower court.
+               (a)     Under the subheading "Preservation of Error":
 
-                      (ii)    Each assignment of error must set out pertinent quotations of the
+                      (i)     The party assigning error must specify the stage in the proceedings
+               when the question or issue presented by the assignment of error was raised in the
+               lower court, the method or manner of raising it, and the way in which it was
+               resolved or passed on by the lower court.
+
+                      (ii)    The party assigning error must set out pertinent quotations of the
                record where the question or issue was raised and the challenged ruling was made,
                together with reference to the pages of the transcript or other parts of the record
                quoted or to the excerpt of record if the material quoted is set out in the excerpt of
                record. When the parts of the record relied on under this clause are lengthy, they
                must be included in the excerpt of record instead of the body of the brief.
 
-                       (iii) If an assignment of error challenges an evidentiary ruling, the
-               assignment of error must quote or summarize the evidence that appellant believes
-               was erroneously admitted or excluded. If an assignment of error challenges the
-               exclusion of evidence, appellant also must identify in the record where the trial
+                       (iii) If an assignment of error challenges an evidentiary ruling, the party
+               assigning error must quote or summarize the evidence that appellant believes was
+               erroneously admitted or excluded. If an assignment of error challenges the
+               exclusion of evidence, the party also must identify in the record where the trial
                court excluded the evidence and where the offer of proof was made; if an
                assignment of error challenges the admission of evidence, appellant also must
                identify where in the record the evidence was admitted.
@@ -3792,31 +3880,43 @@ other ruling that is being challenged.
                 (b)    Where a party has requested that the court review a claimed error as plain
        error, the party must identify the precise error, specify the state of the proceedings when
        the error was made, and set forth pertinent quotations of the record where the challenged
-       error was made.
+       error was made under the subheading "Preservation of Error". When a party contends
+       that the error was preserved in the lower court but requests plain error review in the
+       alternative, the party may request plain error review and explain the reasons that the court
+       should consider the error in the argument section.3
 
         (5)     Under the subheading "Standard of Review," each assignment of error must
 identify the applicable standard or standards of review, supported by citation to the statute, case
-law, or other legal authority for each standard of review.2
+law, or other legal authority for each standard of review.4
 
        (6)    Each assignment of error must be followed by the argument. If several
 assignments of error present essentially the same legal question, the argument in support of them
 may be combined so far as practicable.
 
        (7)     The court may decline to exercise its discretion to consider plain error absent a
-request explaining the reasons that the court should consider the error.3
+request explaining the reasons that the court should consider the error.
 
 _________
 1
- For an error to be plain error, it must be an error of law, obvious and not reasonably in dispute,
+  For an error to be plain error, it must be an error of law, obvious and not reasonably in dispute,
+
+                                                73                                         Chapter 5
+
 and apparent on the record without requiring the court to choose among competing inferences; in
 determining whether to exercise its discretion to consider an error that qualifies as a plain error,
 the court takes into account a non-exclusive list of factors, including the interests of the parties,
 the nature of the case, the gravity of the error, and the ends of justice in the particular case. See
 State v. Vanornum, 354 Or 614, 629-30, 317 P3d 889 (2013).
-
-                                                71                                         Chapter 5
-
 2
+ See Peeples v. Lampert, 345 Or 209, 219-21, 191 P3d 637 (2008) (explaining general
+preservation requirement, the prudential policies it serves, and noting when those prudential
+policies give way under narrow circumstances, e.g. when a party has no practical ability to raise
+an issue or when preservation would have been futile because the trial court would not have
+permitted an issue to be raised or the record to be developed).
+3
+  See State v. Ardizzone, 270 Or App 666, 673, 349 P3d 597, rev den, 358 Or 145 (2015)
+(declining to review for plain error absent a request from the appellant).
+4
   Standards of review include but are not limited to de novo review and substantial evidence for
 factual issues, errors of law and abuse of discretion for legal issues, and special statutory
 standards of review such as those found in the Administrative Procedures Act, ORS 183.400(4),
@@ -3828,52 +3928,49 @@ Appeals to try the cause de novo or make one or more factual findings anew on ap
 equitable proceedings; see also ORAP 5.40(8) concerning appellant's request for the court to
 exercise de novo review and providing a list of nonexclusive items Court of Appeals may
 consider in deciding whether to exercise its discretion.
-3
-  See State v. Ardizzone, 270 Or App 666, 673, 349 P3d 597, rev den, 358 Or 145 (2015)
-(declining to review for plain error absent a request from the appellant).
 
-                                       Rule 5.50
-                                THE EXCERPT OF RECORD
+                                        Rule 5.50
+                                 THE EXCERPT OF RECORD
 
-       (1)      Except in the case of a self-represented party, the appellant must include in the
-opening brief an excerpt of record.1 The parties to an appeal are encouraged to confer regarding
-the content of the excerpt of record, including whether to file a joint excerpt of record to be
-included in the opening brief.
+         (1)    Except in the case of a self-represented party, the appellant must file an excerpt of
+record at the same time as the opening brief.1 The parties to an appeal are encouraged to confer
+regarding the content of the excerpt of record, including whether to file a joint excerpt of record
+to be filed with the opening brief.
 
        (2)     The excerpt of record must contain:2
 
-               (a)    The judgment or order on appeal or judicial review.
+               (a)     The judgment or order on appeal or judicial review.
 
-               (b)    Any written or oral rulings by the lower tribunal or agency addressing the
-       issues presented by the assignments of error.
+               (b)     The portion of the record containing the legal, procedural, factual, or other
+       ruling being appealed, reviewed, or collaterally challenged, whether oral or written, final
+       or interim. If the decision was an oral one, the relevant transcript pages must be
+       included.
 
-               (c)     Any pleading or excerpt of pleadings, particular part of the transcript,
-       exhibit, evidentiary submission and other filing necessary for reviewing and
-       understanding the assignments of error in advance of oral argument, if the parties
-       anticipate that the case will be orally argued.3
+               (c)     All parts of the trial court record a party believes important for deciding an
 
-            (d)    If preservation of error is or is likely to be disputed in the case, parts of
-       memoranda and the transcript pertinent to the issue of preservation presented by the case.
+                                                74                                         Chapter 5
+
+       issue on appeal and any transcript pages a party believes to be central to deciding an issue
+       on appeal.3
+
+                (d)    If, and only if, there is a reasonable likelihood that preservation of error
+       will be disputed in the case, the portions of memoranda and the transcript pages pertinent
+       to the issue of preservation presented by the case. Legal memoranda should not be
+       otherwise included in the excerpts of record.
 
               (e)    A copy of the eCourt Case Information register of actions, if the case arose
        in an Oregon circuit court.
 
-              (f)      In criminal cases in which the defendant appealed after entering a
+               (f)     In criminal cases in which the defendant appealed after entering a
        conditional plea of guilty or no contest under ORS 135.335(3), the defendant must
        include in the excerpt of record the writing in which the defendant reserved for review on
-
-                                                72                                        Chapter 5
-
        appeal the trial court's adverse determination of a pretrial motion.
 
-        (3)   The excerpt of record must not contain memoranda of law filed in the trial court
-unless such memoranda are pertinent to a disputed or likely to be disputed issue of preservation.
+        (3)     A respondent may file, with the respondent's brief, and an appellant may file, with
+the reply brief, a supplemental excerpt of record containing those materials required by
+subsection (2) of this rule that were omitted from the excerpt of record.
 
-       (4)      A respondent may file, as part of the respondent's brief, a supplemental excerpt of
-record containing those materials required by subsection (2) of this rule that were omitted from
-the excerpt of record.
-
-       (5)    The excerpt of record and any supplemental excerpt of record must be in the
+       (4)    The excerpt of record and any supplemental excerpt of record must be in the
 following form:
 
               (a)     All documents or parts of documents must be copies of documents
@@ -3881,28 +3978,36 @@ following form:
        apparent, must be noted. No matter may be omitted if to do so would change the
        meaning of the matter included.
 
-               (b)     Contents must be set forth in chronological order, except that the OECI
-       case register must be the last document in the excerpt of record. The excerpt must be
-       consecutively paginated, with the first page being page ER-1. The excerpt must begin
-       with an index organized chronologically, describing each item and identifying where the
-       item may be found in the trial court or agency record, and the page where the item may
-       be found in the excerpt. The index may include bookmarks as described in ORAP 16.50.
-       A supplemental excerpt of record must substantially conform to the same requirements,
-       except that a supplemental excerpt must be paginated using "SER," e.g., SER-1, SER-2,
-       SER-3.
+               (b)     The excerpt of record and any supplemental excerpt of record must be
+       filed as a separate filing.
 
-              (c)    The materials included must be reproduced on 8-1/2 x 11 inch white paper
+                (c)     Contents must be set forth in chronological order, except that the decisions
+       being appealed must be the first document(s) in the excerpt of record and the OECI case
+       register must be the last document in the excerpt of record. The excerpt must be
+       consecutively paginated, with the caption page paginated as ER-1 and every subsequent
+       page shall be consecutively numbered, including but not limited to the table of contents
+       of the excerpt, caption pages, and blank pages, such that the page numbering is consistent
+       with the PDF numbering. The excerpt must begin with an index organized in
+       chronological order, describing each item and identifying where the item may be found in
+       the trial court or agency record, and the page where the item may be found in the excerpt.
+       The index may include bookmarks as described in ORAP 16.50. A supplemental excerpt
+       of record must substantially conform to the same requirements, except that a
+       supplemental excerpt must be paginated using "SER," e.g., SER-1, SER-2, SER-3.
+
+              (d)    The materials included must be reproduced on 8-1/2 x 11 inch white paper
        by any duplicating or copying process that produces a clear, black, legible image.
 
-            (d)       The excerpt of record must comply with the applicable requirements of
+                                               75                                         Chapter 5
+
+            (e)        The excerpt of record must comply with the applicable requirements of
        ORAP 5.05.
 
-       (6)     Self-represented parties are not required to file an excerpt of record or a
+       (5)     Self-represented parties are not required to file an excerpt of record or a
 supplemental excerpt of record. If a self-represented party files an excerpt of record or a
 supplemental excerpt of record, it must contain only those documents specified in ORAP
 5.50(2)(a) and (b), must contain no other documents, and must otherwise comply with this rule.
 
-        (7)    The appellate court may strike any excerpt of record or supplemental excerpt of
+        (6)    The appellate court may strike any excerpt of record or supplemental excerpt of
 record that does not substantially comply with the requirements of this rule.
 _________
 1
@@ -3911,15 +4016,9 @@ megabytes must be filed in compliance with ORAP 16.15(1).
 2
  For other requirements for the excerpt of record in Land Use Board of Appeals cases, see
 ORAP 4.67.
-
-                                                73                                       Chapter 5
-
 3
   See Appendix 5.50, which sets forth examples of documents that a party should consider
-including in the excerpt of record depending on the nature of the issues raised in the briefs. The
-full record is available and used by the court after submission of a case; therefore, the excerpt of
-record need include only those parts of the record that will be helpful to the court and the parties
-in preparing for and conducting oral argument.
+including in the excerpt of record depending on the nature of the issues raised in the briefs.
 
                                             Rule 5.52
                                            APPENDIX
@@ -3945,6 +4044,8 @@ _________
               (b)    The brief must contain a concise answer to each of the appellant's
        assignments of error preceding respondent's own argument as to each.
 
+                                                76                                        Chapter 5
+
         (2)     Under the heading "Statement of the Case," the respondent specifically shall
 accept the appellant's statement of the case, or shall identify any alleged omissions or
 inaccuracies, and may state additional relevant facts or other matters of record as may apply to
@@ -3957,11 +4058,8 @@ statement.
 argument, under the heading "ORAP 10.30," a statement explaining whether the issues presented
 in the case meet any of the factors listed in ORAP 10.30(2).
 
-       (4)     If a cross-appeal is abandoned, the respondent shall immediately notify the
+       (4)      If a cross-appeal is abandoned, the respondent shall immediately notify the
 appellate court in writing and, if notice has not been given previously, the respondent shall notify
-
-                                                74                                         Chapter 5
-
 the court of the abandonment when the respondent's answering brief is filed, in writing and
 separately from the brief.
 
@@ -3993,7 +4091,10 @@ prescribed by ORAP 5.55 for a respondent's answering brief and shall be:
 
                (b)      Filed within 21 days after the filing of the respondent's answering brief, if
        a reply brief is not permitted under ORAP 5.70, and entitled "appellant's answer to cross-
-       assignment of error."
+
+                                                77                                         Chapter 5
+
+         assignment of error."
 
         (4)     A respondent may file a reply to an appellant's answer to a cross-assignment of
 error only if the nature of the case is one in which a reply brief is permitted under ORAP 5.70
@@ -4006,16 +4107,14 @@ _________
   This rule does not apply to a respondent who also is a cross-appellant and is assigning error as a
 cross-appellant.
 
-                                                75                                         Chapter 5
-
                                       Rule 5.60
                         FAILURE OF RESPONDENT TO FILE BRIEF
 
         If the respondent files no brief, the cause will be submitted on the appellant's opening
 brief and appellant's oral argument, and the respondent shall not be allowed to argue the case.
 
-                                          Rule 5.65
-                              CROSS-APPELLANT'S OPENING BRIEF
+                                       Rule 5.65
+                           CROSS-APPELLANT'S OPENING BRIEF
 
         (1)     When a respondent has cross-appealed,1 the opening brief on cross-appeal shall be
 presented in a separate part of the respondent's answering brief immediately following the body
@@ -4030,8 +4129,8 @@ _________
 1
   See ORAP 5.55(4) regarding abandoned cross-appeals.
 
-                                              Rule 5.70
-                                            REPLY BRIEF
+                                             Rule 5.70
+                                           REPLY BRIEF
 
          (1)     (a)     Except as provided in subsection (3) of this rule, a party may file a reply
          brief to a respondent's answering brief or an answering brief of a cross-respondent.
@@ -4041,19 +4140,19 @@ _________
          restate arguments made in the opening brief are discouraged. A party is not expected to
          file a reply brief if the opening brief adequately presents the party’s arguments.
 
-                 (c)     The court encourages a party who decides not to file a reply brief, as soon
-         as practicable thereafter, to notify the court in writing to that effect.
+                                                  78                                        Chapter 5
+
+               (c)     The court encourages a party who decides not to file a reply brief, as soon
+       as practicable thereafter, to notify the court in writing to that effect.
 
         (2)     The form of a reply brief shall be similar to a respondent's answering brief. A
 reply brief shall have an index and shall contain a summary of argument.
 
-         (3)    (a)    Except on request of the appellate court or on motion of a party that
-         demonstrates the need for a reply brief, reply briefs shall not be submitted in the
-         following cases:
+       (3)    (a)    Except on request of the appellate court or on motion of a party that
+       demonstrates the need for a reply brief, reply briefs shall not be submitted in the
+       following cases:
 
-                        (i)      traffic, boating, wildlife, and other violations;
-
-                                                   76                                       Chapter 5
+                       (i)     traffic, boating, wildlife, and other violations;
 
                        (ii)    habeas corpus;
 
@@ -4085,6 +4184,8 @@ reply brief as "Answering Brief on Cross-Appeal." An answering brief on cross-ap
 reply brief, whether filed as one brief or as separate briefs, shall be subject to the length
 limitations prescribed in ORAP 5.05.
 
+                                                 79                                         Chapter 5
+
                                          Rule 5.77
                                 JOINT AND ADOPTED BRIEFS
 
@@ -4098,18 +4199,15 @@ but shall not join or adopt a brief in another case.
 
        (3)     Joint Briefs
 
-               (a)     If two or more parties join in a brief by signing the brief and have not
-
-                                                 77                                         Chapter 5
-
+              (a)    If two or more parties join in a brief by signing the brief and have not
        previously appeared and paid a filing fee, only one filing fee need be paid.
 
               (b)     A party who has not signed a brief filed by another may join that brief
        provided that the party:
 
-                       (i)     Obtains the consent of the party who filed the brief;
+                      (i)     Obtains the consent of the party who filed the brief;
 
-                       (ii)    Pays a filing or first appearance fee; and
+                      (ii)    Pays a filing or first appearance fee; and
 
                        (iii) Submits a letter to the court copied to all parties on appeal stating
                that the party joins in the brief filed by another party and has the consent of the
@@ -4129,7 +4227,9 @@ but shall not join or adopt a brief in another case.
 
 _________
 1
-  As used in this rule, "party" includes amicus curiae.
+ As used in this rule, "party" includes amicus curiae.
+
+                                                80                                        Chapter 5
 
                                          Rule 5.80
                                   TIME FOR FILING BRIEFS
@@ -4148,8 +4248,6 @@ and excerpt of record shall be served and filed within 49 days after:
 
                (e)    if a transcript or narrative statement is not designated, the filing of the
        notice of appeal; or
-
-                                                 78                                           Chapter 5
 
                (f)     in a judicial review case, the agency record has been settled.
 
@@ -4180,13 +4278,15 @@ so by these rules or by order of the court.
 Office of Public Defense Services, the appellant's opening brief shall be served within a period
 of time established by the Chief Judge in consultation with Office of Public Defense Services.
 
+                                                 81                                           Chapter 5
+
         (8)     In complex cases, such as cases with multiple parties, multiple appeals or cross-
 appeals, or both, the parties are encouraged to confer to develop a briefing schedule that varies
 from the schedule that would otherwise result under this rule but that will present the parties'
 positions in an orderly manner and to file a motion seeking approval of that suggested briefing
 schedule.
 
-                                                 79                                         Chapter 5
+                                                82                                       Chapter 5
 
                                                                                 BRIEF TIME CHART 1
     CASE TYPE                                                                                                                                         DATE FROM WHICH SCHEDULE IS
@@ -4197,24 +4297,16 @@ schedule.
                                            Answering and Cross-
                                                                                                                                                       The opening brief due date is calculated by
 
-                                                                                                       Cross-Respondent's
-                                                                                  Answering Brief to
+                                                                                  Answering Brief to   Cross-Respondent's
                                                                                                                                                       counting from the date that any of the
-
-                                                                                                       Answering Brief
                                                                                                                                                       following has occurred. See chart for
-                           Opening Brief
 
-                                           Opening Brief
+                           Opening Brief   Opening Brief                                                                    Brief
                                                                                                                                                       appropriate number of days. The answering
 
-                                                                  Reply Brief
+                                                                  Reply Brief     Cross-               Answering Brief
                                                                                                                                                       brief due date is calculated by counting from
-
-                                                                                  Cross-
                                                                                                                                                       the date the opponent's brief was filed. See
-
-                                                                                                                            Brief
                                                                                                                                                       ORAP 1.35(1)(d) regarding the date of filing.
     Violations               49                 49                       0            21                                                              Date transcript has been deemed settled,
     Habeas Corpus                                                                                                                                     ORS 19.370(7);
@@ -4251,45 +4343,31 @@ in pretrial custody on felony charges, see ORAP 10.25 and ORAP 12.07.
   Those LCDC orders specified in ORAP 4.60(1)(b).
 * Can be one brief.
 
-                                                                                                                            80                                                           Chapter 5
+                                                                                                                            83                                                           Chapter 5
 
                                                                                                BRIEF TIME CHART 2
 CASE TYPE                                                                                                  DATE FROM WHICH SCHEDULE IS
                                                                                                            CALCULATED
                                                                                                            The opening brief due date is calculated by counting
-
                                                             Answering Brief to Cross-
-
-                                                                                        Reply Brief on the Merits
-                                                                                                           from the date that any of the following has occurred.
-                                                                                                           See chart for appropriate number of days. The
-                                      Cross-Opening Brief
-
-                                                            Assignment of Error
-
                                                                                         Response to Petition
-                                                            Petition for Review
-
-                                                                                        Respondent's Brief
-                                                                                                           answering brief due date is calculated by counting
-
-                                                                                        Petitioner's Brief
-
-                                                                                                                    Reconsideration
-                                      Answering and
-                      Opening Brief
-
-                                                                                                           from the date the opponent's brief was filed. See
-
-                                                                                        on the Merits
-
-                                                                                        on the Merits
-                                      Reply Brief
-
-                                                                                                                    Petition for
+                                                                                                           from the date that any of the following has occurred.
                                                                                         for Review
-                                                                                                           ORAP 1.35(1)(d) regarding the date of filing.
+                                                                                                           See chart for appropriate number of days. The
+                                      Answering and                                     Petitioner's Brief
+                                                            Assignment of Error
+                                                                                                           answering brief due date is calculated by counting
+                                                                                                                    Petition for
+                                                                                        on the Merits
 
+                      Opening Brief
+                                      Cross-Opening Brief
+                                                                                                           from the date the opponent's brief was filed. See
+                                                                                        Respondent's Brief
+                                                                                                           ORAP 1.35(1)(d) regarding the date of filing.
+                                                            Petition for Review                                     Reconsideration
+                                                                                        on the Merits
+                                      Reply Brief                                       Reply Brief on the Merits
 Judicial Review of       49 49 21 21                      Date record has been deemed settled. ORAP 4.22.
  all other Agency
  Action
@@ -4322,7 +4400,7 @@ Reapportionment
                          15
      * Business days. See ORAP 1.15(3)(i).
 
-                                                                                                                                      81              Chapter 5
+                                                                                                                                      84              Chapter 5
 
                                         Rule 5.85
                                 ADDITIONAL AUTHORITIES
@@ -4347,7 +4425,7 @@ the party submits a memorandum of additional authorities with the motion, then:
 
                (b)     Shall not exceed two pages, without leave of the court;
 
-               (c)     Shall be filed with the Administrator.1
+               (c)     Shall be filed with the appellate court.1
 
                (d)    If filed less than five business days before oral argument, shall include in
        the caption the words "ORAL ARGUMENT SCHEDULED FOR [DATE]."
@@ -4365,9 +4443,9 @@ otherwise, a response is due
 
 _________
 1
- See ORAP 1.35(1)(a) for the filing address of the Administrator.
+ See ORAP 1.35(1)(a) for the filing address of the appellate court.
 
-                                                82                                         Chapter 5
+                                                85                                         Chapter 5
 
                                         Rule 5.90
                                  "BALFOUR" BRIEFS FILED
@@ -4416,7 +4494,7 @@ shall be submitted without oral argument, unless otherwise ordered by the court.
        (3)    On reviewing the record and the briefs filed by the parties, if the court identifies
 one or more arguably meritorious issues in the case, the court shall notify appellant's counsel of
 
-                                                83                                         Chapter 5
+                                                86                                         Chapter 5
 
 the issue or issues so identified. Appellant's counsel shall have 28 days after the date of the
 court's notice to file a supplemental opening brief addressing those issues. In addition to
@@ -4462,7 +4540,7 @@ original brief with the court. If the client prepares and files the brief withou
 counsel, in addition to serving all other parties to the appeal, the client shall serve a copy of the
 brief on counsel.
 
-                                                  84                                          Chapter 5
+                                                  87                                          Chapter 5
 
        (5)    The provision of ORAP 16.15(1) requiring that all electronic filings be text-
 searchable does not apply to a brief filed under this rule.
@@ -4474,9 +4552,9 @@ product of the party themselves, and not of the attorney representing the party.
 2
     See ORAP 5.45, which describes requirements for assignments of error and argument.
 3
- See ORAP 5.50(2) (indicating that an excerpt of record must contain "[t]he judgment or order
-on appeal or judicial review" and "[a]ny written or oral rulings by the lower tribunal or agency
-addressing the issues presented by the assignments of error").
+  See ORAP 5.50(2) (indicating that an excerpt of record must contain "[t]he judgment or order
+on appeal or judicial review" and "[t]he portion of the record containing the legal, procedural,
+factual, or other ruling being appealed, reviewed, or collaterally challenged").
 
                                      Rule 5.95
                     BRIEFS CONTAINING CONFIDENTIAL MATERIAL
@@ -4511,7 +4589,7 @@ and copying.
          appropriate, the court may authorize inspection or copying of a confidential brief based
          on a showing that the person is entitled as a matter of law to inspect or copy the material
 
-                                                  85                                          Chapter 5
+                                                  88                                          Chapter 5
 
        that is confidential or exempt from disclosure.
 
@@ -4541,11 +4619,11 @@ eFiling attachments that are confidential or otherwise exempt from disclosure.
 
 * See Appendix 5.95.
 
-                                                86                                       Chapter 5
+                                                89                                       Chapter 5
 
 This page left blank intentionally.
 
-               87                     Chapter 6
+               90                     Chapter 6
 
                               6. SUBMISSION OF CASES
                                AND ORAL ARGUMENT;
@@ -4556,25 +4634,31 @@ This page left blank intentionally.
                               SUBMISSION WITHOUT ARGUMENT
 
        (1)     This rule applies to proceedings in the Court of Appeals and governs the process
-of requesting oral argument and expressing a preference for the format (in- person, by remote
+of requesting oral argument and expressing a preference for the format (in-person, by remote
 means, or hybrid, as described in ORAP 6.30).
 
-        (2)     Any party who intends to appear at oral argument must file an Oral Argument
+        (2)      (a) Any party who intends to appear at oral argument must file an Oral Argument
 Appearance Request in accordance with this rule. An Oral Argument Appearance Request may
 be filed jointly by all parties, or individually, in one of the forms described in subsection (3) of
 this rule.
+                 (b) If the parties agree that the case is suitable for submission on the briefs, the
+parties may file an optional Joint Request for Submission on the Briefs, described in subsection
+(3) of this rule. A Joint Request for Submission on the Briefs shall be filed no later than the date
+the answering brief is due.
 
        (3)     Forms
 
                (a)     Joint Request. The parties on appeal are encouraged to file a joint Oral
        Argument Appearance Request that addresses the requests and format preferences for all
-       parties. A joint request for oral argument shall contain the following information:
+       parties or a Joint Request for Submission on the Briefs that includes a request from all
+       parties on appeal that the case will be submitted on the briefs. A joint Oral Argument
+       Appearance Request shall contain the following information with respect to each party
+       that intends to appear:
 
                        (i)      The name of each attorney or self-represented party who will argue
                the case.
 
-                       (ii)   With respect to each party that intends to appear, whether the party
-               prefers to appear in person or appear remotely.
+                       (ii)     Whether the party prefers to appear in person or appear remotely.
 
                 (b)    Individual Requests. Although joint requests are preferred, any party may
        file an individual Oral Argument Appearance Request that either requests oral argument
@@ -4587,36 +4671,23 @@ this rule.
 
                        (ii)     Whether the party prefers to appear in person or appear remotely.
 
-       (4)     Timelines for submitting an Oral Argument Appearance Request
+                                                 91                                        Chapter 6
 
-              (a)     The timelines and procedures described in this section are effective on the
-       following dates.
+(4)    Timelines for submitting an Oral Argument Appearance Request.
 
-                       (i)      The timelines and procedures described in subsection (b) apply to
-
-                                                 88                                         Chapter 6
-
-       all matters in which an answering brief is filed on or after April 1, 2025.
-
-               (ii)    The timelines and procedures described in subsection (c) apply to
-       all matters in which an opening brief is filed on or after April 1, 2025.
-
-               (iii) The timelines and procedures described in subsection (d) apply to
-       all matters in which a petition for judicial review is filed on or after April 1, 2025.
-
-              (iv)    For all other matters, the timelines and procedures are described in
-       Section 7 of this rule, which sets forth the process for phasing in the change in
-       procedure.
-
-        (b)      With the exception of land use cases subject to ORAP 4.60 through 4.74,
+         (a)     With the exception of land use cases subject to ORAP 4.60 through 4.74,
 and juvenile dependency, termination of parental rights, and adoption cases subject to
-ORAP 10.15, which are governed by separate procedures in paragraphs (c) and (d) of this
-subsection, an Oral Argument Appearance Request shall be filed no later than 14 days
-after the filing of the answering brief or notification of waiver of appearance by the last
-respondent, whichever is later. If more than one answering brief is filed, the 14-day
-period runs from the date on which the last answering brief is filed.
+ORAP 10.15, which are governed by separate procedures in paragraphs (b) and (c) of this
+subsection, an Oral Argument Appearance Request shall be filed as soon as practicable
+but no later than 14 days after the filing of a reply brief, or, if no reply brief is filed, no
+later than 14 days after the reply brief was due. If more than one reply brief is filed or
+permitted to be filed, including in cross-appeals, the 14-day period runs from the date on
+which the last reply brief is filed or was due. For those cases listed in ORAP 5.70(3)(a)(i)
+to (iv), an Oral Argument Appearance Request shall be filed no later than 14 days after
+the filing of the answering brief or notification of waiver of appearance by the last
+respondent, whichever is later.
 
-       (c)     Juvenile and adoption cases subject to ORAP 10.15.
+       (b)     Juvenile and adoption cases subject to ORAP 10.15.
 
               (i)     An individual Oral Argument Appearance Request by an appellant
        must be filed at the time that the appellant files the opening brief.
@@ -4624,15 +4695,15 @@ period runs from the date on which the last answering brief is filed.
               (ii)    An individual Oral Argument Appearance Request by a respondent
        must be filed at the time the respondent files the answering brief.
 
-              (iii) A joint Oral Argument Appearance Request must be filed within 3
-       days of the filing of the answering brief.
+               (iii) A joint Oral Argument Appearance Request must be filed within 3
+       days after the filing of the answering brief.
 
-              (iv)     If an appellant on appeal has requested oral argument, and no
+               (iv)    If an appellant on appeal has requested oral argument, and no
        respondent requests oral argument, the appellant on appeal may waive oral
        argument by notifying the court that the appellant waives oral argument within 3
-       days of the filing of the answering brief.
+       days after the filing of the answering brief.
 
-       (d)     Land use cases subject to ORAP 4.60 through ORAP 4.74.
+       (c)     Land use cases subject to ORAP 4.60 through ORAP 4.74.
 
                (i)   An Oral Argument Appearance Request, whether joint or
        individual, must be filed within 7 days of the filing of the petition for judicial
@@ -4642,25 +4713,26 @@ period runs from the date on which the last answering brief is filed.
        requests oral argument, the party that requested oral argument may waive oral
        argument by notifying the court within 3 days of the filing of the answering brief.
 
-                                         89                                          Chapter 6
+(5)    Submission will occur as follows:
 
-(5)     Submission will occur as follows:
+         (a)    If no party files a timely Oral Argument Appearance Request or the parties
+file a Joint Request for Submission on the Briefs, the case shall be submitted on the
+briefs. The court will notify the parties when the case is submitted for decision.
 
-       (a)     If no party files a timely request for oral argument, the case shall be
-submitted on the briefs. The court will notify the parties when the case is submitted for
-decision.
+                                         92                                         Chapter 6
 
-        (b)     If all parties that have requested oral argument subsequently notify the
-court that they waive oral argument, the case shall be submitted on the briefs.
+        (b)    If all parties that have filed a timely Oral Argument Appearance Request
+subsequently notify the court that they waive oral argument, the case shall be submitted
+on the briefs.
 
         (c)     Notwithstanding paragraphs (a) and (b) of this subsection, if the court
 determines that oral argument will aid the court's decision-making process, the court may
 order that the case be set for oral argument.
 
-        (d)    If a timely request for oral argument is made, then the case will be set for
-oral argument in due course and the Administrator will send the parties notice of the date
-and time that argument has been scheduled. The case will be submitted to the court upon
-completion of oral argument.
+        (d)      If a timely Oral Argument Appearance Request is filed, then the case will
+be set for oral argument in due course and the Administrator will send the parties notice
+of the date and time that argument has been scheduled. The case will be submitted to the
+court upon completion of oral argument.
 
          (e)     Subject to paragraph (5)(c) of this rule, when a respondent submits an
 answering brief confessing error as to all assignments of error and not objecting to the
@@ -4682,21 +4754,22 @@ will schedule oral argument and submission in a manner that accounts for the pre
 expressed by the litigants in their Oral Argument Appearance Requests as follows:
 
                 (i)   If all parties express a preference for argument by remote means,
-        the argument will be held by remote means;
+        the argument will be held by remote means.
 
-              (ii)    if all parties express a preference for in-person oral argument, the
-        argument will be held in-person;
+              (ii)    If all parties express a preference for in-person oral argument, the
+        argument will be held in person.
 
-                (iii) if the parties differ in their preferences, the argument will be held
+                (iii) If the parties differ in their preferences, the argument will be held
         in a hybrid format.
 
-                                          90                                          Chapter 6
+                (iv)   In the event that some, but not all, parties express a preference for
+        the format of argument, the court in general will set argument in accordance with
+        the preferences expressed and the court's needs.
 
-                       (iv)   In the event that some, but not all, parties express a preference for
-               the format of argument, the court in general will set argument in accordance with
-               the preferences expressed and the court's needs.
+        (c)     In all cases involving a self-represented party who is in custody, oral
 
-             (c)     In all cases involving a self-represented party who is in custody, oral
+                                          93                                          Chapter 6
+
        argument will be held by remote means.
 
                (d)    If the court orders oral argument in a case in which no party has requested
@@ -4714,17 +4787,6 @@ expressed by the litigants in their Oral Argument Appearance Requests as follows
               (g)     Except for emergency motions, the court will not entertain motions
        regarding the format of oral argument.
 
-       (7) Phase-in Process
-
-         For the purposes of phasing in the processes for requesting oral argument described in
-this rule, the following process governs those matters described in Section 4(a)(iv). In those
-matters, the court will schedule a submission date for the case and will send the parties notice of
-the date. The notice will include a form "Response to Notice of Submission" requesting the
-information described in section (3) of this rule. Within 14 days of receiving the notice, any party
-requesting oral argument, or who has a preference as to argument format, must complete, file,
-and serve on every party to the appeal the form "Response to Notice of Submission." Joint
-responses are encouraged. Submission will occur in the manner described in sections (5) and (6)
-of this rule.
 _________
 1
   In any of the formats, one or more judges may participate through remote means. Generally, at
@@ -4738,9 +4800,6 @@ least two judges will participate in person for hybrid and in-person arguments.
 Oral Argument Appearance Request under ORAP 6.05.
 
        (2)     An amicus curiae may present oral argument only if permitted by the court on
-
-                                                91                                        Chapter 6
-
 motion or on its own motion.
 
        (3)      An attorney who was a witness for a party, except as to merely formal matters
@@ -4757,12 +4816,15 @@ the court to participate in oral argument of the case.
 unless the court, on motion filed not less than 21 days before the date of argument, orders
 otherwise. If the court has allowed a lawyer from another jurisdiction to appear on appeal for a
 particular case under ORAP 8.10(4), the lawyer does not need leave of the court to participate in
+
+                                                94                                       Chapter 6
+
 oral argument of the case.
 
-       (6)    (a)     After any party has filed and served a request for oral argument pursuant
-       to ORAP 6.05(2), any party who decides to waive oral argument or cannot attend oral
-       argument shall give the court and all other parties participating in oral argument at least
-       48 hours' notice that the party will not be appearing for oral argument.
+       (6)    (a)     After any party has filed and served an Oral Argument Appearance
+       Request pursuant to ORAP 6.05(2), any party who decides to waive oral argument or
+       cannot attend oral argument shall give the court and all other parties participating in oral
+       argument at least 48 hours' notice that the party will not be appearing for oral argument.
 
               (b)     If a party fails to appear at oral argument, the court may deem the cause
        submitted without oral argument as to that party. A party's failure to appear shall not
@@ -4773,8 +4835,8 @@ oral argument of the case.
        that reasonably would not have been incurred but for failure to give timely notice of
        nonappearance.
 
-                                     Rule 6.15
-                           PROCEDURE AT ORAL ARGUMENT
+                                       Rule 6.15
+                             PROCEDURE AT ORAL ARGUMENT
 
        (1)     In all cases in the Supreme Court:
 
@@ -4785,18 +4847,15 @@ oral argument of the case.
               (b)    The appellant, petitioner, or petitioner on review shall argue first and may
        reserve not more than 10 minutes of the time allowed for argument in which to reply.
 
-               (c)    If there are two or more parties on one side, they shall divide their allotted
+              (c)    If there are two or more parties on one side, they shall divide their allotted
+       time among themselves, unless the court orders otherwise.
 
-                                                92                                        Chapter 6
+       (2)     (a)    Unless the court otherwise orders, on oral argument in the Court of
+       Appeals in all cases the appellant or petitioner shall have not more than 15 minutes and
+       the respondent shall have not more than 15 minutes to argue.
 
-         time among themselves, unless the court orders otherwise.
-
-         (2)     (a)    Unless the court otherwise orders, on oral argument in the Court of
-         Appeals in all cases the appellant or petitioner shall have not more than 15 minutes and
-         the respondent shall have not more than 15 minutes to argue.
-
-                 (b)   The appellant or petitioner may reserve not more than five minutes of the
-         time allowed for argument in which to reply.
+               (b)   The appellant or petitioner may reserve not more than five minutes of the
+       time allowed for argument in which to reply.
 
        (3)      A motion for additional time for argument shall be filed at least seven days before
 the time set for argument.
@@ -4804,7 +4863,9 @@ the time set for argument.
        (4)     No point raised by a party's brief shall be deemed waived by the party's failure to
 present that point in oral argument.
 
-         (5)    For the purpose of this rule, a cross-appellant shall be deemed a respondent.
+       (5)     For the purpose of this rule, a cross-appellant shall be deemed a respondent.
+
+                                                95                                        Chapter 6
 
         (6)     It is the general policy of Oregon appellate courts to prohibit reference at oral
 argument to any authority not cited either in a brief or in a pre-argument memorandum of
@@ -4826,24 +4887,21 @@ _________
 2
     See ORAP 3.25 regarding arranging to have exhibits transmitted to the appellate court.
 
-                               Rule 6.20
-       ARGUMENT IN SALEM, OTHER LOCATIONS, AND BY REMOTE MEANS
+                                Rule 6.20
+        ARGUMENT IN SALEM, OTHER LOCATIONS, AND BY REMOTE MEANS
 
         The Court of Appeals will set most in-person oral arguments in Salem, but, pursuant to
-Chief Justice Order 22-020, dated October 7, 2022, the court may set cases for oral argument in
+Chief Justice Order 24-018, dated June 21, 2024, the court may set cases for oral argument in
 other locations throughout the state, and, pursuant to Chief Justice Order 22-012, dated June 23,
 2022, may set cases for oral argument by remote means. For purposes of this rule, "remote
 means" refers to an oral argument conducted by video conference with all parties and judges
-
-                                                 93                                        Chapter 6
-
 appearing remotely.
 
 _________
 See ORS 2.560(1) and ORS 1.085(2).
 
-                                    Rule 6.25
-                      RECONSIDERATION BY COURT OF APPEALS
+                                     Rule 6.25
+                       RECONSIDERATION BY COURT OF APPEALS
 
         (1)     As used in this rule, "decision" means an opinion, per curiam opinion,
 nonprecedential memorandum opinion, affirmance without opinion, and an order ruling on a
@@ -4851,10 +4909,13 @@ motion or an own motion matter that disposes of the appeal. A party seeking reco
 a decision of the Court of Appeals shall file a petition for reconsideration. A petition for
 reconsideration shall be based on one or more of these contentions:
 
-                (a)    A claim of factual error in the decision;
+                 (a)    A claim of factual error in the decision;
 
-               (b)     A claim of error in the procedural disposition of the appeal requiring
-       correction or clarification to make the disposition consistent with the holding or rationale
+                 (b)     A claim of error in the procedural disposition of the appeal requiring
+         correction or clarification to make the disposition consistent with the holding or rationale
+
+                                                 96                                        Chapter 6
+
        of the decision or the posture of the case below;
 
                 (c)    A claim of error in the designation of the prevailing party or award of
@@ -4883,8 +4944,6 @@ containing the following information:
         (3)     The filing of a petition for reconsideration is not necessary to exhaust remedies or
 as a prerequisite to filing a petition for review.
 
-                                                94                                        Chapter 6
-
        (4)      If a response to a petition for reconsideration is filed, the response shall be filed
 within seven days after the petition for reconsideration was filed. The court will proceed to
 consider a petition for reconsideration without awaiting the filing of a response, but will consider
@@ -4892,57 +4951,64 @@ a response if one is filed before the petition for reconsideration is considered
 
        (5)     A request for reconsideration of any other order of the Court of Appeals ruling on
 a motion or an own motion matter shall be entitled "motion for reconsideration." A motion for
-reconsideration is subject to ORAP 7.05 regarding motions in general.
+reconsideration must be filed within 14 days after the order, and is subject to ORAP 7.05
+regarding motions in general.
 
 _________
 1
   See ORAP 9.05(2) regarding the effect of a petition for reconsideration by the Court of Appeals
 on the due date and consideration of a petition for review by the Supreme Court.
 
-                            Rule 6.30
-              SPECIAL RULES FOR ORAL ARGUMENTS:
-  MODE OF ARGUMENT AND ARGUMENTS CONDUCTED BY REMOTE MEANS
+                                                97                                         Chapter 6
 
-       (1)     For purposes of this rule,
+                           Rule 6.30
+             SPECIAL RULES FOR ORAL ARGUMENTS:
+MODE OF ARGUMENT AND ARGUMENTS CONDUCTED BY REMOTE MEANS OR
+                       HYBRID FORMAT
 
-               (a)    "In person" refers to an oral argument to be conducted with all parties
-       appearing in person, in either a courtroom or an alternative physical location being used
-       as a courtroom; and
+    (1)       For purposes of this rule,
 
-              (b)    "Remote means" refers to an oral argument conducted by video
-       conference with all parties and justices or judges appearing remotely.
+            (a)     "In person" refers to an oral argument to be conducted with all parties
+    appearing in person, in either a courtroom or an alternative physical location being used
+    as a courtroom;
 
-       (2)     This subsection applies to proceedings in the Court of Appeals.
+           (b)    "Remote means" refers to an oral argument conducted by video
+    conference with all parties and justices or judges appearing remotely; and
 
-              (a)      Except as otherwise provided in ORAP 6.05(2)(b)(iii), ORAP
-       6.05(2)(b)(iv), or ORAP 6.05(3), the case will be scheduled for argument by remote
-       means.
+             (c)    "Hybrid" for the purposes of the arguments in the Court of Appeals refers
+    to an oral argument in which at least one litigant appears in person, and at least one
+    litigant appears by remote means.
 
-              (b)      If an argument scheduled to proceed by remote means cannot occur due to
-       technical difficulties, the court will reset the argument for a later date.
+    (2)       This subsection applies to proceedings in the Court of Appeals.
 
-              (c)     A live audio and video feed of oral arguments that are being conducted by
-       remote means will be available in the principal location for the sitting of the Court of
-       Appeals.1 Seating in the courtroom at the principal location to view a live audio and
-       video feed of oral arguments that are being conducted by remote means will be limited to
-       the number of persons that is posted at the Marshal's Station at the building entrance.
+            (a)  Oral argument in the Court of Appeals will be scheduled in the manner set
+    forth in ORAP 6.05.
 
-       (3)     This subsection applies to proceedings in the Supreme Court.
+            (b)   If an argument scheduled to proceed by remote means or in a hybrid
+    format cannot occur due to technical difficulties, the court will reset the argument for a
+    later date.
 
-               (a)     The court will ordinarily schedule oral argument to be conducted in
+           (c)     A live audio and video feed of oral arguments that are being conducted by
+    remote means will be available in the principal location for the sitting of the Court of
+    Appeals.1 Seating in the courtroom at the principal location to view a live audio and
+    video feed of oral arguments that are being conducted by remote means will be limited to
+    the number of persons that is posted at the Marshal's Station at the building entrance.
 
-                                                95                                         Chapter 6
+    (3)       This subsection applies to proceedings in the Supreme Court.
 
-       person.
+              (a)    The court will ordinarily schedule oral argument to be conducted in
+    person.
 
-                 (b)      (i)     A party may file a motion requesting that an argument scheduled
-                 to be conducted in person be conducted by remote means. Such a motion must be
-                 filed at least 21 days before the scheduled date of the oral argument and must
-                 state the scheduled date and time of the oral argument and explain the
-                 circumstances that support the request.
+              (b)      (i)     A party may file a motion requesting that an argument scheduled
+              to be conducted in person be conducted by remote means. Such a motion must be
+              filed at least 21 days before the scheduled date of the oral argument and must
+              state the scheduled date and time of the oral argument and explain the
+              circumstances that support the request.
 
-                         (ii)    Any party may file a response to the motion. The response must be
-                 filed within seven days after the filing of the motion.
+                      (ii)    Any party may file a response to the motion. The response must be
+              filed within seven days after the filing of the motion.
+
+                                             98                                       Chapter 6
 
         (4)     Except as otherwise provided in ORAP 8.35, electronic recording of an appellate
 oral argument being conducted by remote means is not permitted without express prior approval
@@ -4958,15 +5024,16 @@ courtroom.
 
 _________
 1
-  See Chief Justice Order 22-020 (providing that the principal location for the sitting of the Court
+  See Chief Justice Order 24-018 (providing that the principal location for the sitting of the Court
 of Appeals is currently 1163 State Street, Salem, OR 97301) or any subsequent order of the
 Chief Justice that amends or supersedes that order.
 
-                                     Rule 6.35
-                        MOTIONS FOR WEBCASTING EXEMPTIONS
+                                   Rule 6.35
+                      MOTIONS FOR WEBCASTING EXEMPTIONS
 
-        (1)    For purposes of this rule, "webcast" refers to the streaming of live broadcasts over
-the internet.1
+        (1)     For purposes of this rule, "webcast" refers to the streaming of live broadcasts over
+              1
+the internet.
 
         (2)    A party or other interested person may move the court for an order that an oral
 argument not already exempt from webcasting should be exempt. The motion must be filed at
@@ -4977,22 +5044,20 @@ exemption.
        (3)    Any party or other interested person may file a response to the motion. The
 response must be filed within seven days after the filing of the motion.
 
-       (4)       The court may, for good cause shown, shorten the time for filing a motion or
+       (4)     The court may, for good cause shown, shorten the time for filing a motion or
 response.
-
-                                                96                                        Chapter 6
 
 _________
 1
-  See Chief Justice-Chief Judge Order 21-22/21-01 (Joint Order Approving Criteria and
+ See Chief Justice-Chief Judge Order 21-22/21-01 (Joint Order Approving Criteria and
 Procedures for Webcasting Oral Arguments, available at this link:
 https://www.courts.oregon.gov/courts/appellate/media/Pages/webcasting.aspx).
 
-                                             97                                         Chapter 6
+                                                99                                        Chapter 6
 
 This page left blank intentionally.
 
-                 98                   Chapter 6
+                100                   Chapter 6
 
                                           7. MOTIONS
 
@@ -5041,7 +5106,7 @@ argument.
 
        (6)     Parties must be referred to by their designation in the appellate court. Hyphenated
 
-                                                  99                                      Chapter 7
+                                                101                                       Chapter 7
 
 designations are discouraged. However, in motions in domestic relations cases, parties must be
 referred to as husband or wife, mother or father, or other appropriate specific designations.
@@ -5057,18 +5122,18 @@ review has or may be filed.
                                    PREPARATION, FILING,
                                   AND SERVICE OF MOTIONS
 
-         (1)     (a)     For a motion other than a motion for extension of time, a title designating
+         (1)      (a)     For a motion other than a motion for extension of time, a title designating
          the party filing the motion and one of the motion titles listed in the "Motion Titles"
          section of Appendix 7.10-1.1 For example, the motion of a respondent on appeal to
-         dismiss the appeal for lack of jurisdiction should be titled "Respondent's Motion–Dismiss
-         - Non-Appellant/Non-Petitioner" and the motion of the state for summary affirmance
-         should be titled "Respondent's Motion–Summary Affirmance." If more than one motion
-         is contained in a single document, the title of each motion shall be listed. If none of the
-         motion titles listed in Appendix 7.10-1 fairly describes the motion, select the title option
-         of "Motion–Other" and add a title that accurately describes the motion. "Motion–Other"
-         should be used only in circumstances in which the party has carefully reviewed the
-         motion titles listed in Appendix 7.10-1 and does not find a title that describes the motion;
-         or
+         dismiss the appeal for lack of jurisdiction should be titled "Respondent's Motion -
+         Dismiss - Non-Appellant/Non-Petitioner" and the motion of the state for summary
+         affirmance should be titled "Respondent's Motion - Summary Affirmance." If more than
+         one motion is contained in a single document, the title of each motion shall be listed. If
+         none of the motion titles listed in Appendix 7.10-1 fairly describes the motion, select the
+         title option of "Motion–Other" and add a title that accurately describes the motion.
+         "Motion–Other" should be used only in circumstances in which the party has carefully
+         reviewed the motion titles listed in Appendix 7.10-1 and does not find a title that
+         describes the motion; or
 
                  (b)      (i)     For a motion for extension of time (MOET), a title designating the
                  party filing the motion for extension of time and one of the MOET titles listed in
@@ -5090,7 +5155,7 @@ review has or may be filed.
                  motion for summary affirmance should be titled "Response to Respondent's
                  Motion–Summary Affirmance" and the response to an appellant's motion for
 
-                                                  100                                      Chapter 7
+                                                  102                                      Chapter 7
 
                 extension of time to file the opening brief should be titled "Response to
                 Appellant's MOET–File Opening Brief."
@@ -5112,7 +5177,10 @@ document with the motion, then:
 
                 (b)     if the court denies the motion, the court will strike the other document.
 
-       (5)    A motion or response that is confidential, filed under seal, or otherwise exempt
+        (5)     If filed less than five business days before oral argument, the motion or response
+shall include in the caption the words "ORAL ARGUMENT SCHEDULED FOR [DATE]."
+
+       (6)    A motion or response that is confidential, filed under seal, or otherwise exempt
 from disclosure3 must include:
 
                 (a)     in the caption, prominently displayed, the words "Confidential" or
@@ -5121,7 +5189,7 @@ from disclosure3 must include:
                 (b)    in the motion or response, a statement citing the authority by which the
          motion is deemed confidential, sealed, or otherwise exempt from disclosure.
 
-       (6)      A motion or response that includes an attachment consisting of material that is
+       (7)      A motion or response that includes an attachment consisting of material that is
 confidential, sealed, or otherwise exempt from disclosure4 must comply with the requirements of
 ORAP 8.52.
 
@@ -5136,16 +5204,16 @@ more clearly indicates the filing and resolution of the motion.
   See, e.g., ORS 36.222(5) regarding confidential mediation communications and agreements;
 ORS 135.139, ORS 433.045(3), and ORS 433.055 regarding records revealing HIV testing
 information; ORS 137.077 regarding presentence investigation reports; ORS 179.495 and ORS
+
+                                                  103                                       Chapter 7
+
 179.505 regarding medical records maintained by state institutions; ORS 412.094 regarding
 nonsupport investigation records; ORS 419B.035 regarding abuse investigation records; ORS
 426.160 and ORS 426.370 regarding records in civil commitment cases; and ORS 430.399(6)
-
-                                                  101                                       Chapter 7
-
 regarding alcohol and drug abuse records. See generally ORAP 16.15(5)(b) for procedure for
 eFiling attachments that are confidential or otherwise exempt from disclosure.
 4
-    See footnote 3 to subsection (5) of this rule.
+    See footnote 3 to subsection (6) of this rule.
 
 See Appendix 7.10-2 for illustrations of motion title designations and Appendix 7.10-3 for
 illustrations of motions for extension of time title designations.
@@ -5185,9 +5253,9 @@ any act pertaining to an appeal.
           review, the date of the decision of the Court of Appeals for which review is being
           sought);
 
-                  (b)     The date the brief or other action is due;
+                                                     104                                     Chapter 7
 
-                                                     102                                     Chapter 7
+               (b)     The date the brief or other action is due;
 
                (c)     The date to which the extension is requested;
 
@@ -5203,11 +5271,10 @@ the objection and shall identify how an extension of time will prejudice the obj
 An attorney may object on the ground that the client has instructed counsel to object to any
 extension, but that alone will not be a sufficient ground to deny or reduce any extension of time.
 
-        (4)    An objection to a request for an extension of time may be filed by facsimile
+       (4)     An objection to a request for an extension of time may be filed by facsimile
 transmission,1 provided that the objection does not exceed five pages. Filing shall be deemed
-complete when the entirety of the objection being transmitted has been received by the
-Administrator. The facsimile transmission shall have the same force and effect as filing of the
-original.
+complete when the entirety of the objection being transmitted has been received by the appellate
+court. The facsimile transmission shall have the same force and effect as filing of the original.
 
          (5)      A motion for an extension of time generally will be decided within a few days
 after it is filed. An objection to a motion for an extension of time filed after the court has granted
@@ -5220,7 +5287,7 @@ accordance with ORAP 3.30.
 
 _________
 1
-  The facsimile transmission number for the Administrator is (503) 986-5560.
+  The facsimile transmission number for both appellate courts is (503) 986-5560.
 
 See ORAP 7.10(1)(b) concerning captions of motions for extension of time and Appendix 7.10-3
 for illustrations of motions for extension of time.
@@ -5233,11 +5300,10 @@ for illustrations of motions for extension of time.
 extension of time of no more than 14 days to file an opening, answering, or reply brief, provided
 that:
 
-               (a)     The party making the request for an extension of time under this rule shall
-       give prior notice to the other parties to the appeal, except that such notice need not be
+                                                  105                                      Chapter 7
 
-                                                  103                                      Chapter 7
-
+                (a)     The party making the request for an extension of time under this rule shall
+        give prior notice to the other parties to the appeal, except that such notice need not be
         given to a person confined in a state institution and not represented by counsel; and
 
                 (b)    The party previously has not obtained written extension or extensions of
@@ -5281,10 +5347,10 @@ _________
 
         (1)     If a party files a motion for substantive relief and requires relief in less than 21
 days, the party shall include in the caption of the motion a statement that the motion is an
+
+                                                  106                                        Chapter 7
+
 "EMERGENCY MOTION UNDER ORAP 7.35." The motion should explain in the first
-
-                                                  104                                        Chapter 7
-
 paragraph the reason for the emergency and identify any deadline for action by the court.
 
          (2)    Before filing the motion, the movant shall make a good faith effort to notify the
@@ -5301,7 +5367,7 @@ facsimile communication device,1 provided that the material being transmitted do
 10 pages and subject to the following conditions:
 
                 (a)     Filing shall not be deemed complete until the entirety of the motion or
-         response being transmitted has been received by the Administrator, but, as so filed, the
+         response being transmitted has been received by the appellate court, but, as so filed, the
          facsimile transmission shall have the same force and effect as filing of the original.
 
                 (b)      The party or attorney being served maintains a telephonic facsimile
@@ -5311,7 +5377,7 @@ facsimile communication device,1 provided that the material being transmitted do
 
 _________
 1
-  The facsimile transmission number for the Administrator is (503) 986-5560.
+  The facsimile transmission number for both appellate courts is (503) 986-5560.
 2
     See ORCP 9 F.
 
@@ -5330,9 +5396,10 @@ has not. If written notice was given, a copy of the notice shall be attached to 
          (3)     The filing of an undertaking in response to a motion to dismiss shall not, in and of
 itself, be a sufficient response to the motion. Appellant shall file an answer to the motion
 explaining whether there was good cause for the failure to comply with the notice or the statutory
-deadline for filing and shall append a copy of the undertaking filed in the trial court.
 
-                                                  105                                      Chapter 7
+                                                  107                                      Chapter 7
+
+deadline for filing and shall append a copy of the undertaking filed in the trial court.
 
         (4)     The movant may, but is not required to, assert that the movant has been
 prejudiced by appellant's failure to file timely an undertaking for costs on appeal. If, however,
@@ -5378,7 +5445,7 @@ brief,3 counsel forthwith shall forward a copy of the motion for summary affirma
 client. The client shall have 35 days after the date the motion for summary affirmance was filed
 to file an answer to the motion.
 
-                                                  106                                       Chapter 7
+                                                  108                                       Chapter 7
 
 _________
 1
@@ -5426,7 +5493,7 @@ Chief Judge or the Motions Department, as appropriate.
                to petitions or motions for reconsideration of a decision of the appellate
                commissioner, and
 
-                                                107                                      Chapter 7
+                                                109                                      Chapter 7
 
                        (ii)   only the original of the petition must be filed.
 
@@ -5466,7 +5533,7 @@ the Oregon Judicial Department's website at:
 <https://www.courts.oregon.gov/publications/other/Pages/misc.aspx>, "Archives," "Orders
 Establishing the Appellate Commission Program."
 
-                                                108                                       Chapter 7
+                                                110                                       Chapter 7
 
                                 8. MISCELLANEOUS RULES
 
@@ -5515,7 +5582,7 @@ or a petitioner in a prison disciplinary case, on appeal of an adverse decision,
 absconds from custody or supervision, the respondent on appeal may move for dismissal of the
 appeal. If the court determines that the appellant is on escape or abscond status at the time the
 
-                                                 109                                       Chapter 8
+                                                 111                                       Chapter 8
 
 court decides the motion, the court may dismiss the appeal or judicial review. If the court has
 not been advised otherwise, the court may infer that the appellant remains on escape or abscond
@@ -5563,7 +5630,7 @@ _________
        (2)    (a)     If court-appointed counsel of record wishes to substitute another court-
        appointed attorney as counsel for a party, counsel of record first must consult with the
 
-                                                 110                                      Chapter 8
+                                                 112                                      Chapter 8
 
        Office of Public Defense Services regarding the need for a substitution and who should
        be substituted as new counsel. Thereafter, if counsel of record files a motion for
@@ -5612,7 +5679,7 @@ _________
 procedures of the Public Defense Services Commission; Public Defense Payment Policies and
 Procedure 1.7 (Substitution of Appointed Counsel).
 
-                                                 111                                      Chapter 8
+                                                 113                                      Chapter 8
 
 2
  See ORS 135.045(1)(c) regarding waiver of counsel in criminal cases generally and in death
@@ -5662,7 +5729,7 @@ movant shall serve it on all parties to the proceeding. Subsections (1)(d), (3),
 
        (4)     In the Court of Appeals,
 
-                                                  112                                        Chapter 8
+                                                  114                                        Chapter 8
 
                  (a)     Unless the court grants leave otherwise for good cause shown, the motion
          shall be filed within seven days after the due date for the party with whom the movant is
@@ -5710,7 +5777,7 @@ movant shall serve it on all parties to the proceeding. Subsections (1)(d), (3),
                         (ii)    If the movant is not aligned with any party, by the due date for the
                 petitioner on review's brief on the merits or the opening brief.
 
-                                                   113                                        Chapter 8
+                                                   115                                        Chapter 8
 
                         (iii) If the case is before the court on a petition for review from the
                 Court of Appeals and the petitioner on review has stated an intent to rely on the
@@ -5757,7 +5824,7 @@ before a notice of appeal or petition for judicial review is filed and the adver
 appeal, the notice or petition must nonetheless be filed within the time provided by statute or
 rule.
 
-                                                   114                                        Chapter 8
+                                                   116                                        Chapter 8
 
         (3)    If an appellant believes that a pending bankruptcy proceeding involving a party to
 the judgment being appealed should stay the appeal pending disposition of the bankruptcy
@@ -5806,7 +5873,7 @@ go forward. In the absence of a motion from a party, the court on its own motion
 motion for relief from judgment, decide whether to hold the appeal in abeyance and notify the
 parties if it decides to do so. If the court does not order the appeal to be held in abeyance, the
 
-                                                  115                                        Chapter 8
+                                                  117                                        Chapter 8
 
 appeal will go forward.
 
@@ -5853,7 +5920,7 @@ from the final decision on a motion under ORS 19.275 is filed, the court may dir
 appeals be heard at the same time or may allow the appeals to proceed independently of one
 another.
 
-                                                116                                      Chapter 8
+                                                118                                      Chapter 8
 
                                       Rule 8.28
                          CORRECTED, SUPPLEMENTAL, OR NEW
@@ -5877,7 +5944,7 @@ party filing the motion shall transmit a copy of the motion to the appellate cou
 
                (c)     If the trial court denies a motion for entry of a corrected or supplemental
        judgment subject to subsection (1) of this rule, the party who filed the motion shall notify
-       the Administrator in writing and within seven days after the date of entry of the trial
+       the appellate court in writing and within seven days after the date of entry of the trial
        court's order and shall attach a copy of the order denying the motion.
 
         (3)     When a party has filed a motion subject to subsection (1) of this rule, pending a
@@ -5902,7 +5969,7 @@ under ORS 137.754.
 Supreme Court judge participated in the case in the proceedings being appealed or reviewed, the
 party or counsel shall notify the Administrator by letter of the judge's participation as soon as
 
-                                                 117                                      Chapter 8
+                                                 119                                      Chapter 8
 
 possible after discovering the judge's participation.
 
@@ -5950,7 +6017,7 @@ corpus cases, the underlying criminal proceeding.
               (c)    "Electronic recording" includes, but is not limited to, audio recording,
        video recording, and taking still photography by cell phone, tablet, computer, camera, or
 
-                                                 118                                      Chapter 8
+                                                 120                                      Chapter 8
 
        other means.
 
@@ -5998,7 +6065,7 @@ and except as otherwise provided in subsection (4) of this rule, a person may no
               (d)     Electronically transmit any electronic writing from within a courtroom
        during a proceeding.
 
-                                                119                                      Chapter 8
+                                                121                                      Chapter 8
 
        (4)     Subsections (3)(c) and (d) of this rule do not apply to attorneys or agents of
 attorneys, unless otherwise ordered by the judge presiding in a proceeding.
@@ -6047,7 +6114,7 @@ attorneys, unless otherwise ordered by the judge presiding in a proceeding.
 
                (f)     "Pooling" arrangements required by the limitations of this rule on
 
-                                                 120                                        Chapter 8
+                                                 122                                        Chapter 8
 
        equipment and personnel shall be the sole responsibility of the persons or entities seeking
        to engage in coverage using equipment, without calling on the judge presiding in the
@@ -6091,11 +6158,11 @@ cause); ORS 19.335 (supersedeas undertakings); ORS 19.340 (sale of perishable pr
                                  Rule 8.45
            DUTY TO GIVE NOTICE WHEN FACTS RENDER APPEAL MOOT
 
-        (1)     When an appellant becomes aware of facts that render an appeal moot,1 except as
-to facts the disclosure of which is barred by the attorney-client privilege, the appellant must
-provide notice of the facts to the court.2
+       (1)      When an appellant becomes aware of facts that probably render an appeal moot,1
+except as to facts the disclosure of which is barred by the attorney-client privilege, the appellant
+must provide notice of the facts to the court.2
 
-                                                  121                                       Chapter 8
+                                                  123                                       Chapter 8
 
               (a)     If the appellant filing the notice believes that the appeal should not be
        dismissed, the notice must include the appellant’s argument against dismissal.3
@@ -6111,11 +6178,12 @@ provide notice of the facts to the court.2
        (2)   When an appellant believes that the appeal is moot based on privileged facts, that
 party may move to dismiss the appeal as moot, but need not reveal the privileged facts.
 
-        (3)      When a respondent becomes aware of facts that render an appeal moot, the
-respondent must either move to dismiss or provide notice of the facts with argument against
-dismissal to the court. Any other party may, within 14 days after the filing of the motion or
-notice, file a response arguing that the appeal should or should not be dismissed. A respondent
-may, within seven days after the filing of a response, file a reply.
+        (3)     When a respondent becomes aware of facts that probably render an appeal moot,
+the respondent must either move to dismiss or provide notice of the facts to the court with an
+explanation as to why the respondent is not moving to dismiss the appeal. Any other party may,
+within 14 days after the filing of the motion or notice, file a response arguing that the appeal
+should or should not be dismissed. A respondent may, within seven days after the filing of a
+response, file a reply.
 
        (4)     (a)    If a party becomes aware of nonprivileged facts that may render an appeal
        moot and has reason to believe that the other party or parties are unaware of those facts,
@@ -6142,12 +6210,13 @@ challenged on appeal. See, e.g., Dept. of Human Services v. P.D., 368 Or 627, 49
 judgment in, certain actions notwithstanding that the specific act, policy, or practice giving rise
 to the action no longer has a practical effect on the party, so long as the party has standing and
 the challenged act is both capable of repetition (or the policy or practice continues in effect), and
+
+                                                 124                                       Chapter 8
+
 is likely to evade future judicial review).
 
-                                                 122                                       Chapter 8
-
-                                      Rule 8.47
-                           NOTIFICATION OF RELATED CASES
+                                       Rule 8.47
+                            NOTIFICATION OF RELATED CASES
 
         When a party files a brief in the Court of Appeals, if the party is aware of another case
 pending in an appellate court that arises out of the same case or consolidated case, or that
@@ -6158,9 +6227,9 @@ the party is aware of another case pending in an appellate court that raises the
 related issue. A party need not notify the Court of Appeals of a related case if another party has
 already done so.
 
-                                    Rule 8.50
-                                SEGREGATION OF
-                        PROTECTED PERSONAL INFORMATION
+                                     Rule 8.50
+                                 SEGREGATION OF
+                         PROTECTED PERSONAL INFORMATION
 
        (1)     For purposes of this rule, "protected personal information" is information that:
 
@@ -6188,10 +6257,10 @@ already done so.
        appellate court keep the original document segregated from the appellate court file. The
        caption of the motion must prominently display the words "Motion -- Redact Previously
        Filed Document, ORAP 8.50(2)(b)." The moving party shall submit the proposed
+
+                                                125                                      Chapter 8
+
        redacted document with the motion. The moving party shall serve a copy of the motion
-
-                                                123                                      Chapter 8
-
        and the proposed redacted document on all other parties to the appeal, review, or other
        proceeding. During the pendency of the motion, the document containing protected
        personal information will not be available for public inspection.1
@@ -6237,7 +6306,7 @@ nonsupport investigation records; ORS 419B.035 regarding abuse investigation rec
 regarding alcohol and drug abuse records. See generally ORAP 16.15(5)(b) for procedure for
 eFiling attachments that are confidential or otherwise exempt from disclosure.
 
-                                                124                                      Chapter 8
+                                                126                                      Chapter 8
 
                                    Rule 8.55
                         CRIMINAL CONVICTION SET ASIDES;
@@ -6250,14 +6319,14 @@ Administrator with a true and complete copy of the circuit court order. After ta
 appropriate to confirm the validity of the order:
 
         (1)     If the circuit court order sets aside all convictions or expunges all delinquency
-adjudications in the case, the Administrator will seal the appellate court record and modify the
+adjudications in the case, the appellate courts will seal the appellate court record and modify the
 version of the court's opinion published on the Judicial Department's website to avoid use of the
 party's name in the case title and body of the opinion.*
 
-        (2)      If a circuit court order sets aside fewer than all convictions or adjudications in a
-case, the Administrator will not seal the appellate court record, but may modify the version of the
-court's opinion published on the Judicial Department's website to avoid use of the party's name in
-the case title and body of the opinion.*
+        (2)     If a circuit court order sets aside fewer than all convictions or adjudications in a
+case, the appellate courts will not seal the appellate court record, but may modify the version of
+the court's opinion published on the Judicial Department's website to avoid use of the party's
+name in the case title and body of the opinion.*
 
 _________
 * Appellate court opinions also are published in the softbound Oregon Appellate Courts Advance
@@ -6267,7 +6336,7 @@ and published, in book form or electronically or both, by various persons and en
 private legal research entities. The court has no control over whether those persons and entities
 will honor the court's post-publication modification of an opinion.
 
-                                                 125                                      Chapter 8
+                                                 127                                       Chapter 8
 
                           9. PETITION FOR REVIEW AND
                        RECONSIDERATION IN SUPREME COURT
@@ -6316,7 +6385,7 @@ Court of Appeals as provided by ORAP 6.25.
               for reconsideration, the petition for review will not be submitted to the Supreme
               Court until the Court of Appeals issues its written disposition of the petition for
 
-                                                 126                                        Chapter 9
+                                                 128                                        Chapter 9
 
        reconsideration.
 
@@ -6335,7 +6404,7 @@ Court of Appeals as provided by ORAP 6.25.
 
        (a)     The petition shall be in the form of a brief prepared in conformity with
 ORAP 5.05 and ORAP 5.35. For purposes of ORAP 5.05, the petition must not exceed
-5,000 words or (if the certification under ORAP 5.05(2)(d) certifies that the preparer does
+5,000 words or (if the certification under ORAP 5.05(1)(d) certifies that the preparer does
 not have access to a word-processing system that provides a word count) 15 pages. The
 cover of the petition shall:
 
@@ -6365,7 +6434,7 @@ cover of the petition shall:
               (v)     Contain a notice whether, if review is allowed, the petitioner on
        review intends to file a brief on the merits or to rely on the petition for review and
 
-                                         127                                        Chapter 9
+                                         129                                        Chapter 9
 
                  brief or briefs filed in the Court of Appeals.3
 
@@ -6379,7 +6448,7 @@ cover of the petition shall:
                  containing confidential material.
 
                  (b)     Any party filing a petition for review shall serve a copy of the petition on
-         every other party to the appeal or judicial review, and file with the Administrator an
+         every other party to the appeal or judicial review, and file with the Supreme Court an
          original petition with proof of service.
 
          (4)     Contents of Petition for Review
@@ -6415,7 +6484,7 @@ motion for extension of time to file a petition for review.
 4
     See ORAP 9.07 regarding the criteria considered by the Supreme Court when deciding whether
 
-                                                   128                                      Chapter 9
+                                                   130                                      Chapter 9
 
 to grant discretionary review. An assertion of the grounds on which the decision of the Court of
 Appeals is claimed to be wrong, without more, does not constitute compliance with this
@@ -6439,7 +6508,7 @@ paragraph.
 
               (c)     Section A of the petition for review shall contain:
 
-                   (i)     A statement of historical and procedural facts. as required by
+                   (i)     A statement of historical and procedural facts, as required by
               ORAP 9.05(4)(a);
 
                        (ii)   A statement that the petition for review is being submitted pursuant
@@ -6462,7 +6531,7 @@ paragraph.
               out in ORAP 9.05(4)(b) through (d). A Section B filed under this subparagraph
               shall not exceed 15 pages in length.
 
-                                                129                                       Chapter 9
+                                                131                                       Chapter 9
 
               (iii) The last page of Section B of the petition shall contain the name
        and signature of the client.
@@ -6511,7 +6580,7 @@ supplemental pro se petition along with the motion.
                (ii)    Otherwise, the client shall attempt to prepare a supplemental pro se
        petition for review, whether filed under paragraph (2)(b) or (c) of this rule, as
 
-                                          130                                      Chapter 9
+                                          132                                      Chapter 9
 
        nearly as practicable, in the proper form and with the proper content, as required
        by ORAP 9.05(3) and (4), except that the petition must not exceed either 5,000
@@ -6559,7 +6628,7 @@ replicates all or part of the supplemental pro se brief filed in the Court of Ap
 
                (iii)   The last page shall contain the name and signature of the client.
 
-                                          131                                        Chapter 9
+                                          133                                        Chapter 9
 
               (e)      In addition to serving all other parties to the appeal as required by ORAP
        9.05(3)(b), the client shall serve a copy of the petition on counsel.
@@ -6608,7 +6677,7 @@ consequence of the decision is important to the public, even if the issue may no
 
        (5)     Whether the issue is one of first impression for the Supreme Court.
 
-                                                 132                                       Chapter 9
+                                                 134                                       Chapter 9
 
        (6)     Whether the same or a related issue is pending before the Supreme Court.
 
@@ -6656,7 +6725,7 @@ how the case is important to the public.
 file a response to a petition for review. The response may include the party's contingent request
 for review of any question properly before the Court of Appeals in the event that the court grants
 
-                                                 133                                       Chapter 9
+                                                 135                                       Chapter 9
 
 the petition for review. In the absence of a response, the party's brief in the Court of Appeals will
 be considered as the response.
@@ -6666,9 +6735,9 @@ review is filed.
 
         (3)     A response shall be in the form of a brief prepared in conformity with ORAP 5.05
 and ORAP 5.35. For purposes of ORAP 5.05, the response must not exceed 5,000 words or (if
-the certification under ORAP 5.05(2)(d) certifies that the preparer does not have access to a
+the certification under ORAP 5.05(1)(d) certifies that the preparer does not have access to a
 word-processing system that provides a word count) 15 pages. Any party filing a response shall
-file with the Administrator one original response, serve a copy of the response on every other
+file with the Supreme Court one original response, serve a copy of the response on every other
 party to the review, and file proof of service.
 
                                           Rule 9.17
@@ -6703,9 +6772,9 @@ merits on review even if the petitioner on review elects not to do so.
 
                        (iii)    A summary of the argument.
 
-                                                  134                                       Chapter 9
+                                                  136                                       Chapter 9
 
-                      (iv)    The argument.
+                       (iv)   The argument.
 
                        (v)    A conclusion, specifying with particularity the relief which the
                party seeks.
@@ -6715,7 +6784,7 @@ merits on review even if the petitioner on review elects not to do so.
        include the citation to the Court of Appeals decision that is the subject of the petition for
        review, if that decision was reported.
 
-       (3)     (a)    The respondent's brief on the merits on review shall be filed within these
+       (3)     (a)     The respondent's brief on the merits on review shall be filed within these
        time limits:
 
                       (i)     If petitioner files a brief on the merits on review, respondent's brief
@@ -6746,13 +6815,13 @@ which respondent's brief on the merits on review was due.
         (5)    In complex cases, such as cases with multiple parties, multiple petitions, or both,
 the parties may confer and suggest an alternative briefing schedule as provided in ORAP 5.80(8).
 
-                                        Rule 9.20
-                                 ALLOWANCE OF REVIEW
-                                   BY SUPREME COURT
+                                     Rule 9.20
+                      ALLOWANCE OF REVIEW BY SUPREME COURT
 
-                                                 135                                       Chapter 9
+       (1)     A petition for review of a decision of the Court of Appeals shall be allowed if one
 
-        (1)    A petition for review of a decision of the Court of Appeals shall be allowed if one
+                                                 137                                       Chapter 9
+
 less than a majority of the judges eligible to vote on the petition vote to allow it.
 
         (2)     If the Supreme Court allows a petition for review, the court may limit the
@@ -6799,7 +6868,7 @@ reconsideration, the court may reconsider with or without further briefing or or
 Reconsideration shall result in affirmance, modification, or reversal of the decision that has been
 reconsidered.
 
-                                                  136                                       Chapter 9
+                                                  138                                       Chapter 9
 
                                      Rule 9.30
                        AUTHORITY OVER MATTERS, INCLUDING
@@ -6833,8 +6902,7 @@ appeal that was filed in that court in the following circumstances:
        Appeals disposes of the petition for reconsideration.
 
              (c)     In connection with claims for attorney fees, costs and disbursements, and
-              2
-       damages in connection with the proceedings in the Court of Appeals, until the appellate
+       damages2 in connection with the proceedings in the Court of Appeals, until the appellate
        judgment issues, notwithstanding that the case is pending in the Supreme Court.
 
                (d)    If a case is pending in the Supreme Court as to any action of the Court of
@@ -6846,10 +6914,10 @@ appeal that was filed in that court in the following circumstances:
 of Appeals. If either the Supreme Court or Court of Appeals receives a motion that it determines
 should have been filed in the other court, it shall transfer the motion to the other court. In the
 event a dispute arises concerning which court should rule on a motion, the Chief Justice of the
-
-                                                 137                                        Chapter 9
-
 Supreme Court and the Chief Judge of the Court of Appeals may confer and decide which court
+
+                                                 139                                        Chapter 9
+
 will rule on the motion.
 _________
 1
@@ -6857,11 +6925,11 @@ _________
 2
     See, e.g., ORS 19.445 and ORS 20.105
 
-                                             138                                   Chapter 9
+                                           140   Chapter 9
 
 This page left blank intentionally.
 
-                139                   Chapter 9
+                141                   Chapter 9
 
                         10. SPECIAL COURT OF APPEALS RULES
 
@@ -6909,7 +6977,7 @@ of the appellant, the respondent shall accompany the answering memorandum with a
 application in the form required by this rule and an appellant's filing fee. If the respondent seeks
 to cross-appeal from the same order that the appellant seeks to appeal only if the court allows the
 
-                                               140                                       Chapter 10
+                                               142                                       Chapter 10
 
 appellant's application, respondent shall tender a notice of cross-appeal but need not comply with
 subsections (2), (3), and (5) of this rule.
@@ -6956,7 +7024,7 @@ except that the court, by order entered within that 20-day period, may extend by
 10 days the time for acceptance or denial of the certified appeal. If the court does not file an
 order accepting or denying the certification within that time, the certification is deemed denied.
 
-                                                141                                       Chapter 10
+                                                143                                       Chapter 10
 
 If the court accepts or denies a certification by written order, the Administrator shall send a copy
 of the order to the parties and to the Court of Appeals.
@@ -7004,13 +7072,13 @@ CASE (NOT EXPEDITED)," or "EXPEDITED ADOPTION CASE," as appropriate.1
        review proceeding pursuant to ORS 419B.449, a permanency proceeding pursuant to
        ORS 419B.470 to 419B.476, or a termination of parental rights proceeding, respecting
 
-                                                142                                      Chapter 10
+                                                144                                      Chapter 10
 
        the record in the trial court, the appellant may designate as part of the record on appeal
-       only the transcripts of the proceedings giving rise to the judgment or order being
-       appealed, the exhibits in the proceeding, and the list prepared by the trial court under
-       ORS 419A.253(2) and all reports, materials, or documents identified on the list. A party
-       may file a motion to supplement the record with additional material pursuant to ORS
+       only the transcript of the proceedings giving rise to the judgment or order being appealed,
+       the exhibits in the proceeding, and the list prepared by the trial court under ORS
+       419A.253(2) and all reports, materials, or documents identified on the list. A party may
+       file a motion to supplement the record with additional material pursuant to ORS
        19.365(4) and ORAP 3.05(3).
 
        (4)     (a)      The court shall not extend the time for filing the transcript under ORAP
@@ -7021,7 +7089,7 @@ CASE (NOT EXPEDITED)," or "EXPEDITED ADOPTION CASE," as appropriate.1
        grant an extension of time to request correction of the transcript.4
 
         (5)     The trial court administrator shall file the trial court record within 14 days after
-the date of the State Court Administrator's request for the record.
+the date of the Administrator's request for the record.
 
        (6)    (a)    Appellant's opening brief and excerpt of record shall be served and filed
        within 28 days after the events specified in ORAP 5.80(1)(a) to (f).
@@ -7030,7 +7098,7 @@ the date of the State Court Administrator's request for the record.
        the filing of the appellant's opening brief.
 
                (c)      A reply brief, if any, shall be served and filed within 21 days after the
-       filing of the respondent’s answering brief and no later than 7 days before the date set for
+       filing of the respondent’s answering brief, and no later than 7 days before the date set for
        oral argument or submission to the court.
 
                (d)     The court shall not grant an extension of time of more than 14 days for the
@@ -7053,7 +7121,7 @@ more than 21 days to file a petition for review.
                based on a decision of the Court of Appeals on expiration of the 35-day period to
                file a petition for review, unless there is pending in the case a motion or petition
 
-                                                 143                                       Chapter 10
+                                                 145                                       Chapter 10
 
                 for reconsideration on the merits, or a petition for review on the merits, or a party
                 has been granted an extension of time to file a motion or petition for
@@ -7102,7 +7170,7 @@ _________
                 (d)    The moving party shall serve a copy of the motion on the adverse party
          and the motion shall contain proof of service on the adverse party.
 
-                                                 144                                      Chapter 10
+                                                 146                                      Chapter 10
 
                 (e)    The adverse party shall have 14 days after the date the motion was filed to
        file an answer to the motion. The adverse party may nominate one or more arbitrators and
@@ -7146,55 +7214,56 @@ arbitrator's decision and award:
                (g)     The court in its discretion will hear oral argument on the objections to the
        arbitrator's decision.
 
-                                                145                                       Chapter 10
+                                                147                                       Chapter 10
 
-                                     Rule 10.25
-                       EXPEDITED APPEAL OF CERTAIN PRETRIAL
-                             ORDERS IN CRIMINAL CASES
+                                   Rule 10.25
+                     EXPEDITED APPEAL OF CERTAIN PRETRIAL
+                           ORDERS IN CRIMINAL CASES
 
         (1)    This rule applies to a pretrial appeal under ORS 138.045(1)(a), (b), or (d) when
 the defendant is charged with a felony and is in custody, and the trial court has dismissed or set
 aside the accusatory instrument or suppressed evidence.1
 
-         (2)    In all cases subject to this rule:
+       (2)     In all cases subject to this rule:
 
-                 (a)     The case caption of any brief, motion, petition, or other paper filed with
-         the court shall include the words "EXPEDITED APPEAL UNDER ORS _____" and
-         identifying the statute authorizing the expedited appeal.
+               (a)     The case caption of any brief, motion, petition, or other paper filed with
+       the court shall include the words "EXPEDITED APPEAL UNDER ORS _____" and
+       identifying the statute authorizing the expedited appeal.
 
-                 (b)      Appellant's opening brief shall be due 35 days after the transcript settles.
-         Failure to file the opening brief within the prescribed time will result in automatic
-         dismissal of the appeal.
+               (b)      Appellant's opening brief shall be due 35 days after the transcript settles.
+       Failure to file the opening brief within the prescribed time will result in automatic
+       dismissal of the appeal.
 
-                 (c)    Respondent's answering brief shall be due 35 days after appellant's
-         opening brief is served and filed. If respondent fails to file an answering brief within the
-         prescribed time, the appeal will be submitted on appellant's opening brief and oral
-         argument, and respondent will not be allowed to argue the case.
+               (c)    Respondent's answering brief shall be due 35 days after appellant's
+       opening brief is served and filed. If respondent fails to file an answering brief within the
+       prescribed time, the appeal will be submitted on appellant's opening brief and oral
+       argument, and respondent will not be allowed to argue the case.
 
-                 (d)    Absent extraordinary circumstances, the court will not grant an extension
-         of time or reschedule oral argument.
+               (d)    Absent extraordinary circumstances, the court will not grant an extension
+       of time or reschedule oral argument.
 
-                 (e)      A motion made before oral argument will not toll the time for transmitting
-         the record, filing briefs, or hearing oral argument.
+               (e)      A motion made before oral argument will not toll the time for transmitting
+       the record, filing briefs, or hearing oral argument.
+_________
 1
-    See ORS 138.261.
+  See ORS 138.261.
 
-                                  Rule 10.30
-                 NONPRECEDENTIAL AND PRECEDENTIAL DECISIONS
+                                 Rule 10.30
+                NONPRECEDENTIAL AND PRECEDENTIAL DECISIONS
 
-         (1)    Nonprecedential Decisions
+       (1)     Nonprecedential Decisions
 
-                (a)   The judges participating in the decision of an appeal submitted to a
-         department may issue a nonprecedential decision as follows:
+              (a)   The judges participating in the decision of an appeal submitted to a
+       department may issue a nonprecedential decision as follows:
 
-                        (i)     By issuing an affirmance without opinion;
+                       (i)     By issuing an affirmance without opinion;
 
-                        (ii)   By issuing a nonprecedential memorandum opinion, designated by
-                a notation on the title page of the opinion substantially to the effect of the
-                following: "This is a nonprecedential memorandum opinion pursuant to ORAP
-                10.30 and may not be cited except as provided in ORAP 10.30(1)."
+                       (ii)   By issuing a nonprecedential memorandum opinion, designated by
+               a notation on the title page of the opinion substantially to the effect of the
+               following: "This is a nonprecedential memorandum opinion pursuant to ORAP
+               10.30 and may not be cited except as provided in ORAP 10.30(1)."
 
-                                                     146                                    Chapter 10
+                                                    148                                   Chapter 10
 
        (b)     A nonprecedential memorandum opinion may be authored or per curiam.
 
@@ -7240,7 +7309,7 @@ written opinion will be precedential:
               (vi)   Whether the opinion resolves a conflict among existing
        nonprecedential memorandum opinions brought to the court's attention.
 
-                                        147                                        Chapter 10
+                                        149                                        Chapter 10
 
                                  Rule 10.35
                             JOINT MOTIONS FOR
@@ -7274,14 +7343,14 @@ post-conviction relief, and juvenile court cases, and authorizing the filing of 
 vacate the trial court decision being appealed and to remand for reconsideration. Under ORS
 2.570(6), such motions may be decided by order.
 
-                                               148                                       Chapter 10
+                                               150                                       Chapter 10
 
-                              11. ORIGINAL PROCEEDINGS IN
-                                   THE SUPREME COURT
+                               11. ORIGINAL PROCEEDINGS IN
+                                    THE SUPREME COURT
 
-                                     Rule 11.05
-                                   MANDAMUS:
-                       INITIATING A MANDAMUS PROCEEDING
+                                      Rule 11.05
+                                    MANDAMUS:
+                        INITIATING A MANDAMUS PROCEEDING
 
         (1)    A party seeking a writ of mandamus in the Supreme Court shall apply by filing a
 petition substantially in the form prescribed by this rule.
@@ -7296,14 +7365,13 @@ required by law:
        proceeding arises from a matter before a lower court or administrative agency, the
        identifying number, if any, assigned to the matter below.
 
-                       (i)     In a mandamus proceeding that challenges the action of a judge in
-              a particular case in the circuit court, the Tax Court, or the Court of Appeals, the
-              case title of the proceeding shall be the same as the case title in the lower court,
-              except that the party seeking relief shall be designated as the "relator" in addition
-              to that party's designation in the trial court, and the adverse real party in interest
-              shall be designated as the "adverse party" in addition to that party's designation in
-              the trial court. The judge or court shall not be named as a defendant in the
-              mandamus proceeding.1
+                      (i)     In a mandamus proceeding that challenges the action of a judge or
+              lower court, the case title of the proceeding shall be the same as the case title in
+              the lower court, except that the party seeking relief shall be designated as the
+              "relator" in addition to that party's designation in the lower court, and the adverse
+              real party in interest shall be designated as the "adverse party" in addition to that
+              party's designation in the lower court. The judge or court shall not be named as a
+              defendant in the mandamus proceeding.1
 
                       (ii)   In any other mandamus proceeding,2 the case title of the
               proceeding shall be "State ex rel _________, Plaintiff-Relator, v. ________,
@@ -7314,18 +7382,17 @@ required by law:
        required by ORAP 1.30. If any party is not represented by an attorney, the title page shall
        include the party's name, mailing address, and telephone number.
 
-              (c)     A statement in support of the petition, containing:
+              (c)      A statement in support of the petition, containing:
 
                      (i)    A concise but complete statement of facts material to a
               determination of the question or questions presented and the relief sought;
 
-                      (ii)    A statement why the petition is timely.4
+                       (ii)    A statement why the petition is timely.4
 
-                      (iii)   A statement why application was not made to the circuit court for
+                       (iii)   A statement why application was not made to the circuit court for
+              relief; and
 
-                                               149                                       Chapter 11
-
-       relief; and
+                                               151                                      Chapter 11
 
                (iv)    A statement why appeal or any other applicable potential remedy is
        not a plain, speedy and adequate remedy in the ordinary course of law, precluding
@@ -7333,11 +7400,11 @@ required by law:
 
        (d)     Proof of service as follows:
 
-               (i)     In a mandamus proceeding that challenges the action of a judge in
-       a particular case in the circuit court, the Tax Court, or the Court of Appeals, the
-       relator shall accompany the petition with proof of service on the adverse party,
-       any other party (if any) to the proceeding in the lower court, and the judge or
-       court whose action is challenged in the mandamus proceeding.
+              (i)     In a mandamus proceeding that challenges the action of a judge or
+       lower court in a particular case, the relator shall accompany the petition with
+       proof of service on the adverse party, any other party (if any) to the proceeding in
+       the lower court, and the judge or court whose action is challenged in the
+       mandamus proceeding.
 
                (ii)    In any other mandamus proceeding, the relator shall accompany
        the petition with proof of service on the defendant and, if the mandamus
@@ -7372,12 +7439,11 @@ record relating to the matter as is necessary for a determination of the questio
 questions presented and the relief sought. The excerpt of record must comply with
 ORAP 5.50(5).
 
-                                        150                                        Chapter 11
+                                        152                                        Chapter 11
 
-                 (c)    In a mandamus proceeding that challenges the action of the Court of
-          Appeals, the Tax Court, or a judge in a particular case in the circuit court, the relator need
-          not accompany the petition with a proposed form of writ of mandamus; in any other
-          mandamus proceeding, the relator shall do so.
+                  (c)     In a mandamus proceeding that challenges the action of a judge or lower
+          court in a particular case, the relator need not accompany the petition with a proposed
+          form of writ of mandamus; in any other mandamus proceeding, the relator shall do so.
 
           (4)    (a)    The caption of any memorandum, motion, or any other document filed in
           the mandamus proceeding, except the petition for a writ of mandamus, shall display
@@ -7390,8 +7456,8 @@ ORAP 5.50(5).
           has arisen, the relator shall assemble and submit the petition, the memorandum in support
           of the petition, and the excerpt of record as separate documents.
 
-                (d)      The original petition and accompanying documents shall be filed with the
-          Administrator.
+                (d)    The original petition and accompanying documents shall be filed with the
+          Supreme Court.
 
        (5)      If the petition, memorandum, or an accompanying motion in a mandamus
 proceeding includes an attachment containing material that is, by statute or court order,
@@ -7416,15 +7482,15 @@ relator seeks to challenge in mandamus.
   See ORS 34.110; State ex rel Automotive Emporium v. Murchison, 289 Or 265, 611 P2d 1169
 (1980).
 6
-    See footnote 2 to ORAP 1.35 for the service address of the Attorney General.
+    See footnote 4 to ORAP 1.35 for the service address of the Attorney General.
 7
     See Illustration 1b in Appendix 11.05.
-
-                                                   151                                      Chapter 11
-
 8
-  See, e.g., ORS 36.222(5) regarding confidential mediation communications and agreements;
+ See, e.g., ORS 36.222(5) regarding confidential mediation communications and agreements;
 ORS 135.139, ORS 433.045(3), and ORS 433.055 regarding records revealing HIV test
+
+                                                   153                                  Chapter 11
+
 information; ORS 137.077 regarding presentence investigation reports; ORS 179.495 and ORS
 179.505 regarding medical records maintained by state institutions; ORS 412.094 regarding
 nonsupport investigation records; ORS 419B.035 regarding abuse investigation records; ORS
@@ -7438,51 +7504,17 @@ regarding procedure in Supreme Court mandamus proceedings.
 
 See ORS 21.010(1), (5) regarding filing fees.
 
-                                      Rule 11.10
-                                    MANDAMUS:
-                           RESPONSE BY ADVERSE PARTY AND
-                            CONSIDERATION BY THE COURT
+                                 Rule 11.10
+                               MANDAMUS:
+              RESPONSE BY ADVERSE PARTY; REPLY MEMORANDUM
 
-        (1)     Unless the court directs otherwise, the adverse party in a mandamus proceeding
-that challenges the action of a judge in a particular case in the circuit court, the Tax Court, or the
-Court of Appeals or the defendant in any other mandamus proceeding may file a memorandum
-in opposition.1 The form of the memorandum shall comply with ORAP 7.10(1) and (2). The
-original memorandum shall be filed within 14 days after the date the petition was filed. A relator
-may not file a reply memorandum unless the court has requested one.
+        (1)    Unless the court directs otherwise, the adverse party in a mandamus proceeding
+that challenges the action of a judge or lower court in a particular case, or the defendant in any
+other mandamus proceeding, may file a memorandum in opposition.1 The form of the
+memorandum must comply with ORAP 7.10(1) and (2). Any such memorandum must be filed
+within 14 days after the date the petition was filed.
 
-        (2)      The petition and any memoranda in opposition to the petition shall be considered
-by the court without oral argument unless otherwise ordered. If the court determines to accept
-jurisdiction, it shall issue an order allowing the petition. Otherwise, the petition shall be denied
-by order of the court.
-
-        (3)     If the court issues an alternative writ of mandamus in a mandamus proceeding
-that challenges the action of a judge in a particular case in the circuit court, the Tax Court, or the
-Court of Appeals, the Administrator shall mail copies of the order allowing the petition and the
-alternative writ of mandamus to the relator, to the adverse party, to any intervenor, and to the
-judge or court whose action is challenged in the petition. Proof of service of an alternative writ
-of mandamus need not be filed with the court. Unless the alternative writ of mandamus
-specifically requires that a return, answer, or responsive pleading be filed, the judge or court to
-which the writ is issued need not file a return, answer, or responsive pleading.
-
-        (4)      If the court issues an alternative writ in any other mandamus proceeding, the court
-shall set a return date in the writ, and the Administrator shall mail copies of the order allowing
-the petition and the alternative writ of mandamus to the relator, to the defendant, and to any
-intervenor. On or before the return date in the writ, the defendant shall either file a certificate of
-
-                                                 152                                       Chapter 11
-
-compliance or show cause by answer or motion to dismiss as provided by ORS 34.170. If the
-defendant fails to file a certificate of compliance or show cause by answer or motion to dismiss
-on or before the return date set in the writ, the court, without further notice to the parties, may
-issue a peremptory writ of mandamus, as provided in ORS 34.180. When the case is at issue on
-the pleadings,2 the court will notify the parties to that effect.
-
-        (5)     At any time after the filing of a petition for writ of mandamus or the issuance of
-an alternative writ of mandamus, if the defendant, judge, or court performs the act sought in the
-petition or required in the alternative writ, the relator shall notify, and the defendant, judge,
-court, or any other party to the lower court case may notify, the court of that compliance. After
-receiving notice of the compliance, the court on motion of any party or on its own motion may
-dismiss the mandamus proceeding.
+       (2)     A relator may not file a reply memorandum unless the court has requested one.
 
 _________
 1
@@ -7490,36 +7522,92 @@ _________
 behalf of a judge who is the defendant in a mandamus proceeding. See ORS 34.250(4) regarding
 a judge who is not the named defendant in a mandamus proceeding but whose action is
 challenged in the proceeding moving to intervene as a party.
-2
-    See ORS 34.170, ORS 34.180, and ORS 34.190.
 
-See generally ORS 34.105 through 34.250 and Article VII (Amended), section 2, of the Oregon
-Constitution.
+                            Rule 11.12
+                           MANDAMUS:
+   CONSIDERATION BY THE COURT; ISSUANCE OF WRIT, AND RESPONSE TO
+                               WRIT
+
+        (1)    The court will consider the petition and any memoranda in opposition without
+oral argument unless otherwise ordered. If the court decides to accept jurisdiction, it will issue
+an order allowing the petition, together with either an alternative or peremptory writ.
+
+       (2)    Issuance and delivery of an alternative writ of mandamus in a mandamus
+proceeding challenging the action of a judge or lower court in a particular case; further actions.
+
+               (a)     If the court issues an alternative writ of mandamus, the Administrator will
+
+                                                154                                      Chapter 11
+
+       transmit copies of the order allowing the petition and the alternative writ of mandamus to
+       the relator, to the adverse party, to any intervenor, and to the judge or lower court whose
+       action is challenged in the petition. Proof of service of an alternative writ of mandamus
+       need not be filed with the court.
+
+              (b)     If the court issues an alternative writ of mandamus, the writ will include a
+       date by which the Supreme Court commands that the judge or lower court must either
+       perform a specified act or that cause be shown why the judge or lower court should not
+       be required to do so.
+
+               (c)     Unless the alternative writ of mandamus expressly requires otherwise, the
+       alternative writ's direction to show cause does not require the judge or court to file any
+       return, answer, or responsive pleading. If the judge or court does not perform the act
+       required by the alternative writ by the date referenced in subsection (b), the mandamus
+       case will proceed to briefing and oral argument as provided in ORAP 11.15, without the
+       judge or lower court showing cause.2
+
+               (d)     If, at any time, the judge or court to which the alternative writ was issued
+       performs the act required by the writ, the relator must file in the mandamus proceeding
+       either a motion to dismiss or a notice explaining why relator contends the Supreme Court
+       should nevertheless retain jurisdiction. The relator must file the motion or notice within
+       three judicial days after the entry date of the judge's or court's compliance.
+
+        (3)     Issuance and delivery of an alternative writ in any other mandamus proceeding;
+further actions.
+
+               (a)      If the court issues an alternative writ of mandamus, the Administrator will
+       transmit copies of the order allowing the petition and the alternative writ of mandamus to
+       the relator, to the defendant, and to any intervenor.
+
+               (b)     If the court issues an alternative writ of mandamus, the writ will include a
+       return date by which the Supreme Court commands that the defendant must either file a
+       certificate of compliance or show cause by answer or motion to dismiss as provided by
+       ORS 34.170.1
+
+               (c)    If the defendant fails to either file a certificate of compliance or show
+       cause on or before the return date, the court, without further notice to the parties, may
+       issue a peremptory writ of mandamus, as provided in ORS 34.180. Alternatively, the
+       court may resolve the case on the pleadings or direct the parties to proceed to briefing and
+       oral argument as provided in ORAP 11.15.
+
+        (4)     Unless subsection (2)(d) of this rule already applies, if, at any time, the defendant,
+judge, or court performs the act sought in the petition or required by the alternative writ, the
+relator shall notify, and the defendant, judge, court, or any other party to the lower court case
+may notify, the court of that compliance.
+
+                                                155                                       Chapter 11
+
+        (5)     Upon receiving any notice or certificate of compliance, the court on motion of any
+party or on its own motion may dismiss the mandamus proceeding.
+_________
+1
+  See generally ORS 34.250.
+2
+    See generally ORS 34.170 through 34.190.
 
                                         Rule 11.15
                                        MANDAMUS:
                                BRIEFS AND ORAL ARGUMENT
 
        (1)     Unless otherwise directed by the court, and provided that the court does not
-receive notice of compliance with the alternative writ of mandamus by the official to whom the
-writ was issued, the relator shall file and serve the opening brief:
+receive notice of compliance with the alternative writ of mandamus by the defendant, judge, or
+lower court to whom the writ was issued, the relator's opening brief must be filed and served
+within 28 days after the date the alternative writ of mandamus issued.
 
-                 (a)     Within 28 days after the date of issuance of the alternative writ of
-         mandamus, in a mandamus proceeding that challenges the action of a judge in a
-         particular case in the circuit court, the Tax Court, or the Court of Appeals; or
+       (2)    The adverse party or the defendant, as appropriate, must file and serve any
+answering brief within 28 days after the date the relator files the opening brief.
 
-                (b)    Within 28 days after the date that the case is at issue on the pleadings, in
-         any other mandamus proceeding.
-
-        (2)     The adverse party in a mandamus proceeding that challenges the action of a judge
-in a particular case in the circuit court, the Tax Court, or the Court of Appeals, or the defendant
-in any other mandamus proceeding, shall have 28 days after the date the relator serves and files
-the opening brief to file the answering brief.
-
-         (3)    The relator may file a reply brief only with leave of the court. A motion
-
-                                                 153                                       Chapter 11
-
+        (3)     The relator may file a reply brief only with leave of the court. A motion
 requesting leave to file a reply brief shall be filed within seven days after the filing of the brief to
 which permission to reply is sought. The content of a reply brief shall be confined to matters
 raised in the answering brief, and the form shall be similar to an answering brief, but need not
@@ -7528,9 +7616,8 @@ contain a summary of argument.
         (4)   In complex cases, such as cases with multiple parties, multiple writs, or both, the
 parties may confer and suggest an alternative briefing schedule as provided in ORAP 5.80(8).
 
-       (5)     All briefs shall be prepared in substantial conformity with ORAP 5.35 through
-5.50. An original brief shall be filed with the Administrator with proof of service showing that a
-copy was served on each party.
+         (5)    All briefs shall be prepared in substantial conformity with ORAP 5.35 through
+5.50.
 
         (6)    After the briefs are filed, unless the court directs that the writ will be considered
 without oral argument, the court will set the matter for oral argument as in cases on appeal. At
@@ -7546,25 +7633,26 @@ oral argument, the parties shall argue in the order in which their briefs were f
 the court shall direct the Administrator to issue the writ. The peremptory writ may be combined
 with the appellate judgment and issued together as a single document. If the peremptory writ
 and the appellate judgment are combined, the relator need not file proof of service of the writ
-with the court, and the judge or court to which the writ is issued in a mandamus proceeding that
-challenges the action of a judge in a particular case in the circuit court, the Tax Court, or the
-Court of Appeals or the defendant in any other mandamus proceeding need not file a return
-showing compliance with the writ.
+
+                                                 156                                        Chapter 11
+
+with the court, and the judge or lower court to which the writ is issued in a mandamus
+proceeding that challenges the action of a judge or lower court in a particular case or the
+defendant in any other mandamus proceeding need not file a return showing compliance with the
+writ.
 
 _________
 See ORS 34.250(8).
 
-                                      Rule 11.20
-                                  HABEAS CORPUS AND
-                              QUO WARRANTO PROCEEDINGS
+                                     Rule 11.20
+                                 HABEAS CORPUS AND
+                             QUO WARRANTO PROCEEDINGS
 
        (1)     With respect to a habeas corpus or quo warranto proceeding under Article VII
 (Amended), section 2, of the Oregon Constitution, the procedure for filing a petition (including a
 statement in the petition why application was not made to the circuit court), the defendant's
 appearance in opposition thereto, the court's consideration of the petition, and briefing and oral
 argument shall be the same insofar as practicable as for a writ of mandamus.
-
-                                                 154                                        Chapter 11
 
       (2)    A petition for a writ of habeas corpus shall be entitled "_____, Plaintiff, v. _____,
 Defendant." A petition for a writ of quo warranto shall be entitled "_____, Petitioner, v. _____,
@@ -7592,7 +7680,10 @@ office or of a franchise.
                                        Rule 11.22
                                   LENGTHY MEMORANDA
 
-        A memorandum longer than 20 pages, exclusive of appendices and exhibits, in support of
+       A memorandum longer than 20 pages, exclusive of appendices and exhibits, in support of
+
+                                               157                                      Chapter 11
+
 or in opposition to a petition invoking the Supreme Court's original jurisdiction in a mandamus,
 habeas corpus, or quo warranto case, or any other original proceeding in the Supreme Court shall
 contain an index of contents, an index of appendices or exhibits, and an index of authorities, each
@@ -7608,22 +7699,20 @@ _________
       The practice and procedure for Supreme Court review of a reapportionment of Senators
 and Representatives serving in the Oregon Legislative Assembly shall be as follows:
 
-        (1)    Any qualified elector of the state seeking review of a reapportionment enacted by
-the Legislative Assembly shall file a petition with the Administrator no later than August 1 of the
-year in which the Legislative Assembly enacts the reapportionment.1
-
-                                               155                                      Chapter 11
+       (1)     Any qualified elector of the state seeking review of a reapportionment enacted by
+the Legislative Assembly shall file a petition with the Supreme Court no later than August 1 of
+the year in which the Legislative Assembly enacts the reapportionment.1
 
        (2)     The petition shall contain:
 
                (a)    A title page containing a caption identifying the person seeking review of
        the reapportionment as the petitioner and the Legislative Assembly as the respondent;
 
-               (b)     A statement showing that the petitioner is a qualified elector of the state;
+               (b)    A statement showing that the petitioner is a qualified elector of the state;
 
-               (c)     A prayer for specific relief; and
+               (c)    A prayer for specific relief; and
 
-               (d)     The signature of the petitioner or the petitioner's attorney.
+               (d)    The signature of the petitioner or the petitioner's attorney.
 
          (3)    The petition shall include one or more attachments setting out such part of the
 reapportionment as is necessary for a determination of both the question presented as well as the
@@ -7638,31 +7727,31 @@ petitioner files the petition. The brief shall include proof of service on the S
 Senate, the Chief Clerk of the House of Representatives, the Secretary of State, and the Attorney
 General.
 
-       (6)     (a)      The Legislative Assembly, the Secretary of State, or any other person who
+       (6)     (a)     The Legislative Assembly, the Secretary of State, or any other person who
        desires to oppose a petition shall, no later than 10 business days after the date the
        petitioner's opening brief is due, file an answering brief and, if not exempt from payment
-       of filing fees, pay the respondent's first appearance fee prescribed in ORS 21.010(5).
-       Any party who files an answering brief shall be identified as a "respondent."
 
-               (b)      The respondent shall serve the answering brief on the petitioner and also
-       on the individuals described in subsections (4) and (5). If the answering brief responds to
-       a petition filed by more than one petitioner, service of the brief is required on only one of
-       the following:
+                                               158                                      Chapter 11
 
-                      (i)     The attorney for the petitioner whose name is first identified in the
-               caption as a petitioner, or that petitioner if not represented; or
+        of filing fees, pay the respondent's first appearance fee prescribed in ORS 21.010(5).
+        Any party who files an answering brief shall be identified as a "respondent."
 
-                       (ii)    If one attorney represents all petitioners, that attorney.
+                (b)      The respondent shall serve the answering brief on the petitioner and also
+        on the individuals described in subsections (4) and (5). If the answering brief responds to
+        a petition filed by more than one petitioner, service of the brief is required on only one of
+        the following:
+
+                       (i)     The attorney for the petitioner whose name is first identified in the
+                caption as a petitioner, or that petitioner if not represented; or
+
+                        (ii)    If one attorney represents all petitioners, that attorney.
 
         (7)      Reply briefs are discouraged, but, if a petitioner chooses to file a reply brief, the
 brief shall be filed no later than five business days after the respondent's answering brief is due.
 The petitioner shall serve any reply brief on the respondent and also on any individual described
 in subsection (4) and (5) who is not a respondent.
 
-       (8)     Amicus curiae appearances are discouraged, but, if a person applies for leave to
-
-                                                 156                                        Chapter 11
-
+        (8)     Amicus curiae appearances are discouraged, but, if a person applies for leave to
 file an amicus curiae brief, the person shall file the application, accompanied by the brief
 tendered for filing, no later than the date that the respondent's answering brief is due. The
 following provisions of ORAP 8.15 apply to amicus curiae filings under this rule: ORAP
@@ -7687,36 +7776,35 @@ required or permitted to be filed under this rule:
                 shall submit it for eFiling by 5:00 p.m. PT on the deadline day, notwithstanding
                 ORAP 16.25(1);
 
-                        (ii)    A party not required to eFile a document under ORAP 16.60,
+                       (ii)     A party not required to eFile a document under ORAP 16.60,
                 including a self-represented party, may physically deliver it by 5:00 p.m. PT to
-                the Appellate Court Administrator, Appellate Court Records Section, 1163 State
-                Street, Salem, Oregon 97301-2563; or
+                the Supreme Court, 1163 State Street, Salem, Oregon 97301-2563; or
 
-                         (iii) A self-represented party may email a document by 5:00 p.m. PT to
-                appealsclerk@ojd.state.or.us, with the following subject line: "Case Filing under
-                ORAP 11.35(10)(b)," notwithstanding ORAP 1.35(1)(a) and ORAP 1.32(1)(b)
-                and (c). Any document that is filed by email shall comply, to the extent
-                practicable, with the format requirements set out in ORAP 16.15. A party who
-                files a document by email under this subsection shall comply with any subsequent
-                instruction regarding payment of an applicable filing fee and shall respond to and
-                comply with any other inquiry or direction sent from the Administrator or the
-                Administrator's designee.
+                                                 159                                         Chapter 11
 
-                (c)    Any document rejected based on a filing deficiency shall be corrected and
-        refiled by 7:00 p.m. PT on the deadline day.
+                        (iii) A self-represented party may email a document by 5:00 p.m. PT to
+               appealsclerk@ojd.state.or.us, with the following subject line: "Case Filing under
+               ORAP 11.35(10)(b)," notwithstanding ORAP 1.35(1)(a) and ORAP 1.32(1)(b)
+               and (c). Any document that is filed by email shall comply, to the extent
+               practicable, with the format requirements set out in ORAP 16.15. A party who
+               files a document by email under this subsection shall comply with any subsequent
+               instruction regarding payment of an applicable filing fee and shall respond to and
+               comply with any other inquiry or direction sent from the Administrator or the
+               Administrator's designee.
 
-                (d)    Any document that is filed shall be served on the other parties, and on any
-        other person required in this rule, on the same day the document is filed and, if filed on
-        the deadline day, by 5:00 p.m. PT. The serving party shall use one of the following
-        service methods and no other method:
+               (c)    Any document rejected based on a filing deficiency shall be corrected and
+       refiled by 7:00 p.m. PT on the deadline day.
 
-                                                 157                                        Chapter 11
+               (d)    Any document that is filed shall be served on the other parties, and on any
+       other person required in this rule, on the same day the document is filed and, if filed on
+       the deadline day, by 5:00 p.m. PT. The serving party shall use one of the following
+       service methods and no other method:
 
-                       (i)     If applicable, electronic service pursuant to ORAP 16.45;
+                      (i)     If applicable, electronic service pursuant to ORAP 16.45;
 
-                       (ii)    Email service pursuant to ORCP 9 G; or
+                      (ii)    Email service pursuant to ORCP 9 G; or
 
-                       (iii)   Hand delivery.
+                      (iii)   Hand delivery.
 
               (e)     Any document that is filed shall include proof of service, describing the
        person or persons served, the date of service, and the method of service as required by
@@ -7738,12 +7826,15 @@ accordingly apply, except that:
               (a)    The caption of the petition shall identify the Secretary of State as the
        respondent; and
 
-              (b)      The petition and opening brief shall be filed no later than September 15 of
+               (b)    The petition and opening brief shall be filed no later than September 15 of
+
+                                               160                                      Chapter 11
+
        the year of reapportionment.
 
 _________
 1
- If the deadline for filing a petition is a Saturday or Sunday, the Oregon Constitution may
+  If the deadline for filing a petition is a Saturday or Sunday, the Oregon Constitution may
 prohibit extending the deadline to the next business day. See Hartung v. Bradbury, 332 Or 570,
 595 n 23, 33 P3d 972 (2001).
 2
@@ -7758,35 +7849,36 @@ enacted, but not any alternative boundaries.
  Delivery to the listed officials should be made to the addresses, or email addresses, listed on the
 court's website [Editor's note: link to be added in 2031].
 
-                                                158                                       Chapter 11
-
-                                 Rule 11.40
-              REAPPORTIONMENT REVIEW: CONGRESSIONAL DISTRICTS
+                                Rule 11.40
+             REAPPORTIONMENT REVIEW: CONGRESSIONAL DISTRICTS
 
        The practice and procedure for a direct appeal to the Supreme Court concerning
 reapportionment of the state into congressional districts under ORS 188.125 shall be as follows:
 
-        (1)     Notice of appeal
+       (1)     Notice of appeal
 
-                (a)     A notice of appeal filed under ORS 188.125(9)(b), challenging a decision
-        of the special judicial panel appointed pursuant to ORS 188.125(6) and (7) that dismissed
-        a petition under ORS 188.125(9)(a), shall be filed with the Administrator no later than
-        September 15 of the year in which the Legislative Assembly enacts the reapportionment.
+               (a)     A notice of appeal filed under ORS 188.125(9)(b), challenging a decision
+       of the special judicial panel appointed pursuant to ORS 188.125(6) and (7) that dismissed
+       a petition under ORS 188.125(9)(a), shall be filed with the Supreme Court no later than
+       September 15 of the year in which the Legislative Assembly enacts the reapportionment.
 
-                (b)     A notice of appeal filed under ORS 188.125(10)(b), challenging a decision
-        of the special judicial panel appointed pursuant to ORS 188.125(6) and (7) under ORS
-        188.125(10)(a), other than dismissal under ORS 188.125(9)(a), shall be filed with the
-        Administrator no later than October 15 of the year in which the Legislative Assembly
-        enacts the reapportionment.
+               (b)     A notice of appeal filed under ORS 188.125(10)(b), challenging a decision
+       of the special judicial panel appointed pursuant to ORS 188.125(6) and (7) under ORS
+       188.125(10)(a), other than dismissal under ORS 188.125(9)(a), shall be filed with the
+       Supreme Court no later than October 15 of the year in which the Legislative Assembly
+       enacts the reapportionment.
 
-                (c)     The notice of appeal shall:
+               (c)     The notice of appeal shall:
 
-                      (i)   Comply, to the extent practicable, with ORAP 2.05, ORAP 2.10,
-                and ORAP 2.25; and
+                     (i)   Comply, to the extent practicable, with ORAP 2.05, ORAP 2.10,
+               and ORAP 2.25; and
 
-                        (ii)    Be accompanied by the filing fee prescribed in ORS 21.010(5).
+                       (ii)    Be accompanied by the filing fee prescribed in ORS 21.010(5).
 
-         (2)    The appellant in an appeal under either subsection (1)(a) or (b) shall file an
+       (2)     The appellant in an appeal under either subsection (1)(a) or (b) shall file an
+
+                                                161                                       Chapter 11
+
 opening brief in support on the same date that the appellant files the notice of appeal. The brief
 shall attach an excerpt of record that includes:
 
@@ -7803,8 +7895,6 @@ answering brief no later than five judicial days after the opening brief is file
 subsection (1)(a) or (b) chooses to file a reply brief, the brief shall be filed no later than two
 judicial days after the answering brief is filed.
 
-                                                 159                                        Chapter 11
-
         (5)     Amicus curiae appearances are discouraged, but, if a person applies for leave to
 file an amicus curiae brief, the person shall file the application, accompanied by the brief
 tendered for filing, no later than the date that the respondent's answering brief is due. The
@@ -7818,24 +7908,26 @@ practicable, shall be filed in the same form as a brief on appeal in a civil act
       (7)    The following requirements apply to any notice of appeal, brief, or other
 document required or permitted to be filed under this rule:
 
-               (a)    All documents shall contain the litigant contact information required by
-       ORAP 1.30, including, whether the filing party is represented or not, an email address at
-       which the party can be served filings by others pursuant to ORCP 9 G and can receive
-       notices and other communications from the court.
+                (a)    All documents shall contain the litigant contact information required by
+        ORAP 1.30, including, whether the filing party is represented or not, an email address at
+        which the party can be served filings by others pursuant to ORCP 9 G and can receive
+        notices and other communications from the court.
 
-              (b)     All documents shall be filed by 5:00 p.m. Pacific Time (PT) on the
-       deadline day, using one of the following filing methods and no other method:
+               (b)     All documents shall be filed by 5:00 p.m. Pacific Time (PT) on the
+        deadline day, using one of the following filing methods and no other method:
 
-                       (i)     An attorney required to eFile a document pursuant to ORAP 16.60
-               shall submit it for eFiling by 5:00 p.m. PT on the deadline day, notwithstanding
-               ORAP 16.25(1);
+                        (i)     An attorney required to eFile a document pursuant to ORAP 16.60
+                shall submit it for eFiling by 5:00 p.m. PT on the deadline day, notwithstanding
+                ORAP 16.25(1);
 
-                       (ii)    A party not required to eFile a document under ORAP 16.60,
-               including a self-represented party, may physically deliver it by 5:00 p.m. PT to
-               the Appellate Court Administrator, Appellate Court Records Section, 1163 State
-               Street, Salem, Oregon 97301-2563; or
+                       (ii)     A party not required to eFile a document under ORAP 16.60,
+                including a self-represented party, may physically deliver it by 5:00 p.m. PT to
+                the Supreme Court, 1163 State Street, Salem, Oregon 97301-2563; or
 
-                       (iii) A self-represented party may email a document by 5:00 p.m. PT to
+                        (iii)   A self-represented party may email a document by 5:00 p.m. PT to
+
+                                                 162                                        Chapter 11
+
                appealsclerk@ojd.state.or.us, with the following subject line: "Case Filing under
                ORAP 11.40(7)(b)," notwithstanding ORAP 1.35(1)(a) and ORAP 1.32(1)(b) and
                (c). Any document that is filed by email shall comply, to the extent practicable,
@@ -7848,12 +7940,9 @@ document required or permitted to be filed under this rule:
                (c)    Any document rejected based on a filing deficiency shall be corrected and
        refiled by 7:00 p.m. PT on the deadline day.
 
-              (d)     Any document that is filed shall be served on the other parties, and on any
+               (d)    Any document that is filed shall be served on the other parties, and on any
        other person required in this rule, on the same day the document is filed and, if filed on
        the deadline day, by 5:00 p.m. PT. The serving party shall use one of the following
-
-                                                160                                       Chapter 11
-
        service methods and no other method:
 
                       (i)     If applicable, electronic service pursuant to ORAP 16.45;
@@ -7886,7 +7975,7 @@ particular redrawing of district boundaries, then the excerpt of record must set
 reapportionment that the legislature enacted or the panel adopted, but not any alternative
 boundaries.
 
-                                               161                                     Chapter 11
+                                               163                                     Chapter 11
 
                              12. SPECIAL SUPREME COURT RULES
 
@@ -7934,7 +8023,7 @@ cases).
 the accusatory instrument or suppressing evidence, when a defendant is charged with murder or
 aggravated murder and is in custody:
 
-                                                   162                                   Chapter 12
+                                                   164                                   Chapter 12
 
               (a)      The case caption of any brief, motion, petition, or other paper filed with
        the court shall include the words "EXPEDITED APPEAL UNDER ORS 138.045(2)."
@@ -7977,11 +8066,11 @@ instrument or suppressing evidence, when a defendant is charged with a felony an
                (b)      A motion made before oral argument will not toll the time for transmitting
        the record, filing briefs, or hearing oral argument.
 
+                                                   165                                    Chapter 12
+
                                     Rule 12.08
                          INTERLOCUTORY APPEAL OF ORDER
                         CONCERNING CRIME VICTIM'S RIGHTS
-
-                                                   163                                    Chapter 12
 
        (1)     A notice of interlocutory appeal filed in the Supreme Court pursuant to ORS
 147.537 shall be substantially in the form illustrated in Appendix 12.08 and shall comply
@@ -7990,23 +8079,23 @@ substantially with ORAP 2.05(1), (3), (4), (5), (6), (9), (10), and (11), except
            (a)   The notice must be entitled "NOTICE OF INTERLOCUTORY APPEAL
        UNDER ORS 147.537";
 
-               (b)     The notice must include a statement of why the notice is timely; and
+               (b)    The notice must include a statement of why the notice is timely; and
 
-              (c)      The notice must contain proof of service on persons identified in ORS
+              (c)     The notice must contain proof of service on persons identified in ORS
        147.537(6).
 
        (2)     A notice of interlocutory appeal must be accompanied by:
 
-               (a)     A copy of the order for which appellate review is sought;
+               (a)    A copy of the order for which appellate review is sought;
 
-               (b)     Excerpts of the record, as described in ORS 147.537(4);
+               (b)    Excerpts of the record, as described in ORS 147.537(4);
 
               (c)     A memorandum of law with a statement of material facts and supporting
        arguments and citations, in a form in compliance with ORAP 7.10(1) and (2), except as
        provided by this rule.
 
-      (3)      The appellant shall file the original notice of interlocutory appeal with the
-Administrator.
+      (3)    The appellant shall file the original notice of interlocutory appeal with the
+Supreme Court.
 
          (4)    Notwithstanding ORAP 1.35(1)(c), a notice of interlocutory appeal and the
 response are deemed filed when those documents are physically received by the Administrator
@@ -8023,24 +8112,25 @@ or, if the documents are filed electronically, as provided by ORAP 16.25.
                represented by an attorney, the attorney maintains such a device at the attorney's
                office, and the device is operating at the time the service is made.
 
-                       (ii)    Electronic mail, if the person or entity being served is represented
+                      (ii)    Electronic mail, if the person or entity being served is represented
                by an attorney, and the email has been sent to the email address that the attorney
+
+                                               166                                      Chapter 12
+
                has listed with the Oregon State Bar.
 
                       (iii) A document served by facsimile transmission or electronic mail
                must also be served in a manner that complies with ORAP 1.35(2)(b).
 
-                                                164                                      Chapter 12
-
                (c)    Where service is made by facsimile transmission or electronic mail, the
        filing must be accompanied with either an acknowledgment of service or a proof of
        service that complies with ORAP 1.35(2)(d).
 
-        (6)    A respondent may file a response within seven days of the date the notice of
+        (6)     A respondent may file a response within seven days of the date the notice of
 interlocutory appeal is filed with the Supreme Court. A respondent shall file the original
-response with the Administrator. The response shall comply with ORAP 7.10(1) and (2), except
-as otherwise provided by this rule. The response may contain a designation of parts of the trial
-court record not designated in the notice of interlocutory appeal.
+response with the Supreme Court. The response shall comply with ORAP 7.10(1) and (2),
+except as otherwise provided by this rule. The response may contain a designation of parts of the
+trial court record not designated in the notice of interlocutory appeal.
 
        (7)     No reply shall be filed except with leave of the Supreme Court.
 
@@ -8073,12 +8163,12 @@ comply substantially with ORAP 9.05(3)(a)(i) to (iii) and (vii) and ORAP 9.05(4)
 
                (b)     The petition must include a statement of why the petition is timely; and
 
+                                               167                                      Chapter 12
+
               (c)    The petition must contain proof of service on persons identified in ORS
        147.537(6) and ORS 147.539.
 
        (2)     A petition for review under this rule must be accompanied by:
-
-                                               165                                      Chapter 12
 
                (a)     A copy of the order for which appellate review is sought;
 
@@ -8089,7 +8179,7 @@ comply substantially with ORAP 9.05(3)(a)(i) to (iii) and (vii) and ORAP 9.05(4)
        otherwise provided by this rule.
 
        (3)     The petitioner shall file the original petition for review and the excerpts of the
-record with the Administrator.
+record with the Supreme Court.
 
         (4)    A petition for review filed under this rule may refer to the criteria in ORAP 9.07
 for allowing a petition for review and the following additional criterion: Whether the case
@@ -8122,11 +8212,11 @@ the judges eligible to vote on the petition vote to allow it.
 may request oral argument. Notwithstanding ORAP 6.15, the Supreme Court may grant or deny
 such a request or may order oral argument on its own motion.
 
+                                                168                                       Chapter 12
+
        (11) A petition for reconsideration of a Supreme Court decision under this rule shall
 comply with ORAP 9.25, except that it shall be filed within seven days of the date of the
 decision.
-
-                                                166                                       Chapter 12
 
         (12) A victim may request that the court use initials in lieu of his or her first name in
 the case caption. The court will grant such a request if filed within seven days of the petition for
@@ -8169,13 +8259,13 @@ trial court administrator shall prepare a packet consisting of the following:
               (d)      A cover sheet captioned "In the Supreme Court of the State of Oregon"
        and showing the court in which the judgment of conviction and sentence of death were
        made, the title of the case, the trial court case number, the name of the judge who
+
+                                                169                                      Chapter 12
+
        imposed the sentence of death and the caption: "Automatic Death Sentence Review."
 
-       (4)     The trial court administrator shall serve a true copy of the packet on the defendant
+        (4)    The trial court administrator shall serve a true copy of the packet on the defendant
 and on each attorney and the transcript coordinator. The trial court administrator shall endorse
-
-                                                167                                      Chapter 12
-
 proof of service on the original of the packet and send the original to the Administrator, who
 shall immediately notify the Chief Justice of receipt thereof.
 
@@ -8218,12 +8308,12 @@ shall immediately notify the Chief Justice of receipt thereof.
        unless the party files a motion at least 14 days before the filing deadline for the brief and
        obtains leave of the court for a longer brief,
 
+                                                170                                        Chapter 12
+
                       (i)       the maximum length of an opening or answering brief is 70,000
                words or, if the certification under ORAP 5.05(1)(d) certifies that the preparer
                does not have access to a word-processing system that provides a word count, 250
                pages; and
-
-                                                168                                        Chapter 12
 
                        (ii)    the maximum length of a reply brief is 20,000 words or, if the
                certification under ORAP 5.05(1)(d) indicates that the preparer does not have
@@ -8265,14 +8355,14 @@ shall appoint the Office of Public Defense Services.
 
               (b)    If the court allows the motion for substitution of court-appointed counsel
        or appointment of legal advisor, the court shall notify the Office of Public Defense
+
+                                               171                                       Chapter 12
+
        Services.1
 
 _________
 1
   See ORS 138.500(2)(d) regarding substitution of counsel pursuant to the policies and
-
-                                               169                                       Chapter 12
-
 procedures of the Public Defense Services Commission; Public Defense Payment Policies and
 Procedures 1.7 (Substitution of Appointed Counsel).
 
@@ -8309,17 +8399,18 @@ are coordinated, recommend the court in which they shall proceed.
 may proceed as if no motion for coordination had been filed, but no trial shall be commenced
 and no judgment shall be entered in that action.
 
-         (5)    If the assigned judge orders coordination, the judge shall send a copy of the order
+        (5)    If the assigned judge orders coordination, the judge shall send a copy of the order
 to the Chief Justice and to all counsel and the trial court administrators of the respective trial
 courts. The Chief Justice shall sign an order within 14 days designating a trial judge and the
 court where the coordinated cases will proceed and shall serve all counsel and trial court
 administrators with a copy of the order. An order coordinating the cases shall operate as a stay
+
+                                               172                                      Chapter 12
+
 of all proceedings in the coordinated cases except as otherwise permitted by the trial judge
 designated to hear them. If the assigned judge denies coordination, the judge shall send a copy
 of the order to the Chief Justice and to all counsel and the trial court administrators of the
 respective trial courts.
-
-                                               170                                      Chapter 12
 
         (6)    The trial judge designated to hear the coordinated cases shall have full power to
 control pleadings, discovery, notices, conferences, hearings, and the schedule of the trial or trials
@@ -8362,10 +8453,10 @@ between the parties unless otherwise ordered by the certifying court in its orde
 The fees shall be collected when the parties file their stipulated or separate designations of
 record, as provided in subsection (5) of this rule.
 
+                                                173                                       Chapter 12
+
        (3)     (a)    The case title and party roles shall be the same as those designated by the
        certifying court.
-
-                                                171                                       Chapter 12
 
                (b)    In deciding whether to accept a certified question, the Supreme Court will
        not consider written argument from the parties or hold argument unless it specifically
@@ -8406,35 +8497,34 @@ accept a certified question of law to the certifying court and to the parties.
        5.05 through 5.52, except that, in lieu of assignments of error, the brief shall address each
        certified question accepted by the court.
 
-        (7)     The court shall issue a written decision stating the law governing the question
+        (7)    The court shall issue a written decision stating the law governing the question
 certified. Unless specifically ordered by the Supreme Court, costs will not be allowed to either
 party. The Administrator shall send to the parties copies of the court's decision at the time the
+
+                                               174                                       Chapter 12
+
 decision is issued.
 
-       (8)     Petitions for reconsideration of the court's decision shall be subject to ORAP 9.25.
+        (8)     Petitions for reconsideration of the court's decision shall be subject to ORAP 9.25.
 After expiration of the period for filing a petition for reconsideration or after disposition of all
-
-                                               172                                       Chapter 12
-
 petitions for reconsideration, the Administrator shall send a copy of the decision under seal of the
 Supreme Court to the certifying court and shall send copies thereof to the parties. Issuance of a
 sealed copy of the court's decision to the certifying court terminates the Supreme Court case.
 
-                                      Rule 12.25
-                           BAR ADMISSION, REINSTATEMENT,
-                           AND DISCIPLINARY PROCEEDINGS
+                                         Rule 12.25
+                              BAR ADMISSION, REINSTATEMENT,
+                              AND DISCIPLINARY PROCEEDINGS
 
        (1)     As used in this rule:
 
                (a)     The following are parties:
 
-                      (i)     The Oregon State Bar in a disciplinary, interlocutory suspension,
+                      (i)     The Oregon State Bar in a disciplinary, interim suspension,
                contested reinstatement, or contested admission proceeding.
 
-                      (ii)    The respondent in a disciplinary or interlocutory suspension
-               proceeding.
+                       (ii)     The respondent in a disciplinary or interim suspension proceeding.
 
-                      (iii)   The applicant in a contested reinstatement or contested admission
+                      (iii)     The applicant in a contested reinstatement or contested admission
                proceeding.
 
                (b)     "BR" refers to the Oregon State Bar Rules of Procedure.
@@ -8442,39 +8532,39 @@ sealed copy of the court's decision to the certifying court terminates the Supre
              (c)    "RFA" refers to the Supreme Court of the State of Oregon - Rules for
        Admission of Attorneys.
 
-       (2)     Interlocutory Suspension Proceedings, Review of Adjudicator Order
+       (2)     Interim Suspension Proceedings, Review of Adjudicator Order
 
-              (a)    A request concerning review of an order entered by the Bar's Disciplinary
-       Board Adjudicator in an interlocutory suspension proceeding under BR 3.1 shall be filed
-       with the Administrator, with proof of service on all parties and the Disciplinary Board,
-       within 14 days after entry of the order.
+               (a)     A request concerning review of an order entered by the Bar's Disciplinary
+       Board Adjudicator in an interim suspension proceeding under BR 3.1 or BR 3.4 shall be
+       filed with the Supreme Court, with proof of service on all parties and the Disciplinary
+       Board, within 14 days after entry of the order.
 
                (b)     The response is due within 14 days after the request is filed.
 
                 (c)    If the request seeks de novo review of the record of proceedings before the
        Adjudicator, upon receipt of service of the request, the Bar's Disciplinary Counsel shall
-       file the record with the Administrator. The preparation, transmission, and service of the
+       file the record with the Supreme Court. The preparation, transmission, and service of the
        record is subject to ORAP 4.20, except that subsections (8) and (9) do not apply. Upon
        receipt of the record, the Administrator must send written notice to the parties.
 
-       (3)   Disciplinary and Contested Reinstatement Proceedings, Review of Trial Panel
-       Opinion
+       (3)     Disciplinary and Contested Reinstatement Proceedings, Review of Trial Panel
 
-               (a)     A request concerning review of a disciplinary proceeding or a trial panel
+                                                175                                     Chapter 12
 
-                                               173                                      Chapter 12
+Opinion
 
-opinion in a disciplinary proceeding under BR 10.1 shall be filed with the Administrator,
-with proof of service on all parties, within 30 days after written notice by the Bar's
+       (a)     A request concerning review of a disciplinary proceeding or a trial panel
+opinion in a disciplinary proceeding under BR 10.1 shall be filed with the Supreme
+Court, with proof of service on all parties, within 30 days after written notice by the Bar's
 Disciplinary Board Clerk of receipt of the opinion.
 
         (b)    A trial panel opinion in a contested reinstatement proceeding under BR
-10.3, following court referral under BR 8.9, shall be filed with the Administrator, with
+10.3, following court referral under BR 8.8, shall be filed with the Supreme Court, with
 proof of service on all parties, upon conclusion of the hearing.
 
         (c)    Upon receipt of a request filed under subparagraph (a) or a trial panel
 opinion filed under subparagraph (b), the Bar's Disciplinary Counsel shall file the record
-of the proceedings before the trial panel with the Administrator, pursuant to BR 10.4.
+of the proceedings before the trial panel with the Supreme Court, pursuant to BR 10.4.
 The preparation, transmission, and service of the record is subject to ORAP 4.20, except
 that subsections (8) and (9) do not apply. Upon receipt of the record, the Administrator
 must send written notice to the parties.
@@ -8482,12 +8572,13 @@ must send written notice to the parties.
 (4)    Contested Admission Proceedings, Board of Bar Examiners Decision
 
         (a)     A petition concerning review of a Board of Bar Examiners decision in a
-contested admission, character and fitness review proceeding under RFA 9.60(1) shall be
-filed with the Administrator, with proof of service on all parties, within 30 days after the
-date that the applicant received notice of the Board's decision, pursuant to RFA 9.55(7).
+contested admission, character and fitness review proceeding under RFA 9.13(1) shall be
+filed with the Supreme Court, with proof of service on all parties, within 30 days after the
+date that the applicant received notice of the Board's decision, pursuant to RFA 9.12(6)-
+(7).
 
          (b)    Within 14 days following receipt of service of a petition, the Board must
-file the record of proceedings before the Board, pursuant to RFA 9.60(2). The
+file the record of proceedings before the Board, pursuant to RFA 9.13(2). The
 preparation, transmission, and service of the record is subject to ORAP 4.20, except that
 subsections (8) and (9) do not apply. Upon receipt of the record, the Administrator must
 send written notice to the parties.
@@ -8507,10 +8598,10 @@ proceeding. The Bar shall be served by service on the Bar's Disciplinary Counsel
                 (ii)   An answering brief shall be due 28 days after filing of the opening
        brief.
 
-              (iii) A reply brief, if any, shall be due 14 days after filing of the
-       answering brief.
+                                        176                                       Chapter 12
 
-                                        174                                      Chapter 12
+                     (iii) A reply brief, if any, shall be due 14 days after filing of the
+              answering brief.
 
                (c)     In any proceeding described in subparagraph (3), if a respondent files a
        petition but then fails to file a brief within the time allowed, the Bar must either:
@@ -8553,12 +8644,13 @@ Bar's website, <https://www.osbar.org>, and in Thomson/West's Oregon Rules of Co
        disability, together with an opening brief in support of the petition. The Commission
        shall have 28 days after the date of filing of the opening brief to file an answering brief.
        The judge may file a reply brief, which shall be due 14 days after the date of filing of the
-       Commission's answering brief.
 
-            (d)    If the case is argued orally, the judge shall argue first, followed by the
-       Commission.
+                                               177                                      Chapter 12
 
-                                               175                                      Chapter 12
+Commission's answering brief.
+
+     (d)    If the case is argued orally, the judge shall argue first, followed by the
+Commission.
 
          (e)     If the court remands the matter to the Commission for additional findings
 of fact, the review will be held in abeyance pending receipt from the Commission of
@@ -8600,14 +8692,14 @@ appointment as masters.
        Commission may file an opening brief, and thereafter the judge may file an
        answering brief.
 
-             (iv)   If the case is argued orally, the judge shall argue first, followed by
-       the Commission, unless the judge did not file any brief, in which case the
-       Commission alone may present oral argument.
+               (iv)    If the case is argued orally, the judge shall argue first, followed by
 
-               (v)     If the court remands to the Commission for additional findings of
+                                        178                                       Chapter 12
 
-                                        176                                      Chapter 12
+the Commission, unless the judge did not file any brief, in which case the
+Commission alone may present oral argument.
 
+         (v)     If the court remands to the Commission for additional findings of
 fact, the review will be held in abeyance pending receipt from the Commission of
 notice of its action on remand.
 
@@ -8650,11 +8742,11 @@ or the Commission.
 
 (d)    Consent to Discipline Under ORS 1.420(1)(c)
 
-        (i)     On receipt of a judge's consent to censure, suspension, or removal,
-the court may request briefing and oral argument before the consent is submitted
-to the court for decision.
+                               179                                      Chapter 12
 
-                               177                                      Chapter 12
+              (i)     On receipt of a judge's consent to censure, suspension, or removal,
+      the court may request briefing and oral argument before the consent is submitted
+      to the court for decision.
 
                (ii)   If the court accepts the stipulation of facts part of a consent, but
       rejects the disciplinary action agreed to by the judge and Commission and
@@ -8666,7 +8758,7 @@ to the court for decision.
       public record until the consent or stipulation is submitted to the Supreme Court
       for a decision. On submission to the court, the consent shall be a public record.*
 
-(3)   Temporary Disability Proceedings Initiated by Chief Justice Under ORS 1.425.
+(3)   Disability Proceedings Initiated by Chief Justice Under ORS 1.425.
 
       (a)    Review of Commission's Recommendation
 
@@ -8698,17 +8790,17 @@ to the court for decision.
               (vi)     The decision of the Supreme Court is subject to a petition for
       reconsideration under ORAP 9.25. If no petition for reconsideration is filed or if
       a petition for reconsideration is filed, on disposition of the petition, the
-      Administrator shall issue the appellate judgment and shall provide a copy of the
-      appellate judgment to the Secretary of State.
 
-             (vii)   The decision of the commission after hearing or upon review of the
+                                      180                                       Chapter 12
 
-                                      178                                       Chapter 12
+              Administrator shall issue the appellate judgment and shall provide a copy of the
+              appellate judgment to the Secretary of State.
 
+                      (vii) The decision of the commission after hearing or upon review of the
               record and report of masters under ORS 1.425 shall not be a public record, except
               for a decision and recommendation for suspension under ORS 1.425(4)(b).*
 
-              (b)     Temporary Suspension Under ORS 1.425(5)
+              (b)    Temporary Suspension Under ORS 1.425(5)
 
                       (i)     If the Supreme Court on its own motion proposes to suspend a
               judge during the pendency of disability, the Administrator shall provide written
@@ -8732,7 +8824,7 @@ to the court for decision.
               will not be subject to oral argument unless oral argument is requested by the judge
               or the Commission.
 
-              (c)     Consent to Treatment Under ORS 1.425(4)(a)
+              (c)    Consent to Treatment Under ORS 1.425(4)(a)
 
                       (i)     On receipt of a judge's consent to counseling, treatment or other
               assistance or to comply with other conditions in respect to the future conduct of
@@ -8747,61 +8839,62 @@ to the court for decision.
 and Disability.
 
 _________
+
+                                             181                                      Chapter 12
+
 1
-  See generally ORS 1.430.
+    See generally ORS 1.430.
 
 * See ORS 1.440(1).
 
-                                             179                                      Chapter 12
-
-                                        Rule 12.30
-                                   BALLOT TITLE REVIEW
+                                          Rule 12.30
+                                     BALLOT TITLE REVIEW
 
          The practice and procedure governing a petition to the Supreme Court to review a ballot
 title shall be:
 
-        (1)    Any elector dissatisfied with a ballot title provided by the Attorney General under
+        (1)     Any elector dissatisfied with a ballot title provided by the Attorney General under
 ORS 250.067 or ORS 250.075(2), or by the Legislative Assembly under ORS 250.075(1), may
-file with the Administrator a petition to review the ballot title.
+file with the Supreme Court a petition to review the ballot title.
 
          (2)     The petition must be filed within 10 business days after the day upon which the
 Attorney General certifies the ballot title to the Secretary of State, or the Legislative Assembly
-files the ballot title with the Secretary of State. If a petition is mailed to the Administrator in
+files the ballot title with the Secretary of State. If a petition is mailed to the Supreme Court in
 compliance with ORAP 1.35(1), then the petition is deemed filed when mailed; otherwise, a
-petition is deemed filed when actually received by the Administrator.
+petition is deemed filed when actually received by the Supreme Court.
 
         (3)     The form of the petition shall comply with ORAP 7.10 governing motions. The
 petition shall have a title page containing:
 
-               (a)     A case title in which the party petitioning for review is designated as the
-       petitioner and the Attorney General is designated as the respondent.
+                 (a)     A case title in which the party petitioning for review is designated as the
+         petitioner and the Attorney General is designated as the respondent.
 
-               (b)   The title "Petition to Review Ballot Title Certified by the Attorney
-       General" or "Petition to Review Ballot Title Certified by the Legislative Assembly," as
-       the case may be.
+                 (b)   The title "Petition to Review Ballot Title Certified by the Attorney
+         General" or "Petition to Review Ballot Title Certified by the Legislative Assembly," as
+         the case may be.
 
-               (c)     The date the ballot title was certified.
+                 (c)     The date the ballot title was certified.
 
-               (d)     The chief petitioner referred to in ORS 250.045.
+                 (d)     The chief petitioner referred to in ORS 250.045.
 
-               (e)     The litigant contact information required by ORAP 1.30.
+                 (e)     The litigant contact information required by ORAP 1.30.
 
-       (4)     The body of the petition shall be no longer than 10 pages and:
+         (4)     The body of the petition shall be no longer than 10 pages and:
 
-                (a)    Shall state the petitioner's interest in the matter, whether the petitioner is
-       an elector, and whether the petitioner timely submitted written comments on the draft
-       ballot title.
+                  (a)    Shall state the petitioner's interest in the matter, whether the petitioner is
+         an elector, and whether the petitioner timely submitted written comments on the draft
+         ballot title.
 
-                (b)    Shall include the reason the ballot title does not substantially comply with
-       the requirements of ORS 250.035, and a request that the Supreme Court certify to the
-       Secretary of State a ballot title that complies with the requirements of ORS 250.035 in
+                 (b)    Shall include the reason the ballot title does not substantially comply with
+         the requirements of ORS 250.035, and a request that the Supreme Court certify to the
+         Secretary of State a ballot title that complies with the requirements of ORS 250.035 in
+
+                                                  182                                        Chapter 12
+
        lieu of the ballot title challenged by petitioner or refer the ballot title to the Attorney
        General for modification.
 
-               (c)     May include under the heading "Arguments and Authorities" legal
-
-                                                180                                        Chapter 12
-
+             (c)     May include under the heading "Arguments and Authorities" legal
        arguments and citation of legal authorities.
 
        (5)      (a)    The petition shall have attached to it a copy of the ballot title as certified
@@ -8840,19 +8933,19 @@ unless a shorter time is ordered by the court, to:
        substantially comply. The answering memorandum may also contain under separate
        heading legal arguments and citation to legal authorities.
 
-        (7)     Any person who is interested in a ballot title that is the subject of a petition,
+        (7)    Any person who is interested in a ballot title that is the subject of a petition,
 including the chief petitioner of a measure, may file a motion in the form prescribed by ORAP
 7.10, asking leave of the Supreme Court to submit a memorandum as an amicus curiae. The
 motion must be accompanied by the proposed memorandum that the amicus curiae intends to
+
+                                                 183                                        Chapter 12
+
 submit. The proposed memorandum must be in the form prescribed by ORAP 7.10 for answers
 to motions and may not be longer than 10 pages. The motion and proposed memorandum must
 be filed and served on or before the date that the answering memorandum is due, unless a shorter
 time is ordered by the court. If a party seeks to appear as an amicus curiae after the Attorney
-
-                                                181                                        Chapter 12
-
 General has filed a modified ballot title after referral from the Supreme Court, then the motion
-and memorandum must be filed with and actually received by the Administrator and must be
+and memorandum must be filed with and actually received by the Supreme Court and must be
 served on and actually received by all parties within five business days after the date that a party
 has filed an objection, unless a shorter time is ordered by the court.
 
@@ -8871,7 +8964,7 @@ participate in oral argument.
        (10) (a)        For ballot title review proceedings in which the Supreme Court has
        referred the Attorney General's certified ballot title to the Attorney General for
        modification, the Attorney General must prepare a modified ballot title. The modified
-       ballot title must be filed with and actually received by the Administrator, and it must be
+       ballot title must be filed with and actually received by the Supreme Court, and it must be
        served on and actually received by all parties, within five business days after the date of
        the referral.
 
@@ -8879,27 +8972,27 @@ participate in oral argument.
        objection to the modified ballot title within five business days after the date of filing of
        the modified ballot title. An objection or proposed objection under paragraph (10)(c)
        must be in the form prescribed by ORAP 7.10, and it may not exceed 10 pages. The
-       objection or proposed objection must be filed with and actually received by the
-       Administrator within the time required. The objection or proposed objection must be
-       served on and actually received by all parties within five business days after the date of
-       filing of the modified ballot title. The objection or proposed objection may be filed and
-       served by telephonic facsimile communication as provided by ORAP 7.35(3).2 A party
-       may file a response to the objection or proposed objection within five business days after
-       the date of filing of the objection, unless the court otherwise directs.
+       objection or proposed objection must be filed with and actually received by the Supreme
+       Court within the time required. The objection or proposed objection must be served on
+       and actually received by all parties within five business days after the date of filing of the
+       modified ballot title. The objection or proposed objection may be filed and served by
+       telephonic facsimile communication as provided by ORAP 7.35(3).2 A party may file a
+       response to the objection or proposed objection within five business days after the date of
+       filing of the objection, unless the court otherwise directs.
 
-                (c)     A person who submitted written comments to the Secretary of State under
+               (c)     A person who submitted written comments to the Secretary of State under
        ORS 250.067 regarding the original ballot title, or the chief petitioner, may seek to
        intervene as a party to object to a modified ballot title when the Supreme Court has
        referred the Attorney General's certified ballot title to the Attorney General for
        modification. The person must file a motion to intervene, together with a proposed
        objection to the modified ballot title, within five business days after the date the modified
+
+                                               184                                       Chapter 12
+
        ballot title has been filed. The motion and proposed objection must comply with the
        filing and service requirements prescribed by paragraph (10)(b). The proposed objection
        may assert only that the modifications by the Attorney General themselves have caused
        the modified ballot title to not comply substantially with the requirements of ORS
-
-                                                182                                      Chapter 12
-
        250.035.
 
        (11) (a)        If the Supreme Court issues a dispositional decision in which the court
@@ -8920,9 +9013,9 @@ participate in oral argument.
 
 _________
 1
-  See footnote 2 to ORAP 1.35 for the service address of the Attorney General.
+  See footnote 4 to ORAP 1.35 for the service address of the Attorney General.
 2
-  The facsimile transmission number for the Administrator is (503) 986-5560. The facsimile
+  The facsimile transmission number for the Supreme Court is (503) 986-5560. The facsimile
 transmission number for the Attorney General (Appellate Division) is (503) 378-6306.
 
                                      Rule 12.32
@@ -8931,7 +9024,7 @@ transmission number for the Attorney General (Appellate Division) is (503) 378-6
 
         (1)    Any elector dissatisfied with a voters' pamphlet explanatory statement for which
 suggestions were offered at the Secretary of State's hearing under ORS 251.215 may file with the
-Administrator a petition to review the explanatory statement. The petition must be filed within
+Supreme Court a petition to review the explanatory statement. The petition must be filed within
 five calendar days after the deadline for filing a revised statement with the Secretary of State.
 
         (2)    The provisions of ORAP 12.30(2), (3), (4), (5), (7), (8), and (9) shall apply,
@@ -8942,13 +9035,12 @@ except that:
        respondent, and the title of the proceeding shall be "Petition to Review Explanatory
        Statement"; and
 
-            (b)      The petition shall show proof of service on each member of the
-       "committee of five citizens" referred to in ORS 251.205(2) and the Attorney General.*
+                                                 185                                        Chapter 12
 
-       (3)     The petition shall inform the court of the petitioner's interest in the matter, the full
+             (b)      The petition shall show proof of service on each member of the
+        "committee of five citizens" referred to in ORS 251.205(2) and the Attorney General.*
 
-                                                 183                                        Chapter 12
-
+         (3)    The petition shall inform the court of the petitioner's interest in the matter, the full
 text of the explanatory statement as filed with the Secretary of State or as revised under ORS
 251.215(3), the alleged insufficiency or unclearness of the explanatory statement challenged, and
 a proposed explanatory statement that in the judgment of the petitioner would be sufficient and
@@ -8964,7 +9056,7 @@ due within seven calendar days after the petition is filed.
 the filing date of the Supreme Court's dispositional decision.
 
 _________
-* See footnote 2 to ORAP 1.35 for the service address of the Attorney General.
+* See footnote 4 to ORAP 1.35 for the service address of the Attorney General.
 
 See ORS 251.235.
 
@@ -8972,7 +9064,7 @@ See ORS 251.235.
                        ESTIMATE OF FINANCIAL IMPACT REVIEW
 
         (1)    Any person entitled to petition under ORS 250.131 for review of an estimate of
-financial impact may file with the Administrator a petition to review the estimate. The petition
+financial impact may file with the Supreme Court a petition to review the estimate. The petition
 must be filed not later than 85 calendar days before the election at which the measure is to be
 voted on. The petition shall not concern the amount of the estimate or whether an estimate
 should be prepared.
@@ -8990,13 +9082,13 @@ except that:
          (3)    The petition shall inform the court of the petitioner's interest in the matter, the full
 text of the estimate of financial impact as filed by the Secretary of State, and the reasons the
 estimate was prepared, filed or certified in violation of the procedures specified in ORS 250.125
+
+                                                 186                                        Chapter 12
+
 or ORS 250.127.
 
-       (4)     The answering memorandum shall set forth concisely the reasons why the
+        (4)     The answering memorandum shall set forth concisely the reasons why the
 estimate challenged was prepared, filed or certified in compliance with the procedures specified
-
-                                                 184                                        Chapter 12
-
 in ORS 250.125 or ORS 250.127. An answering memorandum shall include the complete
 estimate as filed with the Secretary of State or as revised under ORS 250.127, if the respondent
 claims that the estimate as contained in the petition is in error.
@@ -9018,9 +9110,9 @@ the statute authorizing the expedited judicial review proceeding.
 
        (2)      Within seven days after being served with a copy of the petition for judicial
 review, the Energy Facility Siting Council or the Public Utility Commission, as appropriate, shall
-transmit the record to the Administrator. The record shall be accompanied by proof of service of
-copies of the record, except exhibits, on all other parties of record in the proceeding and on any
-other person required by law to be served.
+transmit the record to the Supreme Court. The record shall be accompanied by proof of service
+of copies of the record, except exhibits, on all other parties of record in the proceeding and on
+any other person required by law to be served.
 
        (3)     (a)     Petitioner's opening brief and excerpt of record shall be served and filed
        not later than 14 days after the filing of the petition for judicial review. Failure to file the
@@ -9037,10 +9129,11 @@ other person required by law to be served.
 (7), as appropriate, the court shall not grant a continuance or extension for transmitting the
 record or filing briefs as specified in this rule, or for the time set for oral argument.
 
-        (5)     A motion made before oral argument will not toll the time for transmitting the
-record, filing briefs, or hearing oral argument.
+       (5)     A motion made before oral argument will not toll the time for transmitting the
 
-                                                185                                        Chapter 12
+                                                187                                        Chapter 12
+
+record, filing briefs, or hearing oral argument.
 
                                         Rule 12.40
                                DIRECT REVIEW OF STATUTES
@@ -9077,7 +9170,7 @@ brief is due 49 days after the court settles the record.
        (6)     To the extent practicable, the rules set out in ORAP Chapter 5 apply to the form
 and content of any brief filed.
 
-                                                 186                                       Chapter 12
+                                                   188                                     Chapter 12
 
                              13. COSTS AND DISBURSEMENTS,
                              ATTORNEY FEES, AND DAMAGES
@@ -9099,16 +9192,20 @@ is the prevailing party only if the court reverses or substantially modifies the
 from which the appeal or judicial review was taken. Otherwise, the respondent (or cross-
 respondent, as appropriate) is the prevailing party.
 
-         (4)     When a party prevails on appeal or on review and the case is remanded for further
-proceedings in which the party who ultimately will prevail remains to be determined, the court
-may allow costs to abide the outcome of the case. If the court allows costs to abide the outcome
-of the case, the prevailing party shall claim its costs within the time and in the manner prescribed
-in this rule. The appellate court may determine the amount of costs under this subsection, and
-may condition the actual award of costs on the ultimate outcome of the case. In that
-circumstance, the award of costs shall not be included in the appellate judgment, but shall be
-awarded by the court or tribunal on remand in favor of the prevailing party on appeal or review,
-if that party also prevails on remand, and shall be awarded against the party designated on appeal
-or review as the party liable for costs.
+        (4)     (a)    When a party prevails on appeal or on review and the case is remanded for
+further proceedings in which the party who ultimately will prevail remains to be determined, the
+court may allow costs to abide the outcome of the case. If the Supreme Court remands to the
+Court of Appeals for further proceedings, any award of costs will abide the outcome of the
+appeal after the remand.
+
+               (b)     If the court allows costs to abide the outcome of the case, the prevailing
+       party shall claim its costs within the time and in the manner prescribed in this rule. The
+       appellate court may determine the amount of costs under this subsection, and may
+       condition the actual award of costs on the ultimate outcome of the case. In that
+       circumstance, the award of costs shall not be included in the appellate judgment, but shall
+       be awarded by the court or tribunal on remand in favor of the prevailing party on appeal
+       or review, if that party also prevails on remand, and shall be awarded against the party
+       designated on appeal or review as the party liable for costs.
 
        (5)     (a)     A party seeking to recover costs shall file a statement of costs and
        disbursements within 28 days after the date of the decision. The filing of a petition for
@@ -9119,15 +9216,15 @@ or review as the party liable for costs.
        accompanied by proof of service showing that a copy of the statement was served on
        every other party to the appeal.
 
-               (c)     A party objecting to a statement of costs and disbursements shall file
+               (c)    A party objecting to a statement of costs and disbursements shall file
        objections within 14 days after the date of service of the statement. A reply, if any, shall
-       be filed within 14 days after the date of service of the objections. The original objection
-       or reply shall be filed with proof of service.
 
-       (6)     (a)     (i)     Except as provided in paragraph (ii) of this subsection, whether a
+                                                189                                       Chapter 13
 
-                                                187                                       Chapter 13
+be filed within 14 days after the date of service of the objections. The original objection
+or reply shall be filed with proof of service.
 
+(6)     (a)      (i)    Except as provided in paragraph (ii) of this subsection, whether a
         brief is printed or reproduced by other methods, the party allowed costs is entitled
         to recover 10 cents per page for the number of briefs required to be filed or
         actually filed, whichever is less, plus one copy for each party served and one copy
@@ -9170,12 +9267,13 @@ of costs and disbursements, that party is entitled to recover the party's filing
 appearance fee and the prevailing party fee under ORS 20.190(1).
 
         (g)     If a prevailing party who has been allowed costs does not file a statement
-of costs and disbursements, the court shall award that party's filing or first appearance fee
-and the prevailing party fee under ORS 20.190(1) as part of the appellate judgment.
 
-(7)     Parties liable for payment of costs and disbursements shall be jointly liable.
+                                         190                                        Chapter 13
 
-                                         188                                        Chapter 13
+         of costs and disbursements, the court shall award that party's filing or first appearance fee
+         and the prevailing party fee under ORS 20.190(1) as part of the appellate judgment.
+
+         (7)    Parties liable for payment of costs and disbursements shall be jointly liable.
 
         (8)   If the Supreme Court on review reverses a decision of the Court of Appeals, then
 any award of costs by the Court of Appeals is deemed to be reversed, unless otherwise directed
@@ -9192,8 +9290,8 @@ under the authority of a prior version of ORAP 16.20(2). See, e.g., ORAP 16.20(2
 2
     See ORS 20.190(4).
 
-                                        Rule 13.10
-                              PETITION FOR ATTORNEY FEES
+                                         Rule 13.10
+                               PETITION FOR ATTORNEY FEES
 
         (1)    This rule governs the procedure for petitioning for attorney fees in all cases
 except the recovery of compensation and expenses of court-appointed counsel payable from the
@@ -9217,13 +9315,14 @@ that party ultimately prevails on remand.
         (4)    When the Supreme Court denies a petition for review, a petition for attorney fees
 for preparing a response to the petition for review may be filed in the Supreme Court.
 
-         (5)     (a)     A petition shall state the total amount of attorney fees claimed and the
-         authority relied on for claiming the fees. The petition shall be supported by a statement
-         of facts showing the total amount of attorney time involved, the amount of time devoted
-         to each task, the reasonableness of the amount of time claimed, the hourly rate at which
-         time is claimed, and the reasonableness of the hourly rate.
+         (5)    (a)      A petition shall state the total amount of attorney fees claimed and the
 
-                                                189                                       Chapter 13
+                                                 191                                       Chapter 13
+
+       authority relied on for claiming the fees. The petition shall be supported by a statement
+       of facts showing the total amount of attorney time involved, the amount of time devoted
+       to each task, the reasonableness of the amount of time claimed, the hourly rate at which
+       time is claimed, and the reasonableness of the hourly rate.
 
                (b)    If a petition requests attorney fees pursuant to a statute, the petition shall
        address any factors, including, as relevant, those factors identified in ORS 20.075(1) and
@@ -9241,8 +9340,8 @@ requesting findings pursuant to this rule.3 A party's failure to request finding
 objection, or reply in the form specified in this rule constitutes a waiver of any objection to the
 absence of findings to support the court's decision.
 
-       (8)    The original of any petition, objections, or reply shall be filed with the
-Administrator together with proof of service on all other parties to the appeal, judicial review, or
+        (8)    The original of any petition, objections, or reply shall be filed with the appellate
+court together with proof of service on all other parties to the appeal, judicial review, or
 proceeding.
 
         (9)    In the absence of timely filed objections to a petition under this rule, the Supreme
@@ -9267,13 +9366,13 @@ subsection.
  See, e.g., Tyler v. Hartford Insurance Group, 307 Or 603, 771 P2d 274 (1989), and Matizza v.
 Foster, 311 Or 1, 803 P2d 723 (1990), with respect to ORS 20.105(1), and McCarthy v. Oregon
 Freeze Dry, Inc., 327 Or 84, 957 P2d 1200, adh'd to on recons, 327 Or 185, 957 P2d 1200
+
+                                                 192                                       Chapter 13
+
 (1998), with respect to ORS 20.075.
 3
  For example: "Appellant's Petition for Attorney Fees and Request for Findings Under ORAP
 13.10(7)" or "Respondent's Objection to Petition for Attorney Fees and Request for Findings
-
-                                                 190                                       Chapter 13
-
 Under ORAP 13.10(7)."
 
 See Appendix 13.10.
@@ -9309,28 +9408,84 @@ and ORCP 17 D based on the filing of a motion or thing shall be included in the 
 objection to the motion, statement of costs and disbursements, or petition for attorney fees to
 which the motion for sanctions relates.
 
+        (3)      An appellate court may impose sanctions against a person or party who has made
+a false certification under ORAP 1.40(5).
+
+               (a)     If there is a basis to find that a person has filed a document with a false
+       certification under ORAP 1.40(5), the court on its own motion, or the motion of any
+
+                                                193                                       Chapter 13
+
+party, may strike the document. The court also may direct the person who filed the
+document to show cause within 14 days why the court should not proceed without the
+document, why sanctions under paragraph (3)(b) of this rule should not be imposed on
+the person who signed the document, and, in circumstances when the document is an
+opening brief or a case initiating document, why the matter should not be dismissed.
+Within 14 days after the response to the show cause order is filed, any other party to the
+appeal may file a supplemental response and may include a request for reasonable
+attorney fees incurred in responding to the circumstances of the false certification under
+ORAP 1.40(5).
+
+       (b)     Absent good cause, the court will impose sanctions on a person for filing a
+document with a false certification under ORAP 1.40(5). A court may impose one or
+more of the following sanctions:
+
+               (i)     Monetary sanctions. When the court imposes monetary sanctions,
+       absent good cause, it will impose a minimum of $500 each time a fabricated
+       authority is referenced in the stricken document.
+
+               (ii)     Attorney fees. Sanctions may include an award of reasonable
+       attorney fees incurred by any other party as a result of the circumstances of the
+       false certification under ORAP 1.40(5).
+
+              (iii)   Other sanctions. Sanctions other than the sanctions specified in
+       subparagraphs (i) and (ii) of this subsection may be imposed if the court
+       determines that the sanctions are an effective remedy for the false certification
+       under ORAP 1.40(5).
+
+       (c)     In determining whether to sanction a person in excess of the amount under
+paragraph (3)(b)(i) of this rule, to award attorney fees under paragraph (3)(b)(ii), or to
+include other sanctions under paragraph (3)(b)(iii), and whether to permit the filing of a
+new document in the place of a stricken one, the court will consider:
+
+               (i)    The number of times in the stricken document a reference to a
+       fabricated authority appears;
+
+              (ii)   The number of occasions on which the person filing the document
+       has been found by the appellate court, or any other court or agency to have filed
+       documents containing a fabricated authority;
+
+               (iii) Any prejudice to the other parties to the case resulting from the
+       false certification under ORAP 1.40(5);
+
+               (iv)    The degree to which the party on whose behalf the document was
+       filed played a role in including or encouraging the appearance of any fabricated
+       authority; and
+
+                                       194                                      Chapter 13
+
+                      (v)     Any such other factor the court deems relevant under the
+               circumstances.
+
                                    Rule 13.30
                    REQUESTS FOR JUDGMENT AGAINST SURETIES
 
-        (1)    A party entitled to judgment against a surety under ORS 19.450(4) shall file with
+        (1)     A party entitled to judgment against a surety under ORS 19.450(4) shall file with
 the Administrator and serve on the other parties to the appeal and on the surety a notice
 requesting entry of judgment as part of the appellate judgment. The notice shall identify the
 party in whose favor judgment will be entered, the surety against whom judgment will be
 entered, the amount of the judgment, the rate of interest and the date from which interest will
-
-                                               191                                      Chapter 13
-
 run. In the absence of an indication otherwise, the interest will be simple, at nine percent per
 annum, from the date of entry of the appellate judgment.
 
         (2)    All parties served with the notice shall have 14 days after the date of filing to file
 objections.
 
-                                                192                                       Chapter 13
+                                                195                                       Chapter 13
 
 This page left blank intentionally.
 
-               193                    Chapter 13
+               196                    Chapter 13
 
                          14. APPELLATE JUDGMENT
 
@@ -9379,7 +9534,7 @@ administrative agency.
        (c)      With respect to original jurisdiction proceedings, within the time or on the
 date specified in the court's decision or, if no time period or date is specified, on the date
 
-                                        194                                        Chapter 14
+                                        197                                        Chapter 14
 
        of entry of the appellate judgment. When the effective date is specified in the court's
        decision, the decision is effective on that date notwithstanding the date the appellate
@@ -9428,7 +9583,7 @@ and send a copy of the appellate judgment to each of the parties.
                the Administrator shall issue a certificate showing the fact of satisfaction of the
                money award. As requested by the party, the Administrator shall issue a
 
-                                                195                                       Chapter 14
+                                                198                                       Chapter 14
 
                certificate to the party, to the court or administrative agency to which a copy of
                the appellate judgment was sent, or to both.
@@ -9464,9 +9619,9 @@ question and that there is good cause for a stay.
                (a)     The appellate court extends the period for good cause shown, or
 
                (b)    The party who obtained the stay files a petition for a writ of certiorari with
-       the United States Supreme Court and so notifies the Appellate Court Administrator in
-       writing within the period of the stay. In that case, the stay will continue until the final
-       disposition by the United States Supreme Court.
+       the United States Supreme Court and so notifies the Oregon Supreme Court in writing
+       within the period of the stay. In that case, the stay will continue until the final disposition
+       by the United States Supreme Court.
 
 _________
 1
@@ -9474,7 +9629,7 @@ _________
 certiorari. See 28 USC § 2101 (generally establishing deadlines for certiorari); US Sup Ct Rule
 13 (addressing certiorari deadlines specifically). See ORS 19.270(6)(b) and (c).
 
-                                                196                                      Chapter 14
+                                                199                                       Chapter 14
 
                        15. APPELLATE SETTLEMENT
                           CONFERENCE PROGRAM
@@ -9523,7 +9678,7 @@ confidential information concerning the case obtained from the program.
 
        (d)     If a judge or judge pro tempore of the Court of Appeals serves as the
 
-                                        197                                       Chapter 15
+                                        200                                       Chapter 15
 
 neutral in a case and the case does not settle and proceeds in the Court of Appeals, that
 judge shall not thereafter participate in any way in the case. Further, such judge shall
@@ -9572,7 +9727,7 @@ denies the motion to dismiss.
               (ii)   On motion of a party showing good cause for reactivating the
        appeal. In addition to serving a copy of the motion on all other parties to the
 
-                                        198                                       Chapter 15
+                                        201                                       Chapter 15
 
                appeal, a party filing a motion to reactivate shall serve a copy of the motion on the
                program director.
@@ -9621,7 +9776,7 @@ communication pursuant to subsection (6) of this rule.
        pay the initial program fee directly to the neutral or, if instructed by the program director,
        to the State Court Administrator. Except as provided in paragraph (d) of this subsection,
 
-                                               199                                       Chapter 15
+                                               202                                       Chapter 15
 
 each party shall pay the initial program fee no later than fourteen (14) days prior to the
 date of the first settlement conference. Unless otherwise ordered by the program director,
@@ -9666,11 +9821,11 @@ provided in paragraph (e) of this subsection.
 law judge, "Plan B" retired judge, or other person who does not accept a fee for the
 services, the parties shall make the program fees payable to the State Court
 Administrator. Payment can be made via the court’s electronic filing system, by credit
-card via phone through Appellate Court Records, or by mailing a check referencing the
-case name and number to: Appellate Court Records, 1163 State Street, Salem, OR
-97301-2563.
+card via phone through the Court of Appeals records office, or by mailing a check
+referencing the case name and number to: Court of Appeals, 1163 State Street, Salem,
+OR 97301-2563.
 
-                                        200                                       Chapter 15
+                                        203                                       Chapter 15
 
                (f)     A party who fails to pay the mediation program fee and/or any additional
        mediation fees shall remain liable for the unpaid fees. If, by the time the appellate
@@ -9717,7 +9872,7 @@ See ORS 2.560(3).
 
                (b)    The court may reactivate a case held in abeyance at any time:
 
-                                               201                                     Chapter 15
+                                               204                                     Chapter 15
 
                       (i)     At the request of the program director pursuant to the request of a
               party or on the director's own motion, or
@@ -9734,7 +9889,7 @@ administered in the manner provided in ORAP 15.05(7), except that the Supreme Co
 responsible for payment of any waived or unpaid program fees for cases it refers into the
 program.
 
-                                              202                                       Chapter 15
+                                              205                                       Chapter 15
 
                    16. FILING AND SERVICE BY ELECTRONIC MEANS
 
@@ -9782,7 +9937,7 @@ the Oregon State Bar or the Commission on Judicial Fitness and Disability.
 access the appellate court eFiling system.
 _________
 
-                                                 203                                        Chapter 16
+                                                 206                                        Chapter 16
 
 1
     <https://courts.oregon.gov/services/online/Pages/appellate-efile.aspx>
@@ -9797,14 +9952,14 @@ the term does include a petition for review under ORAP 9.05.
 
           (1)    Authorized eFilers
 
-                 (a)    Any person may register to become an eFiler.
+                 (a)     Any person may register to become an eFiler.
 
-                 (b)    To become an eFiler, a user must create an account with the eFiling
+                 (b)     To become an eFiler, a user must create an account with the eFiling
           system.
 
           (2)    Conditions of Electronic Filing
 
-                 (a)    To access the eFiling system, each eFiler agrees to and shall
+                 (a)     To access the eFiling system, each eFiler agrees to and shall
 
                          (i)   review Appellate eFiling and Public Portal Guide" and “Appellate
                  eFile FAQs” documents available on the appellate court’s eFiling website at:
@@ -9816,7 +9971,7 @@ the term does include a petition for review under ORAP 9.05.
                          (iii) comply with the electronic filing terms and conditions when using
                  the eFiling system;
 
-                        (iv)    furnish required information for case processing; and
+                         (iv)   furnish required information for case processing; and
 
                          (v)    update their account information in the eFiling system if any of
                  that information changes, including but not limited to, any change in the user’s
@@ -9826,11 +9981,11 @@ the term does include a petition for review under ORAP 9.05.
           the username and password were issued. Attorney users only may authorize an employee
           of that attorney's law firm or office or other person to use the username and password.2
 
-                  (c)     The Appellate Court Administrator may suspend the electronic filing
-          privileges of an eFiler if the Administrator becomes aware of misuse of the eFiling
-          system or of the eFiler's username and password.
+                  (c)    The Administrator may suspend the electronic filing privileges of an eFiler
+          if the Administrator becomes aware of misuse of the eFiling system or of the eFiler's
+          username and password.
 
-                                                   204                                     Chapter 16
+                                                   207                                     Chapter 16
 
 _____________
 1
@@ -9877,7 +10032,7 @@ supporting documents attached through the eFiling system.2
                limit set out in subsection (1) of this rule, as a supporting document to the initial
                eFiled document.
 
-                                                205                                       Chapter 16
+                                                208                                       Chapter 16
 
                       (ii)   A memorandum of law accompanying a petition in a mandamus,
                habeas corpus, or quo warranto proceeding in the Supreme Court under ORAP
@@ -9925,7 +10080,7 @@ Supreme Court mandamus or habeas corpus petition, copy of order or written decis
 certificate of service; and (7) Supreme Court memorandum in support of a mandamus or habeas
 corpus petition, excerpt of record, and certificate of service.
 
-                                                 206                                       Chapter 16
+                                                 209                                       Chapter 16
 
                                        Rule 16.20
                            FILING FEES AND eFILING CHARGES
@@ -9974,7 +10129,7 @@ document constitutes the court's official record of the document.
         document. A "temporary unavailability" does not include a problem with the eFiler’s
         equipment or software, or other problem within the eFiler’s control.
 
-                                                 207                                        Chapter 16
+                                                 210                                        Chapter 16
 
                 (b)     When a party is unable to use the eFiling system because of a temporary
        unavailability, the party may file and serve the document as provided in subparagraph (i)
@@ -10019,7 +10174,7 @@ however, the document stamp may show a different date and time due to system pro
  As provided in ORAP 16.45(3), the eFiling system cannot electronically serve some
 documents.
 
-                                                208                                       Chapter 16
+                                                211                                       Chapter 16
 
                                        Rule 16.30
                              PAPER FILING REQUIREMENTS
@@ -10068,7 +10223,7 @@ petitions under original jurisdiction of the Supreme Court or Court of Appeals.
         (1)     The username and password required to submit a document to the eFiling system
 constitute the signature of the eFiler for purposes of these rules and for any other purpose for
 
-                                                209                                       Chapter 16
+                                                212                                       Chapter 16
 
 which a signature is required.1
 
@@ -10117,9 +10272,9 @@ for an attorney when that employee is filing on behalf of the attorney.
 
         (1)     Registration as an eFiler with the eFiling system constitutes consent to receive
 service via the electronic service function of the eFiling system.
-                                                 210                                      Chapter 16
+                                                 213                                      Chapter 16
 
-        (2)     (a)      Except as provided in subsection (3), a party eFiling a document may use
+        (2)     (a)      Except as provided in subsection (3), a party eFiling a document must use
 the eFiling system's eService function to accomplish service of that document on any other
 party's attorney or on a self-represented party, if that party's attorney or the self-represented party
 is a registered eFiler.1 The eFiling system will generate an email to the attorney or self-
@@ -10166,7 +10321,7 @@ that the eFiler first attempted to eServe the document. A party must show satisf
 filing and serving an accompanying letter explaining the circumstances, together with any
 supporting documentation.
 
-                                                 211                                       Chapter 16
+                                                 214                                       Chapter 16
 
 __________
 1
@@ -10213,7 +10368,7 @@ See Appendix 16.50 (example of electronic view of bookmarks).
 document that contains the original signature of a person other than the eFiler, the eFiler must
 retain the document in the eFiler's possession in its original paper form for no less than 30 days.
 
-                                               212                                       Chapter 16
+                                               215                                       Chapter 16
 
         (2)      When an eFiler electronically files a document described in subsection (1) of this
 rule, the eFiler certifies by filing that, to the best of the eFiler's knowledge and after appropriate
@@ -10261,7 +10416,7 @@ requirement as follows:
       (3)     The Administrator is authorized to suspend subsection (1) of this rule when the
 Administrator becomes aware of a temporary unavailability as defined in ORAP 16.25(4)(a) and,
 
-                                                 213                                       Chapter 16
+                                                 216                                       Chapter 16
 
 in the Administrator’s judgment, the temporary unavailability is likely to prevent electronic
 filing for a substantial period of time under the circumstances.
@@ -10293,11 +10448,11 @@ take any of the following actions:
               (d)      Refer the filing to the court for consideration of sanctions under ORAP
        1.20(2).
 
-                                                214                                       Chapter 16
+                                                217                                       Chapter 16
 
 This page left blank intentionally.
 
-               215                    Chapter 16
+               218                    Chapter 16
 
                                          APPENDICES
 
@@ -10343,7 +10498,7 @@ Name & Bar Number _____________________________ Representing __________________
 Address ________________________________________ Telephone Number ______________
 Email Address __________________________________
 
-                                           216                                     Appendix 2.05
+                                           219                                     Appendix 2.05
 
 Name & Bar Number _____________________________ Representing __________________
 Address ________________________________________ Telephone Number ______________
@@ -10391,7 +10546,7 @@ _____________________________________________________________________________.
 
 _____________________________________________________________________________.
 
-                                            217                                        Appendix 2.05
+                                            220                                        Appendix 2.05
 
                                                    8.
 
@@ -10437,11 +10592,11 @@ __ other (specify) __________________________________
                                              10.
                                     CERTIFICATE OF FILING
 
-       I certify that on   [date]   , I filed the original of this notice of appeal with the Appellate
+       I certify that on   [date]   , I filed the original of this notice of appeal with the Court of
 
-                                             218                                        Appendix 2.05
+                                             221                                        Appendix 2.05
 
-Court Administrator by [specify method of filing]:
+Appeals by [specify method of filing]:
 
 __ United States Postal Service, ordinary first class mail
 __ United States Postal Service, certified or registered mail, return receipt requested
@@ -10455,7 +10610,7 @@ __ other (specify) __________________________________
                                                       [Typed or printed name of appellant
                                                       or attorney]
 
-                                            219                                      Appendix 2.05
+                                            222                                      Appendix 2.05
 
                                         APPENDIX 2.25
 
@@ -10501,7 +10656,7 @@ ACME LIFE INSURANCE CO.,                     )
     Third-Party Defendant-                   )
     Respondent.                              )
 
-                                           220                                Appendix 2.25
+                                           223                                Appendix 2.25
 
                                         APPENDIX 2.40
 
@@ -10518,7 +10673,7 @@ defendant from contacting defendant's children.
 
 The trial court erred when, over objection, it imposed a disputed amount of restitution.
 
-                                           221                                      Appendix 2.40
+                                           224                                      Appendix 2.40
 
                                         APPENDIX 3.30
 
@@ -10565,7 +10720,7 @@ _____________________________________________________________________________
 
 _____________________________________________________________________________
 
-                                           222                                      Appendix 3.30
+                                           225                                      Appendix 3.30
 
 4.     I have served copies of this request on: [List names and complete addresses of all
 counsel, parties, and, when appropriate, the trial court judge(s)]
@@ -10577,14 +10732,14 @@ ____________________          ________________      _________________
 Court Reporter                County                Telephone No.
 or Transcriber
 
-                                          223                                     Appendix 3.30
+                                          226                                     Appendix 3.30
 
                                          APPENDIX 3.33-1
 
                         Illustration for ORAP 3.33(4)(c) and ORS 19.370
 
-                             IN THE COURT OF APPEALS OF THE
-                                     STATE OF OREGON
+                 IN THE SUPREME COURT (COURT OF APPEALS) OF THE
+                                STATE OF OREGON
 
 ____________________________________,                   )
             Plaintiff-Appellant,                        )
@@ -10604,8 +10759,9 @@ appeal:
 
          Volume #                                Date                                 Page #s
 
-I certify that the original of this Certificate was filed with the Appellate Court Administrator and
-copies were served on the trial court administrator and transcript coordinator on     [date] .
+I certify that the original of this Certificate was filed with the [Supreme Court / Court of
+Appeals] and copies were served on the trial court administrator and transcript coordinator on
+[date] .
 
 I certify that on [date] a copy of the transcript or part thereof prepared by me and a copy of
 this Certificate were served on:
@@ -10617,48 +10773,48 @@ this Certificate were served on:
 _______________________
 Court Reporter or Transcriber
 
-                                           224                                        Appendix 3.33-1
+                                           227                                        Appendix 3.33-1
 
-                                         APPENDIX 3.33-2
+                                          APPENDIX 3.33-2
 
-                                  Illustration for ORAP 3.33(4)(d)
+                                   Illustration for ORAP 3.33(4)(d)
 
-                             IN THE COURT OF APPEALS OF THE
-                                     STATE OF OREGON
+                    IN THE SUPREME COURT (COURT OF APPEALS) OF THE
+                                   STATE OF OREGON
 
-____________________________________,                   )
-            Plaintiff-Appellant,                        )
-            (or Plaintiff-Respondent)                   )      _______________ County
-                                                        )      Circuit Court No. ____________
-                                                        )
-            v.                                          )
-____________________________________,                   )      CA A_______________
-            Defendant-Respondent.                       )
-            (or Defendant-Appellant)                    )
+____________________________________,                    )
+            Plaintiff-Appellant,                         )
+            (or Plaintiff-Respondent)                    )      _______________ County
+                                                         )      Circuit Court No. ____________
+                                                         )
+            v.                                           )
+____________________________________,                    )      CA A_______________
+            Defendant-Respondent.                        )
+            (or Defendant-Appellant)                     )
 
-                        CERTIFICATE OF FILING OF TRANSCRIPT
+                         CERTIFICATE OF FILING OF TRANSCRIPT
 
 I certify that I prepared these parts of the transcript designated as part of the record for this
 appeal:
 
-         Volume #                                Date                                Page #s
+         Volume #                                 Date                               Page #s
 
 The transcript is now settled.
 
-I certify that on            [date]                the transcript or part thereof prepared by me
-was filed with the Appellate Court Administrator in electronic form in the form required by
+I certify that on           [date]               the transcript or part thereof prepared by me
+was filed with the [Supreme Court / Court of Appeals] in electronic form in the form required by
 ORAP 3.35(2).
 
-I certify that on   [date]   a copy of this Certificate was served on:
+I certify that on    [date]   a copy of this Certificate was served on:
 
-                              [name and address of each person served]
+                               [name and address of each person served]
 
 [Date]
 
 _______________________
 Court Reporter or Transcriber
 
-                                           225                                       Appendix 3.33-2
+                                            228                                      Appendix 3.33-2
 
                                         APPENDIX 3.35
 
@@ -10687,7 +10843,7 @@ am/pm if appropriate]_[court reporter or transcriber last, first name]
        Example:       CA123456_transcript-confidentialcase-2002-02-15-
                       am_vX_pp1000-1205_johnsonerin
 
-                                           226                                       Appendix 3.35
+                                           229                                       Appendix 3.35
 
                                        APPENDIX 4.15-1
 
@@ -10736,7 +10892,7 @@ Email address
 □ For self-represented parties: Please check here if you consent to receiving notices from the
 appellate court by email.
 
-                                            227                                  Appendix 4.15-1
+                                            230                                  Appendix 4.15-1
 
 □ For self-represented parties: Please check here if you consent to receiving the agency record
 by Secure File Transmission Protocol (SFTP).
@@ -10784,7 +10940,7 @@ ______________________________                          ________________________
 ______________________________                          400 Justice Building
                                                         1162 Court Street NE
 
-                                            228                                       Appendix 4.15-1
+                                            231                                       Appendix 4.15-1
 
 ______________________________                        Salem, Oregon 97301-4096
 
@@ -10800,7 +10956,7 @@ __     other (specify) __________________________________
                                    CERTIFICATE OF FILING
 
        I certify that on [date] , I filed the original of this petition for judicial review with the
-Appellate Court Administrator by [specify method of filing]:
+Court of Appeals by [specify method of filing]:
 
 __ United States Postal Service, ordinary first class mail
 __ United States Postal Service, certified or registered mail, return receipt requested
@@ -10814,7 +10970,7 @@ __ other (specify) __________________________________
                                                       [Typed or printed name of petitioner
                                                       or attorney]
 
-                                         229                                       Appendix 4.15-1
+                                         232                                       Appendix 4.15-1
 
                                          APPENDIX 4.15-2
 
@@ -10863,7 +11019,7 @@ Email Address __________________________________
 
 Name ____________________________________
 
-                                          230                                    Appendix 4.15-2
+                                          233                                    Appendix 4.15-2
 
 Address___________________________________ Telephone Number ___________________
 Email address
@@ -10911,9 +11067,9 @@ __     other (specify) __________________________________
 
         I certify that on    [date]   , I filed the original of this petition for judicial review with the
 
-                                            231                                         Appendix 4.15-2
+                                            234                                         Appendix 4.15-2
 
-Appellate Court Administrator by [specify method of filing]:
+Court of Appeals by [specify method of filing]:
 
 __ United States Postal Service, ordinary first class mail
 __ United States Postal Service, certified or registered mail, return receipt requested
@@ -10927,7 +11083,7 @@ __ other (specify) __________________________________
                                                       [Typed or printed name of petitioner
                                                       or attorney]
 
-                                         232                                       Appendix 4.15-2
+                                         235                                       Appendix 4.15-2
 
                                        APPENDIX 5.05-1
 
@@ -10973,7 +11129,7 @@ _______________________________ [name of self-represented respondent; include se
 listing for each self-represented respondent]
 [Mailing address and telephone number]
 
-                                         233                                      Appendix 5.05-1
+                                         236                                      Appendix 5.05-1
 
 __________________________________________
 [Signature of attorney or unrepresented party]
@@ -10981,7 +11137,7 @@ __________________________________________
 __________________________________________
 [Typed or printed name of attorney or unrepresented party]
 
-                                       234                   Appendix 5.05-1
+                                       237                   Appendix 5.05-1
 
                                           APPENDIX 5.05-2
 
@@ -11016,7 +11172,7 @@ brief and footnotes.
 
 [Filing]
 
-I certify that I filed this brief with the Appellate Court Administrator on this date.
+I certify that I filed this brief with the [Supreme Court / Court of Appeals] on this date.
 
 [Service]
 
@@ -11032,7 +11188,7 @@ eFiling system:
 [When the case party or participant is not being eServed using the appellate courts' eFiling
 system]
 
-                                           235                                         Appendix 5.05-2
+                                           238                                         Appendix 5.05-2
 
 I certify that I have this date served each participant in this case who is not being served by the
 appellate courts' eFiling system by [specific method] at the following address:
@@ -11047,7 +11203,7 @@ __________________________________________
 __________________________________________
 [Typed or printed name of attorney or unrepresented party]
 
-                                          236                                       Appendix 5.05-2
+                                          239                                       Appendix 5.05-2
 
                                          APPENDIX 5.45
 
@@ -11094,7 +11250,7 @@ decides without any particular deference to its resolution below. See State v. C
 Or 47, 57, 880 P2d 431 (1994), cert den, 514 US 1005 (1995); State v. Moses, 165 Or App 317,
 319, 997 P2d 251, rev den, 331 Or 334 (2000).
 
-                                            237                                      Appendix 5.45
+                                            240                                      Appendix 5.45
 
                                           ARGUMENT
 
@@ -11136,7 +11292,7 @@ constitutional):
 [Show that the error was preserved, including setting forth verbatim the statutory provision and
 the manner in which constitutionality was challenged.]
 
-                                           238                                      Appendix 5.45
+                                           241                                      Appendix 5.45
 
                                          APPENDIX 5.50
 
@@ -11147,36 +11303,31 @@ In civil cases, the excerpt of record properly might contain:
 
         (1)    When a claim or defense is an issue on appeal, the specific parts of the complaint,
 petition, answer or other pleading that are essential to consideration of the issue on appeal;
-otherwise, as much of the complaint, petition, answer or other pleading as is essential to frame
+otherwise, as much of the complaint, petition, answer or other pleading as is important to frame
 the issue on appeal;
 
-       (2)     When an issue on appeal is based on the grant or denial of a written motion, the
-motion, the response to the motion, those specific parts of any affidavits, exhibits or similar
-attachments submitted in support of or in opposition to the motion that are essential to
-consideration of the issue on appeal, and the written order ruling on the motion;
+       (2)     Any opinion, findings of fact or conclusions of law relating to an issue on appeal;
 
-       (3)     Any opinion, findings of fact or conclusions of law relating to an issue on appeal;
-
-        (4)     When an issue on appeal is based on a ruling, order, finding of fact or conclusion
+        (3)     When an issue on appeal is based on a ruling, order, finding of fact or conclusion
 of law that was delivered orally, that specific part of the transcript containing the ruling, order,
 finding of fact, or conclusion, together with any discussion of the matter by the judge, counsel or
 a party;
 
-       (5)     When an issue on appeal is based on a challenge to the admission or exclusion of
+       (4)     When an issue on appeal is based on a challenge to the admission or exclusion of
 evidence, the specific part of the transcript containing any discussion involving the evidence by
 the court, counsel, or a party, and any offer of proof, ruling or order, and objection;
 
-        (6)     When an issue on appeal is based on a written exhibit, including an affidavit, the
+        (5)     When an issue on appeal is based on a written exhibit, including an affidavit, the
 specific part of the exhibit essential to consideration of an issue on appeal;
 
-        (7)     When an issue on appeal is based on a jury instruction given or refused, the jury
+        (6)     When an issue on appeal is based on a jury instruction given or refused, the jury
 instruction and the specific part of the transcript containing any discussion of the jury instruction
 by the court, counsel or a party, and any ruling and objection;
 
-        (8)    When an issue on appeal is based on the verdict, the written verdict, if any, or, if
+        (7)    When an issue on appeal is based on the verdict, the written verdict, if any, or, if
 the verdict was rendered orally, the specific part of the transcript containing the verdict.
 
-                                            239                                      Appendix 5.50
+                                            242                                      Appendix 5.50
 
                                       APPENDIX 5.95
                                 Illustration for ORAP 5.95
@@ -11225,9 +11376,9 @@ JOHN DOE,                         )
                                DATED JANUARY 1, 1999
 
              APPELLANT'S OPENING BRIEF AND EXCERPT OF RECORD
-                                       240                                    Appendix 5.95
+                                       243                                    Appendix 5.95
 
-241
+244
 
                                    APPENDIX 7.10-1
                         List of Commonly Used Motion Titles for
@@ -11276,7 +11427,7 @@ Motion Titles (Motions Other Than Motions for Extension of Time–ORAP 7.10(1)(b
       Motion–Other
       Motion–Out of State Counsel
 
-                                     242                                  Appendix 7.10-1
+                                     245                                  Appendix 7.10-1
 
 Motion–Postpone Oral Argument
 Motion–Prepare Jury Selection Transcript
@@ -11325,7 +11476,7 @@ Motion–Suspend Judge/Lawyer Pending Disability/Disciplinary Proceeding
 Motion–Take Judicial Notice
 Motion–Transmission of Part of Record Not Designated
 
-                              243                                 Appendix 7.10-1
+                              246                                 Appendix 7.10-1
 
       Motion–Vacate and Remand - Joint
       Motion–Waive Court Rules
@@ -11374,7 +11525,7 @@ Motions for Extension of Time (MOET) Titles–ORAP 7.10(1)(c)
       MOET–File Reply to Objection for Cost Bill
       MOET–File Response to Motion
 
-                                   244                                Appendix 7.10-1
+                                   247                                Appendix 7.10-1
 
        MOET–File Response to Order to Show Cause
        MOET–File Response to Status Request
@@ -11394,7 +11545,7 @@ the Oregon Rules of Appellate Procedure. The updated list, if any, will be avail
 Oregon Rules of Appellate Procedure page of the Judicial Department's website:
 <https://www.courts.oregon.gov/courts/appellate/rules/Pages/orap.aspx>
 
-                                        245                                    Appendix 7.10-1
+                                        248                                    Appendix 7.10-1
 
                                    APPENDIX 7.10-2
                        Illustration for ORAP 7.10(1)(b)–Motions
@@ -11441,7 +11592,7 @@ ____________________________________,            )      (SC or CA) _____________
           (single document containing a motion to reconsider a previous order and
                             a motion for summary affirmance)
 
-                                     246                                        Appendix 7.10-2
+                                     249                                        Appendix 7.10-2
 
                                        Illustration 3
 
@@ -11462,7 +11613,7 @@ ____________________________________,             )       (SC or CA) ___________
 
         (document contains single motion to strike appellant's opening or reply brief)
 
-                                      247                                      Appendix 7.10-2
+                                      250                                      Appendix 7.10-2
 
                                       APPENDIX 7.10-3
 
@@ -11510,7 +11661,7 @@ Date _________________________
                                                     bar number, address,
                                                     telephone number, and email address]
 
-                                        248                                     Appendix 7.10-3
+                                        251                                     Appendix 7.10-3
 
                                       Illustration 2
 
@@ -11533,7 +11684,7 @@ ____________________________________,            )       (SC or CA) ____________
                 (single document containing motion for relief from default
            and motion for extension of time to file respondent's answering brief)
 
-                                     249                                      Appendix 7.10-3
+                                     252                                      Appendix 7.10-3
 
                                          APPENDIX 9.05
 
@@ -11580,7 +11731,7 @@ include separate listing for each petitioner on review represented by a differen
 _______________________________ [name of self-represented petitioner on review; include
 separate listing for each self-represented petitioner on review]
 
-                                            250                                      Appendix 9.05
+                                            253                                      Appendix 9.05
 
 [Mailing address and telephone number]
 
@@ -11599,7 +11750,7 @@ separate listing for each self-represented respondent on review]
                              [INTENDS/DOES NOT INTEND]
                             TO FILE A BRIEF ON THE MERITS
 
-                                         251                                   Appendix 9.05
+                                         254                                   Appendix 9.05
 
                                     APPENDIX 10.15
 
@@ -11622,7 +11773,7 @@ ________________________________,         )
              EXPEDITED TERMINATION OF PARENTAL RIGHTS CASE
                            NOTICE OF APPEAL
 
-                                      252                                Appendix 10.15
+                                      255                                Appendix 10.15
 
                                        APPENDIX 11.05
 
@@ -11670,7 +11821,7 @@ Illustration 2.     Sample case title for an alternative writ of mandamus procee
 
                            IN THE SUPREME COURT OF THE
 
-                                        253                                    Appendix 11.05
+                                        256                                    Appendix 11.05
 
                                      STATE OF OREGON
 
@@ -11703,7 +11854,7 @@ Presiding Judge for _____________ )          ALTERNATIVE
 County Circuit Court,             )          WRIT OF
        Defendant.                 )          MANDAMUS
 
-                                         254                                     Appendix 11.05
+                                         257                                     Appendix 11.05
 
                                          APPENDIX 12.08
 
@@ -11752,7 +11903,7 @@ Name & Bar Number __________________ Representing __________________
 Address ______________________________      Telephone Number ______________
 Email Address __________________________________
 
-                                          255                                   Appendix 12.08
+                                          258                                   Appendix 12.08
 
 Name & Bar Number __________________ Representing __________________
 Address ______________________________      Telephone Number ______________
@@ -11800,7 +11951,7 @@ ______________________________                         _________________________
 ______________________________                         ______________________________
 ______________________________                         ______________________________
 
-                                           256                                       Appendix 12.08
+                                           259                                       Appendix 12.08
 
                [Respondents as listed in ORS 147.537(6) or attorneys for respondents]
 ______________________________                      ______________________________
@@ -11820,8 +11971,8 @@ __ other (specify) __________________________________
                                             9.
                                    CERTIFICATE OF FILING
 
-       I certify that on [date] , I filed the original of this notice of appeal with the Appellate
-Court Administrator by [specify method of filing]:
+       I certify that on [date] , I filed the original of this notice of appeal with the Supreme
+Court by [specify method of filing]:
 
 __ United States Postal Service, ordinary first-class mail
 __ United States Postal Service, certified or registered mail, return receipt requested
@@ -11835,7 +11986,7 @@ __ other (specify) __________________________________
                                                       [Typed or printed name of appellant
                                                       or attorney]
 
-                                          257                                       Appendix 12.08
+                                          260                                       Appendix 12.08
 
                                         APPENDIX 13.10
 
@@ -11873,7 +12024,7 @@ the petition.]
                                                       bar number, address,
                                                       telephone number, and email address]
 
-                                           258                                      Appendix 13.10
+                                           261                                      Appendix 13.10
 
                                   APPENDIX 16.05-1
                               INITIATING DOCUMENTS
@@ -11914,7 +12065,7 @@ Initiating Document - Request for Review - Disciplinary Board Decision
 Initiating Document - Request for Review - Stipulation for Discipline
 Initiating Document - Transfer Order - Public Body
 
-                                    259                                    Appendix 16.05-1
+                                    262                                    Appendix 16.05-1
 
                                   APPENDIX 16.05-2
                               SUPPORTING DOCUMENTS
@@ -11938,7 +12089,7 @@ Motion to File Late Appeal
 Motion to Stay Previous Judgment/Order
 Motion to Stay Trial Court Proceedings
 
-                                     260                  Appendix 16.05-3
+                                     263                  Appendix 16.05-3
 
                                       APPENDIX 16.50
 
@@ -11977,4 +12128,4 @@ In the Supreme Court:
        Order (specify source: WCB, ALJ, ODFW, etc.)
        Opinion (specify source: COA, Trial Panel, Special Master, etc.)
 
-                                      261                                     Appendix 16.05-3
+                                      264                                     Appendix 16.05-3
