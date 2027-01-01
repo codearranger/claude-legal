@@ -2,8 +2,8 @@
 
 - Citation: Cal. Rules of Court, Family and Juvenile Rules
 - Source: https://courts.ca.gov/cms/rules/index/five
-- Pulled: 2026-05-14
-- Rules: 261
+- Pulled: 2027-01-01
+- Rules: 263
 
 > Verbatim rule text scraped from courts.ca.gov.
 > The Judicial Council periodically amends these rules.
@@ -68,7 +68,7 @@
 **Article 1. Summonses, Notices, and Declarations**
 
   - [Rule 5.50 — Papers issued by the court](#rule-5-50)
-  - [Rule 5.51 — Confidential cover sheet for parentage actions or proceedings involving assisted reproduction; other requirements](#rule-5-51)
+  - [Rule 5.51 — Confidential cover sheet for parentage actions or proceedings involving assisted reproduction; other requirements [Repealed]](#rule-5-51)
   - [Rule 5.52 — Declaration under Uniform Child Custody Jurisdiction and Enforcement Act (UCCJEA)](#rule-5-52)
 
 **Article 2. Initial Pleadings**
@@ -84,7 +84,7 @@
 **Article 4. Manner of Service**
 
   - [Rule 5.68 — Manner of service of summons and petition; response; jurisdiction](#rule-5-68)
-  - [Rule 5.72 — Court order for service by publication or posting when respondent's address is unknown](#rule-5-72)
+  - [Rule 5.72 — Court order for service by publication or other alternative means](#rule-5-72)
 
 **Article 5. Pleadings and Amended Pleadings**
 
@@ -94,6 +94,7 @@
 
   - [Rule 5.76 — Domestic partnerships](#rule-5-76)
   - [Rule 5.77 — Summary dissolution](#rule-5-77)
+  - [Rule 5.78 — Actions or proceedings to determine a parental (or nonparental) relationship involving an assisted reproduction agreement](#rule-5-78)
 - *Chapter 5. Family Centered Case Resolution Plans*
   - [Rule 5.83 — Family centered case resolution](#rule-5-83)
 - *Chapter 6. Request for Court Orders*
@@ -121,6 +122,7 @@
   - [Rule 5.112.1 — Declaration page limitation; exemptions](#rule-5-112-1)
   - [Rule 5.113 — Live testimony](#rule-5-113)
   - [Rule 5.115 — Judicial notice](#rule-5-115)
+  - [Rule 5.121 — Motion to quash proceeding or responsive relief [Repealed]](#rule-5-121)
 
 **Article 5. Reporting and Preparation of Order After Hearing**
 
@@ -156,7 +158,7 @@
 
   - [Rule 5.220 — Court-ordered child custody evaluations](#rule-5-220)
   - [Rule 5.225 — Appointment requirements for child custody evaluators](#rule-5-225)
-  - [Rule 5.230 — Domestic violence training standards for court-appointed child custody investigators and evaluators](#rule-5-230)
+  - [Rule 5.230 — Domestic violence training standards for court-appointed child custody evaluators](#rule-5-230)
 
 **Article 3. Ex parte Communication**
 
@@ -461,7 +463,7 @@
   - [Rule 5.850 — Sealing of records by probation in diversion cases (§ 786.5)](#rule-5-850)
   - [Rule 5.860 — Prosecuting attorney request to access sealed juvenile case files](#rule-5-860)
 - *Chapter 14. Nonminor Dependent*
-  - [Rule 5.900 — Nonminor dependent-preliminary provisions (§§ 224.1(b), 295, 303, 366, 366.3, 388, 391, 607(a))](#rule-5-900)
+  - [Rule 5.900 — Nonminor dependent— preliminary provisions (§§ 224.1(b), 295, 303, 349, 366, 366.3, 388, 391, 607(a))](#rule-5-900)
   - [Rule 5.903 — Nonminor dependent status review hearing (§§ 224.1(b), 295, 366.1, 366.3, 366.31)](#rule-5-903)
   - [Rule 5.906 — Request by nonminor for the juvenile court to resume jurisdiction (§§ 224.1(b), 303, 388(e), 388.1)](#rule-5-906)
 
@@ -517,7 +519,9 @@ As used in this division, unless the context or subject matter otherwise require
 
 (11) "Reschedule the hearing" means the same as "continue the hearing" under the Family Code and refers to moving a hearing to another date and time.
 
-(Subd (b) amended effective July 1, 2020.)
+(12) “Gestational carrier agreement” refers to an assisted reproduction agreement for gestational carriers as described in Family Code section 7962.
+
+*(Subd (b) amended effective July 1, 2026; previously amended effective July 1, 2020.)*
 
 **(c) Application of rules **
 
@@ -539,7 +543,7 @@ The time within which any act is permitted or required to be done by a party und
 
 In the exercise of the court's jurisdiction under the Family Code, if the course of proceeding is not specifically indicated by statute or these rules, any suitable process or mode of proceeding may be adopted by the court that is consistent with the spirit of the Family Code and these rules.
 
-Rule 5.2 amended effective July 1, 2020; adopted effective January 1, 2013.
+Rule 5.2 amended effective July 1, 2026; adopted January 1, 2013; previously amended effective July 1, 2020..
 
 <a id="rule-5-4"></a>
 #### Rule 5.4. Preemption; local rules and forms
@@ -569,7 +573,9 @@ Source: https://courts.ca.gov/cms/rules/index/five/rule5_7
 
 **(a) Status of family law and domestic violence forms **
 
-All forms adopted or approved by the Judicial Council for use in any proceeding under the Family Code, including any form in the FL, ADOPT, DV, and EJ series, are adopted as rules of court under the authority of Family Code section 211; article VI, section 6 of the California Constitution; and other applicable law.
+All forms adopted or approved by the Judicial Council for use in any proceeding under the Family Code—including any form in the FL, ADOPT, DV, EJ, and SUR series—are adopted as rules of court under the authority of Family Code section 211; article VI, section 6 of the California Constitution; and other applicable law.
+
+*(Subd (a) amended effective July 1, 2026)*
 
 **(b) Forms in nonfamily law proceedings **
 
@@ -579,7 +585,7 @@ The forms specified by this division may be used, at the option of the party, in
 
 Notwithstanding any other provision of these rules, all Uniform Interstate Family Support Act forms approved by either the National Conference of Commissioners on Uniform State Laws or the U.S. Department of Health and Human Services are adopted for use in family law and other support actions in California.
 
-Rule 5.7 adopted effective January 1, 2013.
+Rule 5.7 amened effective July 1, 2026; adopted January 1, 2013.
 
 Title 5, Family and Juvenile Rules-Division 1, Family Rules-Chapter 1, General Provisions-Article 3, Appearance by Telephone; adopted January 1, 2013.
 
@@ -590,27 +596,27 @@ Title 5, Family and Juvenile Rules-Division 1, Family Rules-Chapter 1, General P
 
 Source: https://courts.ca.gov/cms/rules/index/five/rule5_9
 
-**(a) Application **
+**(a) Application**
 
-Subdivisions (b) through (d) of this rule are suspended from January 1, 2022, to January 1, 2027. During that time, the provisions in rule 3.672 apply in their place. This rule applies to all family law cases, except for actions for child support involving a local child support agency and cases governed by the Indian Child Welfare Act. Rule 5.324 governs telephone appearances in governmental child support cases. Welfare and Institutions Code section 224.2(k) governs telephone appearances in cases under the Indian Child Welfare Act.
+Subdivisions (b) through (d) of this rule are suspended from January 1, 2022, to January 1, 2032. During that time, the provisions in rule 3.672 apply in their place. This rule applies to all family law cases, except for actions for child support involving a local child support agency and cases governed by the Indian Child Welfare Act. Rule 5.324 governs telephone appearances in governmental child support cases. Welfare and Institutions Code section 224.2(k) governs telephone appearances in cases under the Indian Child Welfare Act.
 
-(Subd (a) amended effective January 1, 2026; previously amended effective January 1, 2021, January 1, 2022, and August 4, 2023.)
+*(Subd (a) amended effective January 1, 2027; previously amended effective January 1, 2021, January 1, 2022, August 4, 2023, and January 1, 2026.)*
 
-**(b) Telephone appearance **
+**(b) Telephone appearance**
 
 The court may permit a party to appear by telephone at a hearing, conference, or proceeding if the court determines that a telephone appearance is appropriate.
 
-**(c) Need for personal appearance **
+**(c) Need for personal appearance**
 
 (1) At its discretion, the court may require a party to appear in person at a hearing, conference, or proceeding if the court determines that a personal appearance would materially assist in the determination of the proceedings or in the effective management or resolution of the particular case.
 
 (2) If, at any time during a hearing, conference, or proceeding conducted by telephone, the court determines that a personal appearance is necessary, the court may continue the matter and require a personal appearance.
 
-**(d) Local rules **
+**(d) Local rules**
 
 Courts may develop local rules to specify procedures regarding appearances by telephone.
 
-Rule 5.9 amended effective January 1, 2026; adopted effective January 1, 2013; previously amended effective January 1, 2021, January 1, 2022, and August 4, 2023.
+Rule 5.9 amended effective January 1, 2027; adopted effective January 1, 2013; previously amended effective January 1, 2021, January 1, 2022, August 4, 2023, and January 1, 2026
 
 ## Article 4. Discovery
 
@@ -743,9 +749,23 @@ In cases filed under the Family Code, use the following designations for parties
 
 (4) The only persons permitted to be parties to a proceeding under the Domestic Violence Prevention Act are those identified in Family Code section 6211.
 
-(5) The only persons permitted to be parties to a family law proceeding to establish parentage are the presumed or putative parents of the minor child, the minor child, a third party who is joined in the case under rule 5.24, or a local child support agency that intervenes in the case.
+(5) The only persons or agencies permitted to be parties to a family law proceeding to determine parentage are the following:
 
-Rule 5.16 amended effective January 1, 2026; adopted January 1, 2013.
+(A) The presumed or putative parents of the child;
+
+(B) The intended or natural parents of a child conceived through assisted reproduction as defined in Family Code section 7613 and sections 7690–7692;
+
+(C) The gestational carrier, as named in a gestational carrier agreement, and the gestational carrier’s spouse or domestic partner;
+
+(D) The child, as described in Family Code section 7635(a);
+
+(E) A third party who is joined in the case under rule 5.24; or
+
+(F) A local child support agency that intervenes in the case.
+
+*(Subd (b) amended effective July 1, 2026; previously amended effective January 1, 2026.)*
+
+*Rule 5.16 amended effective July 1, 2026; adopted effective January 1, 2013; previously amended effective January 1, 2026.*
 
 <a id="rule-5-17"></a>
 #### Rule 5.17. Other causes of action
@@ -1039,7 +1059,7 @@ If a summons is required to commence a family law case, the clerk of the court m
 
 *(Subd (a) amended effective January 1, 2026.)*
 
-**(b) Automatic temporary family law restraining order in summons; handling by clerk **
+**(b) **Automatic temporary family law restraining order in summons; handling by the clerk of the court
 
 Under Family Code section 233, in proceedings for dissolution, legal separation, or nullity of a marriage or domestic partnership and in parentage proceedings, the clerk of the court must issue a summons that includes automatic temporary (standard) restraining orders.
 
@@ -1047,7 +1067,7 @@ Under Family Code section 233, in proceedings for dissolution, legal separation,
 
 (2) If service is by publication, the publication need not include the standard restraining orders.
 
-(Subd (b) amended effective January 1, 2016.)
+(Subd (b) amended effective July 1, 2026; previously amende effective January 1, 2016.)
 
 **(c) Individual restraining order **
 
@@ -1055,28 +1075,16 @@ Under Family Code section 233, in proceedings for dissolution, legal separation,
 
 (2) Individual restraining orders supersede the standard family law restraining orders in the Family Law and Uniform Parentage Act summonses.
 
-(Subd (b) amended effective January 1, 2016.)
+(Subd (c) amended effective January 1, 2016.)
 
-*Rule 5.50 amended effective January 1, 2026; adopted effective January 1, 2013; previously amended effective January 1, 2016.*
+*Rule 5.50 amended effective July 1, 2026; adopted effective January 1, 2013; previously amended effective January 1, 2016, and January 1, 2026.*
 
 <a id="rule-5-51"></a>
-#### Rule 5.51. Confidential cover sheet for parentage actions or proceedings involving assisted reproduction; other requirements
+#### Rule 5.51. Confidential cover sheet for parentage actions or proceedings involving assisted reproduction; other requirements [Repealed]
 
 Source: https://courts.ca.gov/cms/rules/index/five/rule5_51
 
-**(a) Application **
-
-This rule applies to actions or proceedings filed with the court after January 1, 2023, involving assisted reproduction, in which the parties seek to determine a parental relationship under Family Code section 7613 or 7630, or sections 7960-7962.
-
-**(b) Filing Requirement **
-
-To comply with Family Code section 7643.5, for all actions in (a):
-
-(1) Petitioner must complete a *Confidential Cover Sheet-Parentage Action Involving Assisted Reproduction *(form FL-211) and attach it to the initial papers being filed with the court; and
-
-(2) The court clerk must maintain form FL-211, the initial papers, and all subsequent papers-other than the final judgment-in a confidential court file.
-
-Rule 5.51 adopted effective January 1, 2023.
+*Rule 5.51 repealed effective July 1, 2026; adopted effective January 1, 2023.*
 
 <a id="rule-5-52"></a>
 #### Rule 5.52. Declaration under Uniform Child Custody Jurisdiction and Enforcement Act (UCCJEA)
@@ -1087,13 +1095,17 @@ Source: https://courts.ca.gov/cms/rules/index/five/rule5_52
 
 (1) Petitioner and respondent must each complete, serve, and file a *Declaration Under Uniform Child Custody Jurisdiction and Enforcement Act (UCCJEA) *(form FL-105/GC-120) if there are children of their relationship under the age of 18 years.
 
-(2) The form is a required attachment to the petition and response in actions for divorce, to establish parentage, or actions for custody and support of minor children.
+(2) The form is a required attachment to the petition and response in actions for divorce, or in actions to to determine a parental relationship (except as provided in (3) or in actions for custody and support of minor children.
+
+(3) The form is not a required attachment to the petition and response in actions to determine a parental relationship involving a gestational carrier agreement unless the petition or response specifies that child custody or visitation (parenting time) or both are at issue in the case.
+
+*(Subd (a) amended effective July 1, 2026.)*
 
 **(b) Duty to update information **
 
 In any action or proceeding involving custody of a minor child, a party has a continuing duty to inform the court if he or she obtains further information about a custody proceeding in a California court or any other court concerning a child who is named in the petition, complaint, or response. To comply with this duty, a party must file an updated UCCJEA form with the court and have it served on the other party.
 
-Rule 5.52 adopted effective January 1, 2013.
+*Rule 5.52 amended effective July 1, 2026; adopted effective January 1, 2013.*
 
 Title 5, Family and Juvenile Rules-Division 1, Family Rules-Chapter 4, Starting and Responding to a Family Law Case; Service of Papers-Article 2, Initial Pleadings; adopted January 1, 2013.
 
@@ -1281,29 +1293,37 @@ If either party revokes a joint petition under Family Code section 2342.5(b), th
 *Rule 5.68 amended effective January 1, 2026; adopted effective January 1, 2013; previously amended effective January 1, 2014.*
 
 <a id="rule-5-72"></a>
-#### Rule 5.72. Court order for service by publication or posting when respondent's address is unknown
+#### Rule 5.72. Court order for service by publication or other alternative means
 
 Source: https://courts.ca.gov/cms/rules/index/five/rule5_72
 
-If the respondent cannot be found to be served a summons by any method described in Code of Civil Procedure sections 415.10 through 415.40, the petitioner may request an order for service of the summons by publication or posting under Code of Civil Procedure sections 415.50 and 413.30, respectively.
+If the respondent cannot be found to be served a summons by any method described in Code of Civil Procedure sections 415.10 through 415.40, the petitioner may request an order for service of the summons by publication or other alternative means under Code of Civil Procedure sections 415.50 and 413.30, respectively.
 
-**(a) Service of summons by publication or posting; forms **
+**(a)**** ****Request for service of summons by publication or other alternative means; forms**
 
-To request service of summons by publication or posting, the petitioner must complete and submit to the court *Application for Order for Publication or Posting *(form FL-980) and *Order for Publication or Posting *(form FL-982). Alternatively, petitioner may complete and submit to the court pleadings containing the same information as forms FL-980 and FL-982. The petitioner must list all the reasonable diligent efforts that have been made to find and serve the respondent.
+To request service of summons by publication or other alternative means, the petitioner may complete and submit to the court *Request to Serve Summons in a Different Way* (form FL-980) and *Order on Request to Serve Summons in a Different Way *(form FL-982). Alternatively, petitioner may complete and submit to the court pleadings containing the same information as forms FL-980 and FL-982.
 
-**(b) Service of summons by posting; additional requirements **
+(Subd (a) adopted effective January 1, 2027.)
 
-Service of summons by posting may be ordered only if the court finds that the petitioner is eligible for a waiver of court fees and costs.
+**(b)**** ****Additional requirements for service of summons by posting**
 
-(1) To request service by posting, the petitioner must have obtained an order waiving court fees and costs. If the petitioner's financial situation has improved since obtaining the approved order on court fee waiver, the petitioner must file a *Notice to Court of Improved Financial Situation or *Settlement (form FW-010). If the court finds that the petitioner no longer qualifies for a fee waiver, the court may order service by publication of the documents.
+Service of summons by posting may be ordered only if the court finds that the petitioner is currently eligible for a waiver of court fees and costs.
 
-(2) *Proof of Service by Posting *(form FL-985) (or a pleading containing the same information as form FL-985) must be completed by the person who posted the documents and then filed with the court once posting is completed.
+To qualify for service by posting, the petitioner must have an order waiving court fees and costs. If the petitioner’s financial situation has improved since the fee waiver was granted, the petitioner must file a *Notice to Court of Improved Financial Situation or Settlemen*t (form FW-010). If the court finds that the petitioner is no longer eligible for a fee waiver, the court may order service by publication of the documents.
 
-(Subd (b) amended effective January 1, 2014.)
+(Subd (b) amended effective January 1, 2027; previously amended effective January 1, 2014.)
 
-Rule 5.72 amended effective January 1, 2014; adopted effective January 1, 2013.
+**(c)**** ****Proof of service **
 
-Title 5, Family and Juvenile Rules-Division 1, Family Rules-Chapter 4, Starting and Responding to a Family Law Case; Service of Papers-Article 5, Pleadings and Amended Pleadings; adopted January 1, 2013.
+(1) In cases of service by publication, the petitioner must file proof in compliance with Code of Civil Procedure section 417.10(b). For the proof of service by mail, if any, *Proof of Service by Mail* (form FL-335) or a pleading containing the same information as form FL-335 may be used.
+
+(2) In cases of service by alternative means other than by publication, the petitioner must file proof of service with the court after service is complete. *Proof of Service of Summons in a Different Way* (form FL-985) or a pleading containing the same information as form FL-985 may be used.
+
+(Subd (c) adopted effective January 1, 2027.)
+
+Rule 5.72 amended effective January 1, 2027; adopted effective January 1, 2013; previously amended effective January 1, 2014.
+
+.
 
 ## Article 5. Pleadings and Amended Pleadings
 
@@ -1385,6 +1405,77 @@ The joint petitioners must pay one fee for filing a *Joint Petition for Summary 
 Rule 5.77 amended effective July 1, 2013; adopted effective January 1, 2013.
 
 Title 5, Family and Juvenile Rules-Division 1, Family Rules-Chapter 5, Family Centered Resolution Plans; adopted January 1, 2013.
+
+<a id="rule-5-78"></a>
+#### Rule 5.78. Actions or proceedings to determine a parental (or nonparental) relationship involving an assisted reproduction agreement
+
+Source: https://courts.ca.gov/cms/rules/index/five/rule5_78
+
+**(a) Authority**
+
+This rule applies to actions or proceedings filed with the court involving an assisted reproduction agreement as defined by Family Code section 7606(b), in which the parties seek a court judgment determining a parental (or nonparental) relationship under Family Code section 7613 or 7630(f) or sections 7960–7962.
+
+**(b) Confidentiality**
+
+Actions or proceedings to determine a parental (or nonparental) relationship involving an assisted reproduction agreement are confidential under the Uniform Parentage Act.
+
+**(c) Actions involving statutory forms and traditional surrogacy**
+
+For matters involving traditional surrogacy, as defined by Family Code section 7960(f)(1), or matters involving use of the assisted reproduction agreements found in Family Code section 7613.5 (including those involving the disposition of embryos), parties commence an action in family court to seek a judgment determining a parental (or nonparental) relationship by using the following forms:
+
+(1) *Confidential Cover Sheet—Parentage Action Involving Assisted Reproduction* (form FL-211);
+
+(2) *Summons* (form FL-210);
+
+(3) *Petition to Determine Parental Relationship* (form FL-200);
+
+(4) *Declaration Under Uniform Child Custody Jurisdiction and Enforcement Act* (UCCJEA) (form FL-105), only if child custody or visitation (parenting time) or both are at issue in the case; or
+
+(5) Any forms required for subsequent filings in actions under the Uniform Parentage Act.
+
+**(d) Actions involving a gestational carrier agreement**
+
+(1) Parties to a gestational carrier agreement must commence an action in family court to seek a judgment determining a parental (or nonparental) relationship to a child born or expected to be born by using either:
+
+(A) *Petition to Determine Parental Relationship* (form SUR-100); or
+
+(B) *Joint Petition to Determine Parental Relationship* (form SUR-100(J)).
+
+(2) Petitioner may, with the consent of other parties, complete and file with the clerk of the court all the forms and documents required of all parties to initiate the case and request entry of judgment. Petitioner may, but is not required to, file all the forms and documents at one time.
+
+(3) Consistent with Family Code section 7962:
+
+(A) A true and correct copy of the notarized gestational carrier agreement must be lodged with the clerk of the court, with the declarations of the separate, independent attorneys attached. If applicable, a true and correct copy of the English translation of the gestational carrier agreement (certified under oath by a qualified interpreter) must also be lodged with the clerk of court
+
+(B) Parties must file a declaration of the fertility physician with the clerk of the court to demonstrate compliance with section 7962(d).
+
+(C) Parties must file their declarations under section 7962(e) with the clerk of the court.
+
+(4) For cases in which respondent wants to file a response to *Petition to Determine Parental Relationship *(form SUR-100), the response must be provided on *Response to Petition to Determine Parental Relationship* (form SUR-120).
+
+**(e) Issuance of judgment**
+
+(1) In all assisted reproduction parentage proceedings, a judgment:
+
+(A) Must be issued on *Judgment *(form FL-250); and
+
+(B) Need not reference that the case involves a gestational carrier agreement, if applicable.
+
+(2) The clerk of the court must mail *Notice of Entry of Judgment* (form FL-190) to the parties or their attorneys, if the parties are represented, as specified in the Clerk’s Certificate of Mailing.
+
+**(f) Confidentiality in actions to determine a parental (or nonparental) relationship involving an assisted reproduction agreement**
+
+Other than the final judgment, the clerk of the court must maintain the following in a confidential court file subject only to access under Family Code section 7643.5:
+
+(1)* Confidential Cover Sheet—Parentage Action Involving Assisted Reproduction* (form FL-211) (not used in cases involving a gestational carrier agreement);
+
+(2) *Petition to Determine Parental Relationship *(form SUR-100);
+
+(3) *Joint Petition to Determine Parental Relationship* (form SUR-100(J)); and
+
+(4) All subsequent papers filed in the case.
+
+*Rule 5.78 adopted effective July 1, 2026.*
 
 ### Chapter 5. Family Centered Case Resolution Plans
 
@@ -1859,7 +1950,15 @@ The clerk must post a general schedule showing the days and departments for hear
 
 If the matter has been settled before the scheduled court hearing date, the moving party must immediately notify the court of the settlement.
 
-Rule 5.96 adopted effective January 1, 2013.
+**(d) Requirements for and maintenance of lodged materials**
+
+(1) Materials lodged physically with the clerk of the court must be accompanied by a self-addressed envelope with sufficient postage for mailing the material if the party wants the clerk of the court to return the materials lodged physically. If a self-addressed, stamped envelope does not accompany materials lodged physically, the clerk of the court may destroy the lodged materials after determination of the matter and after notice to the party who lodged the materials.
+
+(2) Materials lodged electronically with the clerk of the court must clearly specify an email address to which the notice of deletion may be sent. After determination of the matter, the clerk of the court may delete lodged materials in electronic form after sending electronic notice to the party who lodged the materials.
+
+*(Subd (d) adopted effective July 1, 2026.)*
+
+*Rule 5.96 amended effective July 1, 2026; adopted effective January 1, 2013.*
 
 <a id="rule-5-97"></a>
 #### Rule 5.97. Time frames for transferring jurisdiction
@@ -2024,6 +2123,13 @@ A party requesting judicial notice of material under Evidence Code section 452 o
 Rule 5.115 adopted effective January 1, 2013.
 
 Title 5, Family and Juvenile Rules-Division 1, Family Rules-Chapter 6, Request for Court Orders-Article 5, Reporting and Preparation of Order After Hearing; adopted January 1, 2013.
+
+<a id="rule-5-121"></a>
+#### Rule 5.121. Motion to quash proceeding or responsive relief [Repealed]
+
+Source: https://courts.ca.gov/cms/rules/index/five/rule5_121
+
+Rule 5.121 repealed effective January 1, 2013; adopted effective January 1, 2004; previously amended effective January 1, 2006.
 
 ## Article 5. Reporting and Preparation of Order After Hearing
 
@@ -2617,17 +2723,17 @@ Rule 5.210 amended effective January 1, 2023; adopted as rule 1257.1 effective J
 
 Source: https://courts.ca.gov/cms/rules/index/five/rule5_215
 
-**(a) Authority **
+**(a) Authority**
 
 This rule of court is adopted under Family Code sections 211, 1850(a), and 3170(b).
 
 (Subd (a) amended effective January 1, 2007.)
 
-**(b) Purpose **
+**(b) Purpose**
 
 This rule sets forth the protocol for Family Court Services' handling of domestic violence cases consistent with the requirement of Family Code section 3170(b).
 
-**(c) Definitions **
+**(c) Definitions**
 
 (1) "Domestic violence" is used as defined in Family Code sections 6203 and 6211.
 
@@ -2645,7 +2751,7 @@ This rule sets forth the protocol for Family Court Services' handling of domesti
 
 (Subd (c) amended effective January 1, 2003.)
 
-**(d) Family Court Services: Description and duties **
+**(d) Family Court Services: Description and duties**
 
 (1) *Local protocols*
 
@@ -2667,7 +2773,7 @@ Family Court Services is a court-connected service that must:
 
 Family Court Services staff must not negotiate with the parties about using violence with each other, whether either party should or should not obtain or dismiss a restraining order, or whether either party should cooperate with criminal prosecution.
 
-(4) em] Domestic violence restraining orders
+(4) Domestic violence restraining orders
 
 Notwithstanding the above, to the extent permitted under Family Code section 3183(c), in appropriate cases, Family Court Services staff may recommend that restraining orders be issued, pending determination of the controversy, to protect the well-being of the child involved in the controversy.
 
@@ -2677,7 +2783,21 @@ Family Court Services staff must provide information to families accessing their
 
 (6) *Separate sessions*
 
-In a Family Court Services case in which there has been a history of domestic violence between the parties or in which a protective order as defined in Family Code section 6218 is in effect, at the request of the party who is alleging domestic violence in a written declaration under penalty of perjury or who is protected by the order, the Family Court Services mediator, counselor, evaluator, or investigator must meet with the parties separately and at separate times. When appropriate, arrangements for separate sessions must protect the confidentiality of each party's times of arrival, departure, and meeting with Family Court Services. Family Court Services must provide information to the parties regarding their options for separate sessions under Family Code sections 3113 and 3181. If domestic violence is discovered after mediation or evaluation has begun, the Family Court Services staff member assigned to the case must confer with the parties separately regarding safety-related issues and the option of continuing in separate sessions at separate times. Family Court Services staff, including support staff, must not respond to a party's request for separate sessions as though it were evidence of his or her lack of cooperation with the Family Court Services process.
+(A) In a Family Court Services case in which there has been a history of domestic violence between the parties, or in which a protective order is in effect, the following procedures apply:
+
+(i) Family Court Services must provide information to the parties regarding their options for separate sessions under Family Code sections 3113 and 3181.
+
+(ii) At the request of the party who is protected by a protective order, or who is alleging domestic violence in a written declaration under penalty of perjury, the Family Court Services mediator, counselor, evaluator, or investigator must meet with the parties separately and at separate times.
+
+(iii) A party’s request for separate sessions must not be treated as a party’s lack of cooperation with Family Court Services.
+
+(iv) When appropriate, arrangements for separate sessions must protect the confidentiality of each party’s times of arrival, departure, and meeting with Family Court Services.
+
+(B) If domestic violence between the parties is discovered after mediation or evaluation has begun, then:
+
+(i) The Family Court Services staff member assigned to the case must confer with the parties separately regarding safety-related issues and the option of continuing in separate sessions at separate times; and
+
+(ii) If the mediation or evaluation will continue in separate sessions at separate times, the procedures in (6)(A) must be applied.
 
 (7) *Referrals*
 
@@ -2687,9 +2807,9 @@ Family Court Services staff, where applicable, must refer family members to appr
 
 Family Court Services should maintain a liaison with community-based services offering domestic violence prevention assistance and support so that referrals can be made based on an understanding of available services and service providers.
 
-(Subd (d) amended effective January 1, 2016; previously amended effective January 1, 2003.)
+(Subd (d) amended effective January 1, 2027; previously amended effective January 1, 2003, and January 1, 2016.)
 
-**(e) Intake **
+**(e) Intake**
 
 (1) *Court responsibility*
 
@@ -2703,7 +2823,7 @@ Any intake form that an agency charged with providing family court services requ
 
 All Family Court Services procedures must be conducted in accordance with state law and must include review of intake forms and court files, when available, by appropriate staff.
 
-**(f) Screening **
+**(f) Screening**
 
 (1) *Identification of domestic violence*
 
@@ -2711,13 +2831,15 @@ Screening for a history of domestic violence incidents must be done throughout t
 
 (2) *Procedures for identification*
 
-Procedures for identifying domestic violence may include, but are not limited to: (a) determination of an existing emergency protective order or domestic violence restraining order concerning the parties or minor; (b) review of court papers and declarations; (c) telephone interviews; (d) use of an intake form; (e) orientation; (f) information from attorneys, shelters, hospital reports, Child Protective Services, police reports, and criminal background checks; and (g) other collateral sources. Questions specific to incidents of domestic violence should request the following information: date of the parties' separation, frequency of domestic violence, most recent as well as past incidents of domestic violence, concerns about future domestic violence, identities of children and other individuals present at domestic violence incidents or otherwise exposed to the domestic violence, and severity of domestic violence.
+Procedures for identifying domestic violence may include, but are not limited to: (a) determination of a pending, current, or expired emergency protective order or domestic violence restraining order concerning the parties or their minor child; (b) review of court papers and declarations; (c) telephone interviews; (d) use of an intake form; (e) orientation; (f) information from attorneys, shelters, hospital reports, Child Protective Services, police reports, and criminal background checks; and (g) other collateral sources. Questions specific to incidents of domestic violence should request the following information: date of the parties’ separation, frequency of domestic violence, most recent as well as past incidents of domestic violence, concerns about future domestic violence, identities of children and other individuals present at domestic violence incidents or otherwise exposed to the domestic violence, and severity of domestic violence.
 
 (3) *Context for screening*
 
 In domestic violence cases in which neither party has requested separate sessions at separate times, Family Court Services staff must confer with the parties separately and privately to determine whether joint or separate sessions are appropriate.
 
-**(g) Safety issues **
+(Subd (f) amended effective January 1, 2027.)
+
+**(g) Safety issues**
 
 (1) *Developing a safety plan*
 
@@ -2733,7 +2855,7 @@ Where appropriate, Family Court Services staff must make reasonable efforts to k
 
 (Subd (g) amended effective January 1, 2007.)
 
-**(h) Support persons **
+**(h) Support persons**
 
 (1) *Support person*
 
@@ -2745,19 +2867,27 @@ A Family Court Services staff person may exclude a domestic violence support per
 
 (Subd (h) amended effective January 1, 2003.)
 
-**(i) Accessibility of services **
+**(i) Accessibility of services**
 
 To effectively address domestic violence cases, the court must make reasonable efforts to ensure the availability of safe and accessible services that include, but are not limited to:
 
-(1) *Language accessibility *
+(1) *Language accessibility*
 
-Whenever possible, Family Court Services programs should be conducted in the languages of all participants, including those who are deaf. When the participants use only a language other than spoken English and the Family Court Services staff person does not speak their language, an interpreter-certified whenever possible-should be assigned to interpret at the session. A minor child of the parties must not be used as an interpreter. An adult family member may act as an interpreter only when appropriate interpreters are not available. When a family member is acting as an interpreter, Family Court Services staff should attempt to establish, away from the presence of the potential interpreter and the other party, whether the person alleging domestic violence is comfortable with having that family member interpret for the parties.
+(A) Whenever possible, Family Court Services programs should be conducted in the languages of all participants, including those who are deaf.
+
+(B) When the participants use only a language other than spoken English and the Family Court Services staff person does not speak their language, an interpreter—certified whenever possible—should be assigned to interpret at the session.
+
+(C) A minor child of the parties must not be used as an interpreter.
+
+(D) An adult family member may act as an interpreter only when appropriate interpreters are not available. Before a family member acts as an interpreter, Family Court Services staff should attempt to establish, away from the presence of the potential interpreter and the other party, whether the person alleging domestic violence is comfortable with having that family member interpret for the parties.
 
 (2) *Facilities design*
 
 To minimize contact between the parties and promote safety in domestic violence cases, courts must give consideration to the design of facilities. Such considerations must include but are not limited to the following: separate and secure waiting areas, separate conference rooms for parent education and mediation, signs providing directions to Family Court Services, and secure parking for users of Family Court Services.
 
-**(j) Training and education **
+(Subd (i) amended effective January 1, 2027.)
+
+**(j) Training and education**
 
 (1) *Training, continuing education, and experience requirements for Family Court Services staff*
 
@@ -2765,17 +2895,15 @@ All Family Court Services staff must participate in programs of continuing instr
 
 (2) *Advanced domestic violence training*
 
-Family Court Services staff must complete 16 hours of advanced domestic violence training within the first 12 months of employment and 4 hours of domestic violence update training each year thereafter. The content of the 16 hours of advanced domestic violence training and 4 hours of domestic violence update training must be the same as that required for court-appointed child custody investigators and evaluators as stated in rule 5.230. Those staff members employed by Family Court Services on January 1, 2002, who have not already fulfilled the requirements of rule 5.230 must participate in the 16-hour training within one year of the rule's effective date.
+Family Court Services staff must complete 16 hours of advanced domestic violence training within the first 12 months of employment and 4 hours of domestic violence update training each year thereafter. The content of the 16 hours of advanced domestic violence training and 4 hours of domestic violence update training must be the same as that required for court-appointed child custody evaluators as statedin subdivisions (d) and (e) of Family Code section 1816.
 
 (3) *Support staff*
 
 Family Court Services programs should, where possible, enable support staff, including but not limited to clerical staff, to participate in training on domestic violence and in handling domestic violence cases appropriately.
 
-(Subd (j) amended effective January 1, 2003.)
+(Subd (j) amended effective January 1, 2027; previously amended effective January 1, 2003.)
 
-Rule 5.215 amended effective January 1, 2016; adopted as rule 1257.2 effective January 1, 2002; previously amended and renumbered as rule 5.215 effective January 1, 2003; previously amended effective January 1, 2007.
-
-Title 5, Family and Juvenile Rules-Division 1, Family Rules-Chapter 8, Child Custody and Visitation (Parenting Time) Proceedings-Article 2, Child Custody Investigations and Evaluations; adopted January 1, 2013.
+Rule 5.215 amended effective January 1, 2027; adopted as rule 1257.2 effective January 1, 2002; previously amended and renumbered as rule 5.215 effective January 1, 2003; previously amended effective January 1, 2007, and January 1, 2016.
 
 ## Article 2. Child Custody Investigations and Evaluations
 
@@ -3326,77 +3454,35 @@ All education and training programs must be approved by Judicial Council staff i
 Rule 5.225 amended effective January 1, 2020; adopted as rule 1257.4 effective January 1, 2002; renumbered as rule 5.225 effective January 1, 2003; previously amended effective January 1, 2005, January 1, 2007, January 1, 2011, January 1, 2015, and January 1, 2016.
 
 <a id="rule-5-230"></a>
-#### Rule 5.230. Domestic violence training standards for court-appointed child custody investigators and evaluators
+#### Rule 5.230. Domestic violence training standards for court-appointed child custody evaluators
 
 Source: https://courts.ca.gov/cms/rules/index/five/rule5_230
 
-**(a) Authority **
+**(a) Authority**
 
-This rule of court is adopted under Family Code sections 211 and 3111(d) and (e).
+This rule of court is adopted under Family Code sections 211 and 1816.
 
-(Subd (a) amended effective January 1, 2007.)
+(Subd (a) amended effective January 1, 2027; previously amended effective January 1, 2007.)
 
-**(b) Purpose **
+**(b) Purpose**
 
-Consistent with Family Code sections 3020 and 3111, the purposes of this rule are to require domestic violence training for all court-appointed persons who evaluate or investigate child custody matters and to ensure that this training reflects current research and consensus about best practices for conducting child custody evaluations by prescribing standards that training in domestic violence must meet. Effective January 1, 1998, no person may be a court-appointed investigator under Family Code section 3111(d) or Evidence Code section 730 unless the person has completed domestic violence training described here and in Family Code section 1816.
+Consistent with Family Code sections 1816 and 3020, the purposes of this rule are to require domestic violence training for all court-appointed persons who evaluate or investigate child custody matters and to ensure that this training reflects current research and consensus about best practices for conducting child custody evaluations by prescribing standards that training in domestic violence must meet.
 
-(Subd (b) amended effective January 1, 2003.)
+(Subd (b) amended effective January 1, 2027; previously amended effective January 1, 2003.)
 
-**(c) Definitions **
+**(c) Definitions**
 
-For purposes of this rule, "court-appointed investigator" is considered to be synonymous with "court-appointed evaluator" as defined in Family Code section 3110.
+For purposes of this rule, “court-appointed investigator” is considered to be synonymous with “court-appointed evaluator” as defined in Family Code section 3110. A “child custody evaluator” is a court-appointed investigator as defined in Family Code section 3110.
 
-**(d) Mandatory training **
+(Subd (c) amended effective January 1, 2027.)
 
-Persons appointed as child custody investigators under Family Code section 3110 or Evidence Code section 730, and persons who are professional staff or trainees in a child custody or visitation evaluation or investigation, must complete basic training in domestic violence issues as described in Family Code section 1816 and, in addition:
+**(d) Mandatory training**
 
-(1) *Advanced training*
+Persons appointed as child custody evaluators, and persons who are professional staff or trainees in a child custody or visitation evaluation or investigation, must complete the basic, advanced, and annual update training in domestic violence issues (within the time periods) described in Family Code section 1816.
 
-Sixteen hours of advanced training must be completed within a 12-month period. The training must include the following:
+(Subd (d) amended effective January 1, 2027; previously amended effective January 1, 2002, January 1, 2003, January 1, 2004, January 1, 2005, and January 1, 2016.)
 
-(A) Twelve hours of instruction, as approved by Judicial Council staff, in:
-
-(i) The appropriate structuring of the child custody evaluation process, including, but not limited to, maximizing safety for clients, evaluators, and court personnel; maintaining objectivity; providing and gathering balanced information from both parties and controlling for bias; providing for separate sessions at separate times (as specified in Family Code section 3113); and considering the impact of the evaluation report and recommendations with particular attention to the dynamics of domestic violence;
-
-(ii) The relevant sections of local, state, and federal law or rules;
-
-(iii) The range, availability, and applicability of domestic violence resources available to victims, including, but not limited to, battered women's shelters, specialized counseling, drug and alcohol counseling, legal advocacy, job training, parenting classes, battered immigrant victims, and welfare exceptions for domestic violence victims;
-
-(iv) The range, availability, and applicability of domestic violence intervention available to perpetrators, including, but not limited to, arrest, incarceration, probation, applicable Penal Code sections (including Penal Code section 1203.097, which describes certified treatment programs for batterers), drug and alcohol counseling, legal advocacy, job training, and parenting classes; and
-
-(v) The unique issues in family and psychological assessment in domestic violence cases, including the following concepts:
-
-a. The effects of exposure to domestic violence and psychological trauma on children; the relationship between child physical abuse, child sexual abuse, and domestic violence; the differential family dynamics related to parent-child attachments in families with domestic violence; intergenerational transmission of familial violence; and manifestations of post-traumatic stress disorders in children;
-
-b. The nature and extent of domestic violence, and the relationship of gender, class, race, culture, and sexual orientation to domestic violence;
-
-c. Current legal, psychosocial, public policy, and mental health research related to the dynamics of family violence, the impact of victimization, the psychology of perpetration, and the dynamics of power and control in battering relationships;
-
-d. The assessment of family history based on the type, severity, and frequency of violence;
-
-e. The impact on parenting abilities of being a victim or perpetrator of domestic violence;
-
-f. The uses and limitations of psychological testing and psychiatric diagnosis in assessing parenting abilities in domestic violence cases;
-
-g. The influence of alcohol and drug use and abuse on the incidence of domestic violence;
-
-h. Understanding the dynamics of high-conflict relationships and abuser/victim relationships;
-
-i. The importance of, and procedures for, obtaining collateral information from probation departments, children's protective services, police incident reports, restraining order pleadings, medical records, schools, and other relevant sources;
-
-j. Accepted methods for structuring safe and enforceable child custody and parenting plans that assure the health, safety, welfare, and best interest of the child, and safeguards for the parties; and
-
-k. The importance of discouraging participants in child custody matters from blaming victims of domestic violence for the violence and from minimizing allegations of domestic violence, child abuse, or abuse against any family member.
-
-(B) Four hours of community resource networking intended to acquaint the evaluator with domestic violence resources in the geographical communities where the families being evaluated may reside.
-
-(2) *Annual update training*
-
-Four hours of update training are required each year after the year in which the advanced training is completed. These four hours must consist of instruction focused on, but not limited to, an update of changes or modifications in local court practices, case law, and state and federal legislation related to domestic violence, and an update of current social science research and theory, particularly in regard to the impact on children of exposure to domestic violence.
-
-(Subd (d) amended effective January 1, 2016; previously amended effective January 1, 2002, January 1, 2003, January 1, 2004, and January 1, 2005.)
-
-**(e) Education and training providers **
+**(e) Education and training providers**
 
 Only education and training acquired from eligible providers meets the requirements of this rule. "Eligible providers" includes the Judicial Council and may include educational institutions, professional associations, professional continuing education groups, public or private for-profit or not-for-profit groups, and court-connected groups.
 
@@ -3416,21 +3502,13 @@ Only education and training acquired from eligible providers meets the requireme
 
 (Subd (e) amended effective January 1, 2016; previously amended effective January 1, 2005.)
 
-**(f) Local court rules **
+**(f) Local court rules**
 
 Each local court may adopt rules regarding the procedures by which child custody evaluators who have completed the training in domestic violence as mandated by this rule will notify the local court. In the absence of such a local rule of court, child custody evaluators must attach copies of their certificates of completion of the initial 12 hours of advanced instruction and of the most recent annual 4-hour update training in domestic violence to each child custody evaluation report.
 
 (Subd (f) relettered effective January 1, 2005; adopted as subd (g); amended effective January 1, 2003, and January 1, 2004.)
 
-**(g) Previous training accepted **
-
-Persons attending training programs offered after January 1, 1996, that meet all of the requirements set forth in subdivision (d)(1)(A) of this rule are deemed to have met the minimum standards set forth in subdivision (d)(1)(A) of this rule, but they must still meet the minimum standards listed in subdivisions (d)(1)(B) and (d)(2) of this rule.
-
-(Subd (g) amended effective January 1, 2007; adopted as subd (h); relettered effective January 1, 2005.)
-
-Rule 5.230 amended effective January 1, 2016; adopted as rule 1257.7 effective January 1, 1999; amended and renumbered as rule 5.230 effective January 1, 2003; previously amended effective January 1, 2004, January 1, 2005, and January 1, 2007.
-
-Title 5, Family and Juvenile Rules-Division 1, Family Rules-Chapter 8, Child Custody and Visitation (Parenting Time) Proceedings-Article 3, Ex Parte communication; adopted January 1, 2013.
+Rule 5.230 amended effective January 1, 2027; adopted as rule 1257.7 effective January 1, 1999; amended and renumbered as rule 5.230 effective January 1, 2003; previously amended effective January 1, 2004, January 1, 2005, January 1, 2007, and January 1, 2016.
 
 ## Article 3. Ex parte Communication
 
@@ -4230,13 +4308,13 @@ Title 5, Family and Juvenile Rules-Division 1, Family Rules-Chapter 9, Child, Sp
 
 Source: https://courts.ca.gov/cms/rules/index/five/rule5_275
 
-**(a) Authority **
+**(a) Authority**
 
 This rule is adopted under Family Code section 3830.
 
 (Subd (a) amended effective January 1, 2007; previously amended effective January 1, 2003.)
 
-**(b) Standards **
+**(b) Standards**
 
 The standards for computer software to assist in determining the appropriate amount of child or spousal support are:
 
@@ -4252,11 +4330,11 @@ The standards for computer software to assist in determining the appropriate amo
 
 (E) Permit the entry of deductions authorized by Family Code section 4059(g) (hardship) while ensuring that any deduction subject to the limitation in Family Code section 4071(b) does not exceed that limitation.
 
-(2) The software must calculate a child support amount, using its default settings, that is accurate to within 1 percent of the correct amount. To determine the accuracy of the software, the Judicial Council will develop scenarios for internal use to test the software, calculate the correct amount of support for each scenario, and then calculate the amount for each scenario using the software program. Each person seeking certification of software must supply a copy of the software to the Judicial Council. If the Judicial Council does not have the computer hardware or operating system necessary to use and test the software, the person seeking certification of the software must make available to the Judicial Council any hardware or operating system required to use and test the software. The person seeking certification must also grant or obtain all licenses necessary for the Judicial Council to use and test the software. The Judicial Council may delegate the responsibility for the calculation and determinations required by this rule.
+(2) The software must calculate a child support amount, using its default settings, that is accurate to within 1 percent of the correct amount. To determine the accuracy of the software, the Judicial Council or its staff will develop scenarios for internal use to test the software, calculate the correct amount of support for each scenario, and then calculate the amount for each scenario using the software program. Each person seeking certification of software must supply a copy of the software to the Judicial Council. If the Judicial Council does not have the computer hardware or operating system necessary to use and test the software, the person seeking certification of the software must make available to the Judicial Council any hardware or operating system required to use and test the software. The person seeking certification must also grant or obtain all licenses necessary for the Judicial Council to use and test the software. The Judicial Council may delegate the responsibility for the calculation and determinations required by this rule.
 
 (3) The software must contain, either on the screen or in written form, a glossary defining each term used on the computer screen or in printed hard copy produced by the software.
 
-(4) The software must contain, either on the screen or in written form, instructions for the entry of each figure that is required for computation of child support using the default setting of the software. These instructions must include but not be limited to the following:
+(4) The software must contain, either on the screen or in written form, instructions for the entry of each figure that is required for computation of child support using the default setting of the software. These instructions must include but are not limited to the following:
 
 (A) The gross income of each party as provided for by Family Code section 4058;
 
@@ -4268,23 +4346,29 @@ The standards for computer software to assist in determining the appropriate amo
 
 (E) The income of a subsequent partner as provided for in Family Code section 4057.5.
 
-(5) In making an allocation of the additional items of child support under (b)(4)(C) of this rule, the software must, as its default setting, allocate the expenses for each additional item of child support to each parent in proportion to the parents’ net incomes, as adjusted under Family Code section 4061(c) and (d). The software must also provide, in an easily selected option, an alternative allocation of the expenses as provided for by Family Code section 4061(a).
+(5) In making an allocation of the additional items of child support under (b)(4)(C) of this rule, the software must, as its default setting, allocate the expenses for each additional item of child support to each parent in proportion to the parents’ net incomes, as adjusted under Family Code section 4061(c) and (d). The software must also provide, in an easily selected option, an alternative allocation of the expenses as provided for by Family Code section 4061(a). The generated calculator results must display on the first page of the results both the amount owed and apportionment percentages for each additional item of support. If the software generates more than one report of the calculator results, the apportionment amount and percentages must be displayed on the report that includes the user inputs.
 
-(6) The printout of the calculator results must display, on the first page of the results, the range of the low-income adjustment as permitted by Family Code section 4055(b)(7), if the low-income adjustment applies. If the software generates more than one report of the calculator results, the range of the low-income adjustment only must be displayed on the report that includes the user inputs.
+(6) The generated calculator results must display, on the first page of the results, the range of the low-income adjustment as permitted by Family Code section 4055(b)(7), if the low-income adjustment applies. If the software generates more than one report of the calculator results, the range of the low-income adjustment only must be displayed on the report that includes the user inputs. The calculator must also, in its default setting, display the lowest child support amount within the low-income adjustment range as the basic guideline child support result.
 
 (7) The software or a license to use the software must be available to persons without restriction based on profession or occupation.
 
-(8) The sale or donation of software or a license to use the software to a court or a judicial officer must include a license, without additional charge, to the court or judicial officer to permit an additional copy of the software to be installed on a computer to be made available by the court or judicial officer to members of the public.
+(8) The sale or donation of software or a software license to a court or a judicial officer must include a license, without additional charge, to permit an additional copy of the software to be installed on a computer to be made available by the court or judicial officer to members of the public.
 
-*(Subd (b) amended effective January 1, 2026; previously amended effective January 1, 2003, January 1, 2007, and January 1, 2020.)*
+(Subd (b) amended effective January 1, 2027; previously amended effective January 1, 2003, January 1, 2007, January 1, 2020, and January 1, 2026.)
 
-**(c) Expiration or revocation of certification**
+**(c) ****Expiration, revocation, or extension of certification**
 
-(1) Any certification provided by the Judicial Council under Family Code section 3830 and this rule must expire one year from the date of its issuance unless another expiration date is stated in the certification. The Judicial Council may provide for earlier expiration of a certification if (A) the provisions involving the calculation of tax consequences change or (B) other provisions involving the calculation of support change.
+(1) Any certification provided by the Judicial Council under Family Code section 3830 and this rule must expire one year from the date of its issuance unless another expiration date is stated in the certification. Judicial Council staff may provide for earlier expiration of a certification if:
 
-(2) The Judicial Council may revoke certification if a calculator is not submitted, as requested, for review and testing to ensure its accuracy under (b)(2).
+(A) The provisions involving the calculation of tax consequences change; or
 
-*(Subd (c) amended effective January 1, 2026; previously amended effective January 1, 2003, and December 13, 2025.)*
+(B) Other provisions involving the calculation of support change.
+
+(2) The Judicial Council may revoke any certification provided if a calculator is not submitted, as requested, for review and testing to ensure it continues to meet the standards under (b).
+
+(3) Judicial Council staff may grant an extension of the certification expiration date of no more than 45 calendar days for any calculator if council staff find, taking into consideration the extent of any inaccuracy and impact on the public and courts, that the developer is making reasonable efforts to correct inaccuracies or complete the requirements for recertification under the rule.
+
+(Subd (c) amended effective January 1, 2027; previously amended effective January 1, 2003, December 13, 2025, and January 1, 2026.)
 
 **(d) Statement of certified public accountant**
 
@@ -4298,23 +4382,25 @@ If the software computes the state and federal income tax liability as provided 
 
 (4) In the opinion of the accountant the software accurately calculates the deductions under the Federal Insurance Contributions Act (FICA), including the amount for social security and for Medicare, and the deductions for California State Disability Insurance and properly annualizes these amounts; and
 
-(5) States which calendar year the statement includes and must clearly indicate any limitations on the statement. The Judicial Council may request a new statement as often as it determines necessary to ensure accuracy of the tax computation.
+(5) States which calendar year the statement includes and clearly indicates any limitations on the statement. Judicial Council staff may request a new statement as often as necessary for the Judicial Council to ensure accuracy of the tax computation.
 
-*(Subd (d) amended effective January 1, 2026; previously amended effective January 1, 2003.)*
+(Subd (d) amended effective January 1, 2027; previously amended effective January 1, 2003, and January 1, 2026.)
 
-**(e) Renewal of certification **
+**(e) Renewal of certification**
 
 At least three months prior to the expiration of a certification, a person may apply for renewal of the certification. The renewal must include a statement of any changes made to the software since the last application for certification. Upon request, the Judicial Council will keep the information concerning changes confidential.
 
 (Subd (e) amended effective January 1, 2003.)
 
-**(f) Modifications to the software **
+**(f) ****Modifications to the software and postcertification review**
 
-The certification issued by the Judicial Council under Family Code section 3830 and this rule imposes a duty on the person applying for the certification to promptly notify the Judicial Council of all changes made to the software during the period of certification. Upon request, the Judicial Council will keep the information concerning changes confidential. The Judicial Council may, after receipt of information concerning changes, require that the software be recertified under this rule.
+(1) The certification issued by the Judicial Council under Family Code section 3830 and this rule imposes a duty on the person applying for the certification to promptly notify the Judicial Council of all changes made to the software during the period of certification. Upon request, the Judicial Council will keep the information concerning changes confidential. Judicial Council staff may, after receipt of information concerning changes, require that the software be recertified under this rule.
 
-*(Subd (f) amended effective January 1, 2026; previously amended effective January 1, 2003.)*
+(2) If Judicial Council staff become aware that a certified calculator may be producing results inconsistent with the standards for support calculators, council staff may require that the software be submitted for review and, if necessary, recertification to ensure the software continues to meet the standards under (b).
 
-**(g) Definitions **
+(Subd (f) amended effective January 1, 2027; previously amended effective January 1, 2003, and January 1, 2026.)
+
+**(g) Definitions**
 
 As used in this chapter:
 
@@ -4326,19 +4412,19 @@ As used in this chapter:
 
 (Subd (g) amended effective January 1, 2016; previously amended effective January 1, 2003.)
 
-**(h) Explanation of discrepancies **
+**(h) Explanation of discrepancies**
 
-Before the Judicial Council denies a certificate because of failure to comply with the standards in (b)(1) or (b)(2) of this rule, the Judicial Council may request the person seeking certification to explain the differences in results.
+Before the Judicial Council denies a certificate because of failure to comply with the standards in (b)(1) or (b)(2) of this rule, Judicial Council staff may request the person seeking certification to explain the differences in results.
 
-*(Subd (h) amended effective January 1, 2026.)*
+(Subd (h) amended effective January 1, 2027; previously amended effective January 1, 2026.)
 
-**(i) Application **
+**(i) Application**
 
 A person seeking certification of software must apply in writing to the Judicial Council.
 
 (Subd (i) amended effective January 1, 2020; previously amended January 1, 2003.)
 
-**(j) Acceptability in the courts **
+**(j) Acceptability in the courts**
 
 (1) In all actions for child or family support brought by or otherwise involving the local child support agency under title IV-D of the Social Security Act, the Department of Child Support Services’ California Child Support Guideline Calculator software program must be used by:
 
@@ -4346,13 +4432,13 @@ A person seeking certification of software must apply in writing to the Judicial
 
 (B) The court to prepare support calculations.
 
-(2) In the event the certification of the California Child Support Guideline Calculator is revoked under (c) or the calculator is determined by Judicial Council staff to be inaccessible, the parties, attorneys, and court may use an alternate software program certified by the Judicial Council until the courts are notified by Judicial Council staff that the California Child Support Guideline Calculator has been recertified or is available for use again.
+(2) In the event the certification of the California Child Support Guideline Calculator is revoked under (c) or the calculator is determined by Judicial Council staff to be inaccessible or require review under (f), the parties, attorneys, and court may use an alternate software program certified by the Judicial Council until the courts are notified by Judicial Council staff that the California Child Support Guideline Calculator has been recertified or is available for use again.
 
-(3) In all non–title IV-D proceedings, the court may use and must permit parties or attorneys to use any software certified by the Judicial Council under this rule.
+(3) In all proceedings that do not fall under title IV-D of the Social Security Act, the court may use and must permit parties or attorneys to use any software certified by the Judicial Council under this rule.
 
-*(Subd (j) amended effective December 13, 2025; adopted as subd (k) effective January 1, 2000; previously relettered effective January 1, 2003; previously amended effective January 1, 2009.)*
+(Subd (j) amended effective January 1, 2027; adopted as subd (k) effective January 1, 2000; previously relettered effective January 1, 2003; previously amended effective January 1, 2009, and December 13, 2025.)
 
-*Rule 5.275 amended effective January 1, 2026; adopted as rule 1258 effective December 1, 1993; previously amended and renumbered as rule 5.275 effective January 1, 2003; previously amended effective January 1, 2000, January 1, 2007, January 1, 2009, January 1, 2016, January 1, 2020, and December 13, 2025.*
+Rule 5.275 amended effective January 1, 2027; adopted as rule 1258 effective December 1, 1993; previously amended and renumbered as rule 5.275 effective January 1, 2003; previously amended effective January 1, 2000, January 1, 2007, January 1, 2009, January 1, 2016, January 1, 2020, December 13, 2025, and January 1, 2026.
 
 Title 5, Family and Juvenile Rules-Division 1, Family Rules-Chapter 10, Government Child Support Cases (Title IV-D Support Cases); adopted January 1, 2013.
 
@@ -4516,21 +4602,21 @@ Rule 5.320 amended effective January 1, 2007; adopted as rule 1280.4 effective J
 
 Source: https://courts.ca.gov/cms/rules/index/five/rule5_324
 
-**(a) Purpose **
+**(a) Purpose**
 
-This rule is suspended from January 1, 2022, to January 1, 2027. During that time, the provisions in rule 3.672 apply in its place.
+This rule is suspended from January 1, 2022, to January 1, 2032. During that time, the provisions in rule 3.672 apply in its place.
 
-*(Subd (a) amended effective January 1, 2026; previously amended effective January 1, 2022, and August 4, 2023.)*
+*(Subd (a) amended effective January 1, 2027; previously amended effective January 1, 2022, August 4, 2023, and January 1, 2026.)*
 
-**(b) Definition **
+**(b) Definition**
 
 "Telephone appearance," as used in this rule, includes any appearance by telephonic, audiovisual, videoconferencing, digital, or other electronic means.
 
-**(c) Permissibility of telephone appearances **
+**(c) Permissibility of telephone appearances**
 
 Upon request, the court, in its discretion, may permit a telephone appearance in any hearing or conference related to an action for child support when the local child support agency is providing services under title IV-D of the Social Security Act.
 
-**(d) Exceptions **
+**(d) Exceptions**
 
 A telephone appearance is not permitted for any of the following except as permitted by Family Code section 5700.316:
 
@@ -4540,7 +4626,7 @@ A telephone appearance is not permitted for any of the following except as permi
 
 (Subd (d) amended effective January 1, 2017; previously amended effective January 1, 2008.)
 
-**(e) Request for telephone appearance **
+**(e) Request for telephone appearance**
 
 (1) A party, an attorney, a witness, a parent who has not been joined to the action, or a representative of a local child support agency or government agency may request permission of the court to appear and testify by telephone. The local child support agency may request a telephone appearance on behalf of a party, a parent, or a witness when the local child support agency is appearing in the title IV-D support action, as defined by rule 5.300(c). The court may also, on its own motion, allow a telephone appearance.
 
@@ -4550,37 +4636,37 @@ A telephone appearance is not permitted for any of the following except as permi
 
 (Subd (e) amended effective January 1, 2008.)
 
-**(f) Opposition to telephone appearance **
+**(f) Opposition to telephone appearance**
 
 Any opposition to a request to appear by telephone must be made by declaration under penalty of perjury under the laws of the State of California. It must be filed with the court clerk and served at least eight court days before the court hearing. Service on the person or agency requesting the telephone appearance; all parties, including the other parent, a parent who has not been joined to the action, the local child support agency; and attorneys, if any, must be accomplished using one of the methods listed in (e)(2).
 
 (Subd (f) amended effective January 1, 2007.)
 
-**(g) Shortening time **
+**(g) Shortening time**
 
 The court may shorten the time to file, submit, serve, respond, or comply with any of the procedures specified in this rule.
 
-**(h) Notice by court **
+**(h) Notice by court**
 
 At least five court days before the hearing, the court must notify the person or agency requesting the telephone appearance, the parties, and attorneys, if any, of its decision. The court may direct the court clerk, the court-approved vendor, the local child support agency, a party, or an attorney to provide the notification. This notice may be given in person or by telephone, fax, express mail, e-mail, or other means reasonably calculated to ensure notification no later than five court days before the hearing date.
 
 (Subd (h) amended effective January 1, 2007.)
 
-**(i) Need for personal appearance **
+**(i) Need for personal appearance**
 
 If, at any time during the hearing, the court determines that a personal appearance is necessary, the court may continue the matter and require a personal appearance.
 
-**(j) Vendors, procedure, audibility, reporting, and information **
+**(j) Vendors, procedure, audibility, reporting, and information**
 
 Rule 3.670(j)-(q) applies to telephone appearances under this rule.
 
 (Subd (j) amended effective January 1, 2014; previously amended effective January 1, 2007, July 1, 2008, and July 1, 2011.)
 
-**(k) Technical equipment **
+**(k) Technical equipment**
 
 Courts that lack the technical equipment to implement telephone appearances are exempt from the rule.
 
-*Rule 5.324 amended effective January 1, 2026; adopted effective July 1, 2005; previously amended effective January 1, 2007, January 1, 2008, July 1, 2008, July 1, 2011, January 1, 2014, January 1, 2017, January 1, 2022, and August 4, 2023.*
+*Rule 5.324 amended effective January 1, 2027; adopted effective July 1, 2005; previously amended effective January 1, 2007, January 1, 2008, July 1, 2008, July 1, 2011, January 1, 2014, January 1, 2017, January 1, 2022, August 4, 2023, and January 1, 2026.*
 
 <a id="rule-5-325"></a>
 #### Rule 5.325. Procedures for clerk's handling of combined summons and complaint
@@ -8323,13 +8409,13 @@ Rule 5.526 amended effective January 1, 2019; adopted as rule 1408 effective Jan
 
 Source: https://courts.ca.gov/cms/rules/index/five/rule5_530
 
-**(a) Separate session; restriction on persons present (§§ 345, 675) **
+**(a) Separate session; restriction on persons present (§§ 345, 675)**
 
 All juvenile court proceedings must be heard at a special or separate session of the court, and no other matter may be heard at that session. No person on trial, awaiting trial, or accused of a crime, other than a parent, de facto parent, guardian, or relative of the child, may be present at the hearing, except while testifying as a witness.
 
 (Subd (a) amended effective January 1, 2005.)
 
-**(b) Persons present **
+**(b) Persons present**
 
 The following persons are entitled to be present:
 
@@ -8357,7 +8443,7 @@ The following persons are entitled to be present:
 
 (Subd (b) amended effective July 1, 2013; previously amended effective January 1, 1995, January 1, 1997, January 1, 2005, January 1, 2007, and January 1, 2012.)
 
-**(c) Presence of prosecuting attorney-section 601-602 proceedings (§ 681) **
+**(c) Presence of prosecuting attorney-section 601-602 proceedings (§ 681)**
 
 In proceedings brought under section 602, the prosecuting attorney must appear on behalf of the people of the State of California. In proceedings brought under section 601, the prosecuting attorney may appear to assist in ascertaining and presenting the evidence if:
 
@@ -8367,13 +8453,13 @@ In proceedings brought under section 602, the prosecuting attorney must appear o
 
 (Subd (c) amended effective January 1, 2007.)
 
-**(d) Presence of petitioner's attorney-section 300 proceedings (§ 317) **
+**(d) Presence of petitioner's attorney-section 300 proceedings (§ 317)**
 
 In proceedings brought under section 300, the county counsel or district attorney must appear and represent the petitioner if the parent or guardian is represented by counsel and the juvenile court requests the attorney's presence.
 
 (Subd (d) amended effective January 1, 2007.)
 
-**(e) Others who may be admitted (§§ 346, 676, 676.5) **
+**(e) Others who may be admitted (§§ 346, 676, 676.5)**
 
 Except as provided below, the public must not be admitted to a juvenile court hearing. The court may admit those whom the court deems to have a direct and legitimate interest in the case or in the work of the court.
 
@@ -8393,43 +8479,37 @@ Except as provided below, the public must not be admitted to a juvenile court he
 
 (Subd (e) amended effective January 1, 2007; previously amended effective January 1, 2001.)
 
-**(f) Participation of incarcerated parent in dependency proceedings (§§ 290.1-294, 316.2, 349, 361.5(e); Pen. Code § 2625) **
+**(f) ****Participation ****of**** in dependency proceedings by a parent who is incarcerated or a ward in a secure youth treatment facility (§§ 290.1–294, 316.2, 349, 361.5(e); Pen. Code, § 2625) **
 
-The incarcerated parent of a child on behalf of whom a petition under section 300 has been filed may appear and participate in dependency proceedings as provided in this subdivision.
+The parent of a child on behalf of whom a petition under section 300 has been filed may appear and participate in dependency proceedings as provided in this subdivision. The term “parent” in this subdivision refers to either an incarcerated parent or a parent who is a ward in a secure youth treatment facility (SYTF).
 
-(1) Notice must be sent to an incarcerated parent of a detention hearing under section 319 as required by sections 290.1 and 290.2; a jurisdictional hearing under section 355 or a dispositional hearing under section 358 or 361 as required by section 291; a review hearing under section 366.21, 366.22, or 366.25 as required by section 293; or a permanency planning hearing under section 366.26 as required by section 294.
+(1) Notice must be sent to a parent of a jurisdictional hearing under section 355; dispositional hearing under section 358 or hearing to limit rights regarding educational or developmental services under section 361 as required by section 291; a review hearing under section 366.21, 366.22, or 366.25 as required by section 293; permanency planning hearing under section 366.26 as required by section 294 if the proceeding seeks to terminate the parental rights of the parent; hearing under section 388 as required under section 297 if the parent is the petitioner; or any hearing at which parentage is to be determined.
 
-(A) Notice to an incarcerated parent of a jurisdictional hearing, a dispositional hearing, or a section 366.26 permanency planning hearing at which termination of parental rights is at issue must inform the incarcerated parent of his or her right to be physically present at the hearing and explain how the parent may secure his or her presence or, if he or she waives the right to be physically present, appearance and participation.
+(A) Notice sent pursuant to (1) must inform the parent that they may request to be physically present at the hearing, in which case the court will issue an order for their appearance, or they may choose to waive their physical appearance by sending the court a signed waiver of their right to physical presence or an affidavit signed by the warden, superintendent, or other person in charge of the institution, or by a designated representative stating that the parent has, by express statement or action, indicated an intent not to appear at the proceeding.
 
-(B) Notice to an incarcerated parent of a detention hearing, a review hearing, or any other hearing in a dependency proceeding must inform the incarcerated parent of his or her options for requesting physical or telephonic appearance at and participation in the hearing.
+(B) The county welfare department must use the prisoner location system developed by the Department of Corrections and Rehabilitation to facilitate timely and effective notice of hearings to incarcerated parents.
 
-(C) The county welfare department must use the prisoner location system developed by the Department of Corrections and Rehabilitation to facilitate timely and effective notice of hearings to incarcerated parents.
+(2) Upon receipt by the court of a statement from the parent, or the parent’s attorney, indicating the parent’s desire to be present during the court’s proceedings, the court must order a parent’s temporary removal from the institution where they are confined and their production before the court at the time appointed for any hearing described in (1).
 
-(2) The court must order an incarcerated parent's temporary removal from the institution where he or she is confined and production before the court at the time appointed for any jurisdictional hearing held under section 355 or dispositional hearing held under section 358 or 361, and any permanency planning hearing held under section 366.26 in which termination of parental rights is at issue.
+(A) When issuing an order under (2) or (3) for a parent in a locked county or state institution, the court must require that *Notice and Order for Prisoner’s Appearance of Prisoner or Ward at Hearing Affecting Parental Rights* (form JV-450) and a copy of* Statement of Prisoner or Ward Regarding Appearance at Hearing Affecting Parental Rights* (form JV-451) be attached to the notice of hearing and served on the parent, the parent’s attorney, the person in charge of the institution, and the sheriff’s department of the county in which the order is issued by the person responsible for giving notice of the hearing at issue not less than 15 days before the date of the hearing.
 
-(3) For any other hearing in a dependency proceeding, including but not limited to a detention hearing or a review hearing, the court may order the temporary removal of the incarcerated parent from the institution where he or she is confined and the parent's production before the court at the time appointed for that hearing.
+For a parent placed in an SYTF, the order must be served on the parent, the parent’s attorney, and the probation department in the county where the youth is detained, the county where the order originated, and the manager of the SYTF. Notice of the hearing must be served not less than 15 days before the hearing.
 
-(4) No hearing described in (2) may be held without the physical presence of the incarcerated parent and the parent's attorney unless the court has received:
+(B) A jurisdictional hearing under section 355, a dispositional hearing under section 358, or a hearing to terminate parental rights under section 366.26 must not be held without the physical presence of the parent, or the parent’s attorney, unless the court has received a knowing waiver of the right to be physically present signed by the parent or a declaration signed by the person in charge of the institution in which the parent is incarcerated or confined, or their designated representative, stating that the parent has, by express statement or action, indicated an intent not to be physically present at the hearing. For all other types of hearings described in (1), the court may proceed in the absence of the parent without a waiver, if the parent is absent despite being ordered to be produced and the parent has been given the opportunity to participate remotely pursuant to (3).
 
-(A) A knowing waiver of the right to be physically present signed by the parent; or
+(3) If a parent of a child involved in a dependency hearing described in (1) has either waived their right to be physically present at a hearing described in (1) or has not been ordered to appear before the court, the court must give the parent the opportunity to participate in the hearing by videoconference consistent with the requirements of rule 5.531. If video technology is not available, the court must permit the parent to appear by telephone consistent with the requirements of rule 5.531. The court must inform the parent that, the hearing may proceed without their appearance and participation if no technology complying with rule 5.531 is unavailable for reasons not attributable to the court.
 
-(B) A declaration, signed by the person in charge of the institution in which the parent is incarcerated, or his or her designated representative, stating that the parent has, by express statement or action, indicated an intent not to be physically present at the hearing.
+(4) In any other action or proceeding in which a parent’s parental or marital rights are subject to adjudication, the court of the county in which the action or proceeding is pending may issue an order for the parent’s temporary removal from the institution and for the parent’s production before the court.
 
-(5) When issuing an order under (2) or (3), the court must require that *Order for Prisoner's Appearance at Hearing Affecting Parental Rights *(form JV-450) and a copy of *Prisoner's Statement Regarding Appearance at Hearing Affecting Parental Rights *(form JV-451) be attached to the notice of hearing and served on the parent, the parent's attorney, the person in charge of the institution, and the sheriff's department of the county in which the order is issued by the person responsible for giving notice of the hearing at issue not less than 15 days before the date of the hearing.
+(A)The order must meet the requirements described in subdivision (e) of Penal Code section 2625.A knowing waiver of the right to be physically present signed by the parent; or
 
-(6) The court may, at the request of any party or on its own motion, permit an incarcerated parent, who has waived his or her right to be physically present at a hearing described in (2) or who has not been ordered to appear before the court, to appear and participate in a hearing by videoconference consistent with the requirements of rule 5.531
+(B) For a parent who is a ward in an SYTF, the order must meet the requirements described in subdivision (e) of Penal Code section 2625, and the order must be transmitted to the probation department of the county in which the order is made. The probation department in the county where the order is made has the duty to bring the parent before the proper court and return the parent to the SYTF.
 
-. If video technology is not available, the court may permit the parent to appear by telephone consistent with the requirements of rule 5.531. The court must inform the parent that, if no technology complying with rule 5.531 is available, the court may proceed without his or her appearance and participation.
+(5) When a parent is removed from the institution under this section, the parent must remain in the constructive custody of the warden, superintendent, or other person in charge of the institution, including the probation department when the parent is a ward in an SYTF.
 
-(7) The presiding judge of the juvenile court in each county should convene representatives of the county welfare department, the sheriff's department, parents' attorneys, and other appropriate entities to develop:
+(Subd (f) amended effective January 1, 2027; adopted effective January 1, 2012.)
 
-(A) Local procedures or protocols to ensure an incarcerated parent's notification of, transportation to, and physical presence at court hearings involving proceedings affecting his or her child as required or authorized by Penal Code section 2625 and this rule unless he or she has knowingly waived the right to be physically present; and
-
-(B) Local procedures or protocols, consistent with (f)(6) and rule 5.531, to facilitate the appearance and participation by videoconference or telephone of an incarcerated parent who has knowingly waived the right to be physically present.
-
-(Subd (f) adopted effective January 1, 2012.)
-
-**(g) Discretionary tribal participation (§§ 224, 306.6, 346, 676, 827, 16001.9) **
+**(g) Discretionary tribal participation (§§ 224, 306.6, 346, 676, 827, 16001.9)**
 
 (1) The tribe of a child may request to participate in a case, using *Request for Tribal Participation *(form ICWA-042). The court should exercise its discretion as follows:
 
@@ -8457,20 +8537,20 @@ The incarcerated parent of a child on behalf of whom a petition under section 30
 
 (Subd (g) adopted effective January 1, 2024.)
 
-Rule 5.530 amended effective January 1, 2024; adopted as rule 1410 effective January 1, 1990; previously amended and renumbered effective January 1, 2007; previously amended effective January 1, 1995, January 1, 1997, January 1, 2001, January 1, 2005, January 1, 2012, and July 1, 2013.
+Rule 5.530 amended effective January 1, 2027; adopted as rule 1410 effective January 1, 1990; previously amended and renumbered effective January 1, 2007; previously amended effective January 1, 1995, January 1, 1997, January 1, 2001, January 1, 2005, January 1, 2012, July 1, 2013, and January 1, 2024.
 
 <a id="rule-5-531"></a>
 #### Rule 5.531. Appearance by telephone (§ 388; Pen. Code § 2625)
 
 Source: https://courts.ca.gov/cms/rules/index/five/rule5_531
 
-**(a) Application **
+**(a) Application**
 
-Subdivisions (b) and (c) of this rule are suspended from January 1, 2022, to January 1, 2027. During that time, the applicable provisions in rule 3.672 or Welfare and Institutions Code sections 224.2(k) or 679.5, and any rules implementing those statutes, govern remote appearances and proceedings in juvenile court. The standards in (b) apply to any appearance or participation in court by telephone, videoconference, or other digital or electronic means authorized by law.
+Subdivisions (b) and (c) of this rule are suspended from January 1, 2022, to January 1, 2032. During that time, the applicable provisions in rule 3.672 or Welfare and Institutions Code sections 224.2(k) or 679.5, and any rules implementing those statutes, govern remote appearances and proceedings in juvenile court. The standards in (b) apply to any appearance or participation in court by telephone, videoconference, or other digital or electronic means authorized by law.
 
-*(Subd (a) amended effective January 1, 2026; previously effective January 1, 2022, and August 4, 2023.)*
+*(Subd (a) amended effective January 1, 2027; previously effective January 1, 2022, August 4, 2023, and January 1, 2026.)*
 
-**(b) Standards for local procedures or protocols **
+**(b) Standards for local procedures or protocols**
 
 Local procedures or protocols must be developed to ensure the fairness and confidentiality of any proceeding in which a party is permitted by statute, rule of court, or judicial discretion to appear by telephone. These procedures or protocols must, at a minimum:
 
@@ -8496,11 +8576,11 @@ Local procedures or protocols must be developed to ensure the fairness and confi
 
 (Subd (b) amended effective January 1, 2021.)
 
-**(c) No independent right **
+**(c) No independent right**
 
 Nothing in this rule confers on any person an independent right to appear by telephone, videoconference, or other electronic means in any proceeding.
 
-*Rule 5.531 amended effective January 1, 2026; adopted effective January 1, 2012; previously amended effective January 1, 2021, January 1, 2022, and August 4, 2023.*
+*Rule 5.531 amended effective January 1, 2027; adopted effective January 1, 2012; previously amended effective January 1, 2021, January 1, 2022, August 4, 2023, and January 1, 2026.*
 
 <a id="rule-5-532"></a>
 #### Rule 5.532. Court reporter; transcripts
@@ -9178,9 +9258,35 @@ Except as authorized under section 828, all others seeking to inspect or obtain 
 
 *(Subd (e) relettered and amended effective January 1, 2026; adopted as subd (f) effective January 1, 1994; previously relettered as subd (g) effective January 1, 2001, as subd (f) effective January 1, 2009 and as subd (f) effective September 1, 2018; previously amended effective January 1, 2007; previously amended and relettered as subd (e) effective January 1, 2018.)*
 
-*Rule 5.552 amended effective January 1, 2026; adopted as rule 1423 effective July 1, 1992; previously amended effective January 1, 1994, July 1, 1995, July 1, 1997, January 1, 2001, January 1, 2004, January 1, 2009, January 1, 2018, January 1, 2019 and, September 1, 2020; previously amended and renumbered effective January 1, 2007.*
+**(f)**** ****Additional requirements for civil attorneys (§ 827(a)(1)(W))**
 
-Rule 5.552 amended effective September 1, 2020; adopted as rule 1423 effective July 1, 1992; previously amended effective January 1, 1994, July 1, 1995, July 1, 1997, January 1, 2001, January 1, 2004, January 1, 2009, January 1, 2018, and January 1, 2019; previously amended and renumbered effective January 1, 2007.
+An attorney representing a party in a civil proceeding filed by, or on behalf of, the person who is the subject of the juvenile case file, in which the defendant is either the child welfare agency, the probation department, or an employee of one of those entities, must take the following steps:
+
+(1) File records under seal
+
+An attorney representing a party other than the subject of the juvenile case file who includes in court filings any information or records from the juvenile case file must also submit a motion under rule 2.551(b) for an order that the submission or pleadings be filed under seal.
+
+(2) Track and ensure the return and destruction of records
+
+Any attorney who provides copies of records from the juvenile case file to a person assisting the attorney in the case must log and retain evidence that all copies of the records, including paper, electronic, or digital copies, are returned to the attorney and destroyed at the end of the civil proceeding by:
+
+(A) Logging:
+
+(i) Who has been granted access,
+
+(ii) Which records have been provided and in what format,
+
+(iii) The date access was granted, and
+
+(iv) The date the records are returned to the attorney;
+
+(B) Retaining the access log in (A) until the records have been destroyed; and
+
+(C) Collecting and destroying all copies of records from the juvenile case file (including the access log), logging the date of destruction, filing proof of the date of destruction with the civil court, and, if a juvenile petition has been filed, with the juvenile court, no later than 60 calendar days from the date of final judgment not subject to further appeal.
+
+(Subd (f) adopted effective January 1, 2027.)
+
+Rule 5.552 amended effective January 1, 2027; adopted as rule 1423 effective July 1, 1992; previously amended effective January 1, 1994, July 1, 1995, July 1, 1997, January 1, 2001, January 1, 2004, January 1, 2009, January 1, 2018, January 1, 2019 and, September 1, 2020, and January 1, 2026; previously amended and renumbered effective January 1, 2007.
 
 <a id="rule-5-553"></a>
 #### Rule 5.553. Procedure for requesting a deceased child’s juvenile dependency case file (§ 827(a)(2))
@@ -10034,43 +10140,49 @@ Rule 5.612 amended effective January 1, 2017; adopted as rule 1426 effective Jan
 
 Source: https://courts.ca.gov/cms/rules/index/five/rule5_613
 
-**(a) Purpose **
+**(a) Purpose**
 
 This rule applies to requests to transfer the county of jurisdiction of a nonminor dependent as allowed by Welfare and Institutions Code section 375. This rule sets forth the procedures that a court is to follow when it seeks to order a transfer of a nonminor dependent and those to be followed by the court receiving the transfer. All other intercounty transfers of juveniles are subject to rules 5.610 and 5.612.
 
-**(b) Transfer-out hearing **
+**(b) Transfer-out hearing**
 
-(1) *Determination of residence-special rule on intercounty transfers (§§ 17.1, 375)*
+(1) *Determination of residence or court with jurisdiction—special rule on intercounty transfers (§§ 17.1, 375)*
 
-(A) For purposes of this rule, the residence of a nonminor dependent who is placed in a planned permanent living arrangement may be either the county in which the court that has jurisdiction over the nonminor is located or the county in which the nonminor has resided continuously for at least one year as a nonminor dependent and the nonminor dependent has expressed his or her intent to remain.
+(A) For purposes of this rule, the residence of a nonminor dependent who is placed in a planned permanent living arrangement may be either the county in which the court that has jurisdiction over the nonminor dependent is located or the county in which the nonminor dependent has resided continuously for at least one year as a nonminor dependent and the nonminor dependent has expressed intent to remain.
 
-(B) If a nonminor dependent's dependency jurisdiction has been resumed, or if transition jurisdiction has been assumed or resumed by the juvenile court that retained general jurisdiction over the nonminor under section 303, the county that the nonminor dependent is residing in may be deemed the county of residence of the nonminor dependent. The court may make this determination if the nonminor has established a continuous physical presence in the county for one year as a nonminor and has expressed his or her intent to remain in that county after the court grants the petition to resume jurisdiction. The period of continuous physical presence includes any period of continuous residence immediately before filing the petition.
+(B) If a nonminor dependent’s dependency jurisdiction has been resumed, or if transition jurisdiction has been assumed or resumed by the juvenile court that retained general jurisdiction over the nonminor under section 303, the county that the nonminor dependent is residing in may be deemed the county of residence of the nonminor dependent. The court may make this determination if the nonminor dependent has established a continuous physical presence in the county for one year as a nonminor dependent and has expressed intent to remain in that county after the court grants the petition to resume jurisdiction. The period of continuous physical presence includes any period of continuous residence immediately before the filing of the petition under section 388(e).
+
+(C) Regardless of the nonminor dependent’s residence, the nonminor dependent may request the transfer of jurisdiction to a new county under section 375(b)(1)(A)(ii).
 
 (2) *Verification of residence*
 
-The residence of a nonminor may be verified by declaration of a social worker or probation officer in the transferring or receiving county.
+The residence of a nonminor dependent may be verified by declaration of a social worker or probation officer in the transferring or receiving county.
 
-(3) *Transfer to county of nonminor's residence (§ 375) *
+(3) *Transfer of nonminor dependent’s residence—physical presence in the county for one year (§ 375(b)(1)(A)(i))*
 
-If the court is resuming dependency jurisdiction or assuming or resuming transition jurisdiction of a nonminor for whom the court has retained general jurisdiction under section 303(b) as a result of a petition filed under section 388(e), after granting the petition, the court may order the transfer of the case to the juvenile court of the county in which the nonminor is living if the nonminor establishes residency in that county as provided in (b)(1) and the court finds that the transfer is in the minor's best interest.
+If* *a nonminor dependent under the dependency or transition jurisdiction of the court is placed in a planned permanent living arrangement in a county other than the county with jurisdiction over the nonminor dependent, the court may transfer the case to the juvenile court of the county in which the nonminor dependent is living if the nonminor establishes residency in that county as provided in (b)(1)(A) of this rule.
 
-(4) *Transfer on change in nonminor's residence (§ 375) *
+(4) *Transfer of nonminor dependent’s residence—request of nonminor dependent (§ 375(b)(1)(A)(ii))*
 
-If a nonminor dependent under the dependency or transition jurisdiction of the court is placed in a planned permanent living arrangement in a county other than the county with jurisdiction over the nonminor, the court may, on an application for modification under rule 5.570, transfer the case to the juvenile court of the county in which the nonminor is living if the nonminor establishes residency in that county as provided in (b)(1).
+(A)* *If a nonminor dependent requests the transfer to a new county, the court may transfer the case to the requested county after the court considers the information in section 375(b)(1)(A)(ii) and the court finds that the transfer is in the nonminor dependent’s best interest.
 
-(5) *Conduct of hearing*
+(B) If the court grants the request, the court must issue the order within 30 court days of the request.
 
-(A) The request for transfer must be made on *Motion for Transfer Out *(form JV-548), which must include all required information.
+(5) Transfer of nonminor’s dependent’s residence—assumption or resumption of jurisdiction (§ 375(b)(2))
 
-(B) After the court determines whether a nonminor has established residency in another county as required in (b)(1), the court must consider whether transfer of the case would be in the nonminor's best interest. The court may not transfer the case unless it determines that the nonminor supports the transfer and that the transfer will protect or further the nonminor's best interest.
+If the court is resuming dependency jurisdiction or assuming or resuming transition jurisdiction of a nonminor for whom the court has retained general jurisdiction under section 303(b) as a result of a petition filed under section 388(e), after granting the petition, the court may order the transfer of the case to the juvenile court of the county in which the nonminor is living if the nonminor establishes residency in that county as provided in (b)(1)(B) of this rule.
 
-(C) If the transfer-out motion is granted, the sending court must set a date certain for the transfer-in hearing in the receiving court, which must be within 10 court days of the transfer-out order. The sending court must state on the record the date, time, and location of the hearing in the receiving court.
+(6) *Conduct of hearing*
 
-(6) *Order of transfer (§ 377)*
+(A) The request for transfer must be made on *Request for Transfer of County for Nonminor Dependent *(form JV-549), which must include all required information.
+
+(B) If the transfer-out motion is granted, the sending court must set a date certain for the transfer-in hearing in the receiving court, which must be within 10 court days of the transfer-out order. The sending court must state on the record the date, time, and location of the hearing in the receiving court.
+
+(7) *Order of transfer (§ 377)*
 
 The order of transfer must be entered on *Juvenile Court Transfer-Out Orders-Nonminor Dependent *(form JV-552), which must include all required information and findings.
 
-(7) *Modification of form JV-552*
+(8) *Modification of form JV-552*
 
 *Juvenile Court Transfer-Out Orders-Nonminor Dependent *(form JV-552) may be modified as follows:
 
@@ -10078,25 +10190,25 @@ The order of transfer must be entered on *Juvenile Court Transfer-Out Orders-Non
 
 (B) The mandatory form must be used by a regional collaboration when transferring a case to a court outside the collaboration or when accepting a transfer from a court outside the collaboration.
 
-(8) *Transmittal of documents (§ 377)*
+(9) *Transmittal of documents (§ 377)*
 
 The clerk of the transferring court must transmit to the clerk of the court of the receiving county no later than five court days from the date of the transfer-out order a certified copy of the entire nonminor file and, at a minimum, all documents associated with the last status review hearing held before the nonminor reached majority, including the court report and all findings and orders. The files may be transferred electronically, if possible. A certified copy of the complete case file is deemed an original.
 
-(9) *Appeal of transfer order (§ 379)*
+(10) *Appeal of transfer order (§ 379)*
 
 The order of transfer may be appealed by the transferring or receiving county, and notice of appeal must be filed in the transferring county, under rule 8.400. Notwithstanding the filing of a notice of appeal, the receiving county must assume jurisdiction of the case on receipt and filing of the order of transfer.
 
-**(c) Transfer-in hearing **
+**(c) Transfer-in hearing**
 
-(1) *Procedure on transfer (§ 378)*
+(1) *Procedure on transfer (§§ 375, 378)*
 
-On receipt and filing of a certified copy of a transfer order, the receiving court must accept jurisdiction of the case. The receiving court may not reject the case. The receiving court must notify the transferring court on receipt and filing of the certified copies of the transfer order and complete case file. The clerk of the receiving court must confirm the transfer-in hearing date scheduled by the sending court and ensure that date is on the receiving court's calendar.
+On receipt and filing of a certified copy of a transfer order, the receiving court is deemed to have jurisdiction over the nonminor dependent within 10 calendar days of the issuance of the order. The receiving court may not reject the case. The receiving court must notify the transferring court on receipt and filing of the certified copies of the transfer order and complete case file. The clerk of the receiving court must confirm the transfer-in hearing date scheduled by the sending court and ensure that date is on the receiving court’s calendar.
 
 (2) *Conduct of hearing*
 
 At the transfer-in hearing, the court must:
 
-(A) Advise the nonminor of the purpose and scope of the hearing; and
+(A) Advise the nonminor dependent of the purpose and scope of the hearing; and
 
 (B) Provide for the appointment of counsel, if appropriate.
 
@@ -10110,9 +10222,11 @@ When an order of transfer is received and filed relating to a nonminor dependent
 
 (5) *Change of circumstances or additional facts (§§ 388, 778)*
 
-If the receiving court believes that a change of circumstances or additional facts indicate that the nonminor does not reside in the receiving county, a transfer-out hearing must be held under this rule and rule 5.570. The court may direct the department of social services or the probation department to seek a modification of orders under section 388 or section 778 and under rule 5.570.
+If the nonminor dependent was transferred under section 17.1 and the receiving court believes that a change of circumstances or additional facts indicate that the nonminor dependent does not reside in the receiving county, a transfer-out hearing must be held under this rule and rule 5.570. The court may direct the department of social services or the probation department to seek a modification of orders under section 388 or section 778 and under rule 5.570.
 
-Rule 5.613 adopted effective January 1, 2017.
+(Subd (c) amended effective January 1, 2027)
+
+Rule 5.613 amended effective January 1, 2027; adopted effective January 1, 2017.
 
 <a id="rule-5-614"></a>
 #### Rule 5.614. Out-of-county placements
@@ -10194,7 +10308,7 @@ Rule 5.614 amended effective January 1, 2020; adopted effective January 1, 2019.
 
 Source: https://courts.ca.gov/cms/rules/index/five/rule5_616
 
-**(a) Applicability of rule (Fam. Code, § 7900 et seq.) **
+**(a) Applicability of rule (Fam. Code, § 7900 et seq.)**
 
 This rule implements the purposes and provisions of the Interstate Compact on the Placement of Children (ICPC, or the compact). California juvenile courts must apply this rule when placing children who are dependents or wards of the juvenile court and for whom placement is indicated in any other state, the District of Columbia, or the U.S. Virgin Islands.
 
@@ -10204,7 +10318,7 @@ This rule implements the purposes and provisions of the Interstate Compact on th
 
 (Subd (a) amended effective January 1, 2013; previously amended effective January 1, 2007.)
 
-**(b) Definitions (Fam. Code, § 7900 et seq.; ICPC Regulations) **
+**(b) Definitions (Fam. Code, § 7900 et seq.; ICPC Regulations)**
 
 (1) "Placement" is defined in article 2(d) of the compact. It includes placements with a relative, as defined in Regulation No. 3, paragraph 4, item 56; a legal guardian of the child; a placement recipient who is not related to the child; or a residential facility or group home as defined in Regulation No. 4.
 
@@ -10232,7 +10346,7 @@ This rule implements the purposes and provisions of the Interstate Compact on th
 
 (Subd (b) amended effective January 1, 2014; previously amended effective January 1, 2007, and January 1, 2013.)
 
-**(c) Compact requirements (Fam. Code, § 7901; ICPC Regulations) **
+**(c) Compact requirements (Fam. Code, § 7901; ICPC Regulations)**
 
 Whenever the juvenile court makes a placement in another jurisdiction included in the compact or reviews a placement plan, the court must adhere to the provisions and regulations of the compact.
 
@@ -10244,7 +10358,7 @@ Whenever the juvenile court makes a placement in another jurisdiction included i
 
 (Subd (c) amended effective January 1, 2014; previously amended effective January 1, 2007, and January 1, 2013.)
 
-**(d) Notice of intention; authorization (Fam. Code, § 7901) **
+**(d) Notice of intention; authorization (Fam. Code, § 7901)**
 
 A sending jurisdiction must provide to the designated receiving jurisdiction written notice of intention to place the child, using Form ICPC-100A: Interstate Compact on the Placement of Children Request.
 
@@ -10254,7 +10368,7 @@ A sending jurisdiction must provide to the designated receiving jurisdiction wri
 
 (Subd (d) amended effective January 1, 2013; previously amended effective January 1, 2007.)
 
-**(e) Placement of delinquent children in institutional care (Fam. Code, §§ 7901, art. 6, and 7908; ICPC Reg. No. 4, § 2) **
+**(e) Placement of delinquent children in institutional care (Fam. Code, §§ 7901, art. 6, and 7908; ICPC Reg. No. 4, § 2)**
 
 A child declared a ward of the court under Welfare and Institutions Code section 602 may be placed in an institution in another jurisdiction under the compact only when:
 
@@ -10266,7 +10380,7 @@ A child declared a ward of the court under Welfare and Institutions Code section
 
 (Subd (e) amended effective January 1, 2014; previously amended effective January 1, 2007, and January 1, 2013.)
 
-**(f) Relocation of Family Units (ICPC Reg. No. 1) **
+**(f) Relocation of Family Units (ICPC Reg. No. 1)**
 
 (1) The ICPC applies to family relocation cases when the child has been placed and continues to live with a family approved by California, the family relocates to another state with the child, and supervision by California is ongoing.
 
@@ -10276,7 +10390,7 @@ A child declared a ward of the court under Welfare and Institutions Code section
 
 (Subd (f) adopted effective January 1, 2013.)
 
-**(g) Placing a Child With an Out-of-State Parent (Fam. Code, §§ 7901, art. 5(b), and 7906; ICPC Reg. No. 2, § 3) **
+**(g) Placing a Child With an Out-of-State Parent (Fam. Code, §§ 7901, art. 5(b), and 7906; ICPC Reg. No. 2, § 3)**
 
 When a child will be placed with his or her parent in another state, compliance with the requirements of the ICPC is not required. However, the court has discretion to take the steps it deems necessary to ensure the child's safety and well-being in that placement. Those steps may include:
 
@@ -10290,7 +10404,7 @@ When a child will be placed with his or her parent in another state, compliance 
 
 (Subd (g) adopted effective January 1, 2013.)
 
-**(h) Expedited placement (ICPC Reg. No. 7) **
+**(h) Expedited placement (ICPC Reg. No. 7)**
 
 When seeking expedited approval of an out-of-state placement of a child with a relative or guardian, a California court may designate a proposed placement as an expedited placement by using procedures described in this section.
 
@@ -10352,7 +10466,7 @@ When seeking expedited approval of an out-of-state placement of a child with a r
 
 (Subd (h) relettered and amended effective January 1, 2013; adopted as subd (f); previously amended effective January 1, 2007.)
 
-**(i) Authority of sending court or agency to place child; timing (ICPC Reg. No. 2, § 8(d), and Reg. No. 4, § 8) **
+**(i) Authority of sending court or agency to place child; timing (ICPC Reg. No. 2, § 8(d), and Reg. No. 4, § 8)**
 
 (1) When the receiving state has approved a placement resource, the sending court has the final authority to determine whether to use the approved placement resource. The sending court may delegate that decision to the sending state child welfare agency or probation department.
 
@@ -10362,7 +10476,7 @@ When seeking expedited approval of an out-of-state placement of a child with a r
 
 (Subd (i) amended effective January 1, 2014; adopted effective January 1, 2013.)
 
-**(j) Ongoing jurisdiction **
+**(j) Ongoing jurisdiction**
 
 If a child is placed in another jurisdiction under the terms of the compact, the sending court must not terminate its jurisdiction until the child is adopted, reaches majority, or is emancipated, or the dependency is terminated with the concurrence of the receiving state authority.
 
@@ -10378,7 +10492,7 @@ Advisory Committee Comment
 
 **Validity of California Placements in Receiving Jurisdictions. **When a California child is placed with an out-of-state parent, and the placement is consistent with California law, the receiving jurisdiction may consider the placement invalid if it does not comply with the law of the receiving jurisdiction. In this situation, the receiving jurisdiction would have no obligation to provide services.
 
-**Regulations and Forms. **The ICPC regulations and forms can be found on the website of the Association of Administrators of the Interstate Compact on the Placement of Children at *http://icpc.aphsa.org*/.
+**Regulations and Forms.** The ICPC regulations and forms can be found on the website of the Association of Administrators of the Interstate Compact on the Placement of Children.
 
 <a id="rule-5-618"></a>
 #### Rule 5.618. Placement in short-term residential therapeutic program (§§ 361.22, 727.12)
@@ -14138,13 +14252,13 @@ Rule 5.726 amended effective January 1, 2019; adopted as rule 1463.1 effective J
 
 Source: https://courts.ca.gov/cms/rules/index/five/rule5_727
 
-**(a) Application of rule **
+**(a) Application of rule**
 
 This rule applies, after termination of parental rights or, in the case of tribal customary adoption, modification of parental rights, to the removal by the Department of Social Services (DSS) or a licensed adoption agency of a dependent child from a prospective adoptive parent or from a caregiver who may meet the criteria for designation as a prospective adoptive parent in section 366.26(n)(1). This rule does not apply if the caregiver requests the child's removal.
 
 (Subd (a) amended effective January 1, 2017; previously amended effective January 1, 2007, and July 1, 2010.)
 
-**(b) Participants to be served with notice **
+**(b) Participants to be served with notice**
 
 Before removing a child from the home of a prospective adoptive parent as defined in section 366.26(n)(1) or from the home of a caregiver who may meet the criteria of a prospective adoptive parent in section 366.26(n)(1), and as soon as possible after a decision is made to remove the child, the agency must notify the following participants of the proposed removal:
 
@@ -14166,13 +14280,13 @@ Before removing a child from the home of a prospective adoptive parent as define
 
 (Subd (b) amended effective January 1, 2019; previously amended effective January 1, 2007, and January 1, 2017.)
 
-**(c) Form of notice **
+**(c) Form of notice**
 
 DSS or the agency must provide notice on *Notice of Intent to Remove Child *(form JV-323). A blank copy of *Objection to Removal *(form JV-325) and *Request for Prospective Adoptive Parent Designation *(form JV-321) must also be provided to all participants listed in (b) except the court.
 
 (Subd (c) amended effective January 1, 2017; previously amended effective January 1, 2007, and January 1, 2008.)
 
-**(d) Service of notice **
+**(d) Service of notice**
 
 DSS or the agency must serve notice of its intent to remove a child as follows:
 
@@ -14180,21 +14294,19 @@ DSS or the agency must serve notice of its intent to remove a child as follows:
 
 (2) If service is by first-class mail, service is completed and time to respond is extended by five calendar days.
 
-(3) If service is made through electronic means, service is completed and time to respond is extended in accordance with Code of Civil Procedure section 1010.6.
+(3) Notice to the child's identified Indian tribe and Indian custodian must comply with the requirements of section 224.2.
 
-(4) Notice to the child's identified Indian tribe and Indian custodian must comply with the requirements of section 224.2.
+(4) *Proof of Notice Under Section 366.26(n) *(form JV-326) must be filed with the court before the hearing on the proposed removal.
 
-(5) *Proof of Notice Under Section 366.26(n) *(form JV-326) must be filed with the court before the hearing on the proposed removal.
+(Subd (d) amended effective January 1, 2027; previously amended effective January 1, 2007, January 1, 2008, January 1, 2011, January 1, 2017, and January 1, 2019.)
 
-(Subd (d) amended effective January 1, 2019; previously amended effective January 1, 2007, January 1, 2008, January 1, 2011, and January 1, 2017.)
-
-**(e) Objection to proposed removal **
+**(e) Objection to proposed removal**
 
 Each participant who receives notice under (b) may object to the proposed removal of the child and may request a hearing.
 
 (1) A request for hearing on the proposed removal must be made on *Objection to Removal *(form JV-325).
 
-(2) A request for hearing on the proposed removal must be made within five court or seven calendar days from the date of notification, whichever is longer. If service of the notification is by mail, time to request a hearing is extended by five calendar days. If service of the notification is by electronic means, time to request a hearing is extended in accordance with Code of Civil Procedure section 1010.6.
+(2) A request for hearing on the proposed removal must be made within five court or seven calendar days from the date of notification, whichever is longer. If service of the notification is by mail, time to request a hearing is extended by five calendar days
 
 (3) The court must set a hearing as follows:
 
@@ -14204,9 +14316,9 @@ Each participant who receives notice under (b) may object to the proposed remova
 
 (C) The matter may be set for hearing more than five court days after the objection is filed if this delay is necessary to allow participation by the child's identified Indian tribe or the child's Indian custodian.
 
-(Subd (e) amended effective January 1, 2019; previously amended effective January 1, 2007, January 1, 2008, and January 1, 2017.)
+(Subd (e) amended effective January 1, 2027; previously amended effective January 1, 2007, January 1, 2008, January 1, 2017, and January 1, 2019.)
 
-**(f) Notice of hearing on proposed removal **
+**(f) Notice of hearing on proposed removal**
 
 After the court has ordered a hearing on a proposed removal, notice of the hearing must be as follows:
 
@@ -14220,21 +14332,21 @@ After the court has ordered a hearing on a proposed removal, notice of the heari
 
 (Subd (f) amended effective January 1, 2019; previously amended effective January 1, 2007, January 1, 2008, and January 1, 2017.)
 
-**(g) Burden of proof **
+**(g) Burden of proof**
 
 At a hearing on an intent to remove the child, the agency intending to remove the child must prove by a preponderance of the evidence that the proposed removal is in the best interest of the child.
 
-**(h) Confidentiality **
+**(h) Confidentiality**
 
 If the telephone or address of the caregiver or the child is confidential, all forms must be kept in the court file under seal. Only the court, the child's attorney, the agency, and the child's CASA volunteer may have access to this information.
 
-**(i) Appeal **
+**(i) Appeal**
 
 If the court order made after a hearing on an intent to remove a child is appealed, the appeal must be brought as a petition for writ review under rules 8.454 and 8.456.
 
 (Subd (i) amended effective January 1, 2017; previously amended effective January 1, 2007.)
 
-Rule 5.727 amended effective January 1, 2019; adopted as rule 1463.3 effective July 1, 2006; previously amended and renumbered effective January 1, 2007; previously amended effective January 1, 2008, July 1, 2010, January 1, 2011, and January 1, 2017.
+Rule 5.727 amended effective January 1, 2027; adopted as rule 1463.3 effective July 1, 2006; previously amended and renumbered effective January 1, 2007; previously amended effective January 1, 2008, July 1, 2010, January 1, 2011, January 1, 2017, and January 1, 2019.
 
 <a id="rule-5-728"></a>
 #### Rule 5.728. Emergency removal (§ 366.26(n))
@@ -14922,13 +15034,13 @@ Notice of the transfer hearing must be given at least five judicial days before 
 
 **(c) Prima facie showing **
 
-On the youth&amp;amp;#39;s motion, the court must determine whether a prima facie showing has been made that the offense alleged is an offense that makes the child youth subject to transfer as set forth in subdivision (a).
+On the motion, the court must determine whether a prima facie showing has been made that the offense alleged is an offense that makes the child youth subject to transfer as set forth in subdivision (a).
 
 (Subd (c) amended effective January 1, 2023; adopted effective May 22, 2017.)
 
 **(d) Time of transfer hearing-rules 5.774, 5.776 **
 
-The transfer of jurisdiction hearing must be held and the court must rule on the request to transfer jurisdiction before the jurisdiction hearing begins. Absent a continuance under rule 5.776 or the youth&amp;amp;#39;s waiver of the statutory time period to commence the jurisdiction hearing, the jurisdiction hearing must begin within the time limits under rule 5.774.
+The transfer of jurisdiction hearing must be held and the court must rule on the request to transfer jurisdiction before the jurisdiction hearing begins. Absent a continuance under rule 5.776 or the waiver of the statutory time period to commence the jurisdiction hearing, the jurisdiction hearing must begin within the time limits under rule 5.774.
 
 (Subd (d) amended effective January 1, 2023; adopted as subd (c); previously amended effective January 1, 2007; previously amended and relettered effective May 22, 2017.)
 
@@ -14964,13 +15076,13 @@ Rule 5.768 amended effective January 1, 2023; adopted as rule 1481 effective Jan
 
 Source: https://courts.ca.gov/cms/rules/index/five/rule5_770
 
-**(a) Burden of proof (§ 707) **
+**(a) Burden of proof (§ 707)**
 
 In a transfer of jurisdiction hearing under section 707, the burden of proving that there should be a transfer of jurisdiction to criminal court jurisdiction is on the petitioner, by clear and convincing evidence.
 
 (Subd (a) amended effective September 1, 2023; previously amended effective January 1, 1996, January 1, 2001, July 1, 2002, and May 22, 2017.)
 
-**(b) Criteria to consider (§ 707) **
+**(b) Criteria to consider (§ 707)**
 
 Following receipt of the probation officer's report and any other relevant evidence, the court may order that the youth be transferred to the jurisdiction of the criminal court if the court finds by clear and convincing evidence each of the following:
 
@@ -14982,23 +15094,23 @@ Following receipt of the probation officer's report and any other relevant evide
 
 Subd (b) amended effective September 1, 2023; adopted as subd (b); previously amended and relettered as subd (c) effective January 1, 1996; previously amended and relettered effective January 1, 2001; previously amended effective January 1, 2007, and May 22, 2017, January 1, 2021, and January 1, 2023.)
 
-**(c) Basis for order of transfer **
+**(c) Basis for order of transfer**
 
 If the court orders a transfer of jurisdiction to the criminal court, the court must recite the basis for its decision in an order entered on the minutes. The court must state on the record the basis for its decision, including how it weighed the evidence and identifying the specific factors on which the court relied to reach its decision. This statement must include the reasons supporting the court's finding that the minor is not amenable to rehabilitation while under the jurisdiction of the juvenile court.
 
 (Subd (c) amended effective September 1, 2023; adopted as subd (c); previously amended and relettered as subd (d) effective January 1, 1996; amended and relettered effective January 1, 2001; previously amended effective July 1, 2002, January 1, 2007, and May 22, 2017.)
 
-**(d) Procedure following findings **
+**(d) Procedure following findings**
 
 (1) If the court finds the youth should be retained within the jurisdiction of the juvenile court, the court must proceed to jurisdiction hearing under rule 5.774.
 
-(2) If the court finds the youth should be transferred to the jurisdiction of the criminal court, the court must make orders under section 707.1 relating to bail and to the appropriate facility for the custody of the youth, or release on own recognizance pending prosecution. The court must set a date for the youth to appear in criminal court and dismiss the petition without prejudice upon the date of that appearance.
+(2) If the court finds the youth should be transferred to the jurisdiction of the criminal court, the court must make orders under section 707.1 relating to bail or release on own recognizance pending prosecution. If the youth remains in custody, they must be housed in a juvenile facility unless moved to an adult facility under Welfare and Institutions Code section 208.5. The court must set a date for the youth to appear in criminal court and dismiss the petition without prejudice upon the date of that appearance.
 
 (3) When the court rules on the request to transfer the youth to the jurisdiction of the criminal court, the court must advise all parties present regarding appellate review of the order as provided in subdivision (g) of this rule. The advisement may be given orally or in writing when the court makes the ruling. The advisement must include the time for filing the notice of appeal or the petition for extraordinary writ as set forth in subdivision (g) of this rule. The court must advise the youth of the right to appeal, of the necessary steps and time for taking an appeal, of the right to the appointment of counsel if the youth is unable to retain counsel, and the right to a stay.
 
-(Subd (d) amended effective January 1, 2023; adopted as subd (d); previously relettered as subd (g) effective January 1, 1996, and as subd (f) effective January 1, 2001; previously amended effective July 1, 2002, and January 1, 2007; previously relettered and amended effective May 22, 2017.)
+(Subd (d) amended effective January 1, 2027; adopted as subd (d); previously relettered as subd (g) effective January 1, 1996, and as subd (f) effective January 1, 2001; previously amended effective July 1, 2002, January 1, 2007, January 1, 2023; previously relettered and amended effective May 22, 2017.)
 
-**(e) Continuance or stay pending review **
+**(e) Continuance or stay pending review**
 
 (1) If the prosecuting attorney informs the court orally or in writing that a review of the court's decision not to transfer jurisdiction to the criminal court will be sought and requests a continuance of the jurisdiction hearing, the court must grant a continuance for not less than two judicial days to allow time within which to obtain a stay of further proceedings from the reviewing judge or appellate court.
 
@@ -15006,13 +15118,13 @@ If the court orders a transfer of jurisdiction to the criminal court, the court 
 
 (Subd (e) amended effective January 1, 2023; adopted as subd (e); previously relettered as subd (h) effective January 1, 1996, and as subd (g) effective January 1, 2001; previously amended effective July 1, 2002, and January 1, 2007; previously relettered and amended effective May 22, 2017.)
 
-**(f) Subsequent role of judicial officer **
+**(f) Subsequent role of judicial officer**
 
 Unless the youth objects, the judicial officer who has conducted a hearing on a motion to transfer jurisdiction may participate in any subsequent contested jurisdiction hearing relating to the same offense.
 
-*(Subd (f) amended effective January 1, 2023; adopted as subd (f); relettered as subd (i) effective January 1, 1996; previously amended and relettered as subd (h) effective January 1, 2001, and as subd (f) effective May 22, 2017.) *
+*(Subd (f) amended effective January 1, 2023; adopted as subd (f); relettered as subd (i) effective January 1, 1996; previously amended and relettered as subd (h) effective January 1, 2001, and as subd (f) effective May 22, 2017.)*
 
-**(g) Review of determination on a motion to transfer jurisdiction to criminal court **
+**(g) Review of determination on a motion to transfer jurisdiction to criminal court**
 
 (1) An order granting a motion to transfer jurisdiction of a youth to the criminal court is an appealable order subject to immediate review. A notice of appeal must be filed within 30 days of the order transferring jurisdiction or 30 days after the referee's order becomes final under rule 5.540(c) or after the denial of an application for rehearing of the referee's decision to transfer jurisdiction of the youth to the criminal court. If a notice of appeal is timely filed, the court must prepare and submit the record to the Court of Appeal within 20 days.
 
@@ -15020,13 +15132,13 @@ Unless the youth objects, the judicial officer who has conducted a hearing on a 
 
 (Subd (g) amended effective January 2, 2023; adopted as subd (g); previously relettered as subd (j) effective January 1, 1996; amended and relettered effective 1, 2001, and as subd (g) effective May 22, 2017; previously amended as subd (i) effective July 1, 2002.)
 
-**(h) Postponement of plea prior to transfer hearing **
+**(h) Postponement of plea prior to transfer hearing**
 
 If a hearing for transfer of jurisdiction has been noticed under section 707, the court must postpone the taking of a plea to the petition until the conclusion of the transfer hearing, and no pleas that may have been entered already may be considered as evidence at the hearing.
 
 (Subd (h) adopted effective May 22, 2017.)
 
-Rule 5.770 amended effective September 1, 2023; adopted as rule 1482 effective January 1, 1991; previously amended effective January 1, 1996, January 1, 2001, July 1, 2002, May 22, 2017, January 1, 2021, and January 1, 2023; previously amended and renumbered effective January 1, 2007.
+Rule 5.770 amended effective January 1, 2027; adopted as rule 1482 effective January 1, 1991; previously amended effective January 1, 1996, January 1, 2001, July 1, 2002, May 22, 2017, January 1, 2021, and January 1, 2023, September 1, 2023; previously amended and renumbered effective January 1, 2007.
 
 Advisory Committee Comment
 
@@ -16610,11 +16722,11 @@ Rule 5.825 amended and renumbered effective January 1, 2007; adopted as rule 149
 
 Source: https://courts.ca.gov/cms/rules/index/five/rule5_830
 
-**(a) Sealing records-former wards **
+**(a) Sealing records-former wards**
 
 (1) A former ward of the court may apply to petition the court to order juvenile records sealed. Determinations under section 781 may be made by the court in any county in which wardship was terminated. A court may seal the records of another court when it determines that it is appropriate to do so, and must make a determination on sealing those records if the case has been transferred to its jurisdiction under rules 5.610 and 5.612.
 
-(2) At the time jurisdiction is terminated or the case is dismissed, the court must provide or instruct the probation department to provide form JV-595-INFO, *How to Ask the Court to Seal Your Records, *and form JV-595, *Request to Seal Juvenile Records*, to the ward if the court does not seal the ward's records under section 786. If the court does seal the ward's records under section 786, the court must provide or instruct the probation department to provide form JV-596-INFO, *Sealing of Records for Satisfactory Completion of Probation, *and a copy of the sealing order as provided in rule 5.840.
+(2) At the time jurisdiction is terminated or the case is dismissed, the court must provide or instruct the probation department to provide form JV-595 INFO, *How to Ask the Court to Seal Your Records*, and form JV-595, *Request to Seal Juvenile Records*, to the ward if the court does not seal the ward’s records under section 786 or 788. If the court does seal the ward’s records under section 786 or 788, the court must provide or instruct the probation department to provide form JV-596-INFO, *Sealing of Records After Completion of Probation*, and a copy of the sealing order as provided in rule 5.840.
 
 (3) *Application-submission*
 
@@ -16622,7 +16734,7 @@ Source: https://courts.ca.gov/cms/rules/index/five/rule5_830
 
 (B) The application for a petition to seal juvenile records may be submitted on form JV-595, *Request to Seal Juvenile Records, *or on another form that includes all required information.
 
-(4) *Investigation *
+(4) *Investigation*
 
 If the applicant is at least 18 years of age, or if it has been at least five years since the applicant's probation was last terminated or since the applicant was cited to appear before a probation officer or was taken before a probation officer under section 626 or before any officer of a law enforcement agency, the probation officer must do all of the following:
 
@@ -16644,27 +16756,27 @@ If the applicant is at least 18 years of age, or if it has been at least five ye
 
 (6) If the petition is granted, the court must order the sealing of all records described in section 781 using form JV-590, *Order to Seal Juvenile Records-Welfare and Institutions Code Section 781*, or a similar form. The order must apply in the county of the court hearing the petition and in all other counties in which there are juvenile records concerning the petitioner. If the court determines that sealing the records of another court for a petition that has not been transferred is inappropriate, it must inform the petitioner that a petition to seal those records can be filed in the county where the other court is located.
 
-(Subd (a) amended effective July 1, 2016; previously amended effective January 1, 2007.)
+(Subd (a) amended effective January 1, 2027; previously amended effective January 1, 2007; and July 1, 2016.)
 
-**(b) Sealing-nonwards **
+**(b) Sealing-nonwards**
 
 (1) For all other persons described in section 781, application may be submitted to the probation department in any county in which there is a juvenile record concerning the petitioner, and the procedures of (a) must be followed.
 
 (2) When jurisdiction is terminated or the case is closed, the probation department must provide the following forms to individuals described under section 781(h)(1)(A) and (B):
 
-(A) If the individual's records have not been sealed under section 786, form JV-595-INFO, *How to Ask the Court to Seal Your Records, *and form JV-595, *Request to Seal Juvenile Records; *or
+(A) If the individual’s records have not been sealed under section 786 or 788, form JV-595-INFO, *How to Ask the Court to Seal Your Records*, and form JV-595, *Request to Seal Juvenile Records;* or
 
-(B) If the individual's records have been sealed under section 786, form JV-596-INFO, *Sealing of Records for Satisfactory Completion of Probation, *and a copy of the sealing order.
+(B) If the individual’s records have been sealed under section 786 or 788, form JV-596-INFO, *Sealing of Records After Completion of Probation*, and a copy of the sealing order.
 
-(Subd (b) amended effective July 1, 2016; previously amended effective January 1, 2007.)
+(Subd (b) amended effective January 1, 2027; previously amended effective January 1, 2007, and July 16, 2016.)
 
-**(c) Destruction of records **
+**(c) Destruction of records**
 
 All records sealed must be destroyed according to section 781(d).
 
 (Subd (c) amended effective January 1, 2007.)
 
-**(d) Distribution of order **
+**(d) Distribution of order**
 
 The clerk of the issuing court must:
 
@@ -16674,13 +16786,13 @@ The clerk of the issuing court must:
 
 (Subd (d) amended effective January 1, 2007.)
 
-**(e) Deadline for sealing **
+**(e) Deadline for sealing**
 
 Each agency and official notified must immediately seal all records as ordered.
 
 (Subd (e) amended effective January 1, 2007.)
 
-Rule 5.830 amended effective July 1, 2016; adopted as rule 1499 effective January 1, 1991; previously renumbered as rule 1497 effective January 1, 1999; previously amended and renumbered as rule 5.830 effective January 1, 2007.
+Rule 5.830 amended effective January 1, 2027; adopted as rule 1499 effective January 1, 1991; previously renumbered as rule 1497 effective January 1, 1999; previously amended and renumbered as rule 5.830 effective January 1, 2007; previously amended effective July 1, 2016.
 
 Advisory Committee Comment
 
@@ -16691,37 +16803,39 @@ This rule is intended to describe the legal process by which a person may apply 
 
 Source: https://courts.ca.gov/cms/rules/index/five/rule5_840
 
-**Rule 5.840. Dismissal of petition and sealing of records (§ 786) **
+**Rule 5.840. Dismissal of petition and sealing of records (§ 786)**
 
-**(a) Applicability **
+**(a) Applicability**
 
 This rule states the procedures to dismiss and seal the records of minors who are subject to section 786.
 
-**(b) Dismissal of petition **
+**(b) Dismissal of petition**
 
 If the court finds that a minor subject to this rule has satisfactorily completed his or her informal or formal probation supervision, the court must order the petition dismissed. The court must not dismiss a petition if it was sustained based on the commission of an offense listed in subdivision (b) of section 707 when the minor was 14 or older unless the finding on that offense has been dismissed or was reduced to a misdemeanor or an offense not listed in subdivision (b) of section 707. The court may also dismiss prior petitions filed or sustained against the minor if they appear to the satisfaction of the court to meet the sealing and dismissal criteria in section 786. An unfulfilled order, condition, or restitution or an unpaid restitution fee must not be deemed to constitute unsatisfactory completion of probation supervision. The court may not extend the period of supervision or probation solely for the purpose of deferring or delaying eligibility for dismissal and sealing under section 786.
 
-*(Subd (b) amended effective September 1, 2018.) *
+*(Subd (b) amended effective September 1, 2018.)*
 
-**(c) Sealing of records **
+**(c) Sealing of records**
 
 For any petition dismissed by the court under section 786, including any petition dismissed before adjudication, the court must also order sealed all records in the custody of the court, law enforcement agencies, the probation department, and the Department of Justice pertaining to those dismissed petition(s) using form JV-596*, Dismissal and Sealing of Records—Welfare and Institutions Code Section 786, *or a similar form. The court may also seal records pertaining to these cases in the custody of other public agencies upon a request by an individual who is eligible to have records sealed under section 786, if the court determines that sealing the additional record(s) will promote the successful reentry and rehabilitation of the individual. The prosecuting attorney, probation officer, and court must have access to these records as specifically provided in section 786. Access to the records for research purposes must be provided as required in section 787.
 
-*(Subd (c) amended effective September 1, 2018.) *
+*(Subd (c) amended effective September 1, 2018.)*
 
-**(d) Destruction of records **
+**(d) Destruction of records**
 
 The court must specify in its order the date by which all sealed records must be destroyed. For court records this date may be no earlier than the date the subject of the order attains age 21 and no later than the end of the time frame set forth in section 781(d). For all other records, the date may be no earlier than the date the subject of the order attains age 18, and no later than the time frame set forth in section 781(d) unless that time frame expires prior to the date the subject attains 18 years of age.
 
-**(e) Distribution of order **
+**(e) Distribution of order**
 
-The clerk of the issuing court must send a copy of the order to each agency and official listed in the order and provide a copy of the order to the individual whose records have been sealed and his or her attorney. The court shall also provide or instruct the probation department to provide the individual with form JV-596-INFO, *Sealing of Records for Satisfactory Completion of Probation*.
+The clerk of the issuing court must send a copy of the order to each agency and official listed in the order and provide a copy of the order to the individual whose records have been sealed and the individual’s attorney. The court shall must also provide or instruct the probation department to provide the individual with form JV-596-INFO, *Sealing of Records After Completion of* *Probation*.
 
-**(f) Deadline for sealing **
+(Subd (e) amended effective January 1, 2027.)
+
+**(f) Deadline for sealing**
 
 Each agency, individual, and official notified must immediately seal all records as ordered and advise the court that its sealing order has been completed using form JV-591*, Acknowledgment of Juvenile Record Sealed, *or another means.
 
-Rule 5.840 amended effective September 1, 2018; adopted effective July 1, 2016.
+Rule 5.840 amended effective January1, 2027; adopted effective July 1, 2016; previously amended effective September 1, 2018.
 
 <a id="rule-5-850"></a>
 #### Rule 5.850. Sealing of records by probation in diversion cases (§ 786.5)
@@ -16751,15 +16865,17 @@ Rule 5.850 adopted effective September 1, 2018.
 
 Source: https://courts.ca.gov/cms/rules/index/five/rule5_860
 
-**(a) Applicability **
+**(a) Applicability**
 
-This rule applies when a prosecuting attorney is seeking to access, inspect, utilize, or disclose a record that has been sealed by the court under sections 781, 786, or 793, or Penal Code section 851.7, and the attorney has reason to believe that access to the record is necessary to meet the attorney's statutory or constitutional obligation to disclose favorable or exculpatory evidence to a defendant in a criminal case.
+This rule applies when a prosecuting attorney is seeking to access, inspect, utilize, or disclose a record that has been sealed by the court under sections 781, 786, 788, or 793, or Penal Code section 851.7, and the attorney has reason to believe that access to the record is necessary to meet the attorney’s statutory or constitutional obligation to disclose favorable or exculpatory evidence to a defendant in a criminal case
 
-**(b) Contents of the request **
+(Subd (a) amended effective January 1, 2027.)
+
+**(b) Contents of the request**
 
 Any request filed with the juvenile court under this rule must include the prosecuting attorney's rationale for believing that access to the information in the record may be necessary to meet the disclosure obligation and the date by which the records are needed. The date must allow for sufficient time to meet the notice and hearing requirements of this rule. Form JV-592, *Prosecutor Request for Access to Sealed Juvenile Case File, *may be used for this purpose.
 
-**(c) Notice and opportunity to respond **
+**(c) Notice and opportunity to respond**
 
 (1) *Notice requirements *
 
@@ -16773,28 +16889,28 @@ Any request filed with the juvenile court under this rule must include the prose
 
 (B) If a response is filed no more than 10 days after the date the notice was issued and an appearance is requested, the clerk of the court must set a hearing and provide notice of the hearing to the person with the sealed record, the attorney of record for that person, and the prosecuting attorney who filed the request.
 
-**(d) Juvenile court review and order **
+**(d) Juvenile court review and order**
 
 The court must review the case file and records that have been referenced by the prosecuting attorney's request as well as any response provided as set forth in subdivision (c)(2). The court must approve the request, in whole or in part, if it determines that access to a specific sealed record or portion of a sealed record is necessary to enable the prosecuting attorney to comply with the disclosure obligation. If the court approves the request, the order must include appropriate limits on the access, inspection, utilization, and disclosure of the sealed record information in order to protect the confidentiality of the person whose sealed record is at issue. Such limits may include protective orders to accompany authorized disclosure, discovery, or access, including an order that the prosecuting attorney first submit the records to be disclosed to the court for its review and possible redaction to protect confidentiality. The court must make its initial order within 21 court days of when the request is filed, unless an appearance has been requested under subdivision (c)(2), in which case the court must act within five court days of the date set for the appearance.
 
-Rule 5.860 adopted effective January 1, 2021.
+Rule 5.860 amended effective January 1, 2027; adopted effective January 1, 2021.
 
 Title 5, Family and Juvenile Rules-Division 3, Juvenile rules-Chapter 14, Nonminor Dependent; adopted effective January 1, 2012.
 
 ### Chapter 14. Nonminor Dependent
 
 <a id="rule-5-900"></a>
-#### Rule 5.900. Nonminor dependent-preliminary provisions (§§ 224.1(b), 295, 303, 366, 366.3, 388, 391, 607(a))
+#### Rule 5.900. Nonminor dependent— preliminary provisions (§§ 224.1(b), 295, 303, 349, 366, 366.3, 388, 391, 607(a))
 
 Source: https://courts.ca.gov/cms/rules/index/five/rule5_900
 
-**(a) Applicability **
+**(a) Applicability**
 
 (1) The provisions of this chapter apply to nonminor dependents as defined in section 11400(v).
 
 (2) Nothing in the Welfare and Institutions Code or in the California Rules of Court restricts the ability of the juvenile court to maintain dependency jurisdiction or delinquency jurisdiction over a person, 18 years of age and older, who does not meet the eligibility requirements for status as a nonminor dependent and to proceed as to that person under the relevant sections of the Welfare and Institutions Code and California Rules of Court.
 
-**(b) Purpose **
+**(b) Purpose**
 
 (1) Maintaining juvenile court jurisdiction under sections 300 or 450 over a person as a nonminor dependent is the result of a consensual agreement between the person and child welfare services agency or the probation department for a voluntary placement in a supervised setting and includes the agreement between the social worker or probation officer and the person to work together to implement the mutually developed supervised placement agreement or reentry agreement.
 
@@ -16802,7 +16918,7 @@ Source: https://courts.ca.gov/cms/rules/index/five/rule5_900
 
 (Subd (b) amended effective January 1, 2014.)
 
-**(c) Legal status **
+**(c) Legal status**
 
 (1) Nothing in the Welfare and Institutions Code, including sections 340, 366.2, and 369.5, or in the California Rules of Court provides legal custody of a nonminor dependent to the child welfare services agency or the probation department or abrogates any right the nonminor dependent, as a person who has attained 18 years of age, may have as an adult under California law.
 
@@ -16810,17 +16926,23 @@ Source: https://courts.ca.gov/cms/rules/index/five/rule5_900
 
 (Subd (c) amended effective January 1, 2014.)
 
-**(d) Conduct of hearings **
+**(d) Conduct of hearings**
 
 (1) All hearings involving a person who is a nonminor dependent must be conducted in a manner that respects the person's legal status as an adult.
 
 (2) Unless there is a contested issue of fact or law, the hearings must be informal and nonadversarial and all parties must work collaboratively with the nonminor dependent as he or she moves toward the achievement of his or her Transitional Independent Living Case Plan goals.
 
-(3) The nonminor dependent may designate his or her attorney to appear on his or her behalf at a hearing under this chapter.
+(3) The nonminor dependent may designate an attorney of their own choice to appear on their behalf at a hearing under this chapter.
 
-**(e) Telephone appearance **
+(4) If the nonminor dependent is present at the hearing, the court must comply with subdivision (c) of section 349 of the Welfare and Institutions Code.
 
-Paragraph (1) below is suspended from January 1, 2022, to January 1, 2027. During that period, the juvenile dependency provisions in rule 3.672 apply in its place.
+(5) If a nonminor dependent is not present at the hearing, the court must comply with subdivision (d) of section 349 of the Welfare and Institutions Code.
+
+(Subd (d) amended effective January 1, 2027.)
+
+**(e) Telephone appearance**
+
+Paragraph (1) below is suspended from January 1, 2022, to January 1, 2032. During that period, the juvenile dependency provisions in rule 3.672 apply in its place.
 
 (1) The person who is the subject of the hearing may appear, at his or her request, by telephone at a hearing to terminate juvenile court jurisdiction held under rule 5.555, a status review hearing under rule 5.903, or a hearing on a request to have juvenile court jurisdiction resumed held under rule 5.906. Rule 5.531 applies to telephone appearances under this paragraph.
 
@@ -16828,19 +16950,19 @@ Paragraph (1) below is suspended from January 1, 2022, to January 1, 2027. Durin
 
 (3) The telephone appearance must be permitted at no cost to the nonminor dependent or the person requesting to return juvenile court jurisdiction and foster care.
 
-*(Subd (e) amended effective January 1, 2026; previously amended effective January 1, 2022, and August 4, 2023.)*
+*(Subd (e) amended effective January 1, 2027; previously amended effective January 1, 2022, August 4, 2023, and January 1, 2026.)*
 
-**(f) Separate court file **
+**(f) Separate court file**
 
 The clerk of the superior court must open a separate court file for nonminor dependents under the dependency, delinquency, or transition jurisdiction of the court that ensures the confidentiality of the nonminor dependent and allows access only to those listed in section 362.5.
 
 (Subd (f) adopted effective January 1, 2014.)
 
-*Rule 5.900 amended effective January 1, 2026; adopted effective January 1, 2012; previously amended effective January 1, 2014, January 1, 2022, and August 4, 2023.*
+*Rule 5.900 amended effective January 1, 2027; adopted effective January 1, 2012; previously amended effective January 1, 2014, January 1, 2022, August 4, 2023, and January 1, 2026.*
 
 Advisory Committee Comment
 
-A nonminor is entitled to be represented by an attorney of his or her choice rather than by a court-appointed attorney in proceedings under this chapter and under rule 5.555. (See Welf. & Inst. Code, § 349(b); *In re Akkiko M. *(1985) 163 Cal.App.3d 525.) Any fees for an attorney retained by the nonminor are the nonminor's responsibility.
+A nonminor is entitled to be represented by an attorney of their choice rather than by a court-appointed attorney in proceedings under this chapter and under rule 5.555. (See Welf. & Inst. Code, § 349(b); *In re Akkiko M*. (1985) 163 Cal.App.3d 525.) Any fees for an attorney retained by the nonminor are the nonminor’s responsibility.
 
 <a id="rule-5-903"></a>
 #### Rule 5.903. Nonminor dependent status review hearing (§§ 224.1(b), 295, 366.1, 366.3, 366.31)

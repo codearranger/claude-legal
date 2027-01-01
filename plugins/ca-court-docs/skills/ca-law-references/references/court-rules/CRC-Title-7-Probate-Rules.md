@@ -2,7 +2,7 @@
 
 - Citation: Cal. Rules of Court, Probate Rules
 - Source: https://courts.ca.gov/cms/rules/index/seven
-- Pulled: 2026-05-14
+- Pulled: 2027-01-01
 - Rules: 115
 
 > Verbatim rule text scraped from courts.ca.gov.
@@ -125,7 +125,7 @@
   - [Rule 7.1020 — Special Immigrant Juvenile Findings in Guardianship Proceedings](#rule-7-1020)
 - *Chapter 22. Conservatorships*
   - [Rule 7.1050 — Conservator forms](#rule-7-1050)
-  - [Rule 7.1051 — Acknowledgment of receipt of Duties of Conservator](#rule-7-1051)
+  - [Rule 7.1051 — Conservator’s acknowledgment of receipt of Duties of Conservator information (Prob. Code, § 1834)](#rule-7-1051)
   - [Rule 7.1052 — Termination of conservatorship [Repealed]](#rule-7-1052)
   - [Rule 7.1053 — Service of final account of removed or resigned conservator [Repealed]](#rule-7-1053)
   - [Rule 7.1054 — Service of final account after termination of conservatorship [Repealed]](#rule-7-1054)
@@ -152,11 +152,11 @@
   - [Rule 7.2205 — Definitions](#rule-7-2205)
   - [Rule 7.2210 — General provisions](#rule-7-2210)
 
-**Article 2. Commencement of Proceedings**
+**Article 2. Beginning of Proceedings**
 
-  - [Rule 7.2221 — Papers to be filed (§ 5975)](#rule-7-2221)
+  - [Rule 7.2221 — Papers to be filed (§ 5975, 5978)](#rule-7-2221)
   - [Rule 7.2223 — Venue and transfer (§ 5973)](#rule-7-2223)
-  - [Rule 7.2225 — Persons who may file petition (§§ 5974, 5978)](#rule-7-2225)
+  - [Rule 7.2225 — Persons who may file petition (§§ 5974, 5978) [Repealed]](#rule-7-2225)
   - [Rule 7.2230 — Counsel for respondent (§§ 5976(c), 5977(a)(3)(A), (a)(5)(C) & (b)(1))](#rule-7-2230)
 
 **Article 3. Notice and Joinder**
@@ -250,99 +250,133 @@ Rule 7.4 renumbered effective January 1, 2007; adopted as rule 7.3 effective Jan
 
 Source: https://courts.ca.gov/cms/rules/index/seven/rule7_5
 
-**(a) Scope of rule **
+**(a) Scope of rule**
 
-This rule governs initial fee waivers, as defined in rule 3.50(b), that are requested by petitioners for the appointment of fiduciaries, or by fiduciaries after their appointment, in decedents' estates, conservatorships, and guardianships under the Probate Code. The rule also governs initial fee waivers in other civil actions or proceedings in which conservators or guardians are parties representing the interests of their conservatees or wards.
+(1) This rule governs a request for an initial fee waiver by:
 
-**(b) Court fee waiver requested by a petitioner for the appointment of a conservator or guardian of the person, estate, or person and estate of a conservatee or ward **
+(A) A person who files a petition for appointment of a personal representative in a decedent’s estate proceeding, a guardian in a guardianship proceeding, or a conservator in a conservatorship proceeding;
 
-A petitioner for the appointment of a conservator or guardian of the person, estate, or person and estate of a conservatee or ward must base an application for an initial fee waiver on the personal financial condition of the proposed conservatee or ward.
+(B) An appointed personal representative who files a pleading or other paper in a decedent’s estate proceeding; and
 
-**(c) Court fee waiver requested by a petitioner for the appointment of a personal representative of a decedent's estate **
+(C) An appointed guardian or conservator who files a pleading in a proceeding in which they represent the interests of the ward or conservatee.
 
-A petitioner for the appointment of a personal representative of a decedent's estate must base an application for an initial fee waiver on the petitioner's personal financial condition.
+(2) If multiple petitioners file a joint petition for appointment of a guardian or conservator of the same ward or conservatee, they may also file a joint request for an initial fee waiver in the same proceeding.
 
-**(d) Effect of appointment of a personal representative of a decedent's estate on a court fee waiver **
+(Subd (a) amended effective January 1, 2027.)
 
-The appointment of a personal representative of a decedent's estate may be a change of financial condition for fee waiver purposes under Government Code section 68636 in accordance with the following:
+**(b) ****Fee waiver requested by ****a**** petitioner for ****the**** appointment of ****a**** conservator or guardian**
 
-(1) If the successful petitioner is an appointed personal representative:
+(1) A The court will base the determination of an application for an initial fee waiver by a petitioner for appointment of a conservator or guardian on the financial condition of the proposed conservatee or ward.
 
-(A) The petitioner's continued eligibility for an initial fee waiver must be based on the combined financial condition of the petitioner and the decedent's estate.
+(2) The financial condition of the conservatee or ward for purposes of this rule includes:
 
-(B) Upon marshaling or collecting assets of the decedent's estate following the petitioner's appointment and qualification as personal representative, the petitioner must notify the court of a change in financial condition under Government Code section 68636(a) that may affect his or her ability to pay all or a portion of the waived court fees and costs.
+(A) The financial condition—to the extent known to or reasonably ascertainable by the conservator or guardian or petitioner for a conservator’s or guardian’s appointment—of any person who has a legal duty to support the conservatee or ward, including a spouse, registered domestic partner, or parent, subject to the following limits.
 
-(C) The court may make a preliminary determination under Government Code section 68636(b) that the petitioner's appointment as fiduciary is a change of financial condition that makes the petitioner no longer eligible for an initial fee waiver based, in whole or in part, on the estimates of estate value and income contained in the petitioner's *Petition for Probate*. In that event, the court must give notice and conduct the hearing required by section 68636(b).
+(i) A divorced spouse’s or divorced registered domestic partner’s legal duty to support a conservatee under this subparagraph is limited to the amount of support ordered by a court.
 
-(2) If the successful petitioner is not an appointed personal representative:
+(ii) If a court has ordered one or both parents to pay for the ward’s support, the legal duty of the parent or parents subject to the order is limited to the amount ordered.
 
-(A) An initial fee waiver for that petitioner continues in effect according to its terms for subsequent fees incurred by that petitioner in the proceeding solely in his or her individual capacity.
+(iii) Consideration of the effect of a support order on a conservatee’s or ward’s financial condition is subject to Government Code section 68637(d)–(e).
 
-(B) The appointed personal representative may apply for an initial fee waiver. The application must be based on the combined financial condition of the personal representative and the decedent's estate.
-
-**(e) Financial condition of the conservatee or ward **
-
-(1) The financial condition of the conservatee or ward for purposes of this rule includes:
-
-(A) The financial condition-to the extent of the information known or reasonably available to the conservator or guardian, or the petitioner for the conservator's or guardian's appointment, upon reasonable inquiry-of any person who has a duty to support the conservatee or ward, including a spouse, registered domestic partner, or parent. A divorced spouse's or divorced registered domestic partner's duty to support a conservatee and a parent's duty to support a ward under this subparagraph is limited to the amount of support ordered by a court. Consideration of a support order as an element of the conservatee's or ward's financial condition under this rule is subject to the provisions of Government Code sections 68637(d) and (e), concerning the likelihood that the obligated person will pay all or any portion of the support ordered by the court;
-
-(B) A conservatee's interest in community property that is outside the conservatorship estate and under the management or control of the conservatee's spouse or registered domestic partner; and
+(B) A conservatee’s interest in community property that is outside the conservatorship estate and under the management or control of the conservatee’s spouse or registered domestic partner.
 
 (C) The right to receive support, income, or other distributions from a trust or under a contract.
 
-(2) Following the appointment of a conservator or guardian and the grant of an initial fee waiver based on the financial condition of the conservatee or ward, the conservator or guardian is the "person who received the initial fee waiver" for purposes of Government Code section 68636(a), whether or not he or she was the successful applicant for the initial waiver. The conservator or guardian must report to the court any changes in the financial condition of the conservatee or ward that affects his or her ability to pay all or a portion of the court fees and costs that were initially waived, including any changes in the financial condition of the persons or property mentioned in subparagraphs (1)(A) and (1)(B) of this subdivision of which the conservator or guardian becomes aware after reasonable investigation.
+(3) Following appointment of a conservator or guardian and the grant of an initial fee waiver, the conservator or guardian is the “person who received the initial fee waiver” for purposes of Government Code section 68636(a) even if the conservator or guardian was not the petitioner for the initial waiver.
 
-**(f) Additional discretionary factors in the financial condition or circumstances of a decedent's, conservatee's, or ward's estate **
+(4) The appointed conservator or guardian must report to the court any change in the financial condition of the conservatee or ward that improves the ability to pay all or a portion of the fees and costs that were initially waived, including any changes to the financial condition of the persons or property mentioned in subparagraphs (A) and (B) of paragraph (2) of this subdivision, of which the conservator or guardian becomes aware after reasonable investigation.
 
-(1) The financial condition of the decedent's, conservatee's, or ward's estate for purposes of this rule may, in the court's discretion, include consideration of:
+(Subd (b) amended effective January 1, 2027.)
 
-(A) The estate's liquidity;
+**(c) ****Fee waiver requested by ****a**** petitioner for ****the**** appointment of ****a**** personal representative of a decedent’s estate**
 
-(B) Whether estate property or income is necessary for the support of a person entitled to a family allowance from the estate of a decedent, the conservatee or a person entitled to support from the conservatee, or the ward; or
+The court will base the determination of an application for an initial fee waiver by a petitioner for appointment of a personal representative of a decedent’s estate on the petitioner’s own financial condition.
 
-(C) Whether property in a decedent's estate is specifically devised.
+(Subd (c) amended effective January 1, 2027.).
 
-(2) If property of the estate is eliminated from consideration for initial court fee waiver purposes because of one or more of the factors listed in (1), the court may determine that the estate can pay a portion of court fees, can pay court fees over time, or can pay court fees at a later time, under an equitable arrangement within the meaning of Government Code sections 68632(c) and 68634(e)(5). An equitable arrangement under this paragraph may include establishment of a lien for initially waived court fees against property distributable from a decedent's estate or payable to the conservatee or ward or other successor in interest at the termination of a conservatorship or guardianship.
+**(d) Effect of appointment of ****a**** personal representative of a decedent’s estate on ****a court**** eligibility for initial fee waiver**
 
-**(g) Payment of previously waived court fees by a decedent's estate **
+The appointment of a personal representative of a decedent’s estate may be a change of financial condition affecting a petitioner’s eligibility for an initial fee waiver under Government Code section 68636.
 
-If the financial condition of a decedent's estate is a change of financial condition of a fee waiver applicant under this rule that results in withdrawal of a previously granted initial waiver of fees in favor of a petitioner for the appointment of a personal representative, the estate must pay to the court, as an allowable expense of administration, the fees and costs previously waived.
+(1) If the petitioner is appointed as personal representative:
 
-**(h) Termination or modification of previously granted initial fee waivers **
+(A) The petitioner’s continued eligibility for a fee waiver is based on the combined financial condition of the petitioner and the decedent’s estate.
+
+(B) Upon marshaling or collecting assets of the decedent’s estate following the petitioner’s appointment and qualification as personal representative, the petitioner must notify the court of a change in financial condition under Government Code section 68636(a) that may affect the petitioner’s ability to pay all or a portion of the waived fees and costs.
+
+(C) The court may make a preliminary determination under Government Code section 68636(b) that the petitioner’s appointment as personal representative is a change of financial condition that makes the petitioner no longer eligible for an initial fee waiver based, in whole or in part, on the estimates of estate value and income contained in the petitioner’s *Petition for Probate*. In that event, the court must give notice and conduct the hearing required by section 68636(b).
+
+(D) If the court withdraws an initial fee waiver under Government Code section 68636, the petitioner must pay the previously waived fees and costs. The petitioner may recover the fees and costs paid to the court as an allowable expense of estate administration.
+
+(2) If someone other than the petitioner is appointed as personal representative:
+
+(A) An initial fee waiver for the unappointed petitioner remains in effect according to its terms for subsequent fees incurred by that petitioner in the proceeding solely in their individual capacity.
+
+(B) The appointed personal representative may apply for an initial fee waiver. The personal representative’s eligibility for a waiver is based on the combined financial condition of the personal representative and the decedent’s estate.
+
+(Subd (d) amended effective January 1, 2027.)
+
+**(e)**** ****Additional factors ****in the**** that may affect financial condition ****or circumstances**** of ****a**** decedent’s, conservatee’s, or ward’s estate **
+
+(1) The court may also consider the following factors in determining whether the financial condition of the estate warrants granting a petitioner or an appointed personal representative, guardian, or conservator an initial fee waiver under Government Code section 68632(c) or (d).
+
+(A) The liquidity of any estate to be managed by the appointed fiduciary;
+
+(B) Whether estate property or income is would normally pay for the basic needs of:
+
+(i) A person entitled to a family allowance from the estate of a the decedent,;
+
+(ii) The conservatee or a person entitled to support from the estate of the conservatee,; or
+
+(iii) The ward; or
+
+(C) Whether property in a decedent’s estate is specifically devised.
+
+(2) An equitable arrangement under Government Code sections 68632(c) and 68634(e)(5) may include establishment of a lien against property distributable from a decedent’s estate or property payable to a conservatee or ward or other successor in interest at the termination of a conservatorship or guardianship.
+
+(Subd (e) relettered and amended effective January 1, 2027; adopted as subd (f).)
+
+**(f)**** ****Termination or modification of initial fee waivers**
 
 (1) *Conservatorships and guardianships of the estate or person and estate*
 
-Upon establishment of a conservatorship or guardianship of the estate or person and estate, the court may collect all or a portion of court fees previously waived from the estate of the conservatee or ward if the court finds that the estate has the ability to pay the fees, or a portion thereof, immediately, over a period of time, or under some other equitable agreement, without using moneys that normally would pay for the common necessaries of life for the conservatee or ward and his or her family. The court must comply with the notice and hearing requirements of the second paragraph of Government Code section 68634(e)(5) to make the findings authorized in this paragraph.
+Appointment of a conservator or guardian of the estate or the person and estate may be a change in financial condition that affects the ability to pay all or a portion of initially waived fees or costs that triggers the application of Government Code section 68636.
 
 (2) *Conservatorships and guardianships of the person*
 
-In a conservatorship or guardianship of the person, if the court seeks to reconsider or modify a court fee waiver previously granted based on collection, application, or consideration of support, assets, or income described in (e), it must proceed as provided in Government Code section 68636 and comply with the notice and hearing requirements of the second paragraph of Government Code section 68634(e)(5), including notice to the conservator or guardian, any support obligor, and any person in possession of the assets or income. The conservator or guardian must appear at the hearing on behalf of the conservatee or ward, and the court may also appoint counsel for the conservatee or ward under Probate Code section 1470.
+If the court obtains information that gives it a reason to reconsider an initial fee waiver in a guardianship or conservatorship of the person but not of the estate, it must proceed as provided in Government Code section 68636, giving notice to the conservator or guardian, any support obligor, and any person in possession of the assets or income described in (b)(2). The conservator or guardian must appear at the hearing.
 
-**(i) Civil actions in which a conservator or guardian is a party representing the interests of a conservatee or ward **
+(Subd (f) relettered and amended effective January 1, 2027; adopted as subd (h).)
 
-In a civil action in which a conservator or guardian is a party representing the interests of a conservatee or ward against another party or parties, for purposes of Government Code sections 68631.5, 68636, and 68637:
+**(g)**** ****Actions or proceedings in which a conservator or guardian represents the interests of a conservatee or ward**
 
-(1) The conservator or guardian is the person with a duty to notify the court of a change of financial condition under section 68636(a) and the person the court may require to appear at a court hearing under sections 68636(b) and (c);
+In an action or proceeding in which a conservator or guardian represents the interests of a conservatee or ward, for purposes of Government Code sections 68631.5, 68636, and 68637:
 
-(2) The conservatee or ward and the persons identified in subparagraphs (1)(A) and (B) of subdivision (e) of this rule is the person or persons whose change of financial condition or circumstances of which the court is to be notified under section 68636(a); and
+(1) The conservator or guardian is the person with a duty to notify the court of a change of financial condition under section 68636(a) and the person the court may require to appear at a hearing under sections 68636(b) or (c); and
 
-(3) The conservatee or ward is the person or party whose initial fees and costs were initially waived under sections 68636(c) and 68637.
+(2) The conservatee or ward and the persons identified in subparagraphs (1)(A) and (B) of paragraph (2) of subdivision (b) is the person or persons whose change of financial condition the court is to be notified of under section 68636(a).
 
-**(j) Advances of court fees and costs by legal counsel **
+(Subd (g) relettered and amended effective January 1, 2027; adopted as subd (i).)
 
-(1) Government Code section 68633(g)-concerning agreements between applicants for initial court fee waivers and their legal counsel for counsel to advance court fees and costs and court hearings to determine the effect of the presence or absence of such agreements on the applications-applies to proceedings described in this rule.
+**(h) Advances of fees and costs by legal counsel**
 
-(2) Conservators, guardians, and petitioners for their appointment applying for initial fee waivers under this rule represented by legal counsel, and their counsel, must complete the *Request to Waive Court Fees (Ward or Conservatee) *(form FW-001-GC), including items 2a and 2b, and, if a request to waive additional court fees is made, the *Request to Waive Additional Court Fees (Superior Court) (Ward or Conservatee) *(form FW-002-GC), including items 2a and 2b. The reference to "legal-aid type services" in these forms refers to legal services provided to an applicant by counsel for or affiliated with a qualified legal services project defined in Business and Professions Code section 6213.
+(1) Government Code section 68633(g)—concerning agreements that counsel will advance litigation costs—applies to proceedings described in this rule.
 
-**(k) Expiration of initial court fee waivers in decedents' estates, conservatorships, and guardianships **
+(2) Conservators, guardians, and petitioners for their appointment applying for initial fee waivers who are represented by legal counsel, and their counsel, must complete the *Request to Waive Court Fees* *(Guardian or Conservator)* (form FW-001-GC), including items 2a and 2b, and, if a request to waive additional court fees is made, the *Request to Waive Additional Court Fees* *(Superior Court) (Guardian or Conservator)* (form FW-002-GC), including items 2a and 2b.
 
-"Final disposition of the case" in decedent's estate, conservatorship, and guardianship proceedings for purposes of determining the expiration of fee waivers under Government Code section 68639 occurs on the later of the following events:
+(Subd (h) relettered and amended effective January 1, 2027; adopted as subd (j).)
 
-(1) Termination of the proceedings by order of court or under operation of law in conservatorships and guardianships of the person; or
+**(i) Expiration of initial ****court**** fee waivers in decedents’ estates, conservatorships, and guardianships**
 
-(2) Discharge of personal representatives of decedents' estates and discharge of conservators or guardians of estates.
+For purposes of determining the date of expiration of an initial fee waiver under Government Code section 68639, “final disposition of the case” in decedents’ estates, conservatorships, and guardianships occurs on the later of:
 
-Rule 7.5 adopted effective September 1, 2015.
+(1) Termination of a conservatorship or guardianship of the person by order of court or under operation of law; or
+
+(2) Final discharge of the personal representatives of a decedent’s estate or a conservators or guardians of the estates.
+
+(Subd (i) relettered and amended effective January 1, 2027; adopted as subd (k).)
+
+Rule 7.5 amended effective January 1, 2027; adopted effective September 1, 2015.
 
 <a id="rule-7-10"></a>
 #### Rule 7.10. Ex parte communications in proceedings under the Probate Code and certain other proceedings
@@ -552,31 +586,41 @@ Rule 7.55 amended effective January 1, 2007; adopted effective January 1, 2003.
 
 Source: https://courts.ca.gov/cms/rules/index/seven/rule7_101
 
-**(a) Use of mandatory forms **
+**(a) Use of mandatory forms**
 
 If a petition, an order, or another document to be submitted to the court is one for which the Judicial Council has adopted a mandatory form, that form must be used. Except as provided in this rule, if the Judicial Council has adopted a mandatory form in more than one alternative version, one of the alternative versions must be used. If that form is inadequate in a particular situation, an addendum may be attached to it.
 
 (Subd (a) amended and lettered effective January 1, 2007; adopted as untitled subd.)
 
-**(b) Alternative mandatory forms **
+**(b) Alternative mandatory forms**
 
-The following forms have been adopted by the Judicial Council as alternative mandatory forms for use in probate proceedings or other proceedings governed by provisions of the Probate Code:
+The Judicial Council has adopted the following alternative mandatory forms for use in specific proceedings under the Probate Code:
 
-(1) *Petition for Appointment of Guardian of Minor *(form GC-210) and *Petition for Appointment of Guardian of the Person *(form GC-210(P));
+(1) *Petition for Appointment of Guardian *(form GC-210) and *Petition for Appointment of Guardian of the Person* (form GC-210(P));
 
-(2) *Petition for Appointment of Temporary Guardian *(form GC-110) and *Petition for Appointment of Temporary Guardian of the Person *(form GC-110(P));
+(2) *Petition for Appointment of Temporary Guardian* (form GC-110) and *Petition for Appointment of Temporary Guardian of the Person* (form GC-110(P));
 
 (3) *Petition for Approval of Compromise of Claim or Action or Disposition of Proceeds of Judgment for Minor or Person With a Disability *(form MC-350) and *Petition for Expedited Approval of Compromise of Claim or Action or Disposition of Proceeds of Judgment for Minor or Person With a Disability *(form MC-350EX).
 
-(Subd (b) amended effective January 1, 2021; adopted effective January 1, 2007; previously amended effective January 1, 2010, and January 1, 2014.)
+(Subd (b) amended effective January 1, 2027; adopted effective January 1, 2007; previously amended effective January 1, 2010, January 1, 2014, and January 1, 2021.)
 
-**(c) Use of guardianship petitions **
+**(c) Use of guardianship petitions forms**
 
-Notwithstanding any other provision of this rule, a party petitioning for appointment of a temporary guardian of the person of a minor may file either form GC-110 or form GC-110(P). A party petitioning for appointment of a general guardian of the person of a minor may file either form GC-210 or form GC-210(P). A party petitioning for appointment of a temporary guardian of the estate or the person and estate of a minor must file form GC-110. A party petitioning for appointment of a general guardian of the estate or the person and estate of a minor must file form GC-210.
+(1) *Guardianship of the estate or of both the person and the estate*
 
-(Subd (c) adopted effective January 1, 2007.)
+Notwithstanding any other provision of this rule, a party petitioning for appointment of a guardian of the estate or a guardian of both the person and the estate must file form GC-210, and a party petitioning for appointment of a temporary guardian of the estate or a guardian of both the person and the estate must file form GC-110.
 
-Rule 7.101 amended effective January 1, 2021; adopted effective January 1, 2001; previously amended effective January 1, 2002, January 1, 2007, January 1, 2010, and January 1, 2014.
+(2) *Guardianship of only the person*
+
+(A) Except as provided in (B), a party petitioning for appointment of a guardian of only the person must file either form GC-210 or
+
+form GC-210(P), and a party petitioning for appointment of a temporary guardian of only the person must file either form GC-110 or form GC-110(P).
+
+(B) Notwithstanding (A) or any other provision of this rule, a party petitioning for appointment of an unavailable parent and the parent’s nominee as joint guardians of the person under Probate Code section 2105(g) must use *Confidential Petition for Appointment of Joint Guardians of the Person—Parent Unavailable* (form GC-210(JP)).
+
+(Subd (c) amended effective January 1, 2027; adopted effective January 1, 2007.)
+
+Rule 7.101 amended effective January 1, 2027; adopted effective January 1, 2001; previously amended effective January 1, 2002, January 1, 2007, January 1, 2010, January 1, 2014, and January 1, 2021.
 
 <a id="rule-7-102"></a>
 #### Rule 7.102. Titles of pleadings and orders
@@ -2736,13 +2780,13 @@ The *Confidential Conservator Screening Form*, the *Confidential Supplemental In
 *Rule 7.1050 amended effective January 1, 2026; adopted effective January 1, 2001; previously amended effective January 1, 2002, and January 1, 2007.*
 
 <a id="rule-7-1051"></a>
-#### Rule 7.1051. Acknowledgment of receipt of Duties of Conservator
+#### Rule 7.1051. Conservator’s acknowledgment of receipt of Duties of Conservator information (Prob. Code, § 1834)
 
 Source: https://courts.ca.gov/cms/rules/index/seven/rule7_1051
 
-Before the court issues letters, each conservator must execute and file an acknowledgment of receipt of the *Duties of Conservator and Acknowledgment of Receipt of Handbook *(form GC-348).
+Before the court issues letters, each conservator must sign and file *Conservator’s Acknowledgment of Receipt of Information* (form GC-348) to confirm they have received *Duties of Conservator—Probate *(form GC-346-INFO) and the Judicial Council’s *Handbook for Conservators*.
 
-Rule 7.1051 amended effective January 1, 2002; adopted effective January 1, 2001.
+Rule 7.1051 amended effective January 1, 2027; adopted effective January 1, 2001; previously amended effective January 1, 2002.
 
 <a id="rule-7-1052"></a>
 #### Rule 7.1052. Termination of conservatorship [Repealed]
@@ -3316,17 +3360,17 @@ Rule 7.2205 adopted effective September 1, 2023.
 
 Source: https://courts.ca.gov/cms/rules/index/seven/rule7_2210
 
-**(a) Local rules **
+**(a) Local rules**
 
 A superior court may, subject to the limits in the CARE Act and these rules, adopt local rules to govern CARE Act proceedings.
 
-**(b) Access to records (§ 5977.4(a)) **
+**(b) Access to records (§ 5977.4(a))**
 
 All documents filed and all evaluations, reports, and other documents submitted to the court in CARE Act proceedings are confidential, notwithstanding disclosure of their contents during a CARE Act hearing. No person other than the respondent, the respondent’s counsel, the county behavioral health director or the director’s designee, counsel for the director or the director’s designee, and, with the respondent’s express consent given in writing or orally in court, the respondent’s supporter may inspect or copy the case records without a court order.
 
 (Subd (b) amended effective September 1, 2024.)
 
-**(c) Sealing of records (§ 5976.5(e))**
+**(c)**** ****Sealing of records (§ 5976.5(e))**
 
 (1) A motion to seal records under section 5976.5(e) must specify the records to which it applies.
 
@@ -3334,7 +3378,7 @@ All documents filed and all evaluations, reports, and other documents submitted 
 
 (3) Any opposition to the motion must be filed within 10 court days of the date of service in (2).
 
-(4) The extensions of time in Code of Civil Procedure sections 1010.6 and 1013 apply to motions under section 5976.5(e).
+(4) The extension of time in Code of Civil Procedure section 1013 applies to motions under section 5976.5(e).
 
 (5) The court may grant the motion without a hearing or, if timely opposition is filed, set a hearing on the motion, and provide at least five court days’ notice to all parties.
 
@@ -3372,26 +3416,32 @@ The CARE Act court is not precluded by statute from exercising jurisdiction over
 
 *(Subd (d) amended effective July 1, 2025; adopted effective September 1, 2024.)*
 
-*Rule 7.2210 amended effective July 1, 2025; adopted September 1, 2023; previously amended effective September 1, 2024.*
+*Rule 7.2210 amended effective January 1, 2027; adopted September 1, 2023; previously amended effective September 1, 2024, and July 1, 2025.*
 
 Advisory Committee Comment
 
 **Subdivision (d). **As used in this subdivision, the phrase “within a juvenile court’s dependency, delinquency, or transition jurisdiction” refers to a respondent whom a juvenile court has found to be described by Welfare and Institutions Code section 300, 450, 601, or 602 and who is currently within the juvenile court’s jurisdiction based on one of those descriptions. The term does not refer to any other party to a juvenile court proceeding.
 
-**Subdivision ****(d)(4).** The subdivision is intended to describe the effect of existing law. No provision of law precludes concurrent jurisdiction or, conversely, confers exclusive jurisdiction on any court over matters relating to the mental health treatment of persons who meet the statutory jurisdictional criteria of each court, unless otherwise specified.
+**Subdivision (d)(4).** The subdivision is intended to describe the effect of existing law. No provision of law precludes concurrent jurisdiction or, conversely, confers exclusive jurisdiction on any court over matters relating to the mental health treatment of persons who meet the statutory jurisdictional criteria of each court, unless otherwise specified.
 
-## Article 2. Commencement of Proceedings
+## Article 2. Beginning of Proceedings
 
 <a id="rule-7-2221"></a>
-#### Rule 7.2221. Papers to be filed (§ 5975)
+#### Rule 7.2221. Papers to be filed (§ 5975, 5978)
 
 Source: https://courts.ca.gov/cms/rules/index/seven/rule7_2221
 
 **(a) Alternative petitions to begin CARE Act proceedings**
 
-A petition to commence CARE Act proceedings must be made on *Petition to Begin CARE Act Proceedings* (form CARE-100) or, if the petitioner is a licensed behavioral health professional as defined in section 5971(*l*), on *Petition to Begin CARE Act Proceedings by Licensed Behavioral Health Professional Only* (form CARE-102).
+A petition begin CARE Act proceedings must be made on one of the following:
 
-*(Subd (a) amended effective January 1, 2026; adopted effective July 1, 2025.)*
+(1) A *Petition to Begin CARE Act Proceedings* (form CARE-100) filed by any person authorized to petition by section 5974 or 5978;
+
+(2) A *Petition to Begin CARE Act Proceedings by Licensed Behavioral Health Professional Only* (form CARE-102) filed by a licensed behavioral health professional as defined in section 5971(m); or
+
+(3) A written referral under section 5978 if the CARE Act court deems the referral to be a petition as authorized by that section.
+
+*(Subd (a) amended effective July 1, 2026; adopted July 1, 2025; previously amended effective January 1, 2026.)*
 
 **(b) Documentation required to support *Petition to Begin CARE Act Proceedings***
 
@@ -3409,7 +3459,7 @@ If using Petition to Begin CARE Act Proceedings by Licensed Behavioral Health Pr
 
 *(Subd (c) amended effective January 1, 2026; adopted effective July 1, 2025.)*
 
-*Rule 7.2221 amended effective January 1, 2026; adopted September 1, 2023; previously amended effective September 1, 2024, and July 1, 2025.*
+*Rule 7.2221 amended effective July 1, 2026; adopted September 1, 2023; previously amended effective September 1, 2024, July 1, 2025, and January 1, 2026.*
 
 <a id="rule-7-2223"></a>
 #### Rule 7.2223. Venue and transfer (§ 5973)
@@ -3418,13 +3468,15 @@ Source: https://courts.ca.gov/cms/rules/index/seven/rule7_2223
 
 **(a) Filing **
 
-A petition to commence CARE Act proceedings may be filed in the superior court of:
+A petition to begin CARE Act proceedings may be filed in the superior court of:
 
 (1) The county where the respondent resides at the time of filing;
 
 (2) The county where the respondent is found at the time of filing; or
 
 (3) A county where the respondent is a defendant or respondent in a pending criminal or civil action or proceeding.
+
+*(Subd (a) amended effective July 1, 2026.)*
 
 **(b) Transfer **
 
@@ -3450,20 +3502,14 @@ If the court orders the proceeding transferred to the superior court of the resp
 
 (4) If the transferring court has not received a notification of receipt within 60 days of the transfer order, it must make a reasonable inquiry into the status of the transferred proceeding.
 
-Rule 7.2223 adopted effective September 1, 2023.
+Rule 7.2223 amended effective July 1, 2026; adopted September 1, 2023.
 
 <a id="rule-7-2225"></a>
-#### Rule 7.2225. Persons who may file petition (§§ 5974, 5978)
+#### Rule 7.2225. Persons who may file petition (§§ 5974, 5978) [Repealed]
 
 Source: https://courts.ca.gov/cms/rules/index/seven/rule7_2225
 
-**(a) Persons who may file petition **
-
-Any person identified in section 5974 may file a petition to begin CARE Act proceedings. If a petition is based on a referral authorized by section 5978, only the person designated in that section may file the petition.
-
-(Subd (a) amended effective September 1, 2024.)
-
-Rule 7.2225 amended effective September 1, 2024; adopted effective September 1, 2023.
+*Rule 7.2225 repealed effective July 1, 2026; adopted September 1, 2023; previously amended effective September 1, 2024.*
 
 <a id="rule-7-2230"></a>
 #### Rule 7.2230. Counsel for respondent (§§ 5976(c), 5977(a)(3)(A), (a)(5)(C) & (b)(1))
@@ -3482,7 +3528,9 @@ If the court finds that the petitioner has made a prima facie showing that the r
 
 **(b) Copy of petition **
 
-On appointment, the court must provide a copy of the petition packet to appointed counsel.
+On appointment, the court must provide to counsel a copy of the petition.
+
+*(Subd (b) amended effective July 1, 2026.)*
 
 **(c) Substitution (§ 5977(b)(1)) **
 
@@ -3494,7 +3542,7 @@ On appointment, the court must provide a copy of the petition packet to appointe
 
 (2) The respondent must make arrangements for the compensation, if any, of chosen counsel.
 
-Rule 7.2230 amended effective September 1, 2024; adopted September 1, 2023.
+*Rule 7.2230 amended effective July 1, 2026; adopted September 1, 2023: previously amended effective September 1, 2024.*
 
 ## Article 3. Notice and Joinder
 
@@ -3511,9 +3559,11 @@ Source: https://courts.ca.gov/cms/rules/index/seven/rule7_2235
 
 (3) Notice must be given on *Notice of Order for CARE Act Report *(form CARE-106) and must include a copy of *Order for CARE Act Report *(form CARE-105) issued by the court.
 
-(4) Notice to the respondent and the respondent's counsel must also include a copy of the petition packet filed to begin the proceedings and *Information for Respondents-About the CARE Act *(form CARE-060-INFO).
+(4) Notice to the respondent and the respondent's counsel must also include a copy of the petition and *Information for Respondents-About the CARE Act *(form CARE-060-INFO).
 
 (5) If the court grants the county agency additional time to engage the respondent in voluntary treatment and services before filing the report, the county agency must, within five calendar days of the order, serve written notice of the extended report deadline on the respondent, the respondent's counsel, and the petitioner on form CARE-106 as provided in (d).
+
+(Subd (a) amended effective July 1, 2026.)
 
 **(b) Notice of initial appearance (§ 5977(a)(3)(A), (a)(5)(C)) **
 
@@ -3527,7 +3577,7 @@ Source: https://courts.ca.gov/cms/rules/index/seven/rule7_2235
 
 (B) Notice to the respondent must include copies of the following:
 
-(i) The petition packet filed to begin the proceedings;
+(i) The petition;
 
 (ii) Any report ordered and filed under section 5977(a)(3);
 
@@ -3541,13 +3591,15 @@ Source: https://courts.ca.gov/cms/rules/index/seven/rule7_2235
 
 (B) Notice to the respondent's counsel must include copies of the following:
 
-(i) The petition packet filed to begin the proceedings; and
+(i) The petition; and
 
 (ii) Any report ordered under section 5977(a)(3).
 
 (5) *Notice to other persons *
 
 Notice must be served on all other persons entitled to receive notice by any method provided in (d).
+
+*(Subd (b) amended effective July 1, 2026.)*
 
 **(c) Notice of other hearings (§§ 5977-5977.3, 5979) **
 
@@ -3579,7 +3631,7 @@ Nothing in these rules limits the right of the respondent to waive personal serv
 
 *(Subd (e) adopted effective July 1, 2025.)*
 
-*Rule 7.2235 amended effective July 1, 2025; adopted effective September 1, 2023.*
+*Rule 7.2235 amended effective July 1, 2026; adopted effective September 1, 2023; previously amended effective July 1, 2025.*
 
 <a id="rule-7-2240"></a>
 #### Rule 7.2240. Joinder of local government entity (§ 5977.1(d)(4))

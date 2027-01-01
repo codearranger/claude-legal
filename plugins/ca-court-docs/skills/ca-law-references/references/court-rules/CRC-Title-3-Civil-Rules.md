@@ -2,7 +2,7 @@
 
 - Citation: Cal. Rules of Court, Civil Rules
 - Source: https://courts.ca.gov/cms/rules/index/three
-- Pulled: 2026-05-14
+- Pulled: 2027-01-01
 - Rules: 301
 
 > Verbatim rule text scraped from courts.ca.gov.
@@ -26,8 +26,8 @@
 **Division 2. Waiver of Fees and Costs**
 
   - [Rule 3.50 — Application of rules](#rule-3-50)
-  - [Rule 3.51 — Method of application](#rule-3-51)
-  - [Rule 3.52 — Procedure for determining application](#rule-3-52)
+  - [Rule 3.51 — Application for initial fee waiver](#rule-3-51)
+  - [Rule 3.52 — Procedure for determining application for initial fee waiver](#rule-3-52)
   - [Rule 3.53 — Application granted unless acted on by the court](#rule-3-53)
   - [Rule 3.54 — Confidentiality](#rule-3-54)
   - [Rule 3.55 — Court fees and costs included in all initial fee waivers](#rule-3-55)
@@ -431,7 +431,7 @@
 - *Chapter 8. Special Verdicts*
   - [Rule 3.1580 — Request for special findings by jury](#rule-3-1580)
 - *Chapter 9. Statement of Decision*
-  - [Rule 3.1590 — Announcement of tentative decision, statement of decision, and judgment](#rule-3-1590)
+  - [Rule 3.1590 — Statement of decision, and judgment](#rule-3-1590)
   - [Rule 3.1591 — Statement of decision, judgment, and motion for new trial following bifurcated trial](#rule-3-1591)
 
 **Division 16. Post-trial**
@@ -500,9 +500,9 @@
 
 **Article 2. CEQA Challenges to Approval of Sacramento Arena Project**
 
-  - [Rule 3.2235 — Application](#rule-3-2235)
-  - [Rule 3.2236 — Service of Petition](#rule-3-2236)
-  - [Rule 3.2237 — List of responsible parties](#rule-3-2237)
+  - [Rule 3.2235 — Application [Repealed]](#rule-3-2235)
+  - [Rule 3.2236 — Service of Petition [Repealed]](#rule-3-2236)
+  - [Rule 3.2237 — List of responsible parties [Repealed]](#rule-3-2237)
 
 **Article 3. Trial Court Costs**
 
@@ -683,9 +683,9 @@ Source: https://courts.ca.gov/cms/rules/index/three/rule3_50
 
 **(a) Application **
 
-The rules in this division govern applications in the trial court for an initial waiver of court fees and costs because of the applicant's financial condition. As provided in Government Code sections 68631 and following, any waiver may later be ended, modified, or retroactively withdrawn if the court determines that the applicant is not eligible for the waiver. As provided in Government Code sections 68636 and 68637, the court may, at a later time, determine that the previously waived fees and costs be paid.
+The rules in this division govern applications in the trial court for an initial waiver of court fees and costs because of the applicant’s financial condition. As provided in Government Code sections 68631 and following, any waiver may later be ended, modified, or retroactively withdrawn if the court determines that the applicant is not eligible for the waiver. As provided in Government Code sections 68636 and 68637, the court may, at a later time, determine that the previously waived fees and costs must be paid.
 
-(Subd (a) amended and lettered effective July 1, 2009; adopted as unlettered subd effective January 1, 2007.)
+*(Subd (a) amended effective January 1, 2027; adopted as unlettered subd effective January 1, 2007; previously amened and lettered effective July 1, 2009.)*
 
 **(b) Definitions **
 
@@ -695,64 +695,64 @@ For purpose of the rules in this division, "initial fee waiver" means the initia
 
 **(c) Probate fee waivers **
 
-Initial fee waivers in decedents' estate, probate conservatorship, and probate guardianship proceedings or involving guardians or conservators as parties on behalf of their wards or conservatees are governed by rule 7.5.
+Initial fee waivers in decedents’ estate, conservatorship, and guardianship proceedings or in other actions or proceedings in which appointed guardians or conservators represent the interests of their wards or conservatees are also governed by rule 7.5.
 
-(Subd (c) adopted effective September 1, 2015.)
+*(Subd (c) amended effective January 1, 2027; adopted effective September 1, 2015.)*
 
-Rule 3.50 amended effective September 1, 2015; adopted effective January 1, 2007; previously amended effective July 1, 2009.
+*Rule 3.50 amended effective January 1, 2027; adopted effective January 1, 2007; previously amended effective July 1, 2009, and September 1, 2015.*
 
 <a id="rule-3-51"></a>
-#### Rule 3.51. Method of application
+#### Rule 3.51. Application for initial fee waiver
 
 Source: https://courts.ca.gov/cms/rules/index/three/rule3_51
 
-**(a) **An application for initial fee waiver under rule 3.55 must be made on *Request to Waive Court Fees *(form FW-001). An application for initial fee waiver under rule 3.56 must be made on *Request to Waive Additional Court Fees (Superior Court) *(form FW-002). The clerk must provide the forms and the *Information Sheet on Waiver of Superior Court Fees and Costs *(form FW-001-INFO) without charge to any person who requests any fee waiver application or indicates that he or she is unable to pay any court fee or cost.
+**(a) Applications under rule 3.55**
 
-(Subd (a) lettered effective September 1, 2015; adopted as unlettered subd. effective January 1, 2007.)
+An application for an initial fee waiver under rule 3.55 must be made on *Request to Waive Court Fees* (form FW-001), except that *Request to Waive Court Fees (Guardian or Conservator) *(form FW-001-GC) must be used for an application for an initial fee waiver under rules 3.55 and 7.5 by a person who files a petition for appointment of a guardian or conservator in a guardianship or conservatorship proceeding or who files a pleading in any proceeding as an appointed guardian or conservator representing the interests of the ward or conservatee.
 
-**(b) Applications involving (proposed) wards and conservatees **
+*(Subd (a) amended effective January 1, 2027; adopted as unlettered subd. effective January 1, 2007; previously lettered effective September 1, 2015.)*
 
-An application for initial fee waiver under rules 3.55 and 7.5 by a probate guardian or probate conservator or a petitioner for the appointment of a probate guardian or probate conservator for the benefit of a (proposed) ward or conservatee, in the guardianship or conservatorship proceeding or in a civil action or proceeding in which the guardian or conservator is a party on behalf of the ward or conservatee, must be made on *Request to Waive Court Fees (Ward or Conservatee) *(form FW-001-GC). An application for initial fee waiver under rule 3.56 by a guardian or conservator or a petitioner for the appointment of a guardian or conservator for the benefit of a (proposed) ward or conservatee must be made on *Request to Waive Additional Court Fees (Superior Court) (Ward or Conservatee) *(form FW-002-GC).
+**(b) Applications under rule 3.56**
 
-(Subd (b) adopted effective September 1, 2015.)
+An application under rule 3.56 for waiver of additional fees must be made on *Request to Waive Additional Court Fees (Superior Court)* (form FW-002), except that *Request to Waive Additional Court Fees (Superior Court) (Guardian or Conservator) *(form FW-002-GC) must be used for an application under rule 3.56 for waiver of additional fees by a person who files a petition for appointment of a guardian or conservator in a guardianship or conservatorship proceeding or files a pleading in any proceeding as an appointed guardian or conservator representing the interests of the ward or conservatee.
 
-Rule 3.51 amended effective September 1, 2015; adopted effective January 1, 2007; previously amended effective January 1, 2007 and July 1, 2009.
+*(Subd (b) amended effective January 1, 2027; adopted effective September 1, 2015.)*
+
+**(c) Availability of forms**
+
+The clerk must provide the appropriate forms and the *Information Sheet on Waiver of Superior Court Fees and Costs *(form FW-001-INFO) without charge to any person who requests any fee waiver application or indicates an inability to pay any court fee or cost.
+
+*(Subd (c) adopted effective January 1, 2027.)*
+
+*Rule 3.51 amended effective January 1, 2027; adopted effective January 1, 2007; previously amended effective January 1, 2007, July 1, 2009, and September 1, 2015.*
 
 <a id="rule-3-52"></a>
-#### Rule 3.52. Procedure for determining application
+#### Rule 3.52. Procedure for determining application for initial fee waiver
 
 Source: https://courts.ca.gov/cms/rules/index/three/rule3_52
 
-The procedure for determining an application is as follows:
+The procedure for determining an application for an initial fee waiver is as follows:
 
 (1) The trial court must consider and determine the application as required by Government Code sections 68634 and 68635.
 
-(2) An order determining an application for an initial fee waiver without a hearing must be made on *Order on Court Fee Waiver (Superior Court) *(form FW-003) or, if the application is made for the benefit of a (proposed) ward or conservatee, on *Order on Court Fee Waiver (Superior Court) (Ward or Conservatee) *(form FW-003-GC), except as provided in (6) below.
+(2) An order determining an application without a hearing must be made on *Order on Court Fee Waiver (Superior Court)* (form FW-003) or, if the application is filed by a person who files a petition for appointment of a guardian or conservator in a guardianship or conservatorship proceeding or who files a pleading in any proceeding as an appointed guardian or conservator representing the interests of the ward or conservatee, on *Order on Court Fee Waiver (Superior Court) **(Guardian or Conservator) *(form FW-003-GC).
 
-(3) An order determining an application for an initial fee waiver after a hearing in the trial court must be made on *Order on Court Fee Waiver After Hearing (Superior Court) *(form FW-008) or, if the application is made for the benefit of a (proposed) ward or conservatee, on *Order on Court Fee Waiver After Hearing (Superior Court) (Ward or Conservatee) *(form FW-008-GC).
+(3) An order determining an application after a hearing in the trial court must be made on *Order on Court Fee Waiver After Hearing (Superior Court)* (form FW-008) or, if the application is filed by a person who files a petition for appointment of a guardian or conservator in a guardianship or conservatorship proceeding or who files a pleading in any proceeding as an appointed guardian or conservator representing the interests of the ward or conservatee, on *Order on Court Fee Waiver After Hearing (Superior Court) **(Guardian or Conservator) *(form FW-008-GC).
 
-(4) Any order granting a fee waiver must be accompanied by a blank *Notice of Improved Financial Situation or Settlement *(form FW-010) or, if the application is made for the benefit of a (proposed) ward or conservatee, a *Notice to Court of Improved Financial Situation or Settlement (Ward or Conservatee) *(form FW-010(GC).
+(4) Any order granting a fee waiver must be accompanied by a blank *Notice to Court of Improved Financial Situation *(form FW-010) or, if the application is filed by a person who files a petition for appointment of a guardian or conservator in a guardianship or conservatorship proceeding or who files a pleading in any proceeding as an appointed guardian or conservator representing the interests of the ward or conservatee, a *Notice to Court of Improved Financial Situation **(Guardian or Conservator) *(form FW-010(-GC).
 
-(5) Any order denying an application without a hearing on the ground that the information on the application conclusively establishes that the applicant is not eligible for a waiver must be accompanied by a blank *Request for Hearing About Fee Waiver Order (Superior Court) *(form FW-006) or, if the application is made for the benefit of a (proposed) ward or conservatee, a *Request for Hearing About Court Fee Waiver Order (Superior Court) (Ward or Conservatee) *(form FW-006-GC).
+(5) Any order denying an application without a hearing on the ground that the information on the application conclusively establishes that the applicant is not eligible for a waiver must be accompanied by a blank *Request for Hearing About Fee Waiver Order (Superior Court) *(form FW-006) or, if the application is filed by a person who files a petition for appointment of a guardian or conservator in a guardianship or conservatorship proceeding or who files a pleading in any proceeding as an appointed guardian or conservator representing the interests of the ward or conservatee, a *Request for Hearing About Court Fee Waiver Order (Superior Court) **(Guardian or Conservator)* (form FW-006-GC).
 
-(6) Until January 1, 2016, a court with a computerized case management system may produce electronically generated court fee waiver orders as long as:
-
-(A) The document is substantively identical to the mandatory Judicial Council form it is replacing;
-
-(B) Any electronically generated form is identical in both language and legally mandated elements, including all notices and advisements, to the mandatory Judicial Council form it is replacing; and
-
-(C) The order is an otherwise legally sufficient court order, as provided in rule 1.31(g), concerning orders not on Judicial Council mandatory forms.
-
-Rule 3.52 amended effective September 1, 2015; adopted as rule 3.56 effective January 1, 2007; previously amended and renumbered as rule 3.52 effective July 1, 2009; previously amended effective January 1, 2007 and July 1, 2015.
+*Rule 3.52 amended effective January 1, 2027; adopted as rule 3.56 effective January 1, 2007; previously amended and renumbered as rule 3.52 effective July 1, 2009; previously amended effective January 1, 2007, July 1, 2015, and September 1, 2015.*
 
 <a id="rule-3-53"></a>
 #### Rule 3.53. Application granted unless acted on by the court
 
 Source: https://courts.ca.gov/cms/rules/index/three/rule3_53
 
-The application for initial fee waiver is deemed granted unless the court gives notice of action on the application within five court days after it is filed. If the application is deemed granted under this provision, the clerk must prepare and serve a *Notice: Waiver of Court Fees (Superior Court) *(form FW-005) or, if the application is made for the benefit of a (proposed) ward or conservatee, a *Notice: Waiver of Court Fees (Superior Court) (Ward or Conservatee) *(form FW-005-GC), five court days after the application is filed.
+The application for an initial fee waiver is deemed granted unless the court gives notice of action on the application within five court days after it is filed. If the application is deemed granted under this provision, the clerk must prepare and serve a *Notice: Waiver of Court Fees (Superior Court)* (form FW-005) or, if the application is filed by a person who files a petition for appointment of a guardian or conservator in a guardianship or conservatorship proceeding or files a pleading in any proceeding as an appointed guardian or conservator representing the interests of the ward or conservatee, a *Notice: Waiver of Court Fees (Superior Court)* *(Guardian or Conservator)* (form FW-005-GC), five court days after the application is filed.
 
-Rule 3.53 amended effective September 1, 2015; adopted as rule 3.57 effective January 1, 2007; previously amended effective January 1, 2007; previously amended and renumbered as rule 3.53 effective July 1, 2009.
+*Rule 3.53 amended effective January 1, 2027; adopted as rule 3.57 effective January 1, 2007; previously amended effective January 1, 2007, and September 1, 2015; previously amended and renumbered as rule 3.53 effective July 1, 2009.*
 
 <a id="rule-3-54"></a>
 #### Rule 3.54. Confidentiality
@@ -798,15 +798,17 @@ Court fees and costs that must be waived upon granting an application for an ini
 
 (6) Reporter's fees for attendance at hearings and trials;
 
-(7) The court fee for a telephone appearance;
+(7) The court fee for a phone or remote appearance;
 
 (8) Clerk's fees for preparing, copying, certifying, and transmitting the clerk's transcript on appeal to the reviewing court and the party. A party proceeding under an initial fee waiver must specify with particularity the documents to be included in the clerk's transcript on appeal;
 
-(9) The fee under rule 8.130(b) or rule 8.834(b) for the court to hold in trust the deposit for a reporter's transcript on appeal; and
+(9) The fee under rule 8.130(b) or rule 8.834(b) for the court to hold in trust the deposit for a reporter’s transcript on appeal;
 
-(10) The clerk's fee for preparing a transcript of an official electronic recording under rule 8.835 or a copy of such an electronic recording.
+(10) The clerk's fee for preparing a transcript of an official electronic recording under rule 8.835 or a copy of such an electronic recording; and
 
-Rule 3.55 amended effective January 1, 2023; adopted as rule 3.61 effective January 1, 2007; previously amended and renumbered as rule 3.55 effective July 1, 2009; previously amended effective January 1, 2009; July 1, 2015, and September 1, 2019.
+(11) The assessment for court investigations in a probate guardianship or conservatorship proceeding.
+
+*Rule 3.55 amended effective January 1, 2027; adopted as rule 3.61 effective January 1, 2007; previously amended and renumbered as rule 3.55 effective July 1, 2009; previously amended effective January 1, 2009; July 1, 2015, September 1, 2019, and January 1, 2023.*
 
 Advisory Committee Comment
 
@@ -2464,25 +2466,25 @@ Chapter 3 amended effective July 1, 2008.
 
 Source: https://courts.ca.gov/cms/rules/index/three/rule3_670
 
-**(a) Policy favoring telephone appearances **
+**(a) Policy favoring telephone appearances**
 
 The intent of this rule is to promote uniformity in the practices and procedures relating to telephone appearances in civil cases. To improve access to the courts and reduce litigation costs, courts should permit parties, to the extent feasible, to appear by telephone at appropriate conferences, hearings, and proceedings in civil cases.
 
 (Subd (a) adopted effective January 1, 2008.)
 
-**(b) Application **
+**(b) Application**
 
-Subdivisions (c) through (i) of this rule are suspended from January 1, 2022, to January 1, 2027, during which time the provisions in rule 3.672 apply in their place. This rule applies to all general civil cases as defined in rule 1.6 and to unlawful detainer and probate proceedings.
+Subdivisions (c) through (i) of this rule are suspended from January 1, 2022, to January 1, 2032, during which time the provisions in rule 3.672 apply in their place. This rule applies to all general civil cases as defined in rule 1.6 and to unlawful detainer and probate proceedings.
 
-*(Subd (b) amended effective January 1, 2026; previously repealed and adopted as subd (a) effective July 1, 1998; previously relettered effective January 1, 2008; previously amended effective January 1, 1999, January 1, 2001, January 1, 2003, January 1, 2007, January 1, 2022, and August 4, 2023.)*
+(Subd (b) amended effective January 1, 2027; previously repealed and adopted as subd (a) effective July 1, 1998; previously relettered effective January 1, 2008; previously amended effective January 1, 1999, January 1, 2001, January 1, 2003, January 1, 2007, January 1, 2022, August 4, 2023, and January 1, 2026.)
 
-**(c) General provision authorizing parties to appear by telephone **
+**(c) General provision authorizing parties to appear by telephone**
 
 Except as ordered by the court under (f)(2) and subject to (d) (regarding ex parte applications) and (h) (regarding notice), all parties, including moving parties, may appear by telephone at all conferences, hearings, and proceedings other than those where personal appearances are required under (e).
 
 (Subd (c) amended effective January 1, 2014; previously repealed and adopted as subd (b) effective July 1, 1998; previously amended effective July 1, 1999, and January 1, 2003; previously amended and relettered as subd (c) effective January 1, 2008.)
 
-**(d) Provisions regarding ex parte applications **
+**(d) Provisions regarding ex parte applications**
 
 (1) *Applicants*
 
@@ -2494,7 +2496,7 @@ Even if the applicant has not complied with (1), except as ordered by the court 
 
 (Subd (d) adopted effective January 1, 2014.)
 
-**(e) Required personal appearances **
+**(e) Required personal appearances**
 
 (1) Except as permitted by the court under (f)(3), a personal appearance is required for the following hearings, conferences, and proceedings:
 
@@ -2520,7 +2522,7 @@ At the proceedings described under (2), parties who are not required to appear i
 
 (Subd (e) amended and relettered effective January 1, 2014; adopted as subd (c) effective July 1, 1998; previously amended effective July 1, 2002, and January 1, 2003; previously amended and relettered as subd (d) effective January 1, 2008.)
 
-**(f) Court discretion to modify rule **
+**(f) Court discretion to modify rule**
 
 (1) *Policy favoring telephone appearances in civil cases*
 
@@ -2536,13 +2538,13 @@ The court may permit a party to appear by telephone at a hearing, conference, or
 
 (Subd (f) amended and relettered effective January 1, 2014; adopted as subd (e) effective January 1, 2008.)
 
-**(g) Need for personal appearance **
+**(g) Need for personal appearance**
 
 If, at any time during a hearing, conference, or proceeding conducted by telephone, the court determines that a personal appearance is necessary, the court may continue the matter and require a personal appearance.
 
 (Subd (g) relettered effective January 1, 2014; adopted as subd (f) effective January 1, 2008.)
 
-**(h) Notice by party **
+**(h) Notice by party**
 
 (1) Except as provided in (6), a party choosing to appear by telephone at a hearing, conference, or proceeding, other than on an ex parte application, under this rule must either:
 
@@ -2568,13 +2570,13 @@ If, at any time during a hearing, conference, or proceeding conducted by telepho
 
 (Subd (h) amended effective January 1, 2016; adopted as subd (d) effective July 1, 1998; previously amended effective January 1, 1999, July 1, 1999, January 1, 2003, and January 1, 2007; previously amended and relettered subd (g) effective January 1, 2008, and subd (h) effective January 1, 2014.)
 
-**(i) Notice by court **
+**(i) Notice by court**
 
 After a party has requested a telephone appearance under (h), if the court requires the personal appearance of the party, the court must give reasonable notice to all parties before the hearing and may continue the hearing if necessary to accommodate the personal appearance. The court may direct the court clerk, a court-appointed vendor, a party, or an attorney to provide the notification. In courts using a telephonic tentative ruling system for law and motion matters, court notification that parties must appear in person may be given as part of the court's tentative ruling on a specific law and motion matter if that notification is given one court day before the hearing.
 
 (Subd (i) amended and relettered effective January 1, 2014; adopted as subd (e) effective July 1, 1998; previously amended effective January 1, 1999, and January 1, 2003; previously amended and relettered as subd (h) effective January 1, 2008.)
 
-**(*j*) Fee waivers **
+**(*****j*****) Fee waivers**
 
 (1) *Effect of fee waiver*
 
@@ -2590,7 +2592,7 @@ If a party based on a fee waiver receives telephone appearance services under th
 
 (Subd (j) amended and relettered effective January 1, 2023; adopted as subd (k) effective July 1, 2011; previously amended and relettered as subd (l) effective January 1, 2014.)
 
-**(k) Title IV-D proceedings **
+**(k) Title IV-D proceedings**
 
 (1) *Court-provided telephone appearance services*
 
@@ -2606,31 +2608,31 @@ The fee waiver provisions in (*j*) apply to a request by a party in a Title IV-D
 
 (Subd (k) amended and relettered effective January 1, 2023; adopted as subd (l) effective July 1, 2011; previously amended effective July 1, 2013, and January 1, 2019; previously amended and relettered as subd (m) effective January 1, 2014.)
 
-**(l) Audibility and procedure **
+**(l) Audibility and procedure**
 
 The court must ensure that the statements of participants are audible to all other participants and the court staff and that the statements made by a participant are identified as being made by that participant.
 
 (Subd (l) relettered effective January 1, 2023; adopted as subd (f); previously amended effective January 1, 2003, and January 1, 2007; previously amended and relettered as subd (j) effective January 1, 2008; previously relettered as subd (c) effective January 1, 1989, as subd (g) effective July 1, 1998, as subd (m) effective July 1, 2011; and as subd (n) effective January 1, 2014.)
 
-**(m) Reporting **
+**(m) Reporting**
 
 All proceedings involving telephone appearances must be reported to the same extent and in the same manner as if the participants had appeared in person.
 
 (Subd (m) relettered effective January 1, 2023; adopted as subd (h) effective July 1, 1998; previously amended effective January 1, 2003; previously relettered as subd (k) effective January 1, 2008, as subd (n) effective July 1, 2011; as subd (o) effective January 1, 2014.)
 
-**(n) Conference call vendor or vendors * ***
+**(n) Conference call vendor or vendors **
 
 A court, by local rule, may designate the conference call vendor or vendors that must be used for telephone appearances.
 
 (Subd (n) relettered effective January 1, 2023; adopted as subd (i) effective July 1, 1998; previously amended effective January 1, 1999, and January 1, 2003; previously relettered as subd (l) effective January 1, 2008; and as subd (p) effective January 1, 2014; previously amended and relettered as subd (o) effective July 1, 2011.)
 
-**(o) Information on telephone appearances **
+**(o) Information on telephone appearances**
 
 The court must publish notice providing parties with the particular information necessary for them to appear by telephone at conferences, hearings, and proceedings in that court under this rule.
 
 (Subd (o) relettered effective January 1, 2023; adopted as subd (j); previously amended effective January 1, 2003, and January 1, 2007; previously amended and relettered as subd (m) effective January 1, 2008; previously relettered as subd (p) effective July 1, 2011; and as subd (q) effective January 1, 2014.)
 
-*Rule 3.670 amended effective January 1, 2026; adopted as rule 298 effective March 1, 1988; previously amended and renumbered as rule 3.670 effective January 1, 2007; previously amended effective January 1, 1989, July 1, 1998, January 1, 1999, July 1, 1999, January 1, 2001, July 1, 2002, January 1, 2003, January 1, 2008, July 1, 2011, July 1, 2013, January 1, 2014, January 1, 2016, January 1, 2019, January 1, 2022, January 1, 2023, and August 4, 2023.*
+*Rule 3.670 amended effective January 1, 2027; adopted as rule 298 effective March 1, 1988; previously amended and renumbered as rule 3.670 effective January 1, 2007; previously amended effective January 1, 1989, July 1, 1998, January 1, 1999, July 1, 1999, January 1, 2001, July 1, 2002, January 1, 2003, January 1, 2008, July 1, 2011, July 1, 2013, January 1, 2014, January 1, 2016, January 1, 2019, January 1, 2022, January 1, 2023, August 4, 2023, and January 1, 2026.*
 
 Advisory Committee Comment
 
@@ -2645,13 +2647,13 @@ This rule does not apply to criminal or juvenile matters, and it also does not a
 
 Source: https://courts.ca.gov/cms/rules/index/three/rule3_672
 
-**(a) Purpose **
+**(a) Purpose**
 
 The intent of this rule is to promote greater consistency in the practices and procedures relating to remote appearances and proceedings in civil cases subject to Code of Civil Procedure section 367.75. To improve access to the courts and reduce litigation costs, to the extent feasible courts should permit parties to appear remotely at conferences, hearings, and proceedings in civil cases consistent with Code of Civil Procedure section 367.75.
 
 (Subd (a) amended effective August 4, 2023.)
 
-**(b) Application **
+**(b) Application**
 
 (1) This rule applies to all civil cases subject to Code of Civil Procedure section 367.75. Provisions that apply specifically to juvenile dependency proceedings are set out in (i). This rule does not apply to proceedings in matters subject to Code of Civil Procedure section 367.76 or Welfare and Institutions Code section 679.5.
 
@@ -2661,7 +2663,7 @@ The intent of this rule is to promote greater consistency in the practices and p
 
 (Subd (b) amended effective August 4, 2023.)
 
-**(c) Definitions **
+**(c) Definitions**
 
 As used in this rule:
 
@@ -2683,19 +2685,29 @@ As used in this rule:
 
 (Subd (c) amended effective August 4, 2023.)
 
-**(d) Court discretion to require in-person appearance **
+**(d) Court discretion to require in-person appearance**
 
-Notwithstanding the other provisions of this rule and except as otherwise required by law, the court may require a party to appear in person at a proceeding subject to this rule in any of the following circumstances:
+(1) Notwithstanding the other provisions of this rule and except as otherwise required by law, the court may require a party or witness to appear in person at a proceeding subject to this rule in any of the circumstances listed in Code of Civil Procedure section 367.75(b), which include:
 
-(1) If the court determines on a hearing-by-hearing basis that an in-person appearance would materially assist in the determination of the proceeding or in the effective management or resolution of the case.
+(A) If the court determines on a hearing-by-hearing basis that an in-person appearance is necessary to the determination of the proceeding or that remote attendance would materially impair the resolution of the proceeding.
 
-(2) If the court does not have the technology to conduct the proceeding remotely, or if the quality of the technology prevents the effective management or resolution of the proceeding.
+(B) If the court does not have the technology to conduct the proceeding remotely, or if the quality of the technology prevents the effective management or resolution of the proceeding.
 
-(3) If, at any time during a remote proceeding, the court determines that an in-person appearance is necessary, the court may continue the matter and require such an appearance. Such determination may be based on the factors listed in Code of Civil Procedure section 367.75(b).
+(C) Notwithstanding (A), an expert witness may appear remotely absent good cause to compel in-person testimony, as set forth in Code of Civil Procedure section 367.75(c).
 
-(Subd (d) amended effective August 4, 2023.)
+(2) If the court requires a party or witness to appear in person, the court must state the reason using one or more of the following methods:
 
-**(e) Local court rules for remote proceedings **
+(A) A statement in or on the record,
+
+(B) A minute order,
+
+(C) *Order Regarding Remote Appearance* (form RA-020), or
+
+(D) A local court form.
+
+*(Subd (d) amended effective January 1, 2027; previously amended effective August 4, 2023.)*
+
+**(e) Local court rules for remote proceedings**
 
 (1) Except for juvenile dependency cases, a court may by local rule prescribe procedures for remote proceedings subject to this rule, so long as the procedures are consistent with the requirements of Code of Civil Procedure section 367.75, posted on the court's website, and include the following provisions:
 
@@ -2725,11 +2737,11 @@ No litigant's substantive rights may be prejudiced for failing to comply with a 
 
 (**f) Notice and waiver for duration of case**
 
-(1) *Notice for remote appearances for duration of case *
+(1) *Notice for remote appearances for duration of case*
 
 At any time during a case subject to this rule, a party may provide notice to the court and all other parties or persons who are entitled to receive notice of the proceedings that the party intends to appear remotely for the duration of a case. Such notice must be provided with at least as much advance notice as required in (g), (h), or (i), or by local court rules or procedures.
 
-(A) *Notice process *
+(A) *Notice process*
 
 Notice must be given either orally during a court proceeding or by service on all other parties or persons who are entitled to receive notice of the proceedings and filing with the court *a Notice of Remote Appearance *(form RA-010). If any party appears in the case after this notice has been given, form RA-010 must be served on that party. Service may be by any means authorized by law.
 
@@ -2737,15 +2749,15 @@ Notice must be given either orally during a court proceeding or by service on al
 
 This notice does not exempt a party from following a court's local procedures, as posted on its website, for providing notice of intent to appear remotely at a particular proceeding, if the court has such a procedure.
 
-(2) *Waiver of Notice *
+(2) *Waiver of Notice*
 
 At any time during a case, all parties to an action may stipulate to waive notice of any other participants' remote appearance. This stipulation may be made orally during a court proceeding or in writing filed with the court.
 
 (Subd (f) amended effective August 4, 2023.)
 
-**(g) Remote proceedings other than an evidentiary hearing or trial **
+**(g) Remote proceedings other than an evidentiary hearing or trial**
 
-(1) *Applicable rules *
+(1) *Applicable rules*
 
 This subdivision applies to any proceeding subject to this rule other than an evidentiary hearing or trial, unless one of the following applies:
 
@@ -2759,25 +2771,25 @@ This subdivision applies to any proceeding subject to this rule other than an ev
 
 (2) *Required notice*
 
-(A) *Hearing with at least three court days' notice *
+(A) *Hearing with at least three court days' notice*
 
 (i) *Notice to appear remotely*
 
-A party choosing to appear remotely in a proceeding under this subdivision for which a party gives or receives notice of the proceeding at least three court days before the hearing date, must provide notice of the party's intent to appear remotely at least two court days before the proceeding.
+If a party or its witness intends to appear remotely in a proceeding under this subdivision for which a party gives or receives notice of the proceeding at least three court days before the hearing date, the party must provide notice of the party’s or witness’s intent to appear remotely at least two court days before the proceeding.
 
-(ii) *Notice process *
+(ii) *Notice process*
 
 Notice to the court must be given by filing a *Notice of Remote Appearance *(form RA-010). Notice to the other parties may be provided in writing, electronically, or orally in a way reasonably calculated to ensure notice is received no later than two court days before the proceeding.
 
-(B) *Hearing with less than three court days' notice *
+(B) *Hearing with less than three court days' notice*
 
 (i) *Notice by moving party*
 
-a. *Notice to appear remotely *
+a. *Notice to appear remotely*
 
-A moving party or applicant choosing to appear remotely in a proceeding under this subdivision for which a party gives or receives notice of less than three court days must provide notice of the party's intent to appear remotely at the same time as providing notice of the application or other moving papers.
+If a moving party or applicant or the witness of a moving party or witness intends to appear remotely in a proceeding under this subdivision for which a party gives or receives notice of less than three court days, the moving party or applicant must provide notice of the party’s or witness’s intent to appear remotely at the same time as providing notice of the application or other moving papers.
 
-b. *Notice process *
+b. *Notice process*
 
 Notice to the court must be given by filing a Notice of Remote Appearance (form RA-010). Notice to the other parties may be provided in writing, electronically, or orally in a way reasonably calculated to ensure notice is received with notice of the moving papers.
 
@@ -2785,7 +2797,7 @@ Notice to the court must be given by filing a Notice of Remote Appearance (form 
 
 a. *Notice to appear remotely*
 
-Any party choosing to appear remotely at a hearing governed by (B), other than an applicant or moving party, must provide notice of their intent to appear remotely to the court and all other parties that have appeared in the action, no later than 2:00 p.m. on the court day before the proceeding.
+If a party is not the applicant or moving party and the party or its witness intends to appear remotely at a hearing governed by (B), the party must provide notice of the party’s or witness’s intent to appear remotely to the court and all other parties that have appeared in the action, no later than 2:00 p.m. on the court day before the proceeding.
 
 b. *Notice process*
 
@@ -2799,11 +2811,11 @@ A party may use *Notice of Remote Appearance *(form RA-010) to provide proof to 
 
 If required by local rule, a party must ensure a copy of any written notice filed under (A) or (B) is received in the department in which the proceeding is to be held.
 
-(Subd (g) amended effective August 4, 2023.)
+(Subd (g) amended effective January 1, 2027; previously amended effective August 4, 2023.)
 
-**(h) Remote proceedings for an evidentiary hearing or trial **
+**(h) Remote proceedings for an evidentiary hearing or trial**
 
-(1) *Court notice of remote proceeding *
+(1) *Court notice of remote proceeding*
 
 A court intending to conduct an evidentiary hearing or trial remotely in a case subject to this rule must provide notice by one of the following means:
 
@@ -2813,7 +2825,7 @@ A court intending to conduct an evidentiary hearing or trial remotely in a case 
 
 (2) *Party notice of remote proceeding*
 
-(A) *Applicable rules *
+(A) *Applicable rules*
 
 This subdivision applies to all evidentiary hearings and trials in a case subject to this rule unless one of the following applies:
 
@@ -2833,7 +2845,7 @@ The notice described in this subdivision serves as the motion by a party under C
 
 (i) *Time of notice*
 
-A party choosing to appear remotely at a small claims trial or an evidentiary hearing or trial for which a party gives or receives notice of the proceeding at least 15 court days before the hearing or trial date must provide notice of the party's intent to appear remotely at least 10 court days before the hearing or trial.
+If a party or its witness intends to appear remotely at a small claims trial or an evidentiary hearing or trial for which a party gives or receives notice of the proceeding at least 15 court days before the hearing or trial date, the party must provide notice of the party’s or witness’s intent to appear remotely at least 10 court days before the hearing or trial.
 
 (ii) *Notice process*
 
@@ -2841,15 +2853,15 @@ Notice to the court must be given by filing a *Notice of Remote Appearance *(for
 
 (D) *Hearings or trials held on less than 15 court days' notice*
 
-A party choosing to appear remotely in an evidentiary hearing or trial for which a party gives or receives notice of the proceeding less than 15 court days before the hearing or trial date, including hearings on restraining orders or protective orders, must provide notice of the party's intent to appear remotely in one of the following ways:
+If a party or its witness intends to appear remotely in an evidentiary hearing or trial for which a party gives or receives notice of the proceeding less than 15 court days before the hearing or trial date, including hearings on restraining orders or protective orders, the party must provide notice of the party’s or witness’s intent to appear remotely in one of the following ways::
 
 (i) As provided in (g)(2)(B); or
 
 (ii) By filing a *Notice of Remote Appearance *(form RA-010) and providing notice to the other parties in writing, electronically, or orally in a way reasonably calculated to ensure notice is received at least five court days before the proceeding.
 
-(3) *Opposition to remote proceedings *
+(3) *Opposition to remote proceedings*
 
-(A) *Filing and serving opposition *
+(A) *Filing and serving opposition*
 
 In response to notice of a remote proceeding for an evidentiary hearing or trial in a case subject to this rule, whether set by local rule or otherwise noticed under (h)(1) or (2), or to obtain a court order for in-person appearance, a party may make a showing to the court as to why a remote appearance or remote testimony should not be allowed, by serving and filing an *Opposition to Remote Proceedings at Evidentiary Hearing or Trial *(form RA-015) by:
 
@@ -2859,15 +2871,15 @@ In response to notice of a remote proceeding for an evidentiary hearing or trial
 
 (iii) If required by local rule, a party must ensure a copy of any opposition is received in the department in which the proceeding is to be held.
 
-(B) *Court determination on opposition *
+(B) *Court determination on opposition*
 
 In determining whether to conduct an evidentiary hearing or trial in whole or in part through the use of remote technology over opposition, the court must consider the factors in section 367.75(b) and (f), and any limited access to technology or transportation asserted by a party. The court may not require a party to appear through remote technology.
 
-(Subd (h) was amended effective August 4, 2023.)
+(Subd (h) amended effective January 1, 2027; previously amended effective August 4, 2023.)
 
-**(i) Remote proceedings in juvenile dependency **
+**(i) Remote proceedings in juvenile dependency**
 
-(1) *General provisions *
+(1) *General provisions*
 
 (A) This subdivision applies to any juvenile dependency proceeding. A court may adopt local rules as provided in (e) to prescribe procedures for remote juvenile dependency proceedings.
 
@@ -2885,7 +2897,7 @@ In determining whether to conduct an evidentiary hearing or trial in whole or in
 
 (C) This subdivision does not apply to a juvenile justice proceeding. The provisions in Welfare and Institutions Code section 679.5 and any rules implementing that statute govern a remote appearance in a juvenile justice proceeding.
 
-(2) *Conducting a remote proceeding *
+(2) *Conducting a remote proceeding*
 
 Any juvenile dependency proceeding may be conducted as a remote proceeding, as long as the following conditions are met:
 
@@ -2895,7 +2907,7 @@ Any juvenile dependency proceeding may be conducted as a remote proceeding, as l
 
 (C) The court does not require any party to appear remotely.
 
-(3) *Option to appear remotely *
+(3) *Option to appear remotely*
 
 (A) If a proceeding is conducted as a remote proceeding, any person entitled to be present under rule 5.530(b) may appear remotely without submitting a request.
 
@@ -2905,7 +2917,7 @@ Any juvenile dependency proceeding may be conducted as a remote proceeding, as l
 
 (ii) A request for a remote appearance by a witness must be made in writing by counsel for the party calling the witness or, if the party does not have counsel, by the party, by filing the request with the court and serving a copy of the request on counsel for all other parties or, if a party does not have counsel, on the party, by any means authorized by law reasonably calculated to ensure receipt no later than close of business three court days before the proceeding.
 
-(4) *Request to compel physical presence *
+(4) *Request to compel physical presence*
 
 Any party may ask the court to compel the physical presence of a witness or a party by filing the request in writing with the court and serving a copy of the request on counsel for each party by any means authorized by law reasonably calculated to ensure receipt no later than close of business two court days before the proceeding. *Request to Compel Physical Presence-Juvenile Dependency *(form RA-030) may be used for this purpose.
 
@@ -2925,13 +2937,15 @@ Any party may ask the court to compel the physical presence of a witness or a pa
 
 (Subd (i) amended effective August 4, 2023.)
 
-**(j) Other rules regarding notice **
+**(j) Other rules regarding notice**
 
-(1) Any party, including a party that has given notice that it intends to appear remotely under (f)-(h) or a person authorized to appear remotely under (i), may choose to appear in person.
+(1) Any party or witness, including a party that has given notice that it the party or its witness intends to appear remotely under (f)–(h) or a person authorized to appear remotely under (i), may choose to appear in person.
 
-(2) Notwithstanding the other provisions of this rule, a party may ask the court for leave to appear remotely without the notice provided for under (f)-(h). The court may permit the party to appear remotely upon a finding of good cause, unforeseen circumstances, or that the remote appearance would promote access to justice.
+(2) Notwithstanding the other provisions of this rule, a party may ask the court for leave to appear remotely, or for its witness to appear remotely, without the notice provided for under (f)–(h). The court may permit the party or its witness to appear remotely upon a finding of good cause, unforeseen circumstances, or that the remote appearance would promote access to justice.
 
-**(k) Remote appearance fees **
+(Subd (j) amended effective January 1, 2027)
+
+**(k) Remote appearance fees**
 
 (1) *Parties not charged fees*
 
@@ -2945,15 +2959,15 @@ Parties who, by statute, are not charged filing fees or fees for court services 
 
 (C) If a party, based on a fee waiver, receives remote appearance services under this rule without payment of a fee, the vendor or court that provides the remote appearance services has a lien on any judgment, including a judgment for costs, that the party may receive, in the amount of the fee that the party would have paid for the remote appearance. There is no charge for filing the lien.
 
-**(*l*) Vendor or platform* ***
+**(*****l*****) Vendor or platform**
 
 A court, by local rule, may designate the vendors or platforms that must be used for remote appearances or the location on its website where such information may be found.
 
-**(m) Court information on remote appearances **
+**(m) Court information on remote appearances**
 
 The court must publish notice online providing parties with the information necessary to appear remotely at proceedings in that court under this rule. The notice should include information regarding in which departments, types of proceedings, or types of cases the court has the technological capability to allow remote appearances, and the vendors or platforms that must be used, including whether there are limitations to using them concurrently.
 
-Rule 3.672 amended effective August 4, 2023; adopted effective January 1, 2022.
+Rule 3.672 amended effective January 1, 2027; adopted effective January 1, 2022; previously amended effective August 4, 2023.
 
 Advisory Committee Comment
 
@@ -4504,13 +4518,13 @@ Rule 3.822 amended and renumbered effective January 1, 2007; adopted as rule 161
 
 Source: https://courts.ca.gov/cms/rules/index/three/rule3_823
 
-**(a) Presence of arbitrator and parties **
+**(a) Presence of arbitrator and parties**
 
 All evidence must be taken in the presence of the arbitrator and all parties, except where any of the parties has waived the right to be present or is absent after due notice of the hearing.
 
 (Subd (a) amended effective January 1, 2004.)
 
-**(b) Application of civil rules of evidence **
+**(b) Application of civil rules of evidence**
 
 The rules of evidence governing civil cases apply to the conduct of the arbitration hearing, except:
 
@@ -4552,7 +4566,7 @@ The written statements of any other witness may be offered and must be received 
 
 (Subd (b) amended effective January 1, 2008; previously amended effective July 1, 1979, January 1, 1984, January 1, 1988, July 1, 1990, January 1, 2004, and January 1, 2007.)
 
-**(c) Subpoenas **
+**(c) Subpoenas**
 
 (1) *Compelling witnesses to appear*
 
@@ -4568,13 +4582,13 @@ If any witness properly served with a subpoena fails to appear at the arbitratio
 
 (Subd (c) amended effective January 1, 2007; previously amended effective July 1, 1979, and January 1, 2004.)
 
-**(d) Delivery of documents **
+**(d) Delivery of documents**
 
-For purposes of this rule, "delivery" of a document or notice may be accomplished manually, by electronic means under Code of Civil Procedure section 1010.6 and rule 2.251, or in the manner provided by Code of Civil Procedure section 1013. If service is by electronic means, the times prescribed in this rule for delivery of documents, notices, and demands are increased as provided by Code of Civil Procedure section 1010.6. If service is in the manner provided by Code of Civil Procedure section 1013, the times prescribed in this rule are increased as provided by that section.
+For purposes of this rule, “delivery” of a document or notice may be accomplished manually, by electronic means under Code of Civil Procedure section 1010.6 and rule 2.251, or in the manner provided by Code of Civil Procedure section 1013. If service is in the manner provided by Code of Civil Procedure section 1013, the times prescribed in this rule are increased as provided by that section.
 
-(Subd (d) amended effective January 1, 2017; adopted effective January 1, 1988; previously amended effective January 1, 2004, and January 1, 2016.)
+*(Subd (d) amended effective January 1, 2027; adopted effective January 1, 1988; previously amended effective January 1, 2004, January 1, 2016, and January 1, 2017.)*
 
-Rule 3.823 amended effective January 1, 2017; adopted as rule 1613 effective July 1, 1976; previously amended and renumbered as rule 3.823 effective January 1, 2007; previously amended effective July 1, 1979, January 1, 1984, January 1, 1988, July 1, 1990, January 1, 2004, January 1, 2008, and January 1, 2016.
+*Rule 3.823 amended effective January 1, 2027; adopted as rule 1613 effective July 1, 1976; previously amended and renumbered as rule 3.823 effective January 1, 2007; previously amended effective July 1, 1979, January 1, 1984, January 1, 1988, July 1, 1990, January 1, 2004, January 1, 2008, January 1, 2016, and January 1, 2017.*
 
 <a id="rule-3-824"></a>
 #### Rule 3.824. Conduct of the hearing
@@ -5442,27 +5456,37 @@ Rule 3.890 renumbered effective July 1, 2009; adopted as rule 1630 effective Mar
 
 Source: https://courts.ca.gov/cms/rules/index/three/rule3_891
 
-**(a) Actions that may be submitted to mediation **
+**(a) Actions that may be ordered to mediation**
 
-The following actions may be submitted to mediation under these provisions:
+The following actions may be ordered to mediation under these provisions:
 
-(1) *By court order*
+(1) The court may order an action submitted to mediation if it meets the conditions stated in Code of Civil Procedure section 1775.5(a).
 
-Any action in which the amount in controversy, independent of the merits of liability, defenses, or comparative negligence, does not exceed $50,000 for each plaintiff. The court must determine the amount in controversy under Code of Civil Procedure section 1775.5. Determinations to send a case to mediation must be made by the court after consideration of the expressed views of the parties on the amenability of the case to mediation. The court must not require the parties or their counsel to personally appear in court for a conference held solely to determine whether to send their case to mediation.
+(2) The court must determine the amount in controversy under Code of Civil Procedure section 1775.5.
 
-(2) *By stipulation*
+(3) Determinations to send a case to mediation must be made by the court after consideration of the expressed views of the parties on the amenability of the case to mediation.
 
-Any other action, regardless of the amount of controversy, in which all parties stipulate to such mediation. The stipulation must be filed not later than 90 days before trial unless the court permits a later time.
+(4) The court must not require the parties or their counsel to personally appear in court for a conference held solely to determine whether to send their case to mediation.
 
-(Subd (a) amended effective January 1, 2007.)
+(5) Mediation ordered under this subdivision must conclude in the form of a mutually acceptable agreement or statement of nonagreement, as described in Code of Civil Procedure section 1775.9, no later than 120 days before the trial date described in Code of Civil Procedure section 1775.5(a)(2).
 
-**(b) Case-by-case determination **
+(6) Any mediation may not delay the trial date described in Code of Civil Procedure section 1775.5(a)(2).
+
+*(Subd (a) amended effective January 1, 2027; previously amended effective January 1, 2007.)*
+
+**(b) Stipulation to mediation**
+
+Any action, regardless of the amount of controversy, may be submitted to mediation if all parties stipulate to such mediation. The stipulation must be filed not later than 90 days before trial unless the court permits a later time.
+
+*(Subd (b) adopted effective January 1, 2027.)*
+
+**(c) Case-by-case determination**
 
 Amenability of a particular action for mediation must be determined on a case-by-case basis, rather than categorically.
 
-(Subd (b) amended effective January 1, 2007.)
+*(Subd (c) relettered effective January 1, 2027; adopted as subd (b); previously amended effective January 1, 2007.)*
 
-Rule 3.891 renumbered effective July 1, 2009; adopted as rule 1631 effective March 1, 1994; previously amended and renumbered as rule 3.871 effective January 1, 2007.
+*Rule 3.891 amended effective January 1, 2027; adopted as rule 1631 effective March 1, 1994; previously amended and renumbered as rule 3.871 effective January 1, 2007: previously renumbered effective July 1, 2009.*
 
 <a id="rule-3-892"></a>
 #### Rule 3.892. Panels of mediators
@@ -5489,15 +5513,15 @@ Source: https://courts.ca.gov/cms/rules/index/three/rule3_894
 
 **(a) Attendance **
 
-(1) All parties and attorneys of record must attend all mediation sessions in person unless excused or permitted to attend by telephone as provided in (3). If a party is not a natural person, a representative of that party with authority to resolve the dispute or, in the case of a governmental entity that requires an agreement to be approved by an elected official or a legislative body, a representative with authority to recommend such agreement, must attend all mediation sessions in person, unless excused or permitted to attend by telephone as provided in (3).
+(1) All parties and attorneys of record must attend all mediation sessions in person unless excused or permitted to attend by telephone as provided in (3) or as authorized by statute. If a party is not a natural person, a representative of that party with authority to resolve the dispute or, in the case of a governmental entity that requires an agreement to be approved by an elected official or a legislative body, a representative with authority to recommend such agreement, must attend all mediation sessions in person, unless excused or permitted to attend by telephone as provided in (3) or as authorized by statute.
 
-(2) If any party is insured under a policy of insurance that provides or may provide coverage for a claim that is a subject of the action, a representative of the insurer with authority to settle or recommend settlement of the claim must attend all mediation sessions in person, unless excused or permitted to attend by telephone as provided in (3).
+(2) If any party is insured under a policy of insurance that provides or may provide coverage for a claim that is a subject of the action, a representative of the insurer with authority to settle or recommend settlement of the claim must attend all mediation sessions in person, unless excused or permitted to attend by telephone as provided in (3) or as authorized by statute.
 
 (3) The mediator may excuse a party, attorney, or representative from the requirement to attend a mediation session under (1) or (2) or permit attendance by telephone. The party, attorney, or representative who is excused or permitted to attend by telephone must promptly send a letter or an electronic communication to the mediator and to all parties confirming the excuse or permission.
 
 (4) Each party may have counsel present at all mediation sessions that concern the party.
 
-(Subd (a) amended effective January 1, 2007; adopted as untitled subd effective March 1, 1994.)
+*(Subd (a) amended effective January 1, 2027; adopted as untitled subd effective March 1, 1994; previously amended effective January 1, 2007)*
 
 **(b) Participant lists and mediation statements **
 
@@ -5507,7 +5531,11 @@ Source: https://courts.ca.gov/cms/rules/index/three/rule3_894
 
 (Subd (b) adopted effective January 1, 2007.)
 
-Rule 3.894 renumbered effective July 1, 2009; adopted as rule 1634 effective March 1, 1994; previously amended and renumbered as rule 3.874 effective January 1, 2007; previously amended effective January 1, 2007.
+*Rule 3.894 amended effective January 1, 2027; adopted as rule 1634 effective March 1, 1994; previously amended and renumbered as rule 3.874 effective January 1, 2007; previously amended effective January 1, 2007; previously renumbered effective July 1, 2009.*
+
+**Advisory Committee Comment**
+
+**Subdivision (a).** Code of Civil Procedure section 1775.5 provides that the parties may use remote technology in specific circumstances.
 
 <a id="rule-3-895"></a>
 #### Rule 3.895. Filing of Statement of Agreement or Nonagreement by mediator
@@ -6389,9 +6417,9 @@ Source: https://courts.ca.gov/cms/rules/index/three/rule3_1150
 
 **(a) Manner of application and service **
 
-A party requesting a preliminary injunction may give notice of the request to the opposing or responding party either by serving a noticed motion under Code of Civil Procedure section 1005 or by obtaining and serving an order to show cause (OSC). An OSC must be used when a temporary restraining order (TRO) is sought, or if the party against whom the preliminary injunction is sought has not appeared in the action. If the responding party has not appeared, the OSC must be served in the same manner as a summons and complaint.
+A party requesting a preliminary injunction may give notice of the request to the opposing or responding party either by serving a noticed motion under Code of Civil Procedure section 1005 or by obtaining and serving an order to show cause (OSC). An OSC must be used when a temporary restraining order (TRO) is sought, or if the party against whom the preliminary injunction is sought has not appeared in the action. If the responding party has not appeared, the OSC must be served in the same manner as a summons and complaint, except that the proof of service is not required to include the photographs that are described in Code of Civil Procedure section 417.10(a).
 
-(Subd (a) amended effective January 1, 2007; adopted effective July 1, 1997; previously amended effective July 1, 1999.)
+*(Subd (a) amended effective January 1, 2027; adopted effective July 1, 1997; previously amended effective July 1, 1999, and January 1, 2007.)*
 
 **(b) Filing of complaint or obtaining of court file **
 
@@ -6429,7 +6457,7 @@ Applications for ex parte temporary restraining orders are governed by the ex pa
 
 (Subd (g) amended effective January 1, 2007; adopted effective July 1, 1999.)
 
-Rule 3.1150 amended and renumbered effective January 1, 2007; adopted as rule 359 effective January 1, 1984; previously amended effective July 1, 1997, and July 1, 1999.
+*Rule 3.1150 amended and renumbered effective January 1, 2027; adopted as rule 359 effective January 1, 1984; previously amended effective July 1, 1997, July 1, 1999, and January 1, 2007.*
 
 <a id="rule-3-1151"></a>
 #### Rule 3.1151. Requirements for injunction in certain cases
@@ -6449,9 +6477,9 @@ Source: https://courts.ca.gov/cms/rules/index/three/rule3_1160
 
 **(a) Application **
 
-This rule applies to requests for protective orders under Code of Civil Procedure sections 527.6, 527.8, and 527.85. Penal Code section 490.8; and Welfare and Institutions Code section 15657.03.
+This rule applies to requests for protective orders under Code of Civil Procedure sections 527.6, 527.8, and 527.85; Penal Code section 490.8; and Welfare and Institutions Code section 15657.03.
 
-(Subd (a) amended effective July 1, 2025; adopted effective January 1, 2012.)
+*(Subd (a) amended effective January 1, 2027; adopted effective January 1, 2012, and previously July 1, 2025.)*
 
 **(b) No memorandum required **
 
@@ -6461,11 +6489,15 @@ Unless ordered by the court, no memorandum is required in support of or in oppos
 
 **(c) Service of requests, notices, and orders **
 
-(1) Except as provided in (2), the request for a protective order, notice of hearing, and any temporary restraining order, must be personally served on the respondent at least five days before the hearing, unless the court for good cause orders a shorter time. Service must be made in the manner provided by law for personal service of summons in civil actions.
+(1) Except as provided in (2)–(4), the request for a protective order, notice of hearing, and any temporary restraining order must be personally served on the respondent at least five days before the hearing, unless the court for good cause orders a shorter time. Service must be made in the manner provided by law for personal service of summons in civil actions, except that the proof of service is not required to include the photographs that are described in Code of Civil Procedure section 417.10(a).
 
-(2) The court may specify another method of service for a request for a civil harassment protective order brought under Code of Civil Procedure section 527.6 if the court determines that the petitioner has been unable to accomplish personal service, and that there is reason to believe that the respondent is evading service or cannot be located.
+(2) The court may specify another method of service under Code of Civil Procedure section 413.30 if the petitioner has been unable to effect personal service despite exercising reasonable diligence, as that term is defined in section 413.30(b).
 
-(Subd (c) amended effective September 1, 2022; previously amended effective January 1, 1993, January 1, 2007, January 1, 2012.)
+(3) In a civil harassment proceeding, the court may order alternative service under Code of Civil Procedure section 527.6.
+
+(4) In an elder or dependent adult abuse proceeding, the court may order alternative service under Welfare and Institutions Code section 15657.03.
+
+*(Subd (c) amended effective January 1, 2027; previously amended effective January 1, 1993, January 1, 2007, January 1, 2012, and September 1, 2022.)*
 
 **(d) Response **
 
@@ -6479,7 +6511,7 @@ A respondent may request continuance of the hearing upon a showing of good cause
 
 (Subd (e) adopted effective January 1, 2012.)
 
-Rule 3.1160 amended effective July 1, 2025; adopted as rule 363 effective January 1, 1984; previously amended effective January 1, 1993, July 1, 1995, January 1, 2000, January 1, 2002, January 1, 2012, and September 1, 2022; previously amended and renumbered as rule 3.1152 effective January 1, 2007; previously renumbered effective January 1, 2019.
+*Rule 3.1160 amended effective January 1, 2027; adopted as rule 363 effective January 1, 1984; previously amended effective January 1, 1993, July 1, 1995, January 1, 2000, January 1, 2002, January 1, 2012, September 1, 2022, and July 1, 2025; previously amended and renumbered as rule 3.1152 effective January 1, 2007; previously renumbered effective January 1, 2019.*
 
 <a id="rule-3-1161"></a>
 #### Rule 3.1161. Request to make minor's information confidential in civil harassment protective order proceedings
@@ -8189,13 +8221,15 @@ This rule applies to petitions for relief from financial obligations made by a s
 
 **(b) Service of petition **
 
-Service of the petition for relief and all supporting papers must be made in the manner provided by law for service of summons in civil actions.
+Service of the petition for relief and all supporting papers must be made in the manner provided by law for service of summons in civil actions, except that the proof of service is not required to include the photographs that are described in Code of Civil Procedure section 417.10(a).
+
+*(Subd (b) amended effective January 1, 2027.)*
 
 **(c) No memorandum required **
 
 Unless ordered by the court, no memorandum is required in support of or opposition to a petition for relief.
 
-Rule 3.1372 adopted effective January 1, 2012.
+*Rule 3.1372 amended effective January 1, 2027; adopted January 1, 2012.*
 
 ## Division 12. Settlement
 
@@ -8212,9 +8246,9 @@ On the court's own motion or at the request of any party, the court may set one 
 
 **(b) Persons attending **
 
-Trial counsel, parties, and persons with full authority to settle the case must personally attend the conference, unless excused by the court for good cause. If any consent to settle is required for any reason, the party with that consensual authority must be personally present at the conference.
+Trial counsel, parties, and persons with full authority to settle the case must attend the conference, unless excused by the court for good cause. If any consent to settle is required for any reason, the party with that consensual authority must be present at the conference.
 
-(Subd (b) amended and relettered effective July 1, 2002; adopted as subd (c); previously amended effective January 1, 1995.)
+*(Subd (b) amended effective January 1, 2027; adopted as subd (c); previously amended effective January 1, 1995; previously amended and relettered effective July 1, 2002.)*
 
 **(c) Settlement conference statement **
 
@@ -8242,7 +8276,7 @@ A court must not:
 
 (Subd (d) adopted effective January 1, 2008.)
 
-Rule 3.1380 amended effective January 1, 2008; adopted as rule 222 effective January 1, 1985; previously amended effective January 1, 1995, July 1, 2001, and July 1, 2002; previously amended and renumbered effective January 1, 2007.
+*Rule 3.1380 amended effective January 1, 2027; adopted as rule 222 effective January 1, 1985; previously amended effective January 1, 1995, July 1, 2001, July 1, 2002, and January 1, 2008; previously amended and renumbered effective January 1, 2007.*
 
 Advisory Committee Comment
 
@@ -8709,103 +8743,45 @@ Rule 3.1580 amended and renumbered effective January 1, 2007; adopted as rule 23
 ### Chapter 9. Statement of Decision
 
 <a id="rule-3-1590"></a>
-#### Rule 3.1590. Announcement of tentative decision, statement of decision, and judgment
+#### Rule 3.1590. Statement of decision, and judgment
 
 Source: https://courts.ca.gov/cms/rules/index/three/rule3_1590
 
-**(a) Announcement and service of tentative decision **
+**(a) Scope**
 
-On the trial of a question of fact by the court, the court must announce its tentative decision by an oral statement, entered in the minutes, or by a written statement filed with the clerk. Unless the announcement is made in open court in the presence of all parties that appeared at the trial, the clerk must immediately serve on all parties that appeared at the trial a copy of the minute entry or written tentative decision.
+This rule applies when a statement of decision is requested under Code of Civil Procedure section 632(a).
 
-(Subd (a) amended effective January 1, 2010; previously amended effective January 1, 1969, July 1, 1973, January 1, 1982, January 1, 1983, and January 1, 2007.)
+*(Subd (a) adopted effective January 1, 2027.)*
 
-**(b) Tentative decision not binding **
+**(b) Draft statement of decision not timely submitted by party**
 
-The tentative decision does not constitute a judgment and is not binding on the court. If the court subsequently modifies or changes its announced tentative decision, the clerk must serve a copy of the modification or change on all parties that appeared at the trial.
+If the court has ordered a party to prepare a draft statement of decision under Code of Civil Procedure section 632(d) and the party does not prepare and submit the draft within the specified time period, the court may:
 
-(Subd (b) amended effective January 1, 2010; adopted as part of subd (a); previously amended and lettered effective January 1, 2007; previously amended effective January 1, 2007.)
+(1) Prepare and serve a statement of decision;
 
-**(c) Provisions in tentative decision **
+(2) Order another party to prepare a draft statement of decision within a specified time period; or
 
-The court in its tentative decision may:
+(3) Order that the statement of decision is deemed waived, if the party who failed to prepare the draft was the only party who timely requested a statement of decision.
 
-(1) State that it is the court's proposed statement of decision, subject to a party's objection under (g);
+*(Subd (b) adopted effective January 1, 2027.)*
 
-(2) Indicate that the court will prepare a statement of decision;
+**(c) Signing and filing of judgment**
 
-(3) Order a party to prepare a statement of decision; or
+When a written judgment is required, after completing the procedures specified in Code of Civil Procedure section 632, the court must sign and file the judgment to enable the clerk to timely enter judgment under Code of Civil Procedure section 664(b).
 
-(4) Direct that the tentative decision will become the statement of decision unless, within 10 days after announcement or service of the tentative decision, a party specifies those principal controverted issues as to which the party is requesting a statement of decision or makes proposals not included in the tentative decision.
+*(Subd (c) adopted effective January 1, 2027.)*
 
-(Subd (c) amended effective January 1, 2010; adopted as part of subd (a); previously amended and lettered effective January 1, 2007.)
+*Rule 3.1590 amended effective January 1, 2027; adopted as rule 232 effective January 1, 1949; previously amended and renumbered as rule 3.1590 effective January 1, 2007; previously amended effective January 1, 1969, July 1, 1973, January 1, 1982, January 1, 1983, January 1, 2007, January 1, 2010, and January 1, 2016.*
 
-**(d) Request for statement of decision **
+**Advisory Committee Comment**
 
-Within 10 days after announcement or service of the tentative decision, whichever is later, any party that appeared at trial may request a statement of decision to address the principal controverted issues. The principal controverted issues must be specified in the request.
+**Subdivision (a). **A party may use *Request for Statement of Decision* (form CIV-175) to make a request.** **A request for a statement of decision is timely under Code of Civil Procedure section 632(a) if made “prior to the submission of the matter for decision.” Rule 2.900 describes when a cause is deemed submitted in a trial court.
 
-(Subd (d) adopted effective January 1, 2010.)
+**Subdivision (c). **A party may object to a statement of decision as provided in Code of Civil Procedure section 632(e) and may use *Objection to Statement of Decision* (form CIV-176) to make an objection.
 
-**(e) Other party's response to request for statement of decision **
+A party may object to a proposed judgment as provided in Code of Civil Procedure section 632(f) and may use *Objection to Proposed Judgment* (form CIV-177) to make an objection.
 
-If a party requests a statement of decision under (d), any other party may make proposals as to the content of the statement of decision within 10 days after the date of request for a statement of decision.
-
-(Subd (e) amended and relettered effective January 1, 2010; adopted as subd (b); previously amended effective January 1, 1969, and January 1, 1982; previously amended and relettered as subd (d) effective January 1, 2007.)
-
-**(f) Preparation and service of proposed statement of decision and judgment **
-
-If a party requests a statement of decision under (d), the court must, within 30 days of announcement or service of the tentative decision, prepare and serve a proposed statement of decision and a proposed judgment on all parties that appeared at the trial, unless the court has ordered a party to prepare the statement. A party that has been ordered to prepare the statement must within 30 days after the announcement or service of the tentative decision, serve and submit to the court a proposed statement of decision and a proposed judgment. If the proposed statement of decision and judgment are not served and submitted within that time, any other party that appeared at the trial may within 10 days thereafter: (1) prepare, serve, and submit to the court a proposed statement of decision and judgment or (2) serve on all other parties and file a notice of motion for an order that a statement of decision be deemed waived.
-
-(Subd (f) amended and relettered effective January 1, 2010; adopted as subd (c); previously amended effective January 1, 1969, July 1, 1973, and January 1, 1982; previously amended and relettered as subd (e)effective January 1, 2007.)
-
-**(g) Objections to proposed statement of decision **
-
-Any party may, within 15 days after the proposed statement of decision and judgment have been served, serve and file objections to the proposed statement of decision or judgment.
-
-(Subd (g) amended and relettered effective January 1, 2010; adopted as subd (d); previously amended effective January 1, 1969, and January 1, 1982; previously relettered as subd (f) effective January 1, 2007.)
-
-**(h) Preparation and filing of written judgment when statement of decision not prepared **
-
-If no party requests or is ordered to prepare a statement of decision and a written judgment is required, the court must prepare and serve a proposed judgment on all parties that appeared at the trial within 20 days after the announcement or service of the tentative decision or the court may order a party to prepare, serve, and submit the proposed judgment to the court within 10 days after the date of the order.
-
-(Subd (h) amended and relettered effective January 1, 2010; previously amended effective January 1, 1969; previously amended and relettered as subd (e) effective January 1, 1982, and as subd (g) effective January 1, 2007.)
-
-**(i) Preparation and filing of written judgment when statement of decision deemed waived **
-
-If the court orders that the statement of decision is deemed waived and a written judgment is required, the court must, within 10 days of the order deeming the statement of decision waived, either prepare and serve a proposed judgment on all parties that appeared at the trial or order a party to prepare, serve, and submit the proposed judgment to the court within 10 days.
-
-(Subd (i) adopted effective January 1, 2010.)
-
-**(j) Objection to proposed judgment **
-
-Any party may, within 10 days after service of the proposed judgment, serve and file objections thereto.
-
-(Subd (j) adopted effective January 1, 2010.)
-
-**(k) Hearing **
-
-The court may order a hearing on proposals or objections to a proposed statement of decision or the proposed judgment.
-
-(Subd (k) amended and relettered effective January 1, 2010; adopted as subd (f) effective January 1, 1982; previously relettered as subd (i) effective January, 2007.)
-
-**(*l*) Signature and filing of judgment **
-
-If a written judgment is required, the court must sign and file the judgment within 50 days after the announcement or service of the tentative decision, whichever is later, or, if a hearing was held under (k), within 10 days after the hearing. An electronic signature by the court is as effective as an original signature. The judgment constitutes the decision on which judgment is to be entered under Code of Civil Procedure section 664.
-
-(Subd (l) amended effective January 1, 2016; adopted as part of subd (e); previously amended and relettered as subd (h) effective January 1, 2007, and as subd (l) effective January 1, 2010.)
-
-**(m) Extension of time; relief from noncompliance **
-
-The court may, by written order, extend any of the times prescribed by this rule and at any time before the entry of judgment may, for good cause shown and on such terms as may be just, excuse a noncompliance with the time limits prescribed for doing any act required by this rule.
-
-(Subd (m) relettered effective January 1, 2010; previously amended effective January 1, 1969, and July 1, 1973; previously amended and relettered as subd (g) effective January 1, 1982, and as subd (j) effective January 1, 2007.)
-
-**(n) Trial within one day **
-
-When a trial is completed within one day or in less than eight hours over more than one day, a request for statement of decision must be made before the matter is submitted for decision and the statement of decision may be made orally on the record in the presence of the parties.
-
-(Subd (n) amended and relettered effective January 1, 2010; adopted as subd (h) effective January 1, 1983; previously amended and relettered as subd (k) effective January 1, 2007.)
-
-Rule 3.1590 amended effective January 1, 2016; adopted as rule 232 effective January 1, 1949; previously amended and renumbered as rule 3.1590 effective January 1, 2007; previously amended effective January 1, 1969, July 1, 1973, January 1, 1982, January 1, 1983, January 1, 2007, and January 1, 2010.
+Courts and litigants should note that (1) Code of Civil Procedure section 632(f) allows for a proposed judgment to be prepared “before or after the statement of decision is final”; and (2) under Code of Civil Procedure section 664(b)(2), when a statement of decision is requested, the clerk is required to enter judgment “within 30 days after the statement of decision becomes final.”
 
 <a id="rule-3-1591"></a>
 #### Rule 3.1591. Statement of decision, judgment, and motion for new trial following bifurcated trial
@@ -8814,15 +8790,15 @@ Source: https://courts.ca.gov/cms/rules/index/three/rule3_1591
 
 **(a) Separate trial of an issue **
 
-When a factual issue raised by the pleadings is tried by the court separately and before the trial of other issues, the judge conducting the separate trial must announce the tentative decision on the issue so tried and must, when requested under Code of Civil Procedure section 632, issue a statement of decision as prescribed in rule 3.1590; but the court must not prepare any proposed judgment until the other issues are tried, except when an interlocutory judgment or a separate judgment may otherwise be properly entered at that time.
+When a factual issue raised by the pleadings is tried by the court separately and before the trial of other issues, the judge conducting the separate trial must, when requested under Code of Civil Procedure section 632, issue a statement of decision, but the court must not prepare any proposed judgment until the other issues are tried, except when an interlocutory judgment or a separate judgment may otherwise be properly entered at that time.
 
-(Subd (a) amended and lettered effective January 1, 2007; adopted as part of untitled subd.)
+*(Subd (a) amended effective January 1, 2027; adopted as part of untitled subd.; previously amended and lettered effective January 1, 2007)*
 
 **(b) Trial of issues by a different judge **
 
-If the other issues are tried by a different judge or judges, each judge must perform all acts required by rule 3.1590 as to the issues tried by that judge and the judge trying the final issue must prepare the proposed judgment.
+If the other issues are tried by a different judge or judges, each judge must, if a request is made as specified in Code of Civil Procedure section 632, prepare and serve a statement of decision as to the issues tried by that judge.
 
-(Subd (b) amended and lettered effective January 1, 2007; adopted as part of untitled subd.)
+*(Subd (b) amended effective January 1, 2027; adopted as part of untitled subd; previously amended and lettered effective January 1, 2007.)*
 
 **(c) Trial of subsequent issues before issuance of statement of decision **
 
@@ -8830,7 +8806,7 @@ A judge may proceed with the trial of subsequent issues before the issuance of a
 
 (Subd (c) amended and lettered effective January 1, 2007; adopted as part of untitled subd.)
 
-Rule 3.1591 amended and renumbered effective January 1, 2007; adopted as rule 232.5 effective January 1, 1975; previously amended effective January 1, 1982, and January 1, 1985.
+*Rule 3.1591 amended effective January 1, 2027; adopted as rule 232.5 effective January 1, 1975; previously amended effective January 1, 1982, and January 1, 1985; previously amended and renumbered effective January 1, 2007.*
 
 ## Division 16. Post-trial
 
@@ -8869,23 +8845,23 @@ Rule 3.1602 amended and renumbered effective January 1, 2007; adopted as rule 23
 
 Source: https://courts.ca.gov/cms/rules/index/three/rule3_1700
 
-**(a) Claiming costs **
+**(a) Claiming costs**
 
 (1) *Trial costs*
 
 A prevailing party who claims costs must serve and file a memorandum of costs within 15 days after the date of service of the notice of entry of judgment or dismissal by the clerk under Code of Civil Procedure section 664.5 or the date of service of written notice of entry of judgment or dismissal, or within 180 days after entry of judgment, whichever is first. The memorandum of costs must be verified by a statement of the party, attorney, or agent that to the best of his or her knowledge the items of cost are correct and were necessarily incurred in the case.
 
-(2) *Costs on default *
+(2) *Costs on default*
 
 A party seeking a default judgment who claims costs must request costs on the *Request for Entry of Default (Application to Enter Default) *(form CIV-100) at the time of applying for the judgment.
 
 (Subd (a) amended effective January 1, 2016; previously amended effective January 1, 2007, and July 1, 2007.)
 
-**(b) Contesting costs **
+**(b) Contesting costs**
 
 (1) *Striking and taxing costs*
 
-Any notice of motion to strike or to tax costs must be served and filed 15 days after service of the cost memorandum. If the cost memorandum was served by mail, the period is extended as provided in Code of Civil Procedure section 1013. If the cost memorandum was served electronically, the period is extended as provided in Code of Civil Procedure section 1010.6(a)(3)
+Any notice of motion to strike or to tax costs must be served and filed 15 days after service of the cost memorandum. If the cost memorandum was served by mail, the period is extended as provided in Code of Civil Procedure section 1013.
 
 (2) *Form of motion*
 
@@ -8899,9 +8875,9 @@ The party claiming costs and the party contesting costs may agree to extend the 
 
 After the time has passed for a motion to strike or tax costs or for determination of that motion, the clerk must immediately enter the costs on the judgment.
 
-(Subd (b) amended effective July 1, 2025; previously amended effective January 1, 2007, and January 1, 2016.)
+*(Subd (b) amended effective January 1, 2027; previously amended effective January 1, 2007, January 1, 2016, and July 1, 2025.)*
 
-Rule 3.1700 amended effective July 1, 2025; adopted as rule 870 effective January 1, 1987; previously amended and renumbered as rule 3.1700 effective January 1, 2007; previously amended effective July 1, 2007, and January 1, 2016.
+*Rule 3.1700 amended effective January 1, 2027; adopted as rule 870 effective January 1, 1987; previously amended and renumbered as rule 3.1700 effective January 1, 2007; previously amended effective July 1, 2007, January 1, 2016, and July 1, 2025.*
 
 <a id="rule-3-1702"></a>
 #### Rule 3.1702. Claiming attorney's fees
@@ -9274,9 +9250,9 @@ Rule 3.2120 amended and renumbered effective January 1, 2007; adopted as rule 17
 
 Source: https://courts.ca.gov/cms/rules/index/three/rule3_2200
 
-Except as otherwise provided in chapter 2 of the rules in this division, which govern actions under Public Resources Code sections 21168.6.6–21168.6.9, 21178–21189.3, 21189.70–21189.70.10, and 21189.80–21189.91, the rules in this chapter apply to all actions brought under the California Environmental Quality Act (CEQA) as stated in division 13 of the Public Resources Code.
+Except as otherwise provided in chapter 2 of the rules in this division, which govern actions under Public Resources Code sections 21168.6.2–21168.6.8, 21178–21189.3, 21189.70–21189.70.10, and 21189.80–21189.91, the rules in this chapter apply to all actions brought under the California Environmental Quality Act (CEQA) as stated in division 13 of the Public Resources Code.
 
-Rule 3.2200 amended effective July 1, 2025; adopted effective July 1, 2014; previously amended effective January 1, 2017, March 11, 2022, January 1, 2023, and December 31, 2023.
+*Rule 3.2200 amended effective January 1, 2027; adopted effective July 1, 2014; previously amended effective January 1, 2017, March 11, 2022, January 1, 2023, December 31, 2023, and July 1, 2025.*
 
 <a id="rule-3-2205"></a>
 #### Rule 3.2205. Form and format of administrative record lodged in a CEQA proceeding
@@ -9417,31 +9393,31 @@ As used in this chapter:
 
 (2) An "environmental leadership development project" or "leadership project" means a project certified by the Governor under Public Resources Code sections 21182-21184.
 
-(3) An “environmental leadership media campus project” means a project as defined in Public Resources Code section 21168.6.6.
+(3) A “wildfire recovery project” means a project that qualifies for judicial streamlining under Public Resources Code section 21168.6.2(a)(2).
 
-(4) An "Oakland sports and mixed-use project" or "Oakland ballpark project" means a project as defined in Public Resources Code section 21168.6.7 and certified by the Governor under that section.
+(4) An “environmental leadership media campus project” means a project as defined in Public Resources Code section 21168.6.6.
 
-(5) An "Inglewood arena project" means a project as defined in Public Resources Code section 21168.6.8 and certified by the Governor under that section.
+(5) An “Oakland sports and mixed-use project” or “Oakland ballpark project” means a project as defined in Public Resources Code section 21168.6.7 and certified by the Governor under that section.
 
-(6) An "Old Town Center transit and transportation facilities project" or "Old Town Center project" means a project as defined in Public Resources Code section 21189.70.
+(6) An “Inglewood arena project” means a project as defined in Public Resources Code section 21168.6.8 and certified by the Governor under that section.
 
-(7) An "environmental leadership transit project" means a project as defined in Public Resources Code section 21168.6.9.
+(7) An “Old Town Center transit and transportation facilities project” or “Old Town Center project” means a project as defined in Public Resources Code section 21189.70.
 
-(8) An "infrastructure project" means an "energy infrastructure project," a "semiconductor or microelectronic project," a "transportation-related project," or a "water-related project" as defined in Public Resources Code section 21189.81 and certified by the Governor under Public Resources Code sections 21189.82 and 21189.83.
+(8) An “infrastructure project” means an “energy infrastructure project,” a “semiconductor or microelectronic project,” a “transportation-related project,” or a water-related project” as defined in Public Resources Code section 21189.81 and certified by the Governor under Public Resources Code sections 21189.82 and 21189.83.
 
-(Subd (a) amended July 1, 2025; previously amended effective January 1, 2017, March 11, 2022, January 1, 2023, and December 31, 2023.)
+*(Subd (a) amended January 1, 2027; previously amended effective January 1, 2017, March 11, 2022, January 1, 2023, December 31, 2023, and July 1, 2025.)*
 
 **(b) Proceedings governed**
 
-The rules in this chapter govern actions or proceedings brought to attack, review, set aside, void, or annul the certification of the environmental impact report or the grant of any project approvals for a streamlined CEQA project. Except as otherwise provided in Public Resources Code sections 21168.6.6–21168.6.9, 21178–21189.3, 21189.70–21189.70.10, and 21189.80–21189.91 and these rules, the provisions of the Public Resources Code and the CEQA Guidelines adopted by the Natural Resources Agency (Cal. Code Regs., tit. 14, § 15000 et seq.) governing judicial actions or proceedings to attack, review, set aside, void, or annul acts or decisions of a public agency on the grounds of noncompliance with the California Environmental Quality Act and the rules of court generally apply in proceedings governed by this rule.
+The rules in this chapter govern actions or proceedings brought to attack, review, set aside, void, or annul the certification of the environmental impact report or the grant of any project approvals for a streamlined CEQA project. For a wildfire recovery project, the rules in this chapter also govern actions or proceedings brought to attack, review, set aside, void, or annul the adoption of a negative declaration or mitigated negative declaration. Except as otherwise provided in Public Resources Code sections 21168.6.2–21168.6.8, 21178–21189.3, 21189.70–21189.70.10, and 21189.80–21189.91 and these rules, the provisions of the Public Resources Code and the CEQA Guidelines adopted by the Natural Resources Agency (Cal. Code Regs., tit. 14, § 15000 et seq.) governing judicial actions or proceedings to attack, review, set aside, void, or annul acts or decisions of a public agency on the grounds of noncompliance with the California Environmental Quality Act and the rules of court generally apply in proceedings governed by this rule.
 
-*(Subd (b) amended effective July 1, 2025; previously amended effective January 1, 2017, March 11, 2022, January 1, 2023, and December 31, 2023.)*
+*(Subd (b) amended effective January 1, 2027; previously amended effective January 1, 2017, March 11, 2022, January 1, 2023, December 31, 2023, and July 1, 2025.)*
 
 **(c) Complex case rules **
 
 Any action or proceeding governed by these rules is exempted from the rules regarding complex cases.
 
-Rule 3.2220 amended effective July 1, 2025; adopted effective July 1, 2014; previously amended effective January 1, 2017, March 11, 2022, January 1, 2023, and December 31, 2023.
+*Rule 3.2220 amended effective January 1, 2027; adopted effective July 1, 2014; previously amended effective January 1, 2017, March 11, 2022, January 1, 2023, December 31, 2023, and July 1, 2025.*
 
 <a id="rule-3-2221"></a>
 #### Rule 3.2221. Time
@@ -9452,11 +9428,11 @@ Source: https://courts.ca.gov/cms/rules/index/three/rule3_2221
 
 The court may order extensions of time only for good cause and in order to promote the interests of justice.
 
-**(b) Extensions of time by parties **
+**(b) Extensions of time by parties**
 
-If the parties stipulate to extend the time for performing any acts in actions governed by these rules, they are deemed to have agreed that the statutorily prescribed time for resolving the action may be extended by the stipulated number of days of the extension, and to that extent to have waived any objection to noncompliance with the deadlines for completing review stated in Public Resources Code sections 21168.6.6–21168.6.9, 21185, 21189.70.3, and 21189.85. Any such stipulation must be approved by the court.
+If the parties stipulate to extend the time for performing any acts in actions governed by these rules, they are deemed to have agreed that the statutorily prescribed time for resolving the action may be extended by the stipulated number of days of the extension, and to that extent to have waived any objection to noncompliance with the deadlines for completing review stated in Public Resources Code sections 21168.6.2–21168.6.8, 21185, 21189.70.3, and 21189.85. Any such stipulation must be approved by the court.
 
-*(Subd (b) amended effective July 1, 2025; previously amended effective January 1, 2017, March 11, 2022, January 1, 2023, and December 31, 2023.)*
+*(Subd (b) amended effective January 1, 2027; previously amended effective January 1, 2017, March 11, 2022, January 1, 2023, December 31, 2023, and July 1, 2025.)*
 
 **(c) Sanctions for failure to comply with rules **
 
@@ -9466,42 +9442,34 @@ If a party fails to comply with any time requirements provided in these rules or
 
 (2) If the failure to comply is by petitioner or plaintiff, dismissal of the petition;
 
-(3) If the failure to comply is by respondent or a real party in interest, removal of the action from the expedited procedures provided under Public Resources Code sections 21168.6.6–21168.6.9, 21185, 21189.70.3, and 21189.85, and these rules; or
+(3) If the failure to comply is by respondent or a real party in interest, removal of the action from the expedited procedures provided under Public Resources Code sections 21168.6.2–21168.6.8, 21185, 21189.70.3, and 21189.85, and these rules; or
 
 (4) Any other sanction that the court finds appropriate.
 
-*(Subd (c) amended effective July 1, 2025; previously amended effective January 1, 2017, March 11, 2022, January 1, 2023, and December 31, 2023.)*
+*(Subd (c) amended effective January 1, 2027; previously amended effective January 1, 2017, March 11, 2022, January 1, 2023, December 31, 2023, and July 1, 2025.)*
 
-*Rule 3.2221 amended effective July 1, 2025; adopted effective July 1, 2014; previously amended effective January 1, 2017, March 11, 2022, January 1, 2023, and December 31, 2023.*
+*Rule 3.2221 amended effective January 1, 2027; adopted effective July 1, 2014; previously amended effective January 1, 2017, March 11, 2022, January 1, 2023, December 31, 2023, and July 1, 2025.*
 
 <a id="rule-3-2222"></a>
 #### Rule 3.2222. Filing and service
 
 Source: https://courts.ca.gov/cms/rules/index/three/rule3_2222
 
-**(a) Electronic filing **
+**(a) Electronic filing**
 
 All pleadings and other documents filed in actions or proceedings governed by this chapter must be filed electronically, unless the action or proceeding is in a court that does not provide for electronic filing of documents.
 
-**(b) Service **
+**(b) Service**
 
 Other than the petition, which must be served personally, all documents that the rules in this chapter require be served on the parties must be served personally or electronically. All parties represented by counsel are deemed to have agreed to accept electronic service. All self-represented parties may agree to such service.
 
-**(c) Service of petition in action regarding Sacramento arena project **
+**(c) Service of petition in action regarding streamlined CEQA project**
 
-Service of the petition or complaint in an action governed by these rules and relating to a Sacramento arena project must be made according to the rules in article 2.
+If the petition or complaint in an action governed by these rules is not personally served on any respondent public agency, any real party in interest, and the Attorney General within three court days following filing of the petition, the time for filing petitioner’s briefs on the merits provided in rule 3.2227(a) and rule 8.702(f) will be decreased by one day for every additional two court days in which service is not completed, unless otherwise ordered by the court for good cause shown.
 
-**(d) Service of petition in action regarding streamlined CEQA project other than the Sacramento arena project **
+*(Subd (c) amended effective January 1, 2027.)*
 
-If the petition or complaint in an action governed by these rules and relating to a streamlined CEQA project other than the Sacramento arena project is not personally served on any respondent public agency, any real party in interest, and the Attorney General within three court days following filing of the petition, the time for filing petitioner's briefs on the merits provided in rule 3.2227(a) and rule 8.702(f) will be decreased by one day for every additional two court days in which service is not completed, unless otherwise ordered by the court for good cause shown.
-
-(Subd (d) amended effective March 11, 2022; previously amended effective January 1, 2017.)
-
-**(e) Exemption from extension of time **
-
-The extension of time provided in Code of Civil Procedure section 1010.6 for service completed by electronic means does not apply to any service in actions governed by these rules.
-
-Rule 3.2222 amended effective March 11, 2022; adopted effective July 1, 2014; previously amended effective January 1, 2017.
+*Rule 3.2222 amended effective January 1, 2027; adopted effective July 1, 2014; previously amended effective January 1, 2017, and March 11, 2022.*
 
 Advisory Committee Comment
 
@@ -9518,7 +9486,7 @@ In addition to any other applicable requirements, the petition must:
 
 (2) State one of the following:
 
-(A) The proponent of the project at issue provided notice to the lead agency that it was proceeding under Public Resources Code section 21168.6.6, 21168.6.7, 21168.6.8, or 21168.6.9 (whichever is applicable) and is subject to this rule; or
+(A) The proponent of the project at issue provided notice to the lead agency that it was proceeding under Public Resources Code section 21168.6.2, 21168.6.6, 21168.6.7, or 21168.6.8 (whichever is applicable) and is subject to this rule; or
 
 (B) The proponent of the project at issue provided notice to the lead agency that it was proceeding under Public Resources Code sections 21189.80-21189.91 and is subject to this rule; or
 
@@ -9528,11 +9496,11 @@ In addition to any other applicable requirements, the petition must:
 
 (3) If an environmental leadership media campus project, environmental leadership development project, Oakland ballpark project, Inglewood arena project, energy infrastructure project, semiconductor or microelectronic project, or water-related project, provide notice that the person or entity that applied for certification of the project as such a project must make the payments required by rule 3.2240 and, if the matter goes to the Court of Appeal, the payments required by rule 8.705;
 
-(4) If an environmental leadership transit project, provide notice that the project applicant must make the payments required by rule 3.2240 and, if the matter goes to the Court of Appeal, the payments required by rule 8.705; and
+(4) If a wildfire recovery project, provide notice that the project applicant must make the payments required by rule 3.2240 and, if the matter goes to the Court of Appeal, the payments required by rule 8.705; and
 
 (5) Be verified.
 
-*Rule 3.2223 amended effective July 1, 2025; adopted effective July 1, 2014; previously amended effective January 1, 2017, March 11, 2022, January 1, 2023, and December 31, 2023.*
+*Rule 3.2223 amended effective January 1, 2027; adopted effective July 1, 2014; previously amended effective January 1, 2017, March 11, 2022, January 1, 2023, December 31, 2023, and July 1, 2025.*
 
 <a id="rule-3-2224"></a>
 #### Rule 3.2224. Response to petition
@@ -9710,23 +9678,15 @@ Source: https://courts.ca.gov/cms/rules/index/three/rule3_2231
 
 In any actions governed by the rules in this article, any postjudgment motion except for a motion for attorney's fees and costs is governed by this rule. Such motions are exempt from the timing requirements otherwise applicable to postjudgment motions under Code of Civil Procedure section 1005. Motions in Sacramento arena project cases are also exempt from the timing and procedural requirements of Code of Civil Procedure sections 659 and 663.
 
-**(b) Time for postjudgment motions **
+**(b) Time for motions under Code of Civil Procedure section 473**
 
-(1) *Time for motions under Code of Civil Procedure section 473*
+The moving party must serve and file any motion under Code of Civil Procedure section 473 before the earlier of:
 
-Moving party must serve and file any motion before the earlier of:
+(1) Five days after the court clerk mails to the moving party a document entitled “Notice of Entry” of judgment or a file-stamped copy of the judgment, showing the date either was served; or
 
-(A) Five days after the court clerk mails to the moving party a document entitled "Notice of Entry" of judgment or a file-stamped copy of the judgment, showing the date either was served; or
+(2) Five days after the moving party is served by any party with a written notice of judgment or a file-stamped copy of the judgment, accompanied by a proof of service.
 
-(B) Five days after the moving party is served by any party with a written notice of judgment or a file-stamped copy of the judgment, accompanied by a proof of service.
-
-(2) *Time for motions for new trial or motions to vacate judgment*
-
-Moving party in Sacramento arena project cases must serve and file motion before the earlier of:
-
-(A) Five days after the court clerk mails to the moving party a document entitled "Notice of Entry" of judgment or a file-stamped copy of the judgment, showing the date either was served; or
-
-(B) Five days after the moving party is served by any party with a written notice of judgment or a file-stamped copy of the judgment, accompanied by a proof of service.
+*(Subd (b) amended effective January 1, 2027.)*
 
 **(c) Memorandum **
 
@@ -9744,62 +9704,30 @@ Any reply brief must be served and filed within two court days of service of the
 
 The court may set a hearing on the motion at its discretion. The court should issue its decision on the motion within 15 days of the filing of the motion.
 
-Rule 3.2231 adopted effective July 1, 2014.
-
-1
+*Rule 3.2231 amended effective January 1, 2027; adopted effective July 1, 2014.*
 
 ## Article 2. CEQA Challenges to Approval of Sacramento Arena Project
 
 <a id="rule-3-2235"></a>
-#### Rule 3.2235. Application
+#### Rule 3.2235. Application [Repealed]
 
 Source: https://courts.ca.gov/cms/rules/index/three/rule3_2235
 
-This article governs any action or proceeding brought to attack, review, set aside, void, or annul the certification of the environmental impact report or any project approvals for the Sacramento arena project.
-
-Rule 3.2235 adopted effective July 1, 2014.
-
-1
+*Rule 3.2235 repealed effective January 1, 2027; adopted effective July 1, 2014.*
 
 <a id="rule-3-2236"></a>
-#### Rule 3.2236. Service of Petition
+#### Rule 3.2236. Service of Petition [Repealed]
 
 Source: https://courts.ca.gov/cms/rules/index/three/rule3_2236
 
-**(a) Respondent **
-
-Unless the respondent public agency has agreed to accept service of summons electronically, the petitioner or plaintiff must personally serve the petition or complaint on the respondent public agency within three court days after the date of filing.
-
-**(b) Real parties in interest **
-
-The petitioner or plaintiff must serve the petition or complaint on any real party in interest named in the pleading within three court days after the date of filing.
-
-**(c) Attorney General **
-
-The petitioner or plaintiff must serve the petition or complaint on the Attorney General within three court days after the date of filing
-
-**(d) Responsible agencies **
-
-The petitioner or plaintiff must serve the petition or complaint on any responsible agencies or public agencies with jurisdiction over a natural resource affected by the project within two court days of receipt of a list of such agencies from respondent public agency.
-
-**(e) Proof of service **
-
-The petitioner or plaintiff must file proof of service on each respondent, real party in interest, or agency within one court day of completion of service.
-
-Rule 3.2236 adopted effective July 1, 2014.
-
-1
+*Rule 3.2236 repealed effective January 1, 2027; adopted effective July 1, 2014.*
 
 <a id="rule-3-2237"></a>
-#### Rule 3.2237. List of responsible parties
+#### Rule 3.2237. List of responsible parties [Repealed]
 
 Source: https://courts.ca.gov/cms/rules/index/three/rule3_2237
 
-Respondent public agency must provide the petitioner or plaintiff, not later than three court days following service of the petition or complaint on the public agency, with a list of responsible agencies and any public agency having jurisdiction over a natural resource affected by the project.
-
-Rule 3.2237 adopted effective July 1, 2014.
-
-1
+*Rule 3.2237 repealed effective January 1, 2027; adopted effective July 1, 2014.*
 
 ## Article 3. Trial Court Costs
 
@@ -9808,13 +9736,13 @@ Rule 3.2237 adopted effective July 1, 2014.
 
 Source: https://courts.ca.gov/cms/rules/index/three/rule3_2240
 
-In fulfillment of the provisions in Public Resources Code sections 21168.6.6, 21168.6.7, 21168.6.8, 21168.6.9, 21183, and 21189.82 regarding payment of trial court costs with respect to cases concerning environmental leadership media campus, environmental leadership development, environmental leadership transit, Oakland ballpark, Inglewood arena, energy infrastructure, semiconductor or microelectronic, or water-related projects:
+In fulfillment of the provisions in Public Resources Code sections 21168.6.2, 21168.6.6, 21168.6.7, 21168.6.8, 21183, and 21189.82 regarding payment of trial court costs with respect to cases concerning wildfire recovery, environmental leadership media campus, environmental leadership development, Oakland ballpark, Inglewood arena, energy infrastructure, semiconductor or microelectronic, or water-related projects:
 
 (1) Within 10 days after service of the petition or complaint in a case concerning an environmental leadership development project, the person or entity that applied for certification of the project as an environmental leadership development project must pay a fee of $180,000 to the court.
 
 (2) Within 10 days after service of the petition or complaint in a case concerning an energy infrastructure project, a semiconductor or microelectronic project, or a water-related project, the project applicant, if the applicant is not the lead agency, must pay a fee of $180,000 to the court.
 
-(3) Within 10 days after service of the petition or complaint in a case concerning an environmental leadership transit project, the project applicant must pay a fee of $180,000 to the court.
+(3) Within 10 days after service of the petition or complaint in a case concerning a wildfire recovery project, the project applicant must pay a fee of $180,000 to the court.
 
 (4) Within 10 days after service of the petition or complaint in a case concerning an Oakland ballpark project or an Inglewood arena project, the person or entity that applied for certification of the project as a streamlined CEQA project must pay a fee of $120,000 to the court.
 
@@ -9826,7 +9754,7 @@ In fulfillment of the provisions in Public Resources Code sections 21168.6.6, 21
 
 (8) Any fee or cost paid under this rule is not recoverable.
 
-*Rule 3.2240 amended effective July 1, 2025; adopted effective March 11, 2022; previously amended effective January 1, 2023, and December 31, 2023.*
+*Rule 3.2240 amended effective January 1, 2027; adopted effective March 11, 2022; previously amended effective January 1, 2023, December 31, 2023, and July 1, 2025.*
 
 ## Division 23. Miscellaneous
 

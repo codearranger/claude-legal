@@ -2,8 +2,8 @@
 
 - Citation: Cal. Rules of Court, Judicial Administration Rules
 - Source: https://courts.ca.gov/cms/rules/index/ten
-- Pulled: 2026-05-14
-- Rules: 185
+- Pulled: 2027-01-01
+- Rules: 186
 
 > Verbatim rule text scraped from courts.ca.gov.
 > The Judicial Council periodically amends these rules.
@@ -99,6 +99,7 @@
 - *Chapter 6. Court Technology, Information, and Automation*
   - [Rule 10.400 — Judicial Branch Statistical Information System (JBSIS)](#rule-10-400)
   - [Rule 10.430 — Generative artificial intelligence use policies](#rule-10-430)
+  - [Rule 10.440 — Reporting civil arrests in court facilities](#rule-10-440)
 - *Chapter 7. Minimum Education Requirements, Expectations, and Recommendations*
   - [Rule 10.451 — Judicial branch education](#rule-10-451)
   - [Rule 10.452 — Minimum education requirements, expectations, and recommendations](#rule-10-452)
@@ -838,27 +839,29 @@ Rule 10.13 amended effective April 16, 2020; adopted as rule 6.13 effective Janu
 
 Source: https://courts.ca.gov/cms/rules/index/ten/rule10_14
 
+**(a) Litigation Oversight**
+
 The Litigation Management Committee oversees litigation and claims against trial court judges, appellate court justices, the Judicial Council, its staff, the trial and appellate courts, and the employees of those bodies in which the likely monetary exposure is $100,000 or more or that raise issues of significance to the judicial branch by:
 
 (1) Reviewing and approving any proposed settlement, stipulated judgment, or offer of judgment; and
 
-(2) Consulting with the Administrative Director or Chief Counsel, on request, regarding important strategy issues.
+(2) Consulting with the Administrative Director or General Counsel, on request, regarding important strategy issues.
 
-(Subd (a) amended effective January 1, 2016; previously amended effective January 1, 2003, January 1, 2007, December 9, 2008, and August 14, 2009.)
+(Subd (a) amended effective January 1, 2027; previously amended effective January 1, 2003, January 1, 2007, December 9, 2008, August 14, 2009, and January 1, 2016.)
 
-**(b) Recommendations **
+**(b) Recommendations**
 
 The committee makes recommendations to the Judicial Council for policies governing the management of litigation involving the courts.
 
 (Subd (b) amended effective August 14, 2009.)
 
-**(c) Strategic decisions **
+**(c) Strategic decisions**
 
 The committee resolves written objections described in rule 10.202(d) presented by Legal Services.
 
 (Subd (c) amended effective January 1, 2016; previously amended effective January 1, 2003, January 1, 2007, and August 14, 2009.)
 
-Rule 10.14 amended effective January 1, 2016; adopted as rule 6.14 effective January 1, 2001; previously amended and renumbered as rule 10.14 effective January 1, 2007; previously amended effective January 1, 2003, December 9, 2008, and August 14, 2009.
+Rule 10.14 amended effective January 1, 2027; adopted as rule 6.14 effective January 1, 2001; previously amended and renumbered as rule 10.14 effective January 1, 2007; previously amended effective January 1, 2003, December 9, 2008, August 14, 2009, and January 1, 2016.
 
 <a id="rule-10-15"></a>
 #### Rule 10.15. Judicial Branch Budget Committee
@@ -986,15 +989,15 @@ Rule 10.20 amended effective April 16, 2020; adopted as rule 6.20 effective Janu
 
 Source: https://courts.ca.gov/cms/rules/index/ten/rule10_21
 
-**(a) Application **
+**(a) Application**
 
 This rule applies to proposals for changes to rules, standards, or forms by a member of the public (any person or organization other than a Judicial Council internal committee, advisory committee, or task force, or Judicial Council staff).
 
 (Subd (a) amended effective January 1, 2016.)
 
-**(b) Submission and content of proposals **
+**(b) Submission and content of proposals**
 
-Proposals must be submitted in writing to: Judicial Council of California, Attention: Chief Counsel. Proposals should include:
+Proposals must be submitted in writing to: Judicial Council of California, Attention: General Counsel. Proposals should include:
 
 (1) The text of the proposed rule, standard, form, or amendment;
 
@@ -1012,11 +1015,11 @@ Proposals must be submitted in writing to: Judicial Council of California, Atten
 
 (8) If known, any previous action by the council or an advisory committee on the proposal.
 
-(Subd (b) amended effective January 1, 2016.)
+(Subd (b) amended effective January 1, 2027; previously amended effective January 1, 2016.)
 
-**(c) Advisory committee's review of proposal **
+**(c) Advisory committee's review of proposal**
 
-The Chief Counsel must refer each proposal from a member of the public to an appropriate advisory committee for consideration and recommendation, or, if no appropriate advisory committee exists, to the Rules Committee. A Judicial Council staff member may independently review the proposal and present an analysis and a recommendation to the committee. The committee may take one of the following actions:
+The General Counsel must refer each proposal from a member of the public to an appropriate advisory committee for consideration and recommendation, or, if no appropriate advisory committee exists, to the Rules Committee. A Judicial Council staff member may independently review the proposal and present an analysis and a recommendation to the committee. The committee may take one of the following actions:
 
 (1) Accept the proposal, either as submitted or modified, and proceed under rule 10.22;
 
@@ -1024,9 +1027,9 @@ The Chief Counsel must refer each proposal from a member of the public to an app
 
 (3) Reject the proposal.
 
-(Subd (c) amended effective April 16, 2020; previously amended effective January 1, 2007, and January 1, 2016.)
+(Subd (c) amended effective January 1, 2027; previously amended effective January 1, 2007, January 1, 2016, and April 16, 2020.)
 
-Rule 10.21 amended effective April 16, 2020; adopted as rule 6.21 effective January 1, 2002; previously amended and renumbered as rule 10.21 effective January 1, 2007; previously amended effective January 1, 2016.
+Rule 10.21 amended effective January 1, 2027; adopted as rule 6.21 effective January 1, 2002; previously amended and renumbered as rule 10.21 effective January 1, 2007; previously amended effective January 1, 2016, and April 16, 2020.
 
 <a id="rule-10-22"></a>
 #### Rule 10.22. Rule-making procedures
@@ -3447,7 +3450,7 @@ Rule 10.201 amended effective January 1, 2016; adopted as rule 6.201 effective J
 
 Source: https://courts.ca.gov/cms/rules/index/ten/rule10_202
 
-**(a) Intent **
+**(a) Intent**
 
 The intent of this rule is to:
 
@@ -3457,9 +3460,9 @@ The intent of this rule is to:
 
 (Subd (a) amended effective January 1, 2007; previously amended effective January 1, 2003.)
 
-**(b) Duties of Legal Services **
+**(b) Duties of Legal Services**
 
-To carry out the duty of the Judicial Council to provide for the representation, defense, and indemnification of justices of the Courts of Appeal or the Supreme Court, judges, subordinate judicial officers, court executive officers and administrators, and trial and appellate court employees under part 1 (commencing with section 810) to part 7 (commencing with section 995), inclusive, of the Government Code, Legal Services, under the direction of the Administrative Director and the Chief Counsel, must:
+To carry out the duty of the Judicial Council to provide for the representation, defense, and indemnification of justices of the Courts of Appeal or the Supreme Court, judges, subordinate judicial officers, court executive officers and administrators, and trial and appellate court employees under part 1 (commencing with section 810) to part 7 (commencing with section 995), inclusive, of the Government Code, Legal Services, under the direction of the Administrative Director and the General Counsel, must:
 
 (1) Develop, manage, and administer a litigation management program for investigating and resolving all claims and lawsuits affecting the trial and appellate courts;
 
@@ -3477,9 +3480,9 @@ To carry out the duty of the Judicial Council to provide for the representation,
 
 (8) Provide an annual report to each trial and appellate court concerning claims and lawsuits filed against that trial or appellate court.
 
-(Subd (b) amended effective January 1, 2016; previously amended effective July 1, 2002, January 1, 2003; January 1, 2007, and December 9, 2008.)
+(Subd (b) amended effective January 1, 2027; previously amended effective July 1, 2002, January 1, 2003; January 1, 2007, December 9, 2008, and January 1, 2016.)
 
-**(c) Duties of trial and appellate courts **
+**(c) Duties of trial and appellate courts**
 
 The trial and appellate courts must:
 
@@ -3489,13 +3492,13 @@ The trial and appellate courts must:
 
 (Subd (c) amended effective January 1, 2016; previously amended effective July 1, 2002, January 1, 2003, and January 1, 2007.)
 
-**(d) Disagreements about major strategic decisions **
+**(d) Disagreements about major strategic decisions**
 
 Following consultation with Legal Services, a presiding judge or administrative presiding justice may object to a proposed decision of Legal Services about major strategic decisions, such as retention of counsel and proposed settlements, by presenting to Legal Services a written statement of the objection. Legal Services must present the written objection to the Litigation Management Committee, which will resolve the objection.
 
 (Subd (d) amended effective January 1, 2016; adopted effective January 1, 2003; previously amended effective January 1, 2007.)
 
-Rule 10.202 amended effective January 1, 2016; adopted as rule 6.800 effective January 1, 2001; previously renumbered as rule 6.202 effective January 1, 2003; previously amended and renumbered as rule 10.202 effective January 1, 2007; previously amended effective July 1, 2002, and December 9, 2008.
+Rule 10.202 amended effective January 1, 2027; adopted as rule 6.800 effective January 1, 2001; previously renumbered as rule 6.202 effective January 1, 2003; previously amended and renumbered as rule 10.202 effective January 1, 2007; previously amended effective July 1, 2002, December 9, 2008, and January 1, 2016..
 
 <a id="rule-10-203"></a>
 #### Rule 10.203. Contractual indemnification
@@ -3715,6 +3718,51 @@ Rule 10.430 adopted effective September 1, 2025.
 **Subdivision (c). **California Standards of Judicial Administration, standard 10.80 covers the use of generative AI by judicial officers for any task within their adjudicative role.
 
 **Subdivision (d).** This subdivision does not require any court to permit the use of generative AI by court staff or judicial officers. Courts may entirely prohibit the use of generative AI and may also set restrictions on how generative AI may be used for court-related work, such as allowing or prohibiting the use of specific generative AI tools, allowing use of generative AI only for particular tasks, or requiring approval for the use of generative AI. Courts that are required by subdivision (b) to adopt a use policy because they are not prohibiting the use of generative AI for court-related work can comply with subdivision (d) by adopting verbatim the nonoptional sections of the *Model Policy for Use of Generative Artificial Intelligence*, or by adopting a policy that uses substantially similar language. Courts adopting a generative AI use policy under this rule may make their policy more restrictive than the rule requires and may include provisions not covered by rule 10.430.
+
+<a id="rule-10-440"></a>
+#### Rule 10.440. Reporting civil arrests in court facilities
+
+Source: https://courts.ca.gov/cms/rules/index/ten/rule10_440
+
+**(a) Definitions **
+
+As used in this rule, the following definitions apply:
+
+(1) “Civil arrest” means the arrest of, or a communicated intent to arrest, an individual for an alleged violation of civil law. It does not include an arrest for an alleged violation of criminal law, or for contempt.
+
+(2) “Court facility” has the same meaning as that provided in Government Code section 70301(d).
+
+**(b) Reporting to the Judicial Council**
+
+Beginning June 2026, each superior court must report to the Judicial Council, in a form, manner, and frequency determined by, and on dates specified by, the Administrative Director, the following information relating to any civil arrest in a court facility, if known:
+
+(1) The date, time, and location of each civil arrest;
+
+(2) Whether the civil arrest resulted in an individual being taken into custody;
+
+(3) The name of the agency conducting the civil arrest;
+
+(4) Whether law enforcement officers conducting the civil arrest were in uniform or plain clothes;
+
+(5) Whether law enforcement officers conducting the civil arrest presented government-issued law enforcement identification;
+
+(6) Whether law enforcement officers conducting the civil arrest presented a warrant;
+
+(7) If a warrant was presented, the type of warrant; and
+
+(8) Any other information, as determined by the Administrative Director, necessary to evaluate the impact of civil arrests in court facilities.
+
+**(c) Personal identifying information of targeted individual**
+
+Information reported under (b) must not include the identity, or other personal identifying information, of any individual who was a target for civil arrest.
+
+*Rule 10.440 adopted effective May 1, 2026.*
+
+**Advisory Committee Comment **
+
+It is anticipated that the Judicial Council may compile and publish in periodic reports the information collected under this rule, in accordance with applicable data publication policy.
+
+**Subdivision (b).** “Administrative Director” refers to the Administrative Director of the Courts appointed by the Judicial Council. (See Cal. Rules of Court, rule 10.80(a).)
 
 ### Chapter 7. Minimum Education Requirements, Expectations, and Recommendations
 
@@ -4729,13 +4777,13 @@ Rule 10.493 amended effective January 1, 2024; adopted January 1, 2021.
 
 Source: https://courts.ca.gov/cms/rules/index/ten/rule10_500
 
-**(a) Intent **
+**(a) Intent**
 
 (1) The Judicial Council intends by this rule to implement Government Code section 68106.2(g), added by Senate Bill X4 13 (Stats. 2009-10, 4th Ex. Sess. ch. 22), which requires adoption of rules of court that provide public access to nondeliberative and nonadjudicative court records, budget and management information.
 
 (2) This rule clarifies and expands the public's right of access to judicial administrative records and must be broadly construed to further the public's right of access.
 
-** (b) Application **
+**(b) Application**
 
 (1) This rule applies to public access to judicial administrative records, including records of budget and management information relating to the administration of the courts.
 
@@ -4747,7 +4795,7 @@ Source: https://courts.ca.gov/cms/rules/index/ten/rule10_500
 
 (5) This rule does not apply to electronic mail and text messages sent or received before the effective date of this rule.
 
-** (c) Definitions **
+**(c) Definitions**
 
 As used in this rule:
 
@@ -4765,13 +4813,13 @@ As used in this rule:
 
 (Subd (c) amended effective January 1, 2016.)
 
-** (d) Construction of rule **
+**(d) Construction of rule**
 
 (1) Unless otherwise indicated, the terms used in this rule have the same meaning as under the Legislative Open Records Act (Gov. Code, § 9070 et seq.) and the California Public Records Act ( Gov. Code, § 6250 et seq.) and must be interpreted consistently with the interpretation applied to the terms under those acts.
 
 (2) This rule does not require the disclosure of a record if the record is exempt from disclosure under this rule or is the type of record that would not be subject to disclosure under the Legislative Open Records Act or the California Public Records Act.
 
-** (e) Public access **
+**(e) Public access**
 
 (1) *Access*
 
@@ -4875,7 +4923,7 @@ A judicial branch entity must not sell, exchange, furnish, or otherwise provide 
 
 (Subd (e) amended effective January 1, 2016.)
 
-** (f) Exemptions **
+**(f) Exemptions**
 
 Nothing in this rule requires the disclosure of judicial administrative records that are any of the following:
 
@@ -4919,7 +4967,7 @@ Nothing in this rule requires the disclosure of judicial administrative records 
 
 (Subd (f) amended effective June 1, 2018.)
 
-** (g) Computer software; copyrighted materials **
+**(g) Computer software; copyrighted materials**
 
 (1) Computer software developed by a judicial branch entity or used by a judicial branch entity for the storage or manipulation of data is not a judicial administrative record under this rule. For purposes of this rule "computer software" includes computer mapping systems, computer graphic systems, and computer programs, including the source, object, and other code in a computer program.
 
@@ -4931,7 +4979,7 @@ Nothing in this rule requires the disclosure of judicial administrative records 
 
 (5) Nothing in this subdivision is intended to affect the judicial administrative record status of information merely because the information is stored in a computer. Judicial administrative records stored in a computer will be disclosed as required in this rule.
 
-**(h) Waiver of exemptions **
+**(h) Waiver of exemptions**
 
 (1) Disclosure of a judicial administrative record that is exempt from disclosure under this rule or provision of law by a judicial branch entity or judicial branch personnel acting within the scope of their office or employment constitutes a waiver of the exemptions applicable to that particular record.
 
@@ -4947,7 +4995,7 @@ Nothing in this rule requires the disclosure of judicial administrative records 
 
 (E) Made to any governmental agency or to another judicial branch entity or judicial branch personnel if the material will be treated confidentially.
 
-**(i) Availability in electronic format **
+**(i) Availability in electronic format**
 
 (1) A judicial branch entity that has information that constitutes an identifiable judicial administrative record not exempt from disclosure under this rule and that is in an electronic format must, on request, produce that information in the electronic format requested, provided that:
 
@@ -4967,11 +5015,11 @@ Nothing in this rule requires the disclosure of judicial administrative records 
 
 (3) Nothing in this subdivision shall be construed to require a judicial branch entity to reconstruct a record in an electronic format if the judicial branch entity no longer has the record available in an electronic format.
 
-**(j) Public access disputes **
+**(j) Public access disputes**
 
 (1) Unless the petitioner elects to proceed under (2) below, disputes and appeals of decisions with respect to disputes with the Judicial Council or a superior court regarding access to budget and management information required to be maintained under rule 10.501 are subject to the process described in rule 10.803.
 
-(2) Any person may institute proceedings for injunctive or declarative relief or writ of mandate in any court of competent jurisdiction to enforce his or her right to inspect or to receive a copy of any judicial administrative record under this rule.
+(2) Any person may institute proceedings for injunctive or declarative relief or writ of mandate in any court of competent jurisdiction to enforce the right to inspect or to receive a copy of any judicial administrative record under this rule.
 
 (3) Whenever it is made to appear by verified petition that a judicial administrative record is being improperly withheld from disclosure, the court with jurisdiction will order the judicial branch entity to disclose the records or show cause why it should not do so. The court will decide the case after examining the record (in camera if appropriate), papers filed by the parties, and any oral argument and additional evidence as the court may allow.
 
@@ -4981,9 +5029,9 @@ Nothing in this rule requires the disclosure of judicial administrative records 
 
 (6) The court will award court costs and reasonable attorney fees to the plaintiff should the plaintiff prevail in litigation filed under this subdivision. The costs and fees will be paid by the judicial branch entity and will not become a personal liability of any individual. If the court finds that the plaintiff's case is clearly frivolous, it will award court costs and reasonable attorney fees to the judicial branch entity.
 
-(Subd (j) amended effective January 1, 2016.)
+(Subd (j) amended effective January 1, 2027; previously effective January 1, 2016.)
 
-Rule 10.500 amended effective June 1, 2018; adopted effective January 1, 2010; previously amended effective January 1, 2016.
+Rule 10.500 amended effective January 1, 2027; adopted effective January 1, 2010; previously amended effective January 1, 2016, and June 1, 2018.
 
 Advisory Committee Comment
 
@@ -5005,7 +5053,7 @@ The 2018 amendments to rule 10.500 do not apply to records maintained by the Com
 
 **Subdivision (f)(11). **This subdivision is intended to reflect California law on the subject of the "deliberative process" exemption under the California Public Records Act, which is currently stated in the Supreme Court's decision in *Times Mirror Co. v. Superior Court *(1991) 53 Cal.3d 1325 and the later Court of Appeal decisions *California First Amendment Coalition v. Superior Court *(1998) 67 Cal.App.4th 159 and *Wilson v. Superior Court *(1996) 51 Cal.App.4th 1136.
 
-**Subdivision (j)(1). **Under current rule 10.803 a petitioner may file a writ in a superior court regarding a dispute with a superior court or the Judicial Council with respect to disclosure of records and information required to be maintained under current rule 10.802. The writ petition must be heard on an expedited basis and includes a right to an appeal. The statutory authority for the hearing process set forth in current rule 10.803, Government Code section 71675(b), does not extend this procedure to other disputes with respect to public access. The rule provides that petitioners with a dispute with any other judicial branch entity, or with respect to records that are not required to be maintained under rule 10.802, may follow the procedure set forth in (j)(2) through (j)(6), which is equivalent to the dispute resolution procedure of the California Public Records Act. A petitioner eligible for the dispute resolution process set out in current rule 10.803 may also elect to proceed with his or her dispute under the procedure set forth in (j)(2) through (j)(6).
+**Subdivision (j)(1). **** **Under rule 10.803 a petitioner may file a writ in a superior court regarding a dispute with a superior court or the Judicial Council with respect to disclosure of budget and management information required to be maintained under rule 10.501. The writ petition must be heard on an expedited basis and includes a right to an appeal. The statutory authority for the hearing process set forth in rule 10.803, Government Code section 71675(b), does not extend this procedure to other disputes with respect to public access. The rule provides that petitioners with a dispute with any other judicial branch entity, or with respect to records that are not required to be maintained under rule 10.501, may follow the procedure set forth in (j)(2) through (j)(6), which is equivalent to the dispute resolution procedure of the California Public Records Act. A petitioner eligible for the dispute resolution process set out in rule 10.803 may also elect to proceed under the procedure set forth in (j)(2) through (j)(6).
 
 <a id="rule-10-501"></a>
 #### Rule 10.501. Maintenance of budget and management information

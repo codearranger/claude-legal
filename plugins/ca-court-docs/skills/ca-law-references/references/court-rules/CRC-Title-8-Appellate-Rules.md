@@ -2,7 +2,7 @@
 
 - Citation: Cal. Rules of Court, Appellate Rules
 - Source: https://courts.ca.gov/cms/rules/index/eight
-- Pulled: 2026-05-14
+- Pulled: 2027-01-01
 - Rules: 336
 
 > Verbatim rule text scraped from courts.ca.gov.
@@ -100,7 +100,7 @@
   - [Rule 8.124 — Appendixes](#rule-8-124)
   - [Rule 8.128 — Superior court file instead of clerk's transcript](#rule-8-128)
   - [Rule 8.130 — Reporter's transcript](#rule-8-130)
-  - [Rule 8.134 — Agreed statement](#rule-8-134)
+  - [Rule 8.134 — Agreed statement [Repealed]](#rule-8-134)
   - [Rule 8.137 — Settled statement](#rule-8-137)
   - [Rule 8.140 — Failure to procure the record](#rule-8-140)
   - [Rule 8.144 — Form of the record](#rule-8-144)
@@ -153,7 +153,7 @@
   - [Rule 8.332 — Juror-identifying information](#rule-8-332)
   - [Rule 8.336 — Preparing, certifying, and sending the record](#rule-8-336)
   - [Rule 8.340 — Augmenting or correcting the record in the Court of Appeal](#rule-8-340)
-  - [Rule 8.344 — Agreed statement](#rule-8-344)
+  - [Rule 8.344 — Agreed statement [Repealed]](#rule-8-344)
   - [Rule 8.346 — Settled statement](#rule-8-346)
 
 **Article 3. Briefs, Hearing, and Decision**
@@ -707,13 +707,13 @@ A person who files an application to file an amicus brief is not a "party" and t
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_26
 
-**(a) Application form **
+**(a) Application form**
 
-An application for initial waiver of court fees and costs in the Supreme Court or Court of Appeal must be made on *Request to Waive Court Fees *(form FW-001) or, if the application is made for the benefit of a (proposed) ward or conservatee, on *Request to Waive Court Fees (Ward or Conservatee) *(form FW-001-GC). The clerk must provide *Request to Waive Court Fees *(form FW-001) or *Request to Waive Court Fees (Ward or Conservatee) *(form FW-001-GC) and the *Information Sheet on Waiver of Fees and Costs (Supreme Court, Court of Appeal, or Appellate Division) *(form APP-015/FW-015-INFO) without charge to any person who requests any fee waiver application or states that he or she is unable to pay any court fee or cost.
+An application for initial waiver of court fees and costs in the Supreme Court or Court of Appeal must be made on *Request to Waive Court Fees *(form FW-001) or, if the application is filed by a person who, in the trial court, filed a petition for appointment of a guardian or conservator in a guardianship or conservatorship proceeding or filed a pleading in any proceeding as an appointed guardian or conservator representing the interests of the ward or conservatee, on *Request to Waive Court Fees (Guardian or Conservator)* (form FW-001-GC). The clerk must provide *Request to Waive Court Fees *(form FW-001) or *Request to Waive Court Fees (Guardian or Conservator)* (form FW-001-GC) and the *Information Sheet on Waiver of Fees and Costs (Supreme Court, Court of Appeal, or Appellate Division) *(form APP-015/FW-015-INFO) without charge to any person who requests any fee waiver application or states that he or she is unable to pay any court fee or cost.
 
-(Subd (a) amended effective September 1, 2015.)
+(Subd (a) amended effective January 1, 2027; previously amended effective September 1, 2015.)
 
-**(b) Filing the application **
+**(b) Filing the application**
 
 (1) *Appeals*
 
@@ -735,17 +735,17 @@ An application for initial waiver of court fees and costs in the Supreme Court o
 
 (Subd (b) amended effective October 28, 2011.)
 
-**(c) Procedure for determining application **
+**(c) Procedure for determining application**
 
-The application must be considered and determined as required by Government Code section 68634.5. An order from the Supreme Court or Court of Appeal determining the application for initial fee waiver or setting a hearing on the application in the Supreme Court or Court of Appeal may be made on *Order on Court Fee Waiver (Court of Appeal or Supreme Court) *(form APP-016/FW-016) or, if the application is made for the benefit of a (proposed) ward or conservatee, on *Order on Court Fee Waiver (Court of Appeal or Supreme Court) (Ward or Conservatee) *(form APP-016-GC/FW-016-GC).* *
+The application must be considered and determined as required by Government Code section 68634.5. An order from the Supreme Court or Court of Appeal determining the application for initial fee waiver or setting a hearing on the application in the Supreme Court or Court of Appeal may be made on *Order on Court Fee Waiver (Court of Appeal or Supreme Court) *(form APP-016/FW-016) or, if the application is filed by a person who, in the trial court, filed a petition for appointment of a guardian or conservator or filed pleadings as an appointed guardian or conservator representing the interests of a ward or conservatee, on *Order on Court Fee Waiver (Court of Appeal or Supreme Court) (Guardian or Conservator) *(form APP-016-GC/FW-016-GC).
 
-(Subd (c) amended effective September 1, 2015.)
+(Subd (c) amended effective January 1, 2027; previously amended effective September 1, 2015.)
 
-**(d) Application granted unless acted on by the court **
+**(d) Application granted unless acted on by the court**
 
 The application for initial fee waiver is deemed granted unless the court gives notice of action on the application within five court days after the application is filed.
 
-**(e) Court fees and costs waived **
+**(e) Court fees and costs waived**
 
 Court fees and costs that must be waived on granting an application for initial waiver of court fees and costs in the Supreme Court or Court of Appeal include:
 
@@ -759,23 +759,23 @@ Court fees and costs that must be waived on granting an application for initial 
 
 (Subd (e) amended effective October 28, 2011.)
 
-**(f) Denial of the application **
+**(f) Denial of the application**
 
 If an application is denied, the applicant must pay the court fees and costs or submit the new application or additional information requested by the court within 10 days after the clerk gives notice of the denial.
 
-**(g) Confidential records **
+**(g) Confidential records**
 
 (1) No person may have access to an application for an initial fee waiver submitted to the court except the court and authorized court personnel, any persons authorized by the applicant, and any persons authorized by order of the court. No person may reveal any information contained in the application except as authorized by law or order of the court. An order granting access to an application or financial information may include limitations on who may access the information and on the use of the information after it has been released.
 
 (2) Any person seeking access to an application or financial information provided to the court by an applicant must make the request by motion, supported by a declaration showing good cause as to why the confidential information should be released.
 
-Rule 8.26 amended effective September 1, 2015; adopted effective July 1, 2009; previously amended effective October 28, 2011.
+Rule 8.26 amended effective January 1, 2027; adopted effective July 1, 2009; previously amended effective October 28, 2011, and September 1, 2015.
 
 Advisory Committee Comment
 
 **Subdivision (a). **The waiver of court fees and costs is called an "initial" waiver because, under Government Code section 68630 and following, any such waiver may later be modified, terminated, or retroactively withdrawn if the court determines that the applicant was not or is no longer eligible for a waiver. The court may, at a later time, order that the previously waived fees be paid.
 
-**Subdivision (b)(1). **If an applicant is requesting waiver of both Court of Appeal fees, such as the fee for filing the notice of appeal, and superior court fees, such as the fee for preparing, certifying, copying, and transmitting the clerk's transcript, the clerk of the superior court may ask the applicant to provide two signed copies of *Request to Waive Court Fees *(form FW-001).
+**Subdivision (b)(1).** If an applicant is requesting waiver of both Court of Appeal fees, such as the fee for filing the notice of appeal, and superior court fees, such as the fee for preparing, certifying, copying, and transmitting the clerk’s transcript, the clerk of the superior court may ask the applicant to provide two signed copies of *Request to Waive Court Fees *(form FW-001) or, if applicable, *Request to Waive Court Fees (Guardian or Conservator)* (form FW-001-GC).
 
 **Subdivision (e). **The parties in an appeal may also ask the superior court to waive the deposit required under Government Code section 68926.1 and the fees under rule 8.122 for preparing, certifying, copying, and transmitting the clerk's transcript to the reviewing court and to the requesting party.
 
@@ -877,7 +877,7 @@ Rule 8.36 amended effective January 1, 2018; repealed and adopted as rule 48 eff
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_40
 
-**(a) Cover color **
+**(a) Cover color**
 
 (1) As far as practicable, the covers of briefs and petitions filed in paper form must be in the following colors:
 
@@ -892,10 +892,6 @@ yellow
 Appellant's reply brief or appendix
 
 tan
-
-Joint appendix
-
-white
 
 Amicus curiae brief
 
@@ -961,9 +957,9 @@ white
 
 (3) A paper brief or petition not conforming to (1) or (2) must be accepted for filing, but in case of repeated violations by an attorney or party, the court may proceed as provided in rule 8.204(e)(2).
 
-(Subd (a) amended and relettered effective January 1, 2020; adopted as subd (c); previously amended and relettered as subd (b) effective January 1, 2007; previously amended effective January 1, 2011, and January 1, 2016.)
+(Subd (a) amended effective January 1, 2027; adopted as subd (c); previously amended and relettered as subd (b) effective January 1, 2007, and as subd (a) effective January 1, 2020; previously amended effective January 1, 2011, and January 1, 2016.)
 
-**(b) Cover information **
+**(b) Cover information**
 
 (1) Except as provided in (2), the cover-or first page if there is no cover-of every document filed in a reviewing court must include the name, mailing address, telephone number, fax number (if available), e-mail address (if available), and California State Bar number of each attorney filing or joining in the document, or of the party if he or she is unrepresented. The inclusion of a fax number or e-mail address on any document does not constitute consent to service by fax or e-mail unless otherwise provided by law.
 
@@ -971,7 +967,7 @@ white
 
 Subd (b) amended and relettered effective January 1, 2020; adopted as subd (d); previously amended and relettered subd (c) effective January 1, 2007; previously amended effective January 1, 2013.)
 
-Rule 8.40 amended effective January 1, 2020; repealed and adopted as rule 44 effective January 1, 2005; previously amended and renumbered as rule 8.40 effective January 1, 2007; previously amended effective January 1, 2006, January 1, 2011, January 1, 2013, and January 1, 2016.
+Rule 8.40 amended effective January 1, 2027; repealed and adopted as rule 44 effective January 1, 2005; previously amended and renumbered as rule 8.40 effective January 1, 2007; previously amended effective January 1, 2006, January 1, 2011, January 1, 2013, January 1, 2016, and January 1, 2020.
 
 <a id="rule-8-41"></a>
 #### Rule 8.41. Protection of privacy in documents and records
@@ -996,7 +992,7 @@ Rule 8.42 amended effective January 1, 2016; adopted effective January 1, 2014.
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_44
 
-**(a) Documents filed in the Supreme Court **
+**(a) Documents filed in the Supreme Court**
 
 Except as these rules provide otherwise, the number of copies of every brief, petition, motion, application, or other document that must be filed in the Supreme Court and that is filed in paper form is as follows:
 
@@ -1022,7 +1018,7 @@ Except as these rules provide otherwise, the number of copies of every brief, pe
 
 (Subd (a) amended effective January 1, 2016; previously amended effective January 1, 2014.)
 
-**(b) Documents filed in a Court of Appeal **
+**(b) Documents filed in a Court of Appeal**
 
 Except as these rules provide otherwise, the number of copies of every brief, petition, motion, application, or other document that must be filed in a Court of Appeal and that is filed in paper form is as follows:
 
@@ -1042,7 +1038,7 @@ Except as these rules provide otherwise, the number of copies of every brief, pe
 
 (Subd (b) amended effective January 1, 2016; previously amended effective January 1, 2011, January 1, 2013, and January 1, 2014.)
 
-**(c) Electronic copies of paper documents **
+**(c) Electronic copies of paper documents**
 
 Even when filing a paper document is permissible, a court may provide by local rule for the submission of an electronic copy of the paper document either in addition to the copies of the document required to be filed under (a) or (b) or as a substitute for one or more of these copies. The local rule must provide for an exception if it would cause undue hardship for a party to submit an electronic copy.
 
@@ -1054,7 +1050,7 @@ Advisory Committee Comment
 
 The initial sentence of this rule acknowledges that there are exceptions to this rule's requirements concerning the number of copies. See, for example, rule 8.150, which specifies the number of copies of the record that must be filed.
 
-Information about electronic submission of copies of documents can be found on the web page for the Supreme Court at: *www.courts.ca.gov/appellatebriefs *or for the Court of Appeal District in which the brief is being filed at: *www.courts.ca.gov/courtsofappeal. *
+Information about electronic submission of copies of documents can be found on the webpage for the Supreme Court at: *supreme.courts.ca.gov/e‑filing‑procedures/e-filing* or for the Court of Appeal district in which the brief is being filed at* **appellate.courts.ca.gov**.*
 
 Note that submitting an electronic copy of a document under this rule or under a local rule adopted pursuant to subdivision (c) does not constitute filing a document electronically under rules 8.70-8.79 and thus does not substitute for the filing of the original document with the court in paper format.
 
@@ -1773,7 +1769,7 @@ Rule 8.73 amended and renumbered effective January 1, 2017; adopted as rule 8.75
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_74
 
-**(a) Formatting requirements applicable to all electronic documents * ***
+**(a) Formatting requirements applicable to all electronic documents **
 
 (1) *Text-searchable portable document format*: Electronic documents must be in text-searchable portable document format (PDF) while maintaining the original document formatting. In the limited circumstances in which a document cannot practicably be converted to a text-searchable PDF, the document may be scanned or converted to non-text-searchable PDF. An electronic filer is not required to use a specific vendor, technology, or software for creation of a searchable-format document, unless the electronic filer agrees to such use. The software for creating and reading electronic documents must be in the public domain or generally available at a reasonable cost. The printing of an electronic document must not result in the loss of document text, formatting, or appearance. The electronic filer is responsible for ensuring that any document filed is complete and readable.
 
@@ -1783,7 +1779,7 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_74
 
 (4) *Protection of sensitive information*: Electronic filers must comply with rules 1.201, 8.45, 8.46, 8.47, and 8.401 regarding the protection of sensitive information, except for those requirements exclusively applicable to paper form.
 
-(5) *Size and multiple files*: An electronic filing may not be larger than 25 megabytes. This rule does not change the limitations on word count or number of pages otherwise established by the California Rules of Court for documents filed in the court. Although certain provisions in the California Rules of Court require volumes of no more than 300 pages (see, e.g., rules 8.124(d)(1), 8.144(b)(6), 8.144(g)), an electronic filing may exceed 300 pages so long as its individual components comply with the 300-page volume requirement and the electronic filing does not exceed 25 megabytes. If a document exceeds the 25-megabyte file-size limitation, the electronic filer must submit the document in more than one file, with each file 25 megabytes or less. The first file must include a master chronological and alphabetical index stating the contents for all files. Each file must have a cover page stating (a) the file number for that file and the total number of files for that document, (b) the volumes contained in that file, and (c) the page numbers contained in that file. (For example: File 2 of 4, Volumes 3-4, pp. 301-499.) In addition, each file must be paginated consecutively across all files in the document, including the cover pages for each file. (For example, if the first file ends on page 300, the cover of the second file must be page 301.) If a multiple-file document is submitted to the court in both electronic form and paper form, the cover pages for each file must be included in the paper documents.
+(5) *Size and multiple files*: An electronic filing may not be larger than 100 megabytes. This rule does not change the limitations on word count or number of pages otherwise established by the California Rules of Court for documents filed in the court. Although certain provisions in the California Rules of Court require volumes of no more than 300 pages (see, e.g., rules 8.124(d)(1), 8.144(b)(6), 8.144(g)), an electronic filing may exceed 300 pages so long as its individual components comply with the 300-page volume requirement and the electronic filing does not exceed 100 megabytes. If a document exceeds the 100-megabyte file-size limitation, the electronic filer must submit the document in more than one file, with each file 100 megabytes or less. The first file must include a master chronological and alphabetical index stating the contents for all files. Each file must have a cover page stating (a) the file number for that file and the total number of files for that document, (b) the volumes contained in that file, and (c) the page numbers contained in that file. (For example: File 2 of 4, Volumes 3–4, pp. 301–499.) In addition, each file must be paginated consecutively across all files in the document, including the cover pages for each file. (For example, if the first file ends on page 300, the cover of the second file must be page 301.) If a multiple-file document is submitted to the court in both electronic form and paper form, the cover pages for each file must be included in the paper documents.
 
 (6) *Manual Filing*:
 
@@ -1805,9 +1801,9 @@ Except as provided in (B), the cover-or first page, if there is no cover-of ever
 
 If more than one attorney from a law firm, corporation, or public law office is representing one party and is joining in the document, the name and State Bar number of each attorney joining in the electronic document must be provided on the cover. The law firm, corporation, or public law office representing each party must designate one attorney to receive notices and other communication in the case from the court by placing an asterisk before that attorney's name on the cover and must provide the contact information specified under (A) for that attorney. Contact information for the other attorneys from the same law firm, corporation, or public law office is not required but may be provided.
 
-(Subd (a) amended effective January 1, 2020; previously amended effective January 1, 2011.)
+*(Subd (a) amended effective July 1, 2026; previously amended effective January 1, 2011, and January 1, 2020.)*
 
-**(b) Additional formatting requirements applicable to documents prepared for electronic filing in the first instance in a reviewing court **
+**(b) Additional formatting requirements applicable to documents prepared for electronic filing in the first instance in a reviewing court**
 
 (1) *Font*: The font style must be a proportionally spaced serif face. Century Schoolbook is preferred. A sans-serif face may be used for headings, subheadings, and captions. Font size must be 13-points, including in footnotes. Case names must be italicized or underscored. For emphasis, italics or boldface may be used or the text may be underscored. Do not use all capitals (i.e., ALL CAPS) for emphasis.
 
@@ -1821,7 +1817,7 @@ If more than one attorney from a law firm, corporation, or public law office is 
 
 (Subd (b) amended effective January 1, 2020; previously amended effective January 1, 2017.)
 
-**(c) Additional formatting requirements for certain electronic documents **
+**(c) Additional formatting requirements for certain electronic documents**
 
 (1) *Brief*: In addition to compliance with this rule, an electronic brief must also comply with the contents and length requirements stated in rule 8.204(a) and (c). The brief need not be signed. The cover must state:
 
@@ -1837,7 +1833,7 @@ If more than one attorney from a law firm, corporation, or public law office is 
 
 (3) *Appendix*: The format of an appendix must comply with this rule and rule 8.144 pertaining to clerks' transcripts.
 
-(4) *Agreed statement and settled statement*: The format for an agreed statement or a settled statement must comply with this rule and rule 8.144.
+(4) *Settled statement*: The format for a settled statement must comply with this rule and rule 8.144.
 
 (5) *Reporter's transcript and clerk's transcript*: The format for an electronic reporter's transcript must comply with Code of Civil Procedure section 271 and rule 8.144. The format for an electronic clerk's transcript must comply with this rule and rule 8.144.
 
@@ -1845,15 +1841,15 @@ If more than one attorney from a law firm, corporation, or public law office is 
 
 (7) *Sealed and confidential records*: Under rule 8.45(c)(1), electronic records that are sealed or confidential must be filed separately from publicly filed records. If one or more pages are omitted from a record and filed separately as a sealed or confidential record, an omission page or pages must be inserted in the publicly filed record at the location of the omitted page or pages. The omission page or pages must identify the type of page or pages omitted. Each omission page must be paginated consecutively with the rest of the publicly filed record. Each single omission page or the first omission page in a range of omission pages must be bookmarked and must be listed in any indexes included in the publicly filed record. The PDF counter for each omission page must match the page number of the page omitted from the publicly filed record. Separately-filed sealed or confidential records must comply with this rule and rules 8.45, 8.46, and 8.47.
 
-(Subd (c) adopted effective January 1, 2020.)
+(Subd (c) amended effective January 1, 2027; adopted effective January 1, 2020.)
 
-**(d) Other formatting rules **
+**(d) Other formatting rules**
 
 This rule prevails over other formatting rules.
 
 (Subd (d) adopted effective January 1, 2020.)
 
-Rule 8.74 amended effective January 1, 2020; adopted as rule 8.76 effective July 1, 2010; previously amended and renumbered effective January 1, 2017; previously amended effective January 1, 2011.
+*Rule 8.74 amended effective January 1, 2027; adopted as rule 8.76 effective July 1, 2010; previously amended and renumbered effective January 1, 2017; previously amended effective January 1, 2011, January 1, 2020, and July 1, 2026.*
 
 Advisory Committee Comment
 
@@ -2384,7 +2380,7 @@ Subdivision (b)(1)-(9) lists people in proceedings under rule 8.83 for which rem
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_100
 
-**(a) Notice of appeal **
+**(a) Notice of appeal**
 
 (1) To appeal from a superior court judgment or an appealable order of a superior court, other than in a limited civil case, an appellant must serve and file a notice of appeal in that superior court. The appellant or the appellant's attorney must sign the notice.
 
@@ -2392,7 +2388,7 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_100
 
 (3) Failure to serve the notice of appeal neither prevents its filing nor affects its validity, but the appellant may be required to remedy the failure.
 
-**(b) Fee and deposit **
+**(b) Fee and deposit**
 
 (1) Unless otherwise provided by law, the notice of appeal must be accompanied by the $775 filing fee under Government Code sections 68926 and 68926.1(b), an application for a waiver of court fees and costs on appeal under rule 8.26, or an order granting such an application. The fee may be paid by check or money order payable to "Clerk/Executive Officer, Court of Appeal"; if the fee is paid in cash, the clerk must give a receipt. The fee may also be paid by any method permitted by the court pursuant to rules 2.258 and 8.78.
 
@@ -2402,7 +2398,7 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_100
 
 (Subd (b) amended effective January 1, 2018; previously amended effective August 17, 2003, January 1, 2007, July 1, 2009, July 27, 2012, and January 1, 2016.)
 
-**(c) Failure to pay filing fee **
+**(c) Failure to pay filing fee**
 
 (1) The reviewing court clerk must promptly notify the appellant in writing if:
 
@@ -2422,7 +2418,7 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_100
 
 (Subd (c) amended effective July 1, 2009; previously amended effective January 1, 2007, and January 1, 2008.)
 
-**(d) Failure to pay deposit **
+**(d) Failure to pay deposit**
 
 (1) If the appellant fails to pay the deposit to the superior court required under (b)(2), the superior court clerk must promptly notify the appellant in writing that the reviewing court may dismiss the appeal unless, within 15 days after the notice is sent, the appellant either:
 
@@ -2436,35 +2432,37 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_100
 
 (Subd (d) amended effective July 1, 2009; adopted effective January 1, 2008.)
 
-**(e) Superior court clerk's duties **
+**(e) Superior court clerk's duties**
 
 (1) The superior court clerk must promptly send a notification of the filing of the notice of appeal to the attorney of record for each party, to any unrepresented party, and to the reviewing court clerk.
 
 (2) The notification must show the date it was sent and must state the number and title of the case and the date the notice of appeal was filed. If the information is available, the notification must include:
 
-(A) The name, address, telephone number, e-mail address, and California State Bar number of each attorney of record in the case;
+(A) The name, address, telephone number, email address, and California State Bar number of each attorney of record in the case;
 
 (B) The name of the party each attorney represented in the superior court; and
 
-(C) The name, address, telephone number and e-mail address of any unrepresented party.
+(C) The name, address, telephone number and email address of any unrepresented party.
 
 (3) A copy of the notice of appeal is sufficient notification under (1) if the required information is on the copy or is added by the superior court clerk.
 
 (4) The sending of a notification under (1) is a sufficient performance of the clerk's duty despite the death of the party or the discharge, disqualification, suspension, disbarment, or death of the attorney.
 
-(5) With the notification of the appeal, the superior court clerk must send the reviewing court the filing fee or an application for, or order granting, a waiver of that fee. If the fee was paid in cash, the clerk must send the reviewing court a certificate of payment and thereafter a check for the amount of the fee.
+(5) When sending the notification of the appeal to the parties, the superior court clerk must include a copy of the register of actions for the case. If the superior court provides remote electronic access to the register of actions under rule 2.503 and a party consented to electronic service in the trial court, instead of sending the register of actions, the superior court clerk may send that party instructions for obtaining a copy of the register of actions using the court’s remote electronic access system.
 
-(6) Failure to comply with any provision of this subdivision does not affect the validity of the notice of appeal.
+(6) When sending the notification of the appeal to the reviewing court clerk, the superior court clerk must include the filing fee or an application for, or order granting, a waiver of that fee. If the fee was paid in cash, the clerk must send the reviewing court a certificate of payment and thereafter a check for the amount of the fee.
 
-(Subd (e) amended effective January 1, 2016.)
+(7) Failure to comply with any provision of this subdivision does not affect the validity of the notice of appeal.
 
-**(f) Notice of cross-appeal **
+(Subd (e) amended effective January 1, 2027; previously amended effective January 1, 2016.)
+
+**(f) Notice of cross-appeal**
 
 As used in this rule, "notice of appeal" includes a notice of cross-appeal and "appellant" includes a respondent filing a notice of cross-appeal.
 
 (Subd (f) relettered effective January 1, 2008; adopted as subd (e).)
 
-**(g) Civil case information statement **
+**(g) Civil case information statement**
 
 (1) Within 15 days after the reviewing court assigns the appeal a case number, the appellant must serve and file in the reviewing court a completed *Civil Case Information Statement *(form APP-004), attaching a copy of the judgment or appealed order that shows the date it was entered.
 
@@ -2472,7 +2470,7 @@ As used in this rule, "notice of appeal" includes a notice of cross-appeal and "
 
 (Subd (g) amended effective January 1, 2025; adopted as subd (f) effective January 1, 2003; previously amended and relettered as subd (g) effective January 1, 2008; previously amended effective January 1, 2007, January 1, 2014, and January 1, 2016.)
 
-Rule 8.100 amended effective January 1, 2025; repealed and adopted as rule 1 effective January 1, 2002; previously amended and renumbered as rule 8.100 effective January 1, 2007; previously amended effective January 1, 2003, August 17, 2003, January 1, 2008, July 1, 2009, July 27, 2012, January 1, 2014, January 1, 2016, and January 1, 2018.
+Rule 8.100 amended effective January 1, 2027; repealed and adopted as rule 1 effective January 1, 2002; previously amended and renumbered as rule 8.100 effective January 1, 2007; previously amended effective January 1, 2003, August 17, 2003, January 1, 2008, July 1, 2009, July 27, 2012, January 1, 2014, January 1, 2016, January 1, 2018, and January 1, 2025.
 
 Advisory Committee Comment
 
@@ -2799,33 +2797,33 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_120
 
 Except as otherwise provided in this chapter, the record on an appeal in a civil case must contain the records specified in (a) and (b), which constitute the normal record on appeal.
 
-**(a) Record of written documents **
+**(a) Record of written documents**
 
 (1) A record of the written documents from the superior court proceedings in the form of one of the following:
 
-(A) A clerk's transcript under rule 8.122;
+((A) An appendix under rule 8.124;
 
-(B) An appendix under rule 8.124;
+(B) A clerk’s transcript under rule 8.122;
 
-(C) The original superior court file under rule 8.128, if a local rule of the reviewing court permits this form of the record;
+(C) The original superior court file under rule 8.128, if a local rule of the reviewing court permits this form of the record; or
 
-(D) An agreed statement under rule 8.134(a)(2); or
-
-(E) A settled statement under rule 8.137.
+(D) A settled statement under rule 8.137.
 
 (2) If an appellant intends to raise any issue that requires consideration of the record of an administrative proceeding that was admitted in evidence, refused, or lodged in the superior court, the record on appeal must include that administrative record, transmitted under rule 8.123.
 
-**(b) Record of the oral proceedings **
+(Subd (a) amended effective January 1, 2027.)
+
+**(b) Record of the oral proceedings**
 
 If an appellant intends to raise any issue that requires consideration of the oral proceedings in the superior court, the record on appeal must include a record of these oral proceedings in the form of one of the following:
 
-(1) A reporter's transcript under rule 8.130;
+(1) A reporter's transcript under rule 8.130; or
 
-(2) An agreed statement under rule 8.134; or
+(2) A settled statement under rule 8.137.
 
-(3) A settled statement under rule 8.137.
+(Subd (b) amended effective January 1, 2027.)
 
-Rule 8.120 adopted effective January 1, 2008.
+Rule 8.120 amended effective January 1, 2027; adopted effective January 1, 2008.
 
 Advisory Committee Comment
 
@@ -2836,11 +2834,13 @@ Rules 8.45-8.47 address the appropriate handling of sealed and confidential reco
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_121
 
-**(a) Time to file **
+**(a) Time to file**
 
-Within 10 days after filing the notice of appeal, an appellant must serve and file a notice in the superior court designating the record on appeal. The appellant may combine its notice designating the record with its notice of appeal.
+Within 10 days after filing the notice of appeal, an appellant must serve and file a notice in the superior court designating the record on appeal. The appellant may combine its notice designating the record with its notice of appeal. The superior court clerk may not issue a default notice for failure to timely file a notice designating the record on appeal until the later of 10 days after the filing of the notice of appeal or 10 days after the clerk sends the notification required by rule 8.100(e)(1).
 
-**(b) Contents **
+(Subd (a) amended effective January 1, 2027.)
+
+**(b) Contents**
 
 (1) The notice must:
 
@@ -2852,11 +2852,11 @@ Within 10 days after filing the notice of appeal, an appellant must serve and fi
 
 (2) If an appellant intends to raise any issue that requires consideration of the record of an administrative proceeding that was admitted in evidence, refused, or lodged in the superior court, the notice must also request that this administrative record be transmitted to the reviewing court under rule 8.123.
 
-**(c) Copy to the reviewing court **
+**(c) Copy to the reviewing court**
 
 The clerk must promptly send the reviewing court a copy of any notice filed under this rule.
 
-Rule 8.121 adopted effective January 1, 2008.
+Rule 8.121 amended effective January 1, 2027; adopted effective January 1, 2008.
 
 Advisory Committee Comment
 
@@ -3021,37 +3021,63 @@ Rule 8.123 amended effective January 1, 2016; adopted effective January 1, 2008;
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_124
 
-**(a) Notice of election **
+**(a) Required use of appendixes**
 
-(1) Unless the superior court orders otherwise on a motion served and filed within 10 days after the notice of election is served, this rule governs if:
+(1) Except as provided in this rule, the use of appendixes is required in all appeals under this chapter in which all parties are represented by counsel.
 
-(A) The appellant elects to use an appendix under this rule in the notice designating the record on appeal under rule 8.121; or
+(2) The use of appendixes is not required under (1) if:
 
-(B) The respondent serves and files a notice in the superior court electing to use an appendix under this rule within 10 days after the appellant's notice designating the record on appeal is filed and no waiver of the fee for a clerk's transcript is granted to the appellant. If the appellant has a fee waiver, the respondent cannot elect an appendix instead of a clerk's transcript.
+(A) Any party has a waiver of the fee for a clerk’s transcript at the time of the filing of the notice designating the record on appeal under rule 8.121;
+
+(B) The superior court orders otherwise on a motion served and filed by a party.
+
+(i) Any motion requesting an exemption from the requirement under (1) must be served and filed as follows:
+
+a. If filed by the appellant, with the notice designating the record on appeal under rule 8.121.
+
+b. If filed by the respondent, within 10 days after the appellant serves the notice designating the record on appeal.
+
+(ii) Any opposition to a motion must be served and filed within 10 days after service of the motion.
+
+(iii) In considering whether to grant a motion, the court should weigh the potential hardships and efficiencies for the parties and for the court of using an appendix compared to using a clerk’s transcript.
+
+(iv) A motion is deemed denied unless the court gives notice of action on the motion within 20 court days after the time for filing opposition has expired.
+
+(Subd (a) adopted effective January 1, 2027.)
+
+**(b)**** ****Election to use appendixes**
+
+(1) Unless the superior court orders otherwise on a motion served and filed within 10 days after the notice of election is served, this rule governs if In appeals in which appendixes are not required under (a), parties may elect to use appendixes as follows:
+
+(A) If the superior court has not granted a motion by the respondent under (a)(2)(B) for exemption to the requirement to use appendixes, the appellant may elect to use an appendix under this rule. This election must be made in the appellant’s notice designating the record on appeal under rule 8.121.
+
+(B) If the appellant does not have a waiver of the fee for a clerk’s transcript and the superior court has not granted a motion by the appellant under (a)(2)(B) for exemption to the requirement to use appendixes, the respondent may elect to use an appendix under this rule. The respondent must make this election by serving and filing a notice in the superior court electing to use an appendix under this rule within 10 days after the appellant’s notice designating the record on appeal is served.
 
 (2) When a party files a notice electing to use an appendix under this rule, the superior court clerk must promptly send a copy of the register of actions, if any, to the attorney of record for each party and to any unrepresented party.
 
 (3) The parties may prepare separate appendixes or they may stipulate to a joint appendix.
 
-(Subd (a) amended effective January 1, 2024; previously amended effective January 1, 2005, January 1, 2007, January 1, 2008, January 1, 2010, and January 1, 2016.)
+(C) Within 10 days after a notice of election is served under (A) or (B), a party receiving the notice of election may file a motion in the superior court asking the court to order that appendixes not be used in the appeal. The court should consider the factors provided in (a)(2)(B)(iii) to determine if there is good cause to grant the motion.
 
-**(b) Contents of appendix **
+(4) If one party elects to use an appendix, the other party must also use an appendix instead of a clerk’s transcript.
 
-(1) A joint appendix or an appellant's appendix must contain:
+(Subd (b) relettered and amended effective January 1, 2027; adopted as subd (a); previously amended effective January 1, 2005, January 1, 2007, January 1, 2008, January 1, 2010, January 1, 2016, and January 1, 2024.)
+
+**(c) Contents of appendix**
+
+(1) An appellant’s appendix must contain:
 
 (A) All items required by rule 8.122(b)(1), showing the dates required by rule 8.122(b)(2);
 
-(B) Any item listed in rule 8.122(b)(3) that is necessary for proper consideration of the issues, including, for an appellant's appendix, any item that the appellant should reasonably assume the respondent will rely on;
+(B) Any item listed in rule 8.122(b)(3) that is necessary for proper consideration of the issues, including, for an appellant’s appendix, any item that the appellant should reasonably assume the respondent will rely on; and
 
-(C) The notice of election; and
-
-(D) For a joint appendix, the stipulation designating its contents.
+(C) If the respondent elected to proceed by appendix under (b)(1)(B), the notice of election.
 
 (2) An appendix may incorporate by reference all or part of the record on appeal in another case pending in the reviewing court or in a prior appeal in the same case.
 
 (A) The other appeal must be identified by its case name and number. If only part of a record is being incorporated by reference, that part must be identified by citation to the volume and page numbers of the record where it appears and either the title of the document or documents or the date of the oral proceedings to be incorporated. The parts of any record incorporated by reference must be identified both in the body of the appendix and in a separate section at the end of the index.
 
-(B) If the appendix incorporates by reference any such record, the cover of the appendix must prominently display the notice "Record in case number:____ incorporated by reference," identifying the number of the case from which the record is incorporated.
+(B) If the appendix incorporates by reference any such record, the cover of the appendix must prominently display the notice “Record in case number:____ incorporated by reference,” identifying the number of the case from which the record is incorporated.
 
 (C) On request of the reviewing court or any party, the designating party must provide a copy of the materials incorporated by reference to the court or another party or lend them for copying as provided in (c).
 
@@ -3067,21 +3093,21 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_124
 
 (4) All exhibits admitted in evidence, refused, or lodged are deemed part of the record, whether or not the appendix contains copies of them.
 
-(5) A respondent's appendix may contain any document that could have been included in the appellant's appendix or a joint appendix.
+(5) A respondent’s appendix may contain any document that could have been included in the appellant’s appendix.
 
-(6) An appellant's reply appendix may contain any document that could have been included in the respondent's appendix.
+(6) An appellant’s reply appendix may contain any document that could have been included in the respondent’s appendix.
 
-(Subd (b) amended effective January 1, 2010; previously amended January 1, 2007, and January 1, 2008.)
+(Subd (c) relettered and amended effective January 1, 2027; adopted effective subd (b); previously amended January 1, 2007, January 1, 2008, and January 1, 2010.)
 
-**(c) Document or exhibit held by other party **
+**(d)**** ****Document or exhibit held by other party**
 
 If a party preparing an appendix wants it to contain a copy of a document or an exhibit in the possession of another party:
 
 (1) The party must first ask the party possessing the document or exhibit to provide a copy or lend it for copying. All parties should reasonably cooperate with such requests.
 
-(2) If the attempt under (1) is unsuccessful, the party may serve and file in the reviewing court a notice identifying the document or specifying the exhibit's trial court designation and requesting the party possessing the document or exhibit to deliver it to the requesting party or, if the possessing party prefers, to the reviewing court. The possessing party must comply with the request within 10 days after the notice was served.
+(2) If the attempt under (1) is unsuccessful, the party may serve and file in the reviewing court a notice identifying the document or specifying the exhibit’s trial court designation and requesting the party possessing the document or exhibit to deliver it to the requesting party or, if the possessing party prefers, to the reviewing court. The possessing party must comply with the request within 10 days after the notice was served.
 
-(3) If the party possessing the document or exhibit sends it to the requesting party non-electronically, that party must copy and return it to the possessing party within 10 days after receiving it.
+(3) If the party possessing the document or exhibit sends it to the requesting party nonelectronically, that party must copy and return it to the possessing party within 10 days after receiving it.
 
 (4) If the party possessing the document or exhibit sends it to the reviewing court, that party must:
 
@@ -3089,21 +3115,21 @@ If a party preparing an appendix wants it to contain a copy of a document or an 
 
 (B) Immediately notify the requesting party that it has sent the document or exhibit to the reviewing court.
 
-(5) On request, the reviewing court may return a document or an exhibit to the party that sent it non-electronically. When the remittitur issues, the reviewing court must return all documents or exhibits to the party that sent them, if they were sent non-electronically.
+(5) On request, the reviewing court may return a document or an exhibit to the party that sent it nonelectronically. When the remittitur issues, the reviewing court must return all documents or exhibits to the party that sent them, if they were sent nonelectronically.
 
-(Subd (c) amended effective January 1, 2016; adopted effective January 1, 2005; previously amended effective January 1, 2007, and January 1, 2010.)
+(Subd (d) amended effective January 1, 2027; adopted as subd (c) effective January 1, 2005; previously amended effective January 1, 2007, January 1, 2010, and January 1, 2016.)
 
-**(d) Form of appendix **
+**(e) Form of appendix**
 
 (1) An appendix must comply with the requirements of rule 8.144 for a clerk's transcript.
 
-(2) In addition to the information required on the cover of a brief by rule 8.204(b)(10), the cover of an appendix must prominently display the title "Joint Appendix" or "Appellant's Appendix" or "Respondent's Appendix" or "Appellant's Reply Appendix."
+(2) In addition to the information required on the cover of a brief by rule 8.204(b)(10), the cover of an appendix must prominently display the title “Appellant’s Appendix” or “Respondent’s Appendix” or “Appellant’s Reply Appendix.”
 
 (3) An appendix must not be bound or transmitted electronically as one document with a brief.
 
-(Subd (d) amended effective January 1, 2018; adopted as subd (c); relettered as subd (d) effective January 1, 2005; previously amended effective January 1, 2007, January 1, 2016, and January 1, 2017.)
+(Subd (e) relettered and amended effective January 1, 2027; adopted as subd (c); relettered as subd (d) effective January 1, 2005; previously amended effective January 1, 2007, January 1, 2016, January 1, 2017, and 2018.)
 
-**(e) Service and filing **
+**(f) Service and filing**
 
 (1) A party preparing an appendix must:
 
@@ -3111,33 +3137,25 @@ If a party preparing an appendix wants it to contain a copy of a document or an 
 
 (B) File the appendix in the reviewing court.
 
-(2) A joint appendix or an appellant's appendix must be served and filed before or together with the appellant's opening brief.
+(2) An appellant's appendix must be served and filed before or together with the appellant's opening brief.
 
 (3) A respondent's appendix, if any, must be served and filed with the respondent's brief.
 
 (4) An appellant's reply appendix, if any, must be served and filed with the appellant's reply brief.
 
-(Subd (e) amended effective January 1, 2024; adopted as subd (d); relettered effective January 1, 2005; previously amended effective January 1, 2007.)
+(Subd (f) amended effective January 1, 2027; adopted as subd (d); relettered as subd(e) effective January 1, 2005; previously amended effective January 1, 2007, and January 1, 2024.)
 
-**(f) Cost of appendix **
+**(g) Cost of appendix**
 
-(1) Each party must pay for its own appendix.
+Each party must pay for its own appendix.
 
-(2) The cost of a joint appendix must be paid:
+((Subd (g) amended effective January 1, 2027; adopted as subd (e); relettered as subd (f) effective January 1, 2005; previously amended effective January 1, 2007.)
 
-(A) By the appellant;
-
-(B) If there is more than one appellant, by the appellants equally; or
-
-(C) As the parties may agree.
-
-(Subd (f) amended effective January 1, 2007; adopted as subd (e); relettered effective January 1, 2005.)
-
-**(g) Inaccurate or noncomplying appendix **
+**(h) Inaccurate or noncomplying appendix**
 
 Filing an appendix constitutes a representation that the appendix consists of accurate copies of documents in the superior court file. The reviewing court may impose monetary or other sanctions for filing an appendix that contains inaccurate copies or otherwise violates this rule.
 
-(Subd (g) relettered effective January 1, 2005; adopted as subd (f).)
+(Subd (h) relettered and amended effective January 1, 2027; adopted as subd (f); previously relettered as subd (g) effective January 1, 2005.)
 
 Rule 8.124 amended effective January 1, 2024; repealed and adopted as rule 5.1 effective January 1, 2002; previously amended and renumbered as rule 8.124 effective January 1, 2007; previously amended effective January 1, 2005, January 1, 2008, January 1, 2010, January 1, 2016, January 1, 2017, and January 1, 2018.
 
@@ -3197,11 +3215,21 @@ Advisory Committee Comment
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_130
 
-**(a) Notice **
+**(a) Notice**
 
-(1) A notice under rule 8.121 designating a reporter's transcript must specify the date of each proceeding to be included in the transcript and may specify portions of designated proceedings that are not to be included. The notice must identify any proceeding for which a certified transcript has previously been prepared by checking the appropriate box on *Appellant's Notice Designating Record on Appeal (Unlimited Civil) *(form APP-003) or, if that form is not used, placing an asterisk before that proceeding in the notice.
+(1) A notice under rule 8.121 designating a reporter’s transcript must include the following information for each proceeding to be included in the transcript and:
 
-(2) If the appellant designates less than all the testimony, the notice must state the points to be raised on appeal; the appeal is then limited to those points unless, on motion, the reviewing court permits otherwise.
+(A) The date of the proceeding. The notice may also specify portions of designated proceedings that are not to be included.
+
+(B) The department in which the proceeding took place;
+
+(C) A description of the proceeding;
+
+(D) The name of the court reporter, if known; and
+
+(E) Whether a certified transcript of the proceeding has previously been prepared. This information must be provided by checking the appropriate box on *Appellant’s Notice Designating Record on Appeal (Unlimited Civil) *(form APP-003) or, if that form is not used, placing an asterisk before that proceeding in the notice.
+
+(2) If the appellant designates less than all the oral proceedings, the notice must state the points to be raised on appeal; the appeal is then limited to those points unless, on motion, the reviewing court permits otherwise.
 
 (3) If the appellant serves and files a notice designating a reporter's transcript, the respondent may, within 10 days after such service, serve and file a notice in superior court designating any additional proceedings the respondent wants included in the transcript. The notice must identify any proceeding for which a certified transcript has previously been prepared by checking the appropriate box on *Respondent's Notice Designating Record on Appeal (Unlimited Civil Case) *(form APP-010) or, if that form is not used, placing an asterisk before that proceeding in the notice.
 
@@ -3209,11 +3237,11 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_130
 
 (5) Except when a party submits a certified transcript that contains all the designated proceedings under (b)(3)(C) with the notice of designation, the notice of designation must be served on each known reporter of the designated proceedings.
 
-(Subd (a) amended effective January 1, 2014; previously amended effective January 1, 2005, January 1, 2007, and January 1, 2008.)
+(Subd (a) amended effective January 1, 2027; previously amended effective January 1, 2005, January 1, 2007, January 1, 2008, and January 1, 2014.)
 
-**(b) Deposit or substitute for cost of transcript **
+**(b) Deposit or substitute for cost of transcript**
 
-(1) With its notice of designation, a party must deposit with the superior court clerk the approximate cost of transcribing the proceedings it designates and a fee of $50 for the superior court to hold this deposit in trust. The deposit must be either:
+(1) With its notice of designation, a party must deposit with the superior court clerk both the approximate cost of transcribing the proceedings it designates and a fee of $50 for the superior court to hold this deposit in trust or must provide proof of a valid fee waiver that covers this fee. The deposit for the approximate cost of transcribing the proceedings the party designates must be either:
 
 (A) The amount specified in the reporter's written estimate; or
 
@@ -3225,7 +3253,7 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_130
 
 (2) If the reporter believes the deposit is inadequate, within 15 days after the clerk sends the notice under (d)(1) the reporter may file with the clerk and send to the designating party an estimate of the transcript's total cost at the statutory rate, showing the additional deposit required. The party must deposit the additional sum within 10 days after the reporter sends the estimate.
 
-(3) Instead of a deposit under (1), the party may substitute:
+(3) Instead of a deposit under (1) for the approximate cost of transcribing the proceedings it designates, the party may substitute:
 
 (A) The reporter's written waiver of a deposit. A reporter may waive the deposit for a part of the designated proceedings, but such a waiver replaces the deposit for only that part.
 
@@ -3233,9 +3261,9 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_130
 
 (C) A certified transcript of all of the proceedings designated by the party. The transcript submitted by the party must not be accepted as a substitute for a deposit under (1) unless it complies with the format requirements of rule 8.144.
 
-(Subd (b) amended effective January 1, 2024; previously amended effective January 1, 2007, January 1, 2010, January 1, 2014, and January 1, 2016.)
+(Subd (b) amended effective January 1, 2027; previously amended effective January 1, 2007, January 1, 2010, January 1, 2014, January 1, 2016, and January 1, 2024.)
 
-**(c) Transcript Reimbursement Fund application **
+**(c) Transcript Reimbursement Fund application**
 
 (1) With its notice of designation, a party may serve and file a copy of its application to the Court Reporters Board for payment or reimbursement from the Transcript Reimbursement Fund under Business and Professions Code section 8030.2 et seq.
 
@@ -3243,13 +3271,11 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_130
 
 (A) Deposit the amount required under (b) or the reporter's written waiver of this deposit;
 
-(B) File an agreed statement or a stipulation that the parties are attempting to agree on a statement under rule 8.134;
+(B) File a motion to use a settled statement instead of a reporter's transcript under rule 8.137;
 
-(C) File a motion to use a settled statement instead of a reporter's transcript under rule 8.137;
+(C) Notify the superior court clerk that it elects to proceed without a record of the oral proceedings; or
 
-(D) Notify the superior court clerk that it elects to proceed without a record of the oral proceedings; or
-
-(E) Serve and file an abandonment under rule 8.244.
+(D) Serve and file an abandonment under rule 8.244.
 
 (3) Within 90 days after the respondent serves and files a copy of its application to the Court Reporters Board, the respondent must either file with the superior court a copy of the Court Reporters Board's provisional approval of the application or take one of the following actions:
 
@@ -3261,9 +3287,9 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_130
 
 (5) If the Court Reporters Board provisionally approves the application, the reporter's time to prepare the transcript under (f)(1) begins when the reporter receives notice of the provisional approval from the clerk under (d)(2).
 
-(Subd (c) amended effective January 1, 2014; previously amended effective January 1, 2007.)
+(Subd (c) amended effective January 1, 2027; previously amended effective January 1, 2007, and January 1, 2014.)
 
-**(d) Superior court clerk's duties **
+**(d) Superior court clerk's duties**
 
 (1) The clerk must file a party's notice of designation even if the party does not present the required deposit under (b)(1) or a substitute under (b)(3) with its notice of designation.
 
@@ -3281,13 +3307,11 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_130
 
 (i) Deposit the amount required or a substitute permitted under (b);
 
-(ii) File an agreed statement or a stipulation that the parties are attempting to agree on a statement under rule 8.134;
+(ii) File a motion to use a settled statement instead of a reporter's transcript under rule 8.137;
 
-(iii) File a motion to use a settled statement instead of a reporter's transcript under rule 8.137;
+(iii) Notify the superior court clerk that it elects to proceed without a record of the oral proceedings; or
 
-(iv) Notify the superior court clerk that it elects to proceed without a record of the oral proceedings; or
-
-(v) Serve and file an abandonment under rule 8.244.
+(iv) Serve and file an abandonment under rule 8.244.
 
 (B) If the appellant elects to use a reporter's transcript and fails to take one of the actions specified in the notice under (A), rule 8.140(b) and (c) apply.
 
@@ -3295,9 +3319,9 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_130
 
 (5) The clerk must promptly notify the reporter if a check for a deposit is dishonored or an appeal is abandoned or is dismissed before the reporter has filed the transcript.
 
-(Subd (d) amended effective January 1, 2016; previously amended effective January 1, 2007, January 1, 2008, and January 1, 2014.)
+(Subd (d) amended effective January 1, 2027; previously amended effective January 1, 2007, January 1, 2008, January 1, 2014, and January 1, 2016.)
 
-**(e) Contents of transcript **
+**(e) Contents of transcript**
 
 (1) Except when a party deposits a certified transcript of all the designated proceedings under (b)(3)(C), the reporter must transcribe all designated proceedings that have not previously been transcribed and include in the transcript a copy of all designated proceedings that have previously been transcribed. The reporter must note in the transcript where any proceedings were omitted and the nature of those proceedings. The reporter must also note where any exhibit was marked for identification and where it was admitted or refused, identifying such exhibits by number or letter.
 
@@ -3307,7 +3331,7 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_130
 
 (Subd (e) amended effective January 1, 2014; previously amended effective January 1, 2007, and January 1, 2008.)
 
-**(f) Filing the transcript; copies; payment **
+**(f) Filing the transcript; copies; payment**
 
 (1) Within 30 days after notice is sent under (d)(2), the reporter must prepare and certify an original of the transcript and file it in superior court. The reporter must also file one copy of the original transcript, or more than one copy if multiple appellants equally share the cost of preparing the record (see rule 8.147(a)(2)). Only the reviewing court can extend the time to prepare the reporter's transcript (see rule 8.60).
 
@@ -3317,35 +3341,35 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_130
 
 (Subd (f) amended effective January 1, 2018; previously amended effective January 1, 2007, July 1, 2008, January 1, 2014, January 1, 2016, and January 1, 2017.)
 
-**(g) Disputes over transcript costs **
+**(g) Disputes over transcript costs**
 
 Notwithstanding any dispute that may arise over the estimated or billed costs of a reporter's transcript, a designating party must timely comply with the requirements under this rule regarding deposits for transcripts. If a designating party believes that a reporter's estimate or bill is excessive, the designating party may file a complaint with the Court Reporters Board.
 
 (Subd (g) adopted effective January 1, 2014.)
 
-**(h) Agreed or settled statement when proceedings cannot be transcribed **
+**(h) Settled statement when proceedings cannot be transcribed**
 
-(1) If any portion of the designated proceedings cannot be transcribed, the superior court clerk must so notify the designating party in writing; the notice must show the date it was sent. The party may then substitute an agreed or settled statement for that portion of the designated proceedings by complying with either (A) or (B):
+(1) If any portion of the designated proceedings cannot be transcribed, the superior court clerk must so notify the designating party in writing and the notice must show the date it was sent. Within 10 days after the notice is sent, the party may then move in the superior court to substitute a settled statement for that portion of the designated proceedings.
 
-(A) Within 10 days after the notice is sent, the party may file in superior court, under rule 8.134, an agreed statement or a stipulation that the parties are attempting to agree on a statement. If the party files a stipulation, within 30 days thereafter the party must file the agreed statement, move to use a settled statement under rule 8.137, or proceed without such a statement; or
+If the court grants the motion, the statement must be served, filed, and settled as rule 8.137 provides, but the order granting the motion must fix the times for doing so.
 
-(B) Within 10 days after the notice is sent, the party may move in superior court to use a settled statement. If the court grants the motion, the statement must be served, filed, and settled as rule 8.137 provides, but the order granting the motion must fix the times for doing so.
-
-(2) If the agreed or settled statement contains all the oral proceedings, it will substitute for the reporter's transcript; if it contains a portion of the proceedings, it will be incorporated into that transcript.
+(2) If the settled statement contains all the oral proceedings, it will substitute for the reporter's transcript; if it contains a portion of the proceedings, it will be incorporated into that transcript.
 
 (3) This remedy supplements any other available remedies.
 
-(Subd (h) amended effective January 1, 2016; adopted as subd (g); previously amended effective January 1, 2007; previously relettered as subd (h) effective January 1, 2014.)
+(Subd (h) amended effective January 1, 2027; adopted as subd (g); previously amended effective January 1, 2007, and January 1, 2016; previously relettered as subd (h) effective January 1, 2014.)
 
-Rule 8.130 amended effective January 1, 2024; repealed and adopted as rule 4 effective January 1, 2002; previously amended and renumbered as rule 8.130 effective January 1, 2007; previously amended effective January 1, 2005, January 1, 2008, July 1, 2008, January 1, 2010, January 1, 2014, January 1, 2016, January 1, 2017, and 2018.
+Rule 8.130 amended effective January 1, 2027; repealed and adopted as rule 4 effective January 1, 2002; previously amended and renumbered as rule 8.130 effective January 1, 2007; previously amended effective January 1, 2005, January 1, 2008, July 1, 2008, January 1, 2010, January 1, 2014, January 1, 2016, January 1, 2017, January 1, 2018, and January 1, 2024.
 
 Advisory Committee Comment
 
-**Subdivision (a). **Subdivision (a)(1) requires that every notice designating a reporter's transcript identify which proceedings are to be included, and that it do so by specifying the date or dates on which those proceedings took place. Those proceedings for which a certified transcript has previously been prepared must be identified in the party's designation. If the appellant does not want a portion of the proceedings on a given date to be included, the notice should identify that portion by means of a descriptive reference (e.g., "August 3, 2004, but not the proceedings on defendant's motion to tax costs").
+**Subdivision (a). **Subdivision (a)(1) requires that every notice designating a reporter’s transcript identify which proceedings are to be included, and that it do so by specifying the date or dates on which those proceedings took place, the department in which it took place, a description of the proceedings, the name of the court reporter who recorded the proceedings (if known), and whether a certified transcript of the designated proceeding was previously prepared. If the appellant does not want a portion of the proceedings on a given date to be included, the notice should identify that portion by means of a descriptive reference (e.g., “August 3, 2004, but not the proceedings on defendant’s motion to tax costs”).
 
-As used in subdivision (a)(1), the phrase "proceedings" includes all instructions that the court gives, whether or not submitted in writing, and any instructions that counsel orally propose but the court refuses; all such instructions are included in the reporter's transcript if designated under this rule. All instructions that counsel submit in writing, whether or not given to the jury, are lodged with the superior court clerk and are included in the clerk's transcript if designated under rule 8.122.
+As used in subdivision (a)(1), the phrase “proceedings” includes all instructions that the court gives, whether or not submitted in writing, and any instructions that counsel orally propose but the court refuses; all such instructions are included in the reporter’s transcript if designated under this rule. All instructions that counsel submit in writing, whether or not given to the jury, are lodged with the superior court clerk and are included in the clerk’s transcript if designated under rule 8.122.
 
-Under subdivision (a), portions of depositions read in open court but not reported, or not read but lodged with the superior court clerk, are included in the clerk's transcript if designated under rule 8.122.
+Subdivision (a)(2) requires that if the appellant designates less than all the oral proceedings for inclusion in the record on appeal, the notice designating the record on appeal must also state the points appellant intends to raise on appeal. These provisions recognize that, in some cases—such as where some oral proceedings were reported by a court reporter and some were not—the appellant may designate both a settled statement and a reporter’s transcript as the record of the oral proceedings. The appellant is not required to state the points appellant intends to raise on appeal if all the oral proceedings are designated for inclusion in the record on appeal, whether as part of a settled statement, a reporter’s transcript, or a combination of the two.
+
+Under subdivision (a), portions of depositions read in open court but not reported, or not read but lodged with the superior court clerk, are included in the clerk’s transcript if designated under rule 8.122.
 
 **Subdivision (b). **Where a certified transcript has been previously prepared, subdivision (b) makes clear that the certified transcript may be filed in lieu of a deposit for the transcript only where the certified transcript contains all of the proceedings identified in the notice of designation and the transcript complies with the format requirements of rule 8.144 (e.g., cover information, renumbered pages, required indexes). Parties using this alternative to a deposit are responsible for ensuring that such transcripts are in the proper format. Parties may arrange with a court reporter to do the necessary formatting of the transcript or may do the formatting themselves. Otherwise, where a certified transcript has been previously prepared for only some of the designated proceedings, subdivision (b)(1) authorizes a reduced fee to be deposited for those proceedings. This reduced deposit amount was established in recognition of the holding in *Hendrix v. Superior Court of San Bernardino County *(2011) 191 Cal.App.4th 889 that the statutory rate for an original transcript only applies to the first transcription of the reporter's notes. The amount of the deposit is based on the rate established by Government Code section 69950(b) for a first copy of a reporter's transcript purchased by any court, party, or other person who does not simultaneously purchase the original.
 
@@ -3366,35 +3390,11 @@ Subdivision (e)(3) is not intended to relieve the reporter of the duty to report
 **Subdivision (f). **Subdivision (f)(1) requires the reporter to prepare and file additional copies of the record "if multiple appellants equally share the cost of preparing the record. . . ." The reason for the requirement is explained in the comment to rule 8.147(a)(2).
 
 <a id="rule-8-134"></a>
-#### Rule 8.134. Agreed statement
+#### Rule 8.134. Agreed statement [Repealed]
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_134
 
-**(a) Contents of statement **
-
-(1) The record on appeal may consist wholly or partly of an agreed statement. The statement must explain the nature of the action, the basis of the reviewing court's jurisdiction, and how the superior court decided the points to be raised on appeal. The statement should recite only those facts needed to decide the appeal and must be signed by the parties.
-
-(2) If the agreed statement replaces a clerk's transcript, the statement must be accompanied by copies of all items required by rule 8.122(b)(1), showing the dates required by rule 8.122(b)(2).
-
-(3) The statement may be accompanied by copies of any document includable in the clerk's transcript under rule 8.122(b)(3) and (4).
-
-(Subd (a) amended effective January 1, 2008; previously amended effective January 1, 2007.)
-
-**(b) Time to file; extension of time **
-
-(1) An appellant intending to proceed under this rule must file either an agreed statement or a stipulation that the parties are attempting to agree on a statement in superior court with its notice designating the record on appeal under rule 8.121.
-
-(2) If the appellant files the stipulation and the parties can agree on the statement, the appellant must file the statement within 40 days after filing the notice of appeal.
-
-(3) If the appellant files the stipulation and the parties cannot agree on the statement, the appellant must file a new notice designating the record on appeal under rule 8.121 within 50 days after filing the notice of appeal.
-
-(Subd (b) amended effective January 1, 2008; previously amended effective January 1, 2007.)
-
-Rule 8.134 amended effective January 1, 2008; repealed and adopted as rule 6 effective January 1, 2002; previously amended and renumbered effective January 1, 2007.
-
-Advisory Committee Comment
-
-**Subdivision (b). **Subdivision (b)(1) requires the appellant to file, with the appellant's notice designating the record under rule 8.121, either an agreed statement or a stipulation that the parties are attempting to agree on a statement. The provision is intended to prevent issuance of a notice of default while the parties are preparing an agreed statement.
+Rule 8.134 repealed effective January 1, 2027; repealed and adopted as rule 6 effective January 1, 2002; previously amended and renumbered effective January 1, 2007; previously amended effective January 1, 2008.
 
 <a id="rule-8-137"></a>
 #### Rule 8.137. Settled statement
@@ -3540,7 +3540,7 @@ Rule 8.137 amended effective April 1, 2023; repealed and adopted as rule 7 effec
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_140
 
-**(a) Notice of default **
+**(a) Notice of default**
 
 Except as otherwise provided by these rules, if a party fails to timely do an act required to procure the record, the superior court clerk must promptly notify the party in writing that it must do the act specified in the notice within 15 days after the notice is sent, and that if it fails to comply, the reviewing court may impose one of the following sanctions:
 
@@ -3550,7 +3550,7 @@ Except as otherwise provided by these rules, if a party fails to timely do an ac
 
 (Subd (a) amended effective January 1, 2016; previously amended effective January 1, 2007, January 1, 2008, and January 1, 2014.)
 
-**(b) Sanctions **
+**(b) Sanctions**
 
 If a party fails to take the action specified in a notice given under (a), the superior court clerk must promptly notify the reviewing court of the default, and the reviewing court may impose one of the following sanctions:
 
@@ -3560,7 +3560,7 @@ If a party fails to take the action specified in a notice given under (a), the s
 
 (Subd (b) amended effective January 1, 2014; previously amended effective January 1, 2007, and January 1, 2008.)
 
-**(c) Motion for sanctions **
+**(c) Motion for sanctions**
 
 If the superior court clerk fails to give a notice required by (a), a party may serve and file a motion for sanctions under (b) in the reviewing court, but the motion must be denied if the defaulting party cures the default within 15 days after the motion is served.
 
@@ -3570,22 +3570,24 @@ Advisory Committee Comment
 
 **Subdivision (a). **In subdivision (a), the reference to a failure to "timely" do a required act is intended to include any valid extension of that time.
 
+A superior court’s duty to provide prompt written notice to a litigant applies only to acts that are required or necessary to procure the record. Examples include, but are not limited to, an appellant who does not file a notice designating the record on appeal, pay the filing fee, submit proper evidence of excuse from payment (for example, an approved fee waiver), or pay the estimated cost of a transcript, or a respondent who does not deposit the cost of transcribing proceedings they have designated.
+
 <a id="rule-8-144"></a>
 #### Rule 8.144. Form of the record
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_144
 
-**(a) **The provisions of this rule must be applied in a manner consistent with Code of Civil Procedure section 271.** **
+**(a) **The provisions of this rule must be applied in a manner consistent with Code of Civil Procedure section 271.
 
 (Subd (a) adopted effective January 1, 2018.)
 
-**(b) Format **
+**(b) Format**
 
-(1) *Application to electronic and paper clerks' and reporters' transcripts *
+(1) *Application to electronic and paper clerks' and reporters' transcripts*
 
 The requirements for clerks' and reporters' transcripts in this subdivision apply to clerks' and reporters' transcripts delivered in electronic form and in paper form.
 
-(2) *General *
+(2) *General*
 
 In the clerk's and reporter's transcripts:
 
@@ -3599,15 +3601,15 @@ In the clerk's and reporter's transcripts:
 
 (E) The margin must be at least 11/4 inches from the left edge.
 
-(3) *Line numbering *
+(3) *Line numbering*
 
 In the reporter's transcript the lines on each page must be consecutively numbered and must be double-spaced or one-and-a-half-spaced; double-spaced means three lines to a vertical inch.
 
-(4) *Sealed and confidential records *
+(4) *Sealed and confidential records*
 
 The clerk's and reporter's transcripts must comply with rules 8.45-8.47 relating to sealed and confidential records.
 
-(5) *Indexes *
+(5) *Indexes*
 
 Except as provided in rule 8.45:
 
@@ -3621,13 +3623,13 @@ Except as provided in rule 8.45:
 
 (C) Each index prepared under this paragraph must begin on a separate page.
 
-(6) *Volumes *
+(6) *Volumes*
 
 .(A) Except as provided in (B), clerks' and reporters' transcripts must be produced in volumes of no more than 300 pages.
 
 (B) If a clerk's or reporter's transcript is being delivered in electronic form to all courts, parties, and persons entitled to the transcript, it may be produced in a single volume but must comply with the requirements of rule 8.74(a)(5).
 
-(7) *Cover *
+(7) *Cover*
 
 (A) The cover of each volume of the clerk's and reporter's transcripts must state the title and trial court number of the case, the names of the trial court and each participating trial judge, the names and addresses of appellate counsel for each party, the volume number, the total number of volumes in the transcript, and the inclusive page numbers of that volume.
 
@@ -3635,7 +3637,7 @@ Except as provided in rule 8.45:
 
 (Subd (b) amended effective January 1, 2024; adopted as subd (a); previously amended effective January 1, 2007, January 1, 2014, January 1, 2016, and January 1, 2017; previously amended and relettered effective January 1, 2018.)
 
-**(c) Additional requirements for record in paper form **
+**(c) Additional requirements for record in paper form**
 
 In addition to complying with (b), if the clerk's or reporter's transcript is filed in paper form:
 
@@ -3647,9 +3649,9 @@ In addition to complying with (b), if the clerk's or reporter's transcript is fi
 
 (Subd (c) adopted effective January 1, 2018.)
 
-**(d) Additional requirements for reporter's transcript delivered in electronic form **
+**(d) Additional requirements for reporter's transcript delivered in electronic form**
 
-(1) *General *
+(1) *General*
 
 In addition to complying with (b), a reporter's transcript delivered in electronic form must:
 
@@ -3667,21 +3669,21 @@ In addition to complying with (b), a reporter's transcript delivered in electron
 
 (G) Permit courts to electronically add filed/received stamps.
 
-(2) *Multivolume or multireporter transcripts *
+(2) *Multivolume or multireporter transcripts*
 
 In addition to the requirements in (1), for multivolume or multireporter transcripts delivered in electronic form, each individual reporter must provide a digitally and electronically signed certificate with his or her respective portion of the transcript. If the court reporter lacks the technical ability to provide a digital signature, then only an electronic signature is required.
 
-(3) *Additional functionality or enhancements *
+(3) *Additional functionality or enhancements*
 
 Nothing in this rule prohibits courts from accepting additional functionality or enhancements in reporters' transcripts delivered in electronic form.
 
 (Subd (d) amended effective January 1, 2024; adopted effective January 1, 2018.)
 
-**(e) Daily transcripts **
+**(e) Daily transcripts**
 
 Daily or other certified transcripts may be used for all or part of the reporter's transcript, but the pages must be renumbered consecutively and the required indexes and covers must be added.
 
-**(f) Pagination in multiple reporter cases **
+**(f) Pagination in multiple reporter cases**
 
 (1) In a multiple reporter case, each reporter must promptly estimate the number of pages in each segment reported and inform the designated primary reporter of the estimate. The primary reporter must then assign beginning and ending page numbers for each segment.
 
@@ -3691,13 +3693,13 @@ Daily or other certified transcripts may be used for all or part of the reporter
 
 (Subd (f) amended effective January 1, 2024; adopted as subd (e); previously amended and relettered effective January 1, 2018.)
 
-**(g) Agreed or settled statements **
+**(g) Settled statements**
 
-Agreed or settled statements must conform with this rule insofar as practicable.
+Settled statements must conform with this rule insofar as practicable.
 
-(Subd (g) relettered effective January 1, 2018; adopted as subd (f).)
+((Subd (g) amended effective January 1, 2027; adopted as subd (f); previously relettered as subd (g) effective January 1, 2018)
 
-Rule 8.144 amended effective January 1, 2024; repealed and adopted as rule 9 effective January 1, 2002; previously amended and renumbered as rule 8.144 effective January 1, 2007; previously amended effective January 1, 2008, January 1, 2014, January 1, 2016, January 1, 2017, and January 1, 2018.
+Rule 8.144 amended effective January 1, 2027; repealed and adopted as rule 9 effective January 1, 2002; previously amended and renumbered as rule 8.144 effective January 1, 2007; previously amended effective January 1, 2008, January 1, 2014, January 1, 2016, January 1, 2017, January 1, 2018, and January 1, 2024.
 
 Advisory Committee Comment
 
@@ -3745,33 +3747,31 @@ The second sentence of subdivision (a)(2) applies when multiple appellants equal
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_149
 
-**(a) Record of written documents **
+**(a) Record of written documents**
 
 If the appellant elected to proceed without a record of the oral proceedings in the trial court and the parties are not proceeding by appendix under rule 8.124, the record is complete:
 
 (1) If a clerk's transcript will be used, when the clerk's transcript is certified under rule 8.122(d);
 
-(2) If the original superior court file will be used instead of the clerk's transcript, when that original file is ready for transmission as provided under rule 8.128(b);
+(2) If the original superior court file will be used instead of the clerk’s transcript, when that original file is ready for transmission as provided under rule 8.128(b);
 
-(3) If an agreed statement will be used instead of the clerk's transcript, when the appellant files the agreed statement under rule 8.134(b);
+(3) If any party requested that a record of an administrative proceeding held by the superior court be transmitted to the reviewing court, when that record of that administrative proceeding is ready for transmittal to the reviewing court and any clerk’s transcript or other record of the documents from the trial court is complete as provided in (1) or (2).
 
-(4) If a settled statement will be used instead of the clerk's transcript, when the statement has been certified by the trial court under rule 8.137(c); or
+(Subd (a) amended effective January 1, 2027.)
 
-(5) If any party requested that a record of an administrative proceeding held by the superior court be transmitted to the reviewing court, when that record of that administrative proceeding is ready for transmittal to the reviewing court and any clerk's transcript or other record of the documents from the trial court is complete as provided in (1)-(4).
-
-**(b) Record of the oral proceedings **
+**(b) Record of the oral proceedings**
 
 (1) If the parties are not proceeding by appendix under rule 8.124 and the appellant elected to proceed with a record of the oral proceedings in the trial court, the record is complete when the clerk's transcript or other record of the documents from the trial court is complete as provided in (a) and:
 
-(A) If the appellant elected to use a reporter's transcript, when the certified reporter's transcript is delivered to the court under rule 8.130;
+(A) If the appellant elected to use a reporter's transcript, when the certified reporter's transcript is delivered to the court under rule 8.130; or
 
-(B) If an agreed statement will be used instead of the reporter's transcript, when the appellant files the agreed statement under rule 8.134(b); or
+(B) If a settled statement will be used instead of the reporter's transcript, when the statement has been certified by the trial court under rule 8.137(c).
 
-(C) If a settled statement will be used instead of the reporter's transcript, when the statement has been certified by the trial court under rule 8.137(c).
+(2) If the parties are proceeding by appendix under rule 8.124 and the appellant elected to proceed with a record of the oral proceedings in the trial court, the record is complete when the record of the oral proceedings is complete—as provided in (1)(A) or (B)—and the record of any administrative proceeding held by the superior court that a party requested be transmitted to the reviewing court is ready for transmittal to the reviewing court.
 
-(2) If the parties are proceeding by appendix under rule 8.124 and the appellant elected to proceed with a record of the oral proceedings in the trial court, the record is complete when the record of the oral proceedings is complete-as provided in (1)(A), (B), or (C)-and the record of any administrative proceeding held by the superior court that a party requested be transmitted to the reviewing court is ready for transmittal to the reviewing court.
+(Subd (b) amended effective January 1, 2027.)
 
-Rule 8.149 adopted effective January 1, 2014.
+Rule 8.149 amended effective January 1, 2027; adopted effective January 1, 2014.
 
 <a id="rule-8-150"></a>
 #### Rule 8.150. Filing the record
@@ -3820,37 +3820,37 @@ Rule 8.153 adopted effective January 1, 2007.
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_155
 
-**(a) Augmentation **
+**(a) Augmentation**
 
 (1) At any time, on motion of a party or its own motion, the reviewing court may order the record augmented to include:
 
 (A) Any document filed or lodged in the case in superior court; or
 
-(B) A certified transcript-or agreed or settled statement-of oral proceedings not designated under rule 8.130. Unless the court orders otherwise, the appellant is responsible for the cost of any additional transcript the court may order under this subdivision.
+(B) A certified transcript or settled statement of oral proceedings not designated under rule 8.130. Unless the court orders otherwise, the appellant is responsible for the cost of any additional transcript the court may order under this subdivision.
 
 (2) A party must attach to its motion a copy, if available, of any document or transcript that it wants added to the record. The pages of the attachments must be consecutively numbered, beginning with the number one. If the reviewing court grants the motion it may augment the record with the copy.
 
 (3) If the party cannot attach a copy of the matter to be added, the party must identify it as required under rules 8.122 and 8.130.
 
-(Subd (a) amended effective January 1, 2008; previously amended effective January 1, 2007.)
+(Subd (a) amended effective January 1, 2027; previously amended effective January 1, 2007, and January 1, 2008.)
 
-**(b) Omissions **
+**(b) Omissions**
 
 (1) If a clerk or reporter omits a required or designated portion of the record, a party may serve and file a notice in superior court specifying the omitted portion and requesting that it be prepared, certified, and sent to the reviewing court. The party must serve a copy of the notice on the reviewing court.
 
 (2) The clerk or reporter must comply with a notice under (1) within 10 days after it is filed. If the clerk or reporter fails to comply, the party may serve and file a motion to augment under (a), attaching a copy of the notice.
 
-**(c) Corrections **
+**(c) Corrections**
 
 (1) On motion of a party, on stipulation, or on its own motion, the reviewing court may order the correction or certification of any part of the record.
 
 (2) The reviewing court may order the superior court to settle disputes about omissions or errors in the record.
 
-**(d) Notice **
+**(d) Notice**
 
 The reviewing court clerk must send all parties notice of the receipt and filing of any matter under this rule.
 
-Rule 8.155 amended effective January 1, 2008; repealed and adopted as rule 12 effective January 1, 2002; previously amended and renumbered effective January 1, 2007.
+Rule 8.155 amended effective January 1, 2027; repealed and adopted as rule 12 effective January 1, 2002; previously amended and renumbered effective January 1, 2007; previously amended effective January 1, 2008.
 
 Advisory Committee Comment
 
@@ -4141,7 +4141,7 @@ The Judicial Council has adopted an optional form, *Certificate of Interested En
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_212
 
-**(a) Time to file **
+**(a) Time to file**
 
 (1) An appellant must serve and file its opening brief within:
 
@@ -4155,7 +4155,7 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_212
 
 (Subd (a) amended effective January 1, 2010; previously amended effective January 1, 2007.)
 
-**(b) Extensions of time **
+**(b) Extensions of time**
 
 (1) Except as otherwise provided by statute or when the time to file the brief has previously been extended under (3) or rule 8.220(d), the parties may extend each period under (a) by up to 60 days by filing one or more stipulations in the reviewing court before the brief is due. Stipulations must be signed by and served on all parties.
 
@@ -4171,7 +4171,7 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_212
 
 (Subd (b) amended effective January 1, 2015; previously amended effective January 1, 2003, July 1, 2005, January 1, 2007, January 1, 2010, January 1, 2011, January 1, 2013, and January 1, 2014.)
 
-**(c) Service **
+**(c) Service**
 
 (1) One copy of each brief must be served on the superior court clerk for delivery to the trial judge.
 
@@ -4201,9 +4201,9 @@ Subdivision (b)(2) clarifies that a party seeking an extension of time from the 
 
 **Subdivision (c). **In subdivision (c)(2) the word "brief" means only (1) an appellant's opening brief, (2) a respondent's brief, (3) an appellant's reply brief, (4) an amicus curiae brief, or (5) an answer thereto. It follows that no other documents or papers filed in the Court of Appeal, whatever their nature, should be served on the Supreme Court. Further, only briefs filed in the Court of Appeal "in a civil appeal" must be served on the Supreme Court. It follows that no briefs filed in the Court of Appeal in criminal appeals or in original proceedings should be served on the Supreme Court.
 
-Information about electronic submission of copies of briefs to the Court of Appeal can be found on the web page for the Court of Appeal district in which the brief is being filed on the California Courts website at *www.courts.ca.gov/courtsofappeal*.
+Information about electronic submission of copies of briefs to the Court of Appeal can be found on the webpage for the Court of Appeal district in which the brief is being filed on the California Courts website at *appellate.courts.ca.gov*.
 
-Examples of "undue hardship" under (2)(C) include but are not limited to when a party does not have access to a computer or the software necessary to prepare an electronic copy of a brief or does not have e-mail access to electronically submit a brief to the Court of Appeal.
+Examples of “undue hardship” under (c)(2)(C) include but are not limited to when a party does not have access to a computer or the software necessary to prepare an electronic copy of a brief or does not have email access to electronically submit a brief to the Court of Appeal.
 
 <a id="rule-8-216"></a>
 #### Rule 8.216. Appeals in which a party is both appellant and respondent
@@ -5062,89 +5062,141 @@ Rule 8.316 renumbered effective January 1, 2007; adopted as rule 30.3 effective 
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_320
 
-**(a) Contents **
+**(a)**** ****Contents**
 
-If the defendant appeals from a judgment of conviction, or if the People appeal from an order granting a new trial, the record must contain a clerk's transcript and a reporter's transcript, which together constitute the normal record.
+The record must contain a clerk’s transcript and a reporter’s transcript, which together constitute the normal record. Exhibits admitted in evidence, refused, or lodged are deemed part of the record, but may be transmitted to the reviewing court only as provided in (f)(2) or rule 8.224.
 
-**(b) Clerk's transcript **
+(Subd (a) adopted effective January 1, 2027.)
 
-The clerk's transcript must contain:
+**(b)**** ****Record in defendant’s appeal from conviction or People’s appeal from order granting new trial**
 
-(1) The accusatory pleading and any amendment;
+If the defendant appeals from a judgment of conviction, or if the People appeal from an order granting a new trial, the normal record is composed of:
 
-(2) Any demurrer or other plea;
+(1) Clerk’s transcript
 
-(3) All court minutes;
+A clerk’s transcript containing:
 
-(4) All jury instructions that any party submitted in writing and the cover page required by rule 2.1055(b)(2) indicating the party requesting each instruction, and any written jury instructions given by the court;
+(A) The accusatory pleading and any amendment;
 
-(5) Any written communication between the court and the jury or any individual juror;
+(B) Any demurrer or other plea;
 
-(6) Any verdict;
+(C) All court minutes;
 
-(7) Any written opinion of the court;
+(D) All jury instructions that any party submitted in writing and the cover page required by rule 2.1055(b)(2) indicating the party requesting each instruction, and any written jury instructions given by the court;
 
-(8) The judgment or order appealed from and any abstract of judgment or commitment;
+(E) Any written communication between the court and the jury or any individual juror;
 
-(9) Any motion for new trial, with supporting and opposing memoranda and attachments;
+(F) Any verdict;
 
-(10) The notice of appeal and any certificate of probable cause filed under rule 8.304(b);
+(G) Any written opinion of the court;
 
-(11) Any transcript of a sound or sound-and-video recording furnished to the jury or tendered to the court under rule 2.1040;
+(H) The judgment or order appealed from and any abstract of judgment or commitment;
 
-(12) Any application for additional record and any order on the application;
+(I) Any motion for new trial, with supporting and opposing memoranda and attachments;
 
-(13) And, if the appellant is the defendant:
+(J) The notice of appeal and any certificate of probable cause filed under rule 8.304(b);
 
-(A) Any written defense motion denied in whole or in part, with supporting and opposing memoranda and attachments;
+(K) Any transcript of a sound or sound-and-video recording furnished to the jury or tendered to the court under rule 2.1040;
 
-(B) If related to a motion under (A), any search warrant and return and the reporter's transcript of any preliminary examination or grand jury hearing;
+(L) Any application for additional record and any order on the application;
 
-(C) Any document admitted in evidence to prove a prior juvenile adjudication, criminal conviction, or prison term;
+(M) And, if the appellant is the defendant:
 
-(D) The probation officer's report; and
+(i) Any written defense motion denied in whole or in part, with supporting and opposing memoranda and attachments;
 
-(E) Any court-ordered diagnostic or psychological report required under Penal Code section 1203.03(b) or 1369.
+(ii) If related to a motion under (i), any search warrant and return and the reporter’s transcript of any preliminary examination or grand jury hearing;
 
-(Subd (b) amended effective January 1, 2014; previously amended effective January 1, 2005, January 1, 2007, January 1, 2008, and January 1, 2010.)
+(iii) Any document admitted in evidence to prove a prior juvenile adjudication, criminal conviction, or prison term;
 
-**(c) Reporter's transcript **
+(iv) All sentencing motions and briefs;
 
-The reporter's transcript must contain:
+(v) Any probation officer’s reports; and
 
-(1) The oral proceedings on the entry of any plea other than a not guilty plea;
+(vi) Any court-ordered diagnostic or psychological report required under Penal Code section 1203.03(b) or 1369.
 
-(2) The oral proceedings on any motion in limine;
+(2) *Reporter’s transcript*
 
-(3) The oral proceedings at trial, but excluding the voir dire examination of jurors and any opening statement;
+A reporter’s transcript of:
 
-(4) All instructions given orally;
+(A) The oral proceedings on the entry of any plea other than a not guilty plea;
 
-(5) Any oral communication between the court and the jury or any individual juror;
+(B) The oral proceedings on any motion in limine;
 
-(6) Any oral opinion of the court;
+(C) The oral proceedings at trial, but excluding the voir dire examination of jurors and any opening statement;
 
-(7) The oral proceedings on any motion for new trial;
+(D) All instructions given orally;
 
-(8) The oral proceedings at sentencing, granting or denying of probation, or other dispositional hearing;
+(E) Any oral communication between the court and the jury or any individual juror;
 
-(9) And, if the appellant is the defendant:
+(F) Any oral opinion of the court;
 
-(A) The oral proceedings on any defense motion denied in whole or in part except motions for disqualification of a judge and motions under Penal Code section 995;
+(G) The oral proceedings on any motion for new trial;
 
-(B) The closing arguments; and
+(H) The oral proceedings at sentencing, granting or denying of probation, or other dispositional hearing;
 
-(C) Any comment on the evidence by the court to the jury.
+(I) And, if the appellant is the defendant:
 
-(Subd (c) amended effective January 1, 2007.)
+(i) The oral proceedings on any defense motion denied in whole or in part except motions for disqualification of a judge and motions under Penal Code section 995;
 
-**(d) Limited normal record in certain appeals **
+(ii) The closing arguments; and
 
-If the People appeal from a judgment on a demurrer to the accusatory pleading, or if the defendant or the People appeal from an appealable order other than a ruling on a motion for new trial, the normal record is composed of:
+(iii) Any comment on the evidence by the court to the jury.
 
-(1) *Clerk's transcript*
+(Subd (b) amended effective January 1, 2027; previously amended effective January 1, 2005, January 1, 2007, January 1, 2008, January 1, 2010, and January 1, 2014.)
 
-A clerk's transcript containing:
+**(c)**** ****Record in appeal from a postjudgment court order or action**
+
+If the defendant or the People appeal from a court order or other action after judgment, the normal record is composed of:
+
+(1) *Clerk’s transcript*
+
+A clerk’s transcript containing:
+
+(A) The accusatory pleading and any amendment;
+
+(B) Any plea other than not guilty;
+
+(C) The court order or other action appealed from and all abstracts of judgment or commitment;
+
+(D) Any written petition, motion or notice of motion, application, or other paper filed in the court concerning the court order or other action being appealed from, with supporting and opposing memoranda and attachments;
+
+(E) All court minutes after any filing described in (D);
+
+(F) The following additional court minutes:
+
+(i) If there was a trial in the case, any court minutes of proceedings at the time the original verdict was rendered;
+
+(ii) If the original judgment of conviction is based on a guilty plea or nolo contendere plea, any court minutes of the proceedings at the time of entry of such plea; and
+
+(iii) The court minutes of all sentencing hearings;
+
+(G) Any written decision of the court concerning the order or other court action being appealed from;
+
+(H) All probation officer reports;
+
+(I) Any other material, other than exhibits, the court stated that it relied on in making the order or taking the other action being appealed from; and
+
+(J) The notice of appeal.
+
+(2) *Reporter’s transcript*
+
+A reporter’s transcript of:
+
+(A) Any oral proceedings incident to the order or other action being appealed;
+
+(B) All sentencing proceedings, granting or denying of probation, or other dispositional hearing; and
+
+(C) If the original judgment of conviction is based on a guilty plea or nolo contendere plea, the proceedings at the time of entry of such plea.
+
+(Subd (c) amended effective January 1, 2027; previously amended effective January 1, 2007.)
+
+**(d)**** ****Record in appeal from judgment on demurrer or certain appealable prejudgment orders**
+
+If the People appeal from a judgment on a demurrer to the accusatory pleading, or if the defendant or the People appeal from an appealable order other than a ruling on a motion for new trial or a postjudgment order, the normal record is composed of:
+
+(1) *Clerk’s transcript*
+
+A clerk’s transcript containing:
 
 (A) The accusatory pleading and any amendment;
 
@@ -5154,59 +5206,65 @@ A clerk's transcript containing:
 
 (D) The judgment or order appealed from and any abstract of judgment or commitment;
 
-(E) Any court minutes relating to the judgment or order appealed from and:
+(E) Any court minutes relating to the judgment or order appealed from; and:
 
-(i) If there was a trial in the case, any court minutes of proceedings at the time the original verdict is rendered and any subsequent proceedings; or
+(F) The notice of appeal.
 
-(ii) If the original judgment of conviction is based on a guilty plea or nolo contendere plea, any court minutes of the proceedings at the time of entry of such plea and any subsequent proceedings;
+(2) *Reporter’s transcript*
 
-(F) The notice of appeal; and
+A reporter’s transcript of any oral proceedings incident to the judgment or order being appealed.
 
-(G) If the appellant is the defendant, all probation officer reports and any court-ordered diagnostic report required under Penal Code section 1203.03(b).
+(Subd (d) amended effective January 1, 2027; previously amended effective January 1, 2007, and January 1, 2013.
 
-(2) *Reporter's transcript*
-
-(A) A reporter's transcript of any oral proceedings incident to the judgment or order being appealed; and
-
-(B) If the appeal is from an order after judgment, a reporter's transcript of:
-
-(i) The original sentencing proceeding; and
-
-(ii) If the original judgment of conviction is based on a guilty plea or nolo contendere plea, the proceedings at the time of entry of such plea.
-
-(Subd (d) amended effective January 1, 2013; previously amended effective January 1, 2007.)
-
-**(e) Exhibits **
-
-Exhibits admitted in evidence, refused, or lodged are deemed part of the record, but may be transmitted to the reviewing court only as provided in rule 8.224.
-
-(Subd (e) amended effective January 1, 2007.)
-
-**(f) Stipulation for partial transcript **
+**(e)**** ****Stipulation for partial transcript**
 
 If counsel for the defendant and the People stipulate in writing before the record is certified that any part of the record is not required for proper determination of the appeal, that part must not be prepared or sent to the reviewing court.
 
-**(g)** Additional clerk’s transcript materials required by local rule
+(Subd (e) relettered and amended effective January 1, 2027; adopted as subd (f).)
 
-In addition to the items listed in (b) and (d)(1), the reviewing court may, by local rule, require the clerk’s transcript to include any or all additional court records contained in the superior court file.
+**(f)**** ****Additional clerk’s transcript materials required by local rule**
+
+In addition to the items listed in (b)(1), (c)(1), and (d)(1), the reviewing court may, by local rule, require the clerk’s transcript to include any or all additional court records contained in the superior court file.
 
 (1) For purposes of this provision, “court records” has the meaning provided in rule 2.502(3).
 
 (2) The reviewing court’s local rule may require the clerk’s transcript to include copies of exhibits admitted into evidence, refused, or lodged.
 
-(Subd (g) adopted effective January 1, 2025.)
+(Subd (f) relettered and amended effective January 1, 2027; adopted as subd (g) effective January 1, 2025.)
 
-*Rule 8.320 amended effective January 1, 2025; repealed and adopted as rule 31 effective January 1, 2004; previously amended and renumbered effective January 1, 2007; previously amended effective January 1, 2005, January 1, 2008, January 1, 2010, January 1, 2013, and January 1, 2014.*
+Rule 8.320 amended effective January 1, 2027; repealed and adopted as rule 31 effective January 1, 2004; previously amended and renumbered effective January 1, 2007; previously amended effective January 1, 2005, January 1, 2008, January 1, 2010, January 1, 2013, January 1, 2014, and January 1, 2025.
 
 Advisory Committee Comment
 
-Rules 8.45-8.46 address the appropriate handling of sealed and confidential records that must be included in the record on appeal. Examples of confidential records include Penal Code section 1203.03 diagnostic reports, records closed to inspection by court order under *People v. Marsden *(1970) 2 Cal.3d 118 or *Pitchess v. Superior Court *(1974) 11 Cal.3d 531, in-camera proceedings on a confidential informant, and defense expert funding requests (Pen. Code, § 987.9; *Keenan v. Superior Court *(1982) 31 Cal.3d 424, 430).
+Rule 8.320 addresses the normal record in felony criminal appeals only. Rule 8.483 governs the normal record and exhibits in civil commitment appeals.
 
-**Subdivision (d)(1)(E). **This rule identifies the minutes that must be included in the record. The trial court clerk may include additional minutes beyond those identified in this rule if that would be more cost-effective.
+Rules 8.45 and 8.46 address the appropriate handling of sealed and confidential records that must be included in the record on appeal. Examples of confidential records include Penal Code section 1203.03 diagnostic reports, records closed to inspection by court order under *People v. Marsden* (1970) 2 Cal.3d 118 or *Pitchess v. Superior Court* (1974) 11 Cal.3d 531, in-camera proceedings on a confidential informant, and defense expert funding requests (Pen. Code, § 987.9; *Keenan v. Superior Court* (1982) 31 Cal.3d 424, 430).
 
-**Subdivision (g).** This rule authorizes the Courts of Appeal to adopt local rules that require additional court records, as defined by rule 2.502(3), to be included in the clerk’s transcript, up to all court records in the superior court file. For purposes of this rule, items excluded from the definition of “court records” under rule 2.502(3) are not considered part of the superior court file
+**Subdivision (d).** This subdivision does not apply to appeals from an order granting a new trial, as the record in those appeals is governed by subdivision (b), nor does it apply to appeals from postjudgment orders, as the record in those appeals is governed by subdivision (c).
 
-Rule 8.483 governs the normal record and exhibits in civil commitment appeals.
+**Subdivision (d)(1)(E). **This subdivision identifies the minutes that must be included in the record in appeals subject to subdivision (d). The trial superior court clerk may include additional minutes beyond those identified in this rule if that would be more cost-effective.
+
+**Subdivision (f).** This subdivision authorizes the Courts of Appeal to adopt local rules that require additional court records, as defined by rule 2.502(3), to be included in the clerk’s transcript, up to all court records in the superior court file. For purposes of this rule subdivision, items excluded from the definition of “court records” under rule 2.502(3) are not considered part of the superior court file.
+
+**Advisory Committee Comment**
+
+Previous versions of this rule allowed for joint appendixes. Under this rule, a single appendix can be achieved by discussion between the parties before an appellant’s appendix is lodged, while reserving the right of a party to file respondent’s and reply appendixes should the parties later determine the appendix should be supplemented with additional records. Parties are encouraged to cooperate in the preparation of an appellant’s appendix to avoid the need for further appendixes.
+
+**Subdivision (a). **Under this provision, the use of appendixes is generally required in all unlimited civil cases in which all parties are represented by counsel. Appendixes are not required if any party has a waiver of the fee for a clerk’s transcript or when the superior court orders otherwise on a motion served and filed by a party.
+
+**Subdivision (b). **Under this provision, in cases in which appendixes are not required under subdivision (a), either party may elect to have the appeal proceed by way of an appendix unless the court orders otherwise or certain exceptions apply. If the court has not granted a motion by the respondent for an exemption to the requirement to use appendixes under subdivision (a), the appellant may elect to proceed by appendix. If the appellant’s fees for a clerk’s transcript have not been waived and the court has not granted a motion by the appellant for an exemption to the requirement to use appendixes under subdivision (a), the respondent may elect to proceed by appendix. This respondent’s election procedure differs from all other appellate rules governing designation of a record on appeal. In those rules, the appellant’s designation, or the stipulation of the parties, determines the type of record on appeal. Before making this election, respondents should determine whether the appellant has a fee waiver that is still in effect. If the trial court has granted appellant a fee waiver for the clerk’s transcript, or grants such a waiver after the notice of appeal is filed, respondent may not elect to proceed by way of an appendix.
+
+In support of or opposition to pleadings or motions, the parties may have filed a number of lengthy documents in the proceedings in superior court, including, for example, declarations, memorandums, trial briefs, documentary exhibits (e.g., insurance policies, contracts, deeds), and photocopies of judicial opinions or other publications. Subdivision (c)(3)(A) prohibits the inclusion of such documents in an appendix when they are not necessary for proper consideration of the issues raised in the appeal. Even if a document is otherwise includable in an appendix, the rule prohibits the inclusion of any substantial *portion *of the document that is not necessary for proper consideration of the issues raised in the appeal. The prohibition is intended to simplify and expedite the preparation of the appendix, to reduce its cost to the parties, and to relieve the courts of the burden of reviewing a record containing redundant, irrelevant, or immaterial documents. The provision is adapted from rule 30-1.4 of the United States Circuit Rules (9th Cir.).
+
+Subdivision (b)(c)(3)(B) prohibits the inclusion in an appendix of transcripts of oral proceedings that may be made part of a reporter’s transcript. (Compare rule 8.130(e)(3) [the reporter must not copy into the reporter’s transcript any document includable in the clerk’s transcript under rule 8.122].) The prohibition is intended to prevent a party filing an appendix from evading the requirements and safeguards imposed by rule 8.130 on the process of designating and preparing a reporter’s transcript, or the requirements imposed by rule 8.144(e) on the use of daily or other transcripts instead of a reporter’s transcript (i.e., renumbered pages, required indexes). In addition, if an appellant were to include in its appendix a transcript of less than all the proceedings, the respondent would not learn of any need to designate additional proceedings (under rule 8.130(a)(3)) until the appellant had served its appendix with its brief, when it would be too late to designate them. Note also that a party may file a certified transcript of designated proceedings instead of a deposit for the reporter’s fee (rule 8.130(b)(3)).
+
+**Subdivision (e).** In current practice, served copies of filed documents often bear no clerk’s date stamp and are not conformed by the parties serving them. Consistently with this practice, subdivision (d)(e) does not require such documents to be conformed. The provision thereby relieves the parties of the burden of obtaining conformed copies at the cost of considerable time and expense and expedites the preparation of the appendix and the processing of the appeal. It is to be noted, however, that under subdivision (c)(1)(A) each document necessary to determine the timeliness of the appeal must show the date required under rule 8.104 or 8.108. Note also that subdivision (h) provides that a party filing an appendix represents under penalty of sanctions that its copies of documents are accurate.
+
+**Subdivision (f).** Subdivision (f)(2) requires a joint an appellant’s appendix to be filed with the appellant’s opening brief or before the filing of the appellant’s opening brief. The provision is intended to improve the briefing process by enabling the appellant’s opening brief to include citations to the record and, by allowing earlier filing of the appendix, to assist courts in considering petitions for supersedeas. To provide for the case in which a respondent concludes in light of the appellant’s opening brief that the appellant’s appendix should have included additional documents, subdivision (b)(c)(5) permits such a respondent to present in an appendix filed with its respondent’s brief (see subd. (e)(f)(3)) any document that could have been included in the appellant’s appendix.
+
+Under subdivision (f)(2)–(4) an appendix is required to be filed, at the latest, “with” the associated brief. These provisions are intended to clarify that an extension of a briefing period extends the filing period of an appendix associated with the brief.
+
+**Subdivision (h).** Under subdivision (h), sanctions do not depend on the degree of culpability of the filing party—i.e., on whether the party’s conduct was willful or negligent—but on the nature of the inaccuracies and the importance of the documents they affect.
 
 <a id="rule-8-324"></a>
 #### Rule 8.324. Application in superior court for addition to normal record
@@ -5426,13 +5484,11 @@ Advisory Committee Comment
 **Subdivision (b). **The words "or order" in the first sentence of (b) are intended to refer to any court order to include additional material in the record, e.g., an order of the superior court under rule 8.324(d)(1).
 
 <a id="rule-8-344"></a>
-#### Rule 8.344. Agreed statement
+#### Rule 8.344. Agreed statement [Repealed]
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_344
 
-If the parties present the appeal on an agreed statement, they must comply with the relevant provisions of rule 8.134, but the appellant must file an original and, if the statement is filed in paper form, three copies of the statement in superior court within 25 days after filing the notice of appeal.
-
-Rule 8.344 amended effective January 1, 2016; adopted as rule 32.2 effective January 1, 2004; previously amended and renumbered as rule 8.344 effective January 1, 2007.
+Rule 8.344 repealed effective January 1, 2027; adopted as rule 32.2 effective January 1, 2004; previously amended and renumbered as rule 8.344 effective January 1, 2007; previously amended effective January 1, 2016.
 
 <a id="rule-8-346"></a>
 #### Rule 8.346. Settled statement
@@ -5718,7 +5774,13 @@ Before ruling on the petition, the court may order the custodian of any relevant
 
 **(d) Order to show cause **
 
-If the petitioner has made the required prima facie showing that he or she is entitled to relief, the court must issue an order to show cause. An order to show cause does not grant the relief sought in the petition.
+(1) Except as provided in (2), if the petitioner has made the required prima facie showing that he or she is entitled to relief, the court must issue an order to show cause. In doing so, the court takes petitioner’s factual allegations as true and makes a preliminary assessment regarding whether the petitioner would be entitled to relief if the petitioner’s factual allegations were proved. If so, the court must issue an order to show cause.
+
+(2) When a petition raises a claim under section 745(a), the court must issue an order to show cause if the petitioner has made a prima facie showing, which means that the defendant has produced facts that, if true, establish that there is a substantial likelihood that a violation of section 745(a) occurred. A prima facie determination must be based on the petitioner’s showing and the record.
+
+(3) An order to show cause does not grant the relief sought in the petition.
+
+*(Subd (d) amended effective July 1, 2026.)*
 
 **(e) Return to the superior court **
 
@@ -5732,23 +5794,33 @@ If the return is ordered to be filed in the Supreme Court or the Court of Appeal
 
 **(g) Appointment of counsel**
 
-(1) If the return is ordered to be filed in the Supreme Court or the Court of Appeal, the court in which the return is ordered filed must appoint counsel for any unrepresented petitioner who desires but cannot afford counsel.
+(1) Except as provided in (2), if the return is ordered to be filed in the Supreme Court or the Court of Appeal, the court in which the return is ordered filed must appoint counsel for any unrepresented petitioner who desires but cannot afford counsel.
 
-(2) When a petition raises a claim under Penal Code section 745(a) and requests appointment of counsel, the court must appoint counsel if the petitioner cannot afford counsel and either the petition alleges facts that would establish a violation of section 745(a) or the State Public Defender requests that counsel be appointed. Newly appointed counsel may amend a petition filed before their appointment.
+(2) When a petition raises a claim under Penal Code section 745(a) and requests appointment of counsel, the court must appoint counsel if the petitioner cannot afford counsel and either:
 
-(Subd (g) was adopted effective September 1, 2024.)
+(A) The State Public Defender requests that counsel be appointed; or
 
-Rule 8.385 amended effective September 1, 2024; adopted effective January 1, 2009; previously amended effective January 1, 2012, January 1, 2014, and January 1, 2016.
+(B) The petition pleads a plausible allegation of a violation of section 745(a). This inquiry is limited to the facial sufficiency of the allegations of the petition alone.
+
+(3) Newly appointed counsel may amend a petition filed before their appointment.
+
+*(Subd (g) amended effective July 1, 2026; adopted September 1, 2024.)*
+
+*Rule 8.385 amended effective July 1, 2026; adopted effective January 1, 2009; previously amended effective January 1, 2012, January 1, 2014, January 1, 2016, and September 1, 2024.*
 
 Advisory Committee Comment
 
 **Subdivision (a). **Examples of confidential records include Penal Code section 1203.03 diagnostic reports, records closed to inspection by court order under *People v. Marsden *(1970) 2 Cal.3d 118 or *Pitchess v. Superior Court *(1974) 11 Cal.3d 531, in-camera proceedings on a confidential informant, and defense expert funding requests (Pen. Code, § 987.9; *Keenan v. Superior Court *(1982) 31 Cal.3d 424, 430).** **
+
+**Subdivision (b). **As in other cases, when considering a petition raising a claim under Penal Code section 745(a), the court may request an informal written response from the state. In addition, for claims under Penal Code section 745(a), the court should consider simultaneously appointing counsel for an unrepresented petitioner under the standards of section 1473(e)(5).
 
 **Subdivision (c). **Except for subdivision (c)(2), rule 8.385(c) restates former section 6.5 of the Standards of Judicial Administration. Subdivision (c)(2) is based on the California Supreme Court decision in *In re Roberts *(2005) 36 Cal.4th 575, which provides that petitions for writ of habeas corpus challenging denial or suitability for parole should first be adjudicated in the trial court that rendered the underlying judgment. The committee notes, however, that courts of appeal have original jurisdiction in writ proceedings and may, under appropriate circumstances, adjudicate a petition that challenges the denial or suitability of parole even if the petition was not first adjudicated by the trial court that rendered the underlying judgment. (*In re Kler *(2010) 188 Cal.App.4th 1399.) A court of appeal may, for example, adjudicate a petition that follows the court's prior reversal of a denial of parole by the Board of Parole Hearings where the issues presented by the petition directly flow from the court of appeal's prior decision and the limited hearing conducted. (*Id. *at 1404-05.)
 
 **Subdivision (d). **Case law establishes the specificity of the factual allegations and support for these allegations required in a petition for a writ of habeas corpus (see, e.g., *People v. Duvall *(1995) 9 Cal.4th 464, 474-475, and *Ex parte Swain *(1949) 34 Cal.2d 300, 303-304). A court evaluating whether a petition meeting these requirements makes a prima facie showing asks whether, assuming the petition's factual allegations are true, the petitioner would be entitled to relief (*People v. Duvall, *supra).
 
 Issuing an order to show cause is just one of the actions a court might take on a petition for a writ of habeas corpus. Examples of other actions that a court might take include denying the petition summarily, requesting an informal response from the respondent under (b), or denying the petition without prejudice under (c) because it is filed in an inappropriate court.
+
+**Subdivision (g).** The standard set out in paragraph (2)(B) is to be construed as a minimal pleading requirement consistent with the Legislature’s statement of intent in Assembly Bill 1071 (Stats. 2025, ch. 721).
 
 <a id="rule-8-386"></a>
 #### Rule 8.386. Proceedings if the return is ordered to be filed in the reviewing court
@@ -6581,7 +6653,7 @@ Advisory Committee Comment
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_407
 
-**(a) Normal record: clerk's transcript **
+**(a) Normal record: clerk's transcript**
 
 The clerk's transcript must contain:
 
@@ -6611,7 +6683,7 @@ The clerk's transcript must contain:
 
 (Subd (a) amended effective January 1, 2017; previously amended effective January 1, 2007, and July 1, 2010.)
 
-**(b) Normal record: reporter's transcript **
+**(b) Normal record: reporter's transcript**
 
 The reporter's transcript must contain any oral opinion of the court and:
 
@@ -6635,7 +6707,7 @@ The reporter's transcript must contain any oral opinion of the court and:
 
 (Subd (b) amended effective January 1, 2017; previously amended effective January 1, 2007.)
 
-**(c) Application in superior court for addition to normal record **
+**(c) Application in superior court for addition to normal record**
 
 (1) Any party or Indian tribe that has intervened in the proceedings may apply to the superior court for inclusion of any oral proceedings in the reporter's transcript.
 
@@ -6653,19 +6725,19 @@ The reporter's transcript must contain any oral opinion of the court and:
 
 (Subd (c) amended effective July 1, 2010; previously amended effective January 1, 2007.)
 
-**(d) Agreed or settled statement **
+**(d) Settled statement**
 
-To proceed by agreed or settled statement, the parties must comply with rule 8.344 or 8.346, as applicable.
+To proceed by settled statement, the parties must comply with rule 8.346.
 
-(Subd (d) amended effective January 1, 2007.)
+(Subd (d) amended effective January 1, 2027; previously amended effective January 1, 2007.)
 
-**(e) Transmitting exhibits **
+**(e) Transmitting exhibits**
 
 Exhibits that were admitted in evidence, refused, or lodged may be transmitted to the reviewing court as provided in rule 8.224.
 
-(Subd (f) relettered effective January 1, 2014; adopted as subd (f); previously amended effective January 1, 2007.)
+(Subd (e) relettered effective January 1, 2014; adopted as subd (f); previously amended effective January 1, 2007.)
 
-Rule 8.407 amended effective January 1, 2017; adopted as rule 37.1 effective January 1, 2005; previously amended and renumbered as rule 8.404 effective January 1, 2007, and as rule 8.407 effective July 1, 2010; previously amended effective January 1, 2014.
+Rule 8.407 amended effective January 1, 2027; adopted as rule 37.1 effective January 1, 2005; previously amended and renumbered as rule 8.404 effective January 1, 2007, and as rule 8.407 effective July 1, 2010; previously amended effective January 1, 2014, and January 1, 2017.
 
 Advisory Committee Comment
 
@@ -7911,17 +7983,17 @@ The record on appeal of orders establishing conservatorships under Welfare and I
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_485
 
-**(a) Writ proceedings governed **
+**(a) Writ proceedings governed**
 
 Except as provided in (b), the rules in this chapter govern petitions to the Supreme Court and Court of Appeal for writs of mandate, certiorari, or prohibition, or other writs within the original jurisdiction of these courts. In all respects not provided for in these rules, rule 8.204 governs the form and content of documents in the proceedings governed by this chapter.
 
-**(b) Writ proceedings not governed **
+**(b) Writ proceedings not governed**
 
-These rules do not apply to proceedings for writs of mandate, certiorari, or prohibition in the appellate division of the superior court under rules 8.930-8.936, writs of supersedeas under rule 8.116, writs of habeas corpus except as provided in rule 8.384, writs to review orders setting a hearing under Welfare and Institutions Code section 366.26, writs under Welfare and Institutions Code section 366.28 to review orders designating or denying a specific placement of a dependent child after termination of parental rights, and writs under rules 8.450-8.456 except as provided in rules 8.452 and 8.456, or writs under rules 8.495-8.498.
+These rules do not apply to proceedings for writs of mandate, certiorari, or prohibition in the appellate division of the superior court under rules 8.930–8.936, writs of supersedeas under rule 8.116, writs of habeas corpus except as provided in rule 8.384, writs to review orders setting a hearing under Welfare and Institutions Code section 366.26, writs under Welfare and Institutions Code section 366.28 to review orders designating or denying a specific placement of a dependent child after termination of parental rights, and writs under rules 8.450–8.456 except as provided in rules 8.452 and 8.456, or writs under rules 8.720, 8.724, and 8.728.
 
-(Subd (b) amended effective January 1, 2014; previously amended effective July 1, 2012.)
+(Subd (b) amended effective January 1, 2027; previously amended effective July 1, 2012, and January 1, 2014.)
 
-Rule 8.485 amended effective January 1, 2014; adopted effective January 1, 2009; previously amended effective July 1, 2012.
+Rule 8.485 amended effective January 1, 2027; adopted effective January 1, 2009; previously amended effective July 1, 2012, and January 1, 2014.
 
 <a id="rule-8-486"></a>
 #### Rule 8.486. Petitions
@@ -10069,46 +10141,46 @@ Rule 8.652 adopted effective April 25, 2019.
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_700
 
-**(a) Definitions **
+**(a) Definitions**
 
 As used in this chapter:
 
 (1) A “streamlined CEQA project” means any project within the definitions stated in (2) through (8).
 
-(2) An "environmental leadership development project" or "leadership project" means a project certified by the Governor under Public Resources Code sections 21182-21184.
+(2) An “environmental leadership development project” or “leadership project” means a project certified by the Governor under Public Resources Code sections 21182–21184.
 
-(3) An “environmental leadership media campus project” means a project as defined in Public Resources Code section 21168.6.6.
+(3) A “wildfire recovery project” means a project that qualifies for judicial streamlining under Public Resources Code section 21168.6.2(a)(2).
 
-(4) An "Oakland sports and mixed-use project" or "Oakland ballpark project" means a project as defined in Public Resources Code section 21168.6.7 and certified by the Governor under that section.
+(4) An “environmental leadership media campus project” means a project as defined in Public Resources Code section 21168.6.6.
 
-(5) An "Inglewood arena project" means a project as defined in Public Resources Code section 21168.6.8 and certified by the Governor under that section.
+(5) An “Oakland sports and mixed-use project” or “Oakland ballpark project” means a project as defined in Public Resources Code section 21168.6.7 and certified by the Governor under that section.
 
-(6) An “Old Town Center transit and transportation facilities project” or “Old Town Center project” means a project as defined in Public Resources Code section 21189.70.
+(6) An “Inglewood arena project” means a project as defined in Public Resources Code section 21168.6.8 and certified by the Governor under that section.
 
-(7) An “environmental leadership transit project” means a project as defined in Public Resources Code section 21168.6.9.
+(7) An “Old Town Center transit and transportation facilities project” or “Old Town Center project” means a project as defined in Public Resources Code section 21189.70.
 
-(8) An "infrastructure project" means an "energy infrastructure project," a "semiconductor or microelectronic project," a "transportation-related project," or a "water-related project" as defined in Public Resources Code section 21189.81 and certified by the Governor under Public Resources Code sections 21189.82 and 21189.83
+(8) An “infrastructure project” means an “energy infrastructure project,” a “semiconductor or microelectronic project,” a “transportation-related project,” or a “water-related project” as defined in Public Resources Code section 21189.81 and certified by the Governor under Public Resources Code sections 21189.82 and 21189.83
 
-*(Subd (a) amended effective July 1, 2025; previously amended effective January 1, 2017, March 11, 2022, January 1, 2023, and December 31, 2023.)*
+*(Subd (a) amended effective January 1, 2027; previously amended effective January 1, 2017, March 11, 2022, January 1, 2023, December 31, 2023, and July 1, 2025.)*
 
-**(b) Proceedings governed **
+**(b) Proceedings governed**
 
-The rules in this chapter govern appeals and writ proceedings in the Court of Appeal to review a superior court judgment or order in an action or proceeding brought to attack, review, set aside, void, or annul the certification of the environmental impact report or the granting of any project approvals for a streamlined CEQA project.
+The rules in this chapter govern appeals and writ proceedings in the Court of Appeal to review a superior court judgment or order in an action or proceeding brought to attack, review, set aside, void, or annul the certification of the environmental impact report or the granting of any project approvals for a streamlined CEQA project. For a wildfire recovery project, the rules in this chapter also govern appeals and writ proceedings in the Court of Appeal to review a superior court judgment or order in an action or proceeding brought to attack, review, set aside, void, or annul the adoption of a negative declaration or mitigated negative declaration.
 
-(Subd (b) amended effective March 11, 2022; previously amended effective January 1, 2017.)
+(Subd (b) amended effective January 1, 2027; previously amended effective January 1, 2017, and March 11, 2022.)
 
-*Rule 8.700 amended effective July 1, 2025; adopted effective July 1, 2014; previously amended effective January 1, 2017, March 11, 2022, January 1, 2023, and December 31, 2023.*
+*Rule 8.700 amended effective January 1, 2027; adopted effective July 1, 2014; previously amended effective January 1, 2017, March 11, 2022, January 1, 2023, December 31, 2023, and July 1, 2025.*
 
 <a id="rule-8-701"></a>
 #### Rule 8.701. Filing and service
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_701
 
-**(a) Service **
+**(a) Service**
 
 Except when the court orders otherwise under (b) or as otherwise provided by law, all documents that the rules in this chapter require be served on the parties must be served by personal delivery, electronic service, express mail, or other means consistent with Code of Civil Procedure sections 1010, 1011, 1012, and 1013 and reasonably calculated to ensure delivery of the document to the parties not later than the close of the business day after the document is filed or lodged with the court.
 
-**(b) Electronic filing and service **
+**(b) Electronic filing and service**
 
 (1) In accordance with rule 8.71, all parties except self-represented parties are required to file all documents electronically except as otherwise provided by these rules, the local rules of the reviewing court, or court order. Notwithstanding rule 8.71(b), a court may order a self-represented party to file documents electronically.
 
@@ -10116,22 +10188,18 @@ Except when the court orders otherwise under (b) or as otherwise provided by law
 
 (Subd (b) amended effective January 1, 2017.)
 
-**(c) Exemption from extension of time **
-
-The extension of time provided in Code of Civil Procedure section 1010.6 for service completed by electronic means does not apply to any service in actions governed by these rules.
-
-Rule 8.701 amended effective January 1, 2017; adopted effective July 1, 2014.
+Rule 8.701 amended effective January 1, 2027; adopted effective July 1, 2014; previously amended effective January 1, 2017.
 
 <a id="rule-8-702"></a>
 #### Rule 8.702. Appeals
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_702
 
-**(a) Application of general rules for civil appeals **
+**(a) Application of general rules for civil appeals**
 
 Except as otherwise provided by the rules in this chapter, rules 8.100-8.278, relating to civil appeals, apply to appeals under this chapter.
 
-**(b) Notice of appeal **
+**(b) Notice of appeal**
 
 (1) *Time to appeal*
 
@@ -10151,15 +10219,15 @@ The notice of appeal must:
 
 (C) If the judgment or order being appealed pertains to an environmental leadership development project, an Oakland ballpark project, an Inglewood arena project, an energy infrastructure project, a semiconductor or microelectronic project, or a water-related project, provide notice that the person or entity that applied for certification or approval of the project as such a project must make the payments required by rule 8.705; and
 
-(D) If the judgment or order being appealed pertains to an environmental leadership transit project, provide notice that the project applicant must make the payments required by rule 8.705.
+(D) If the judgment or order being appealed pertains to a wildfire recovery project, provide notice that the project applicant must make the payments required by rule 8.705.
 
-(Subd (b) amended effective December 31, 2023; previously amended effective January 1, 2016, and January 1, 2017, March 11, 2022, and January 1, 2023.)
+(Subd (b) amended effective January 1, 2027; previously amended effective January 1, 2016, and January 1, 2017, March 11, 2022, January 1, 2023, and December 31, 2023
 
-**(c) Extending the time to appeal **
+**(c) Extending the time to appeal**
 
 (1) *Motion for new trial*
 
-If any party serves and files a valid notice of intention to move for a new trial or, under rule 3.2237, a valid motion for a new trial and that motion is denied, the time to appeal from the judgment is extended for all parties until the earlier of:
+If any party serves and files a valid notice of intention to move for a new trial and the motion for a new trial is denied, the time to appeal from the judgment is extended for all parties until the earlier of:
 
 (A) Five court days after the superior court clerk or a party serves an order denying the motion or a notice of entry of that order; or
 
@@ -10177,11 +10245,13 @@ If any party serves and files a valid motion to reconsider an appealable order u
 
 If an appellant timely appeals from a judgment or appealable order, the time for any other party to appeal from the same judgment or order is extended until five court days after the superior court clerk serves notification of the first appeal.
 
-**(d) Record on appeal **
+(Subd (c) amended effective January 1, 2027.)
+
+**(d) Record on appeal**
 
 (1) *Record of written documents*
 
-The record of the written documents from the superior court proceedings other than the administrative record must be in the form of a joint appendix or separate appellant's and respondent's appendixes under rule 8.124.
+The record of the written documents from the superior court proceedings other than the administrative record must be in the form of appellant's and respondent's appendixes under rule 8.124.
 
 (2) *Record of the oral proceedings*
 
@@ -10197,7 +10267,9 @@ The record of the written documents from the superior court proceedings other th
 
 (ii) If the defaulting party is the respondent, the court may proceed with the appeal on the record designated by the appellant.
 
-**(e) Superior court clerk duties **
+(Subd (d) amended effective January 1, 2027.)
+
+**(e) Superior court clerk duties**
 
 Within five court days following the filing of a notice of appeal under this rule, the superior court clerk must:
 
@@ -10215,7 +10287,7 @@ Within five court days following the filing of a notice of appeal under this rul
 
 (C) An electronic copy of the administrative record.
 
-**(f) Briefing **
+**(f) Briefing**
 
 (1) *Electronic filing*
 
@@ -10241,7 +10313,7 @@ Unless otherwise ordered by the reviewing court:
 
 (4) Extensions of time to file briefs
 
-If the parties stipulate to extend the time to file a brief under rule 8.212(b), they are deemed to have agreed that the statutorily prescribed time for resolving the action may be extended by the stipulated number of days of the extension for filing the brief and, to that extent, to have waived any objection to noncompliance with the deadlines for completing review stated in Public Resources Code sections 21168.6.6–21168.6.9, 21185, 21189.70.3, and 21189.85 for the duration of the stipulated extension.
+If the parties stipulate to extend the time to file a brief under rule 8.212(b), they are deemed to have agreed that the statutorily prescribed time for resolving the action may be extended by the stipulated number of days of the extension for filing the brief and, to that extent, to have waived any objection to noncompliance with the deadlines for completing review stated in Public Resources Code sections 21168.6.2–21168.6.8, 21185, 21189.70.3, and 21189.85 for the duration of the stipulated extension.
 
 (5) *Failure to file brief*
 
@@ -10253,28 +10325,28 @@ If a party fails to timely file an appellant's opening brief or a respondent's b
 
 (C) Any other sanction that the court finds appropriate.
 
-*(Subd (f) amended effective July 1, 2025; previously amended effective January 1, 2017, March 11, 2022, January 1, 2023, and December 23, 2023.)*
+*(Subd (f) amended effective January 1, 2027; previously amended effective January 1, 2017, March 11, 2022, January 1, 2023, December 23, 2023, and July 1, 2025.)*
 
-**(g) Oral argument **
+**(g) Oral argument**
 
 Unless otherwise ordered by the reviewing court, oral argument will be held within 45 days after the last reply brief is filed. The reviewing court clerk must send a notice of the time and place of oral argument to all parties at least 15 days before the argument date. The presiding justice may shorten the notice period for good cause; in that event, the clerk must immediately notify the parties by telephone or other expeditious method.
 
-*Rule 8.702 amended effective July 1, 2025; adopted effective July 1, 2014; previously amended effective January 1, 2016, January 1, 2017, March 11, 2022, January 1, 2023, and December 23, 2023.*
+*Rule 8.702 amended effective January 1, 2027; adopted effective July 1, 2014; previously amended effective January 1, 2016, January 1, 2017, March 11, 2022, January 1, 2023, December 23, 2023, and July 1, 2025.*
 
 Advisory Committee Comment
 
-**Subdivision (b). **It is very important to note that the time period to file a notice of appeal under this rule is the same time period for filing most postjudgment motions in a case regarding the Sacramento arena project, and in a case regarding any other streamlined CEQA project, the deadline for filing a notice of appeal may be earlier than the deadline for filing a motion for a new trial, a motion for reconsideration, or a motion to vacate the judgment.
+**Subdivision (b).**It is very important to note that, in a case regarding a streamlined CEQA project, the deadline for filing a notice of appeal may be earlier than the deadline for filing a motion for a new trial, a motion for reconsideration, or a motion to vacate the judgment.
 
 <a id="rule-8-703"></a>
 #### Rule 8.703. Writ proceedings
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_703
 
-**(a) Application of general rules for writ proceedings **
+**(a) Application of general rules for writ proceedings**
 
 Except as otherwise provided by the rules in this chapter, rules 8.485-8.493-relating to writs of mandate, certiorari, and prohibition in the Supreme Court and Court of Appeal-apply to writ proceedings under this chapter.
 
-**(b) Petition **
+**(b) Petition**
 
 (1) *Time for filing petition*
 
@@ -10294,24 +10366,24 @@ In addition to any other applicable requirements, the petition must:
 
 (C) If the judgment or order pertains to an environmental leadership development project, an Oakland ballpark project, or an Inglewood arena project, an energy infrastructure project, a semiconductor or microelectronic project, or a water-related project, provide notice that the person or entity that applied for certification of the project as such a project must make the payments required by rule 8.705; and
 
-(D) If the judgment or order pertains to an environmental leadership transit project, provide notice that the project applicant must make the payments required by rule 8.705.
+(D) If the judgment or order pertains to a wildfire recovery project, provide notice that the project applicant must make the payments required by rule 8.705.
 
-Subd (b) amended effective December 31, 2023; previously amended effective January 1, 2016, and January 1, 2017, March 11, 2022, January 1, 2023.)
+Subd (b) amended effective January 1, 2027; previously amended effective January 1, 2016, and January 1, 2017, March 11, 2022, January 1, 2023, and December 31, 2023.)
 
-Rule 8.703 amended effective December 31, 2023; adopted effective July 1, 2014; previously amended effective January 1, 2016, January 1, 2017, March 11, 2022, and January 1, 2023.
+Rule 8.703 amended effective January 1, 2027; adopted effective July 1, 2014; previously amended effective January 1, 2016, January 1, 2017, March 11, 2022, January 1, 2023, and December 31, 2023.
 
 <a id="rule-8-705"></a>
 #### Rule 8.705. Court of Appeal costs in certain streamlined CEQA projects
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_705
 
-In fulfillment of the provisions in Public Resources Code sections 21168.6.6, 21168.6.7, 21168.6.8, 21168.6.9, 21183, and 21189.82 regarding payment of the Court of Appeal’s costs with respect to cases concerning environmental leadership media campus, environmental leadership development, environmental leadership transit, Oakland ballpark, Inglewood arena, energy infrastructure, semiconductor or microelectronic, or water-related projects:
+In fulfillment of the provisions in Public Resources Code sections 21168.6.2, 21168.6.6, 21168.6.7, 21168.6.8, 21183, and 21189.82 regarding payment of the Court of Appeal’s costs with respect to cases concerning wildfire recovery, environmental leadership media campus, environmental leadership development, Oakland ballpark, Inglewood arena, energy infrastructure, semiconductor or microelectronic, or water-related projects:
 
 (1) Within 10 days after service of the notice of appeal or petition in a case concerning an environmental leadership development project, the person or entity that applied for certification of the project as an environmental leadership development project must pay a fee of $215,000 to the Court of Appeal.
 
 (2) Within 10 days after service of the petition or complaint in a case concerning an energy infrastructure project, a semiconductor or microelectronic project, or a water-related project, the project applicant, if the applicant is not the lead agency, must pay a fee of $215,000 to the Court of Appeal.
 
-(3) Within 10 days after service of the notice of appeal or petition in a case concerning an environmental leadership transit project, the project applicant must pay a fee of $215,000 to the Court of Appeal.
+(3) Within 10 days after service of the notice of appeal or petition in a case concerning a wildfire recovery project, the project applicant must pay a fee of $215,000 to the Court of Appeal.
 
 (4) Within 10 days after service of the notice of appeal or petition in a case concerning an Oakland ballpark project or Inglewood arena project, the person or entity that applied for certification of the project as an Oakland ballpark project or Inglewood arena project must pay a fee of $140,000 to the Court of Appeal.
 
@@ -10323,7 +10395,7 @@ In fulfillment of the provisions in Public Resources Code sections 21168.6.6, 21
 
 (8) Any fee or cost paid under this rule is not a recoverable cost.
 
-*Rule 8.705 amended effective July 1, 2025; adopted effective July 1, 2014, previously amended effective March 11, 2022, January 1, 2023, and December 31, 2023.*
+*Rule 8.705 amended effective January 1, 2027; adopted effective July 1, 2014, previously amended effective March 11, 2022, January 1, 2023, December 31, 2023, and July 1, 2025.*
 
 ### Chapter 2. Appeals Under Code of Civil Procedure Section 1294.4 From an Order Dismissing or Denying a Petition to Compel Arbitration
 
@@ -10347,7 +10419,7 @@ Rule 8.710 adopted effective July 1, 2017.
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_711
 
-**(a) Method of service **
+**(a) Method of service**
 
 Except as otherwise provided by law:
 
@@ -10355,15 +10427,11 @@ Except as otherwise provided by law:
 
 (2) All documents that the rules in this chapter require be served on the parties that are not served electronically must be served by personal delivery, express mail, or other means consistent with Code of Civil Procedure sections 1010, 1011, 1012, and 1013, and reasonably calculated to ensure delivery of the document to the parties not later than the close of the business day after the document is filed or lodged with the court.
 
-**(b) Electronic filing **
+**(b) Electronic filing**
 
 In accordance with rule 8.71, all parties except self-represented parties are required to file all documents electronically except as otherwise provided by these rules, the local rules of the reviewing court, or court order. Notwithstanding rule 8.71(b), in appeals governed by this chapter, a court may order a self-represented party to file documents electronically.
 
-**(c) Exemption from extension of time **
-
-The extension of time provided in Code of Civil Procedure section 1010.6 for service completed by electronic means does not apply to any service in actions governed by these rules.
-
-Rule 8.711 adopted effective July 1, 2017.
+Rule 8.711 amended effective January 1, 2027; adopted effective July 1, 2017.
 
 <a id="rule-8-712"></a>
 #### Rule 8.712. Notice of appeal
@@ -10401,11 +10469,13 @@ Rule 8.712 adopted effective July 1, 2017.
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_713
 
-**(a) Record of written documents **
+**(a) Record of written documents**
 
-The record of the written documents from the superior court proceedings must be in the form of a joint appendix or separate appellant's and respondent's appendixes under rule 8.124.
+The record of the written documents from the superior court proceedings must be in the form of appellant’s and respondent’s appendixes under rule 8.124.
 
-**(b) Record of the oral proceedings **
+(Subd (a) amended effective January 1, 2027.)
+
+**(b) Record of the oral proceedings**
 
 (1) The appellant must serve and file with its notice of appeal a notice designating the record under rule 8.121 specifying whether the appellant elects to proceed with or without a record of the oral proceedings in the trial court. If the appellant elects to proceed with a record of the oral proceedings in the trial court, the notice must designate a reporter's transcript.
 
@@ -10419,7 +10489,7 @@ The record of the written documents from the superior court proceedings must be 
 
 (4) Within 10 days after the record is filed in the reviewing court, a party that has not purchased its own copy of the record may request the appellant, in writing, to lend it the appellant's copy of the record at the time that the appellant serves its final opening brief under rule 8.715(b)(2). The borrowing party must return the copy of the record when it serves its brief or the time to file its brief has expired. The cost of sending the copy of the record to and from the borrowing party shall be treated as a cost on appeal under rule 8.891(d)(1)(B).
 
-Rule 8.713 adopted effective July 1, 2017.
+Rule 8.713 amended effective January 1, 2027;adopted effective July 1, 2017.
 
 <a id="rule-8-714"></a>
 #### Rule 8.714. Superior court clerk duties
@@ -11225,7 +11295,7 @@ Chapters 1 and 4 of this division also apply in appeals in limited civil cases.
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_821
 
-**(a) Notice of appeal **
+**(a) Notice of appeal**
 
 (1) To appeal from a judgment or appealable order in a limited civil case, except a small claims case, an appellant must serve and file a notice of appeal in the superior court that issued the judgment or order being appealed. The appellant or the appellant's attorney must sign the notice.
 
@@ -11233,7 +11303,7 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_821
 
 (3) Failure to serve the notice of appeal neither prevents its filing nor affects its validity, but the appellant may be required to remedy the failure.
 
-**(b) Filing fee **
+**(b) Filing fee**
 
 (1) Unless otherwise provided by law, the notice of appeal must be accompanied by the filing fee required under Government Code sections 70621 and 70602.5, an application for a waiver of court fees and costs on appeal under rule 8.818, or an order granting an application for a waiver of court fees and costs. The filing fee is nonrefundable.
 
@@ -11241,7 +11311,7 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_821
 
 (Subd (b) amended effective January 1, 2013; previously amended effective July 1, 2009.)
 
-**(c) Failure to pay filing fee **
+**(c) Failure to pay filing fee**
 
 (1) The clerk must promptly notify the appellant in writing if:
 
@@ -11261,7 +11331,7 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_821
 
 (Subd (c) amended effective July 1, 2009.)
 
-**(d) Notification of the appeal **
+**(d) Notification of the appeal**
 
 (1) When the notice of appeal is filed, the trial court clerk must promptly send a notification of the filing of the notice of appeal to the attorney of record for each party and to any unrepresented party. The clerk must also send or deliver this notification to the appellate division clerk.
 
@@ -11271,15 +11341,17 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_821
 
 (4) The sending of a notification under (1) is a sufficient performance of the clerk's duty despite the death of the party or the discharge, disqualification, suspension, disbarment, or death of the attorney.
 
-(5) Failure to comply with any provision of this subdivision does not affect the validity of the notice of appeal.
+(5) When sending the notification of the appeal to the parties, the superior court clerk must include a copy of the register of actions for the case. If the superior court provides remote electronic access to the register of actions under rule 2.503 and a party consented to electronic service in the trial court, instead of sending the register of actions, the superior court clerk may send that party instructions for obtaining a copy of the register of actions using the court’s remote electronic access system.
 
-(Subd (d) amended effective January 1, 2016.)
+(6) Failure to comply with any provision of this subdivision does not affect the validity of the notice of appeal.
 
-**(e) Notice of cross-appeal **
+(Subd (d) amended effective January 1, 2027; previously amended effective January 1, 2016.)
+
+**(e) Notice of cross-appeal**
 
 As used in this rule, "notice of appeal" includes a notice of cross-appeal and "appellant" includes a respondent filing a notice of cross-appeal.
 
-Rule 8.821 amended effective January 1, 2016; adopted effective January 1, 2009; previously amended effective July 1, 2009, and January 1, 2013.
+Rule 8.821 amended effective January 1, 2027; adopted effective January 1, 2009; previously amended effective July 1, 2009, January 1, 2013, and January 1, 2016.
 
 Advisory Committee Comment
 
@@ -11589,11 +11661,13 @@ Advisory Committee Comment
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_831
 
-**(a) Time to file **
+**(a) Time to file**
 
-Within 10 days after filing the notice of appeal, an appellant must serve and file a notice in the trial court designating the record on appeal. The appellant may combine its notice designating the record with its notice of appeal.
+Within 10 days after filing the notice of appeal, an appellant must serve and file a notice in the trial court designating the record on appeal. The appellant may combine its notice designating the record with its notice of appeal. The superior court clerk may not issue a default notice for failure to timely file a notice designating the record on appeal until the later of 10 days after the filing of the notice of appeal or 10 days after the clerk sends the notification required by rule 8.821(d)(1).
 
-**(b) Contents **
+(Subd (a) amended effective January 1, 2027.)
+
+**(b) Contents**
 
 The notice must specify:
 
@@ -11615,7 +11689,7 @@ The notice must specify:
 
 (7) If the appellant elects to use an agreed statement, the appellant must attach to the notice either the agreed statement or stipulation as required under rule 8.836(c)(1).
 
-Rule 8.831 adopted effective January 1, 2009.
+Rule 8.831 amended effective January 1, 2027; adopted effective January 1, 2009.
 
 Advisory Committee Comment
 
@@ -11628,7 +11702,7 @@ If the appellant designates a clerk's transcript or reporter's transcript under 
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_832
 
-**(a) Contents of clerk's transcript **
+**(a) Contents of clerk's transcript**
 
 (1) The clerk's transcript must contain:
 
@@ -11656,17 +11730,17 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_832
 
 (Subd (a) amended effective January 1, 2011.)
 
-**(b) Notice of designation **
+**(b) Notice of designation**
 
-(1) Within 10 days after the appellant serves a notice under rule 8.831 indicating that the appellant elects to use a clerk's transcript, the respondent may serve and file a notice in the trial court designating any additional documents the respondent wants included in the clerk's transcript.
+(1) Within 10 days after the appellant serves a notice under rule 8.831 indicating that the appellant elects to use a clerk’s transcript, the respondent may serve and file a notice in the trial court designating any additional documents the respondent wants included in the clerk’s transcript. Any documents so designated by the respondent must be identified as required under (2).
 
-(2) A notice designating documents to be included in a clerk's transcript must identify each designated document by its title and filing date or, if the filing date is not available, the date it was signed. A notice designating documents in addition to those listed in (a)(1) may specify portions of designated documents that are not to be included in the clerk's transcript. For minute orders or jury instructions, it is sufficient to collectively designate all minute orders or all minute orders entered between specified dates, or all written instructions given, refused, or withdrawn.
+(2) Except as provided by local rule, a notice designating documents to be included in a clerk’s transcript must identify each designated document by its title as listed in the register of actions for the case and filing date or, if the filing date is not available, the date it was signed. A notice designating documents in addition to those listed in (a)(1) may specify portions of designated documents that are not to be included in the clerk’s transcript. For minute orders or jury instructions, it is sufficient to collectively designate all minute orders or all minute orders entered between specified dates, or all written instructions given, refused, or withdrawn.
 
 (3) All exhibits admitted in evidence, refused, or lodged are deemed part of the record, but a party wanting an exhibit included in the transcript must specify that exhibit by number or letter in its designation. If the trial court has returned a designated exhibit to a party, the party in possession of the exhibit must deliver it to the trial court clerk within 10 days after the notice designating the exhibit is served.
 
-(Subd (b) amended effective January 1, 2010.)
+(Subd (b) amended effective January 1, 2027; previously amended effective January 1, 2010.)
 
-**(c) Deposit for cost of clerk's transcript **
+**(c) Deposit for cost of clerk's transcript**
 
 (1) Within 30 days after the respondent files a designation under (b)(1) or the time to file it expires, whichever first occurs, the trial court clerk must send:
 
@@ -11682,7 +11756,7 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_832
 
 (Subd (c) amended effective January 1, 2014; previously amended effective July 1, 2009.)
 
-**(d) Preparing the clerk's transcript **
+**(d) Preparing the clerk's transcript**
 
 (1) The clerk must:
 
@@ -11704,7 +11778,7 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_832
 
 (Subd (d) amended effective January 1, 2014.)
 
-Rule 8.832 amended effective January 1, 2014; adopted effective January 1, 2009; previously amended effective July 1, 2009, January 1, 2010, and January 1, 2011.
+Rule 8.832 amended effective January 1, 2027; adopted effective January 1, 2009; previously amended effective July 1, 2009, January 1, 2010, January 1, 2011, and January 1, 2014.
 
 Advisory Committee Comment
 
@@ -12228,39 +12302,61 @@ Rule 8.843 amended effective January 1, 2021; adopted effective January 1, 2009;
 
 Source: https://courts.ca.gov/cms/rules/index/eight/rule8_845
 
-**(a) Notice of election **
+**(a) Required use of appendixes**
 
-(1) Unless the superior court orders otherwise on a motion served and filed within 10 days after the notice of election is served, this rule governs if:
+(1) Except as provided in this rule or by local rule, the use of appendixes is required in all appeals under this chapter in which all parties are represented by counsel.
 
-(A) The appellant elects to use an appendix under this rule in the notice designating the record on appeal under rule 8.831; or
+(2) The use of appendixes is not required under (1) if:
 
-(B) The respondent serves and files a notice in the superior court electing to use an appendix under this rule within 10 days after the appellant's notice of designating the record on appeal is filed, and no waiver of the fee for a clerk's transcript is granted to the appellant. If the appellant has a fee waiver, the respondent cannot elect an appendix instead of a clerk's transcript.
+(A) Any party has a waiver of the fee for a clerk’s transcript at the time of the filing of the notice designating the record on appeal under rule 8.831;
 
-(2) When a party files a notice electing to use an appendix under this rule, the superior court clerk must promptly send a copy of the register of actions, if any, to the attorney of record for each party and to any unrepresented party.
+(B) The superior court orders otherwise on a motion served and filed by a party.
 
-(3) The parties may prepare separate appendixes or they may stipulate to a joint appendix.
+(i) Any motion requesting an exemption from the requirement under (1) must be served and filed as follows:
 
-(Subd (a) amended effective January 1, 2024.)
+a With the notice designating the record on appeal under rule 8.831, if filed by the appellant.
 
-**(b) Contents of appendix **
+b Within 10 days after the appellant serves the notice designating the record on appeal, if filed by the respondent.
 
-(1) A joint appendix or an appellant's appendix must contain:
+(ii) Any opposition to a motion must be served and filed within 10 days after service of the motion.
+
+(iii) In considering whether to grant a motion, the court should weigh the potential hardships and efficiencies for the parties and for the court of using an appendix compared to using a clerk’s transcript.
+
+(iv) A motion is deemed denied unless the court gives notice of action on the motion within 20 court days after the time for filing opposition has expired.
+
+(Subd (a) adopted effective January 1, 2027.)
+
+**(b)**** Election to use appendixes**
+
+(1) In appeals in which appendixes are not required under (a), parties may elect to use appendixes as follows:
+
+(A) If the superior court has not granted a motion by the respondent under (a)(2)(B) for exemption to the requirement to use appendixes, the appellant may elect to use an appendix under this rule. This election must be made in the appellant’s notice designating the record on appeal under rule 8.831; or.
+
+(B) If the appellant does not have a waiver of the fee for a clerk’s transcript and the superior court has not granted a motion by the appellant under (a)(2)(B) for exemption to the requirement to use appendixes, the respondent may elect to use an appendix under this rule. The respondent must make this election by serving and filing a notice in the superior court electing to use an appendix under this rule within 10 days after the appellant’s notice of designating the record on appeal is served.
+
+(C) Within 10 days after a notice of election is served under (A) or (B), a party receiving the notice of election may file a motion in the superior court asking the court to order that appendixes not be used in the appeal. The court should use the factors provided in (a)(2)(B)(iii) to determine if there is good cause to grant the motion.
+
+(2) If one party elects to use an appendix, the other party must also use an appendix instead of a clerk’s transcript.
+
+(Subd (b) relettered and amended effective January 1, 2027; adopted as subd (a) previously amended effective January 1, 2024.)
+
+**(c)**** ****Contents of appendix**
+
+(1) An appellant’s appendix must contain:
 
 (A) All items required by rule 8.832(a)(1), showing the dates required by rule 8.832(a)(2);
 
-(B) Any item listed in rule 8.832(a)(3) that is necessary for proper consideration of the issues, including, for an appellant's appendix, any item that the appellant should reasonably assume the respondent will rely on;
+(B) Any item listed in rule 8.832(a)(3) that is necessary for proper consideration of the issues, including, for an appellant’s appendix, any item that the appellant should reasonably assume the respondent will rely on; and
 
-(C) The notice of election; and
-
-(D) For a joint appendix, the stipulation designating its contents.
+(C) If the respondent elected to proceed by appendix under (b)(1)(B), the notice of election.
 
 (2) An appendix may incorporate by reference all or part of the record on appeal in another case pending in the reviewing court or in a prior appeal in the same case.
 
 (A) The other appeal must be identified by its case name and number. If only part of a record is being incorporated by reference, that part must be identified by citation to the volume and page numbers of the record where it appears and either the title of the document or documents or the date of the oral proceedings to be incorporated. The parts of any record incorporated by reference must be identified both in the body of the appendix and in a separate section at the end of the index.
 
-(B) If the appendix incorporates by reference any such record, the cover of the appendix must prominently display the notice "Record in case number:____ incorporated by reference," identifying the number of the case from which the record is incorporated.
+(B) If the appendix incorporates by reference any such record, the cover of the appendix must prominently display the notice “Record in case number:____ incorporated by reference,” identifying the number of the case from which the record is incorporated.
 
-(C) On request of the reviewing court or any party, the designating party must provide a copy of the materials incorporated by reference to the court or another party or lend them for copying as provided in (c).
+(C) On request of the reviewing court or any party, the designating party must provide a copy of the materials incorporated by reference to the court or another party or lend them for copying as provided in (c)(d).
 
 (3) An appendix must not:
 
@@ -12272,17 +12368,19 @@ Source: https://courts.ca.gov/cms/rules/index/eight/rule8_845
 
 (4) All exhibits admitted in evidence, refused, or lodged are deemed part of the record, whether or not the appendix contains copies of them.
 
-(5) A respondent's appendix may contain any document that could have been included in the appellant's appendix or a joint appendix.
+(5) A respondent’s appendix may contain any document that could have been included in the appellant’s appendix.
 
-(6) An appellant's reply appendix may contain any document that could have been included in the respondent's appendix.
+(6) An appellant’s reply appendix may contain any document that could have been included in the respondent’s appendix.
 
-**(c) Document or exhibit held by other party **
+(Subd (c) relettered and amended effective January 1, 2027; adopted as subd (b).)
+
+**(d)**** ****Document or exhibit held by other party**
 
 If a party preparing an appendix wants it to contain a copy of a document or an exhibit in the possession of another party:
 
 (1) The party must first ask the party possessing the document or exhibit to provide a copy or lend it for copying. All parties should reasonably cooperate with such requests.
 
-(2) If the request under (1) is unsuccessful, the party may serve and file in the reviewing court a notice identifying the document or specifying the exhibit's trial court designation and requesting the party possessing the document or exhibit to deliver it to the requesting party or, if the possessing party prefers, to the reviewing court. The possessing party must comply with the request within 10 days after the notice was served.
+(2) If the request under (1) is unsuccessful, the party may serve and file in the reviewing court a notice identifying the document or specifying the exhibit’s trial court designation and requesting the party possessing the document or exhibit to deliver it to the requesting party or, if the possessing party prefers, to the reviewing court. The possessing party must comply with the request within 10 days after the notice was served.
 
 (3) If the party possessing the document or exhibit sends it to the requesting party nonelectronically, that party must copy and return it to the possessing party within 10 days after receiving it.
 
@@ -12294,15 +12392,19 @@ If a party preparing an appendix wants it to contain a copy of a document or an 
 
 (5) On request, the reviewing court may return a document or an exhibit to the party that sent it nonelectronically. When the remittitur issues, the reviewing court must return all documents or exhibits to the party that sent them, if they were sent nonelectronically.
 
-**(d) Form of appendix **
+*(Subd (d) relettered and amended effective January 1, 2027; adopted as subd (c).)*
 
-(1) An appendix must comply with the requirements of rule 8.838 for a clerk's transcript.
+**(e)**** ****Form of appendix**
 
-(2) In addition to the information required on the cover of a brief by rule 8.883(c)(8), the cover of an appendix must prominently display the title "Joint Appendix" or "Appellant's Appendix" or "Respondent's Appendix" or "Appellant's Reply Appendix."
+(1) An appendix must comply with the requirements of rule 8.838 for a clerk’s transcript.
+
+(2) In addition to the information required on the cover of a brief by rule 8.883(c)(8), the cover of an appendix must prominently display the title “Appellant’s Appendix” or “Respondent’s Appendix” or “Appellant’s Reply Appendix.”
 
 (3) An appendix must not be bound with or transmitted electronically with a brief as one document.
 
-**(e) Service and filing **
+*(Subd (e) relettered and amended effective January 1, 2027; adopted as subd (d).)*
+
+**(f)**** ****Service and filing**
 
 (1) A party preparing an appendix must:
 
@@ -12310,51 +12412,47 @@ If a party preparing an appendix wants it to contain a copy of a document or an 
 
 (B) File the appendix in the reviewing court.
 
-(2) A joint appendix or an appellant's appendix must be served and filed before or together with the appellant's opening brief.
+(2) An appellant’s appendix must be served and filed before or together with the appellant’s opening brief.
 
-(3) A respondent's appendix, if any, must be served and filed with the respondent's brief.
+(3) A respondent’s appendix, if any, must be served and filed with the respondent’s brief.
 
-(4) An appellant's reply appendix, if any, must be served and filed with the appellant's reply brief.
+(4) An appellant’s reply appendix, if any, must be served and filed with the appellant’s reply brief.
 
-(Subd (e) amended effective January 1, 2024.)
+*(Subd (f) relettered and amended effective January 1, 2027; adopted as subd (e); previously amended effective January 1, 2024.)*
 
-**(f) Cost of appendix **
+**(g)**** ****Cost of appendix**
 
-(1) Each party must pay for its own appendix.
+Each party must pay for its own appendix.
 
-(2) The cost of a joint appendix must be paid:
+(Subd (g) relettered and amended effective January 1, 2027; adopted as subd (f).
 
-(A) By the appellant;
-
-(B) If there is more than one appellant, by the appellants equally; or
-
-(C) As the parties may agree.
-
-**(g) Inaccurate or noncomplying appendix **
+**(h)**** ****Inaccurate or noncomplying appendix**
 
 Filing an appendix constitutes a representation that the appendix consists of accurate copies of documents in the superior court file. The reviewing court may impose monetary or other sanctions for filing an appendix that contains inaccurate copies or otherwise violates this rule.
 
-Rule 8.845 amended effective January 1, 2024; previously adopted effective January 1, 2021.
+(Subd (h) relettered and amended effective January 1, 2027; adopted as subd (g).
+
+Rule 8.845 amended effective January 1, 2027; adopted effective January 1, 2021, previously amended effective January 1, 2024.
 
 Advisory Committee Comment
 
-**Subdivision (a). **Under this provision, either party may elect to have the appeal proceed by way of an appendix. If the appellant's fees for a clerk's transcript are not waived and the respondent timely elects to use an appendix, that election will govern unless the superior court orders otherwise. This election procedure differs from all other appellate rules governing designation of a record on appeal. In those rules, the appellant's designation, or the stipulation of the parties, determines the type of record on appeal. Before making this election, respondents should check whether the appellant has been granted a fee waiver that is still in effect. If the trial court has granted the appellant a fee waiver for the clerk's transcript, or grants such a waiver after the notice of appeal is filed, the respondent cannot elect to proceed by way of an appendix.
+Previous versions of this rule allowed for joint appendixes. Under this rule, a single appendix can be achieved by discussion between the parties before an appellant’s appendix is lodged, while reserving the right of a party to file respondent’s and reply appendixes should the parties later determine the appendix should be supplemented with additional records. Parties are encouraged to cooperate in the creation of an appellant’s appendix to avoid the need for further appendixes.
 
-Subdivision (a)(2) is intended to assist appellate counsel in preparing an appendix by providing counsel with the list of pleadings and other filings found in the register of actions or "docket sheet" in those counties that maintain such registers. (See Gov. Code, § 69845.) The provision is derived from rule 10-1 of the United States Circuit Rules (9th Cir.).
+**Subdivision (a). **Under this provision, the use of appendixes is generally required in all limited civil cases in which all parties are represented by counsel. Appendixes are not required if any party has a waiver of the fee for a clerk’s transcript or when the superior court orders otherwise on a motion served and filed by a party.
 
-**Subdivision (b). **Under subdivision (b)(1)(A), a joint appendix or an appellant's appendix must contain any register of actions that the clerk sent to the parties under subdivision (a)(2). This provision is intended to assist the reviewing court in determining the accuracy of the appendix. The provision is derived from rule 30-1.3(a)(ii) of the United States Circuit Rules (9th Cir.).
+**Subdivision (b). **Under this provision, in cases in which appendixes are not required under subdivision (a), either party may elect to have the appeal proceed by way of an appendix unless the court orders otherwise or certain exceptions apply. If the court has not granted a motion by the respondent for an exemption to the requirement to use appendixes under subdivision (a), the appellant may elect to proceed by appendix. If the appellant’s fees for a clerk’s transcript have not been waived and the court has not granted a motion by the appellant for an exemption to the requirement to use appendixes under subdivision (a), the respondent may elect to proceed by appendix. This respondent’s election procedure differs from all other appellate rules governing designation of a record on appeal. In those rules, the appellant’s designation, or the stipulation of the parties, determines the type of record on appeal. Before making this election, respondents should determine whether the appellant has a fee waiver that is still in effect. If the trial court has granted the appellant a fee waiver for the clerk’s transcript, or grants such a waiver after the notice of appeal is filed, the respondent may not elect to proceed by way of an appendix.
 
-In support of or opposition to pleadings or motions, the parties may have filed a number of lengthy documents in the proceedings in superior court, including, for example, declarations, memorandums, trial briefs, documentary exhibits (e.g., insurance policies, contracts, deeds), and photocopies of judicial opinions or other publications. Subdivision (b)(3)(A) prohibits the inclusion of such documents in an appendix when they are not necessary for proper consideration of the issues raised in the appeal. Even if a document is otherwise includable in an appendix, the rule prohibits the inclusion of any substantial *portion *of the document that is not necessary for proper consideration of the issues raised in the appeal. The prohibition is intended to simplify and therefore expedite the preparation of the appendix, to reduce its cost to the parties, and to relieve the courts of the burden of reviewing a record containing redundant, irrelevant, or immaterial documents. The provision is adapted from rule 30-1.4 of the United States Circuit Rules (9th Cir.).
+**Subdivision (c). **In support of or opposition to pleadings or motions, the parties may have filed a number of lengthy documents in the proceedings in superior court, including, for example, declarations, memorandums, trial briefs, documentary exhibits (e.g., insurance policies, contracts, deeds), and photocopies of judicial opinions or other publications. Subdivision (c)(3)(A) prohibits the inclusion of such documents in an appendix when they are not necessary for proper consideration of the issues raised in the appeal. Even if a document is otherwise includable in an appendix, the rule prohibits the inclusion of any substantial *portion *of the document that is not necessary for proper consideration of the issues raised in the appeal. The prohibition is intended to simplify and therefore expedite the preparation of the appendix, to reduce its cost to the parties, and to relieve the courts of the burden of reviewing a record containing redundant, irrelevant, or immaterial documents. The provision is adapted from rule 30-1.4 of the United States Circuit Rules (9th Cir.).
 
-Subdivision (b)(3)(B) prohibits the inclusion in an appendix of transcripts of oral proceedings that may be made part of a reporter's transcript. (Compare rule 8.834(c)(4) [the reporter must not copy into the reporter's transcript any document includable in the clerk's transcript under rule 8.832].) The prohibition is intended to prevent a party filing an appendix from evading the requirements and safeguards imposed by rule 8.834 on the process of designating and preparing a reporter's transcript. In addition, if an appellant were to include in its appendix a transcript of less than all the proceedings, the respondent would not learn of any need to designate additional proceedings (under rule 8.834(a)(3)) until the appellant had served its appendix with its brief, when it would be too late to designate them. Note also that a party may file a certified transcript of designated proceedings instead of a deposit for the reporter's fee (Cal. Rules of Court, rule 8.834(b)(2)(D)).
+Subdivision (c)(3)(B) prohibits the inclusion in an appendix of transcripts of oral proceedings that may be made part of a reporter’s transcript. (Compare rule 8.834(c)(4) [the reporter must not copy into the reporter’s transcript any document includable in the clerk’s transcript under rule 8.832].) The prohibition is intended to prevent a party filing an appendix from evading the requirements and safeguards imposed by rule 8.834 on the process of designating and preparing a reporter’s transcript. In addition, if an appellant were to include in its appendix a transcript of less than all the proceedings, the respondent would not learn of any need to designate additional proceedings (under rule 8.834(a)(3)) until the appellant had served its appendix with its brief, when it would be too late to designate them. Note also that a party may file a certified transcript of designated proceedings instead of a deposit for the reporter’s fee (rule 8.834(b)(2)(D)).
 
-**Subdivision (d). **In current practice, served copies of filed documents often bear no clerk's date stamp and are not conformed by the parties serving them. Consistent with this practice, subdivision (d) does not require such documents to be conformed. The provision thereby relieves the parties of the burden of obtaining conformed copies at the cost of considerable time and expense, and expedites the preparation of the appendix and the processing of the appeal. It is to be noted, however, that under subdivision (b)(1)(A) each document necessary to determine the timeliness of the appeal must show the date required under rule 8.822 or 8.823. Note also that subdivision (g) of rule 8.845 provides that a party filing an appendix represents under penalty of sanctions that its copies of documents are accurate.
+**Subdivision (e).** In current practice, served copies of filed documents often bear no clerk’s date stamp and are not conformed by the parties serving them. Consistent with this practice, subdivision (d) does not require such documents to be conformed. The provision thereby relieves the parties of the burden of obtaining conformed copies at the cost of considerable time and expense, and expedites the preparation of the appendix and the processing of the appeal. It is to be noted, however, that under subdivision (b)(1)(A) each document necessary to determine the timeliness of the appeal must show the date required under rule 8.822 or 8.823. Note also that subdivision (h) provides that a party filing an appendix represents under penalty of sanctions that its copies of documents are accurate.
 
-**Subdivision (e). **Subdivision (e)(2) requires a joint appendix to be filed with the appellant's opening brief or before the filing of the appellant's opening brief. The provision is intended to improve the briefing process by enabling the appellant's opening brief to include citations to the record and, by allowing earlier filing of the appendix, to assist courts in considering petitions for supersedeas. To provide for the case in which a respondent concludes in light of the appellant's opening brief that the joint appendix should have included additional documents, subdivision (b)(5) permits such a respondent to present in an appendix filed with its respondent's brief (see subd. (e)(3)) any document that could have been included in the joint appendix.
+**Subdivision (f).** Subdivision (f)(2) requires an appellant’s appendix to be filed with the appellant’s opening brief or before the filing of the appellant’s opening brief. The provision is intended to improve the briefing process by enabling the appellant’s opening brief to include citations to the record and, by allowing earlier filing of the appendix, to assist courts in considering petitions for supersedeas. To provide for the case in which a respondent concludes in light of the appellant’s opening brief that the appellant’s appendix should have included additional documents, subdivision (c)(5) permits such a respondent to present in an appendix filed with its respondent’s brief (see subd. (f)(3)) any document that could have been included in the appellant’s appendix.
 
-Under subdivision (e)(2)-(4) an appendix is required to be filed, at the latest, "with" the associated brief. This provision is intended to clarify that an extension of a briefing period ipso facto extends the filing period of an appendix associated with the brief.
+Under subdivision (f)(2)–(4) an appendix is required to be filed, at the latest, “with” the associated brief. These provisions are intended to clarify that an extension of a briefing period extends the filing period of an appendix associated with the brief.
 
-**Subdivision (g). **Under subdivision (g), sanctions do not depend on the degree of culpability of the filing party-i.e., on whether the party's conduct was willful or negligent-but on the nature of the inaccuracies and the importance of the documents they affect.
+**Subdivision (h).** Under subdivision (h), sanctions do not depend on the degree of culpability of the filing party—i.e., on whether the party’s conduct was willful or negligent—but on the nature of the inaccuracies and the importance of the documents they affect.
 
 ### Chapter 3. Appeals and Records in Misdemeanor Cases
 

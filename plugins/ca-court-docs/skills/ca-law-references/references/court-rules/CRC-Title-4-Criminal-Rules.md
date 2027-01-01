@@ -2,7 +2,7 @@
 
 - Citation: Cal. Rules of Court, Criminal Rules
 - Source: https://courts.ca.gov/cms/rules/index/four
-- Pulled: 2026-05-14
+- Pulled: 2027-01-01
 - Rules: 99
 
 > Verbatim rule text scraped from courts.ca.gov.
@@ -66,7 +66,7 @@
   - [Rule 4.306 — Notification of appeal rights in misdemeanor and infraction cases](#rule-4-306)
   - [Rule 4.310 — Determination of presentence custody time credit](#rule-4-310)
   - [Rule 4.315 — Setting date for execution of death sentence](#rule-4-315)
-  - [Rule 4.320 — Records of criminal convictions (Gov. Code, §§ 69844.5, 71280.5)](#rule-4-320)
+  - [Rule 4.320 — Records of criminal convictions (Gov. Code, §§ 69844.5)](#rule-4-320)
   - [Rule 4.325 — Ignition interlock installation orders: "interest of justice" exceptions](#rule-4-325)
   - [Rule 4.330 — Misdemeanor hate crimes](#rule-4-330)
   - [Rule 4.335 — Ability-to-pay determinations for infraction offenses](#rule-4-335)
@@ -256,21 +256,31 @@ Source: https://courts.ca.gov/cms/rules/index/four/rule4_103
 
 **(a) Traffic offenses **
 
-A printed or electronic notice to appear that is issued for any violation of the Vehicle Code other than a felony or for a violation of an ordinance of a city or county relating to traffic offenses must be prepared and filed with the court on *Automated Traffic Enforcement System Notice to Appear *(form TR-115), *Traffic/Nontraffic Notice to Appear *(form TR-130), *Electronic Traffic/Nontraffic Notice to Appear *(4-inch format) (form TR-135), or *Electronic Traffic/Nontraffic Notice to Appear *(3-inch format) (form TR-145), and must comply with the requirements in the current version of the Judicial Council's instructions, *Notice to Appear and Related Forms *(form TR-INST).
+A printed or electronic notice to appear that is issued for any violation of the Vehicle Code other than a felony or for a violation of an ordinance of a city or county relating to traffic offenses must be prepared and filed with the court on *Automated Traffic Enforcement System Notice to Appear* (form TR-115) or *Traffic/Nontraffic Notice to Appear* (form TR-130), must comply with the requirements in the current version of the Judicial Council’s instructions,* Notice to Appear and Related Forms *(form TR-INST).
+
+*(Subd (a) amended effective January 1, 2024.)*
 
 **(b) Nontraffic offenses **
 
-A notice to appear issued for a nontraffic infraction or misdemeanor offense that is prepared on *Nontraffic Notice to Appear *(form TR-120), *Traffic/Nontraffic Notice to Appear *(form TR-130), *Electronic Traffic/Nontraffic Notice to Appear *(4-inch format) (form TR-135), or *Electronic Traffic/Nontraffic Notice to Appear *(3-inch format) (form TR-145), and that complies with the requirements in the current version of the Judicial Council's instructions, *Notice to Appear and Related Forms *(form TR-INST), may be filed with the court and serve as a complaint as provided in Penal Code section 853.9 or 959.1.
+A notice to appear issued for a nontraffic infraction or misdemeanor offense that is prepared on *Nontraffic Notice to Appear* (form TR-120) or *Traffic/Nontraffic Notice to Appear* (form TR-130), and that complies with the requirements in the current version of the Judicial Council’s instructions, *Notice to Appear and Related Forms* (form TR-INST), may be filed with the court and serve as a complaint as provided in Penal Code section 853.9 or 959.1.
+
+*(Subd (b) amended effective January 1, 2024.)*
 
 **(c) Corrections **
 
-Corrections to citations previously issued on *Continuation of Notice to Appear *(form TR-106), *Continuation of Citation *(form TR-108), *Automated Traffic Enforcement System Notice to Appear *(form TR-115), *Nontraffic Notice to Appear *(form TR-120), *Traffic/Nontraffic Notice to Appear *(form TR-130), *Electronic Traffic/Nontraffic Notice to Appear *(4-inch format) (form TR-135), or *Electronic Traffic/Nontraffic Notice to Appear *(3-inch format) (form TR-145) must be made on a *Notice of Correction and Proof of Service *(form TR-100).
+Corrections to citations previously issued on *Continuation of Notice to Appear* (form TR-106), *Continuation of Citation* (form TR-108), *Automated Traffic Enforcement System Notice to Appear* (form TR-115), *Nontraffic Notice to Appear* (form TR-120), or *Traffic/Nontraffic Notice to Appear* (form TR-130) must be made on a *Notice of Correction and Proof of Service* (form TR-100).
+
+*(Subd (c) amended effective January 1, 2024.)*
 
 **(d) Electronic citation forms **
 
-A law enforcement agency that uses an electronic citation device to issue notice to appear citations on the Judicial Council's *Electronic Traffic/Nontraffic Notice to Appear *(4-inch format) (form TR-135) or *Electronic Traffic/Nontraffic Notice to Appear *(3-inch format) (form TR-145) must submit to the Judicial Council an exact printed copy of the agency's current citation form that complies with the requirements in the most recent version of the Judicial Council's instructions, *Notice to Appear and Related Forms *(form TR-INST).
+A law enforcement agency that uses an electronic citation device to issue notice to appear citations on the Judicial Council’s *Traffic/Nontraffic Notice to Appear* (form TR-130) must submit to the Judicial Council an exact printed copy of the agency’s current citation form that complies with the requirements in the most recent version of the Judicial Council’s instructions, *Notice to Appear and Related Forms* (form TR-INST).
 
-Rule 4.103 amended effective June 26, 2015; adopted effective January 1, 2004; previously amended effective January 1, 2007.
+*(Subd (d) amended effective January 1, 2024.)*
+
+*Rule 4.103 amended effective January 1, 2024; adopted effective January 1, 2004; previously amended effective January 1, 2007, and June 26, 2015.*
+
+.
 
 <a id="rule-4-104"></a>
 #### Rule 4.104. Procedures and eligibility criteria for attending traffic violator school
@@ -843,15 +853,7 @@ Source: https://courts.ca.gov/cms/rules/index/four/rule4_130
 
 **(a) Application **
 
-(1) This rule applies to proceedings in the superior court under Penal Code section 1367 et seq. to determine the mental competency of a criminal defendant.
-
-(2) The requirements of subdivision (d)(2) apply only to a formal competency evaluation ordered by the court under Penal Code section 1369(a).
-
-(3) The requirements of subdivision (d)(2) do not apply to a brief preliminary evaluation of the defendant's competency if:
-
-(A) The parties stipulate to a brief preliminary evaluation; and
-
-(B) The court orders the evaluation in accordance with a local rule of court that specifies the content of the evaluation and the procedure for its preparation and submission to the court.
+The duty to initiate a competency proceeding may arise at any time before judgment, and after judgment in a proceeding to revoke probation, mandatory supervision, postrelease community supervision, or parole.
 
 *(Subd (a) amended effective January 1, 2026; previously amended effective January 1, 2018.)*
 
@@ -1274,13 +1276,13 @@ This statement is not a substitute for opening statements. Its purpose is to pla
 
 Source: https://courts.ca.gov/cms/rules/index/four/rule4_210
 
-**(a) Applicability **
+**(a) Applicability**
 
 This rule establishes the minimum procedural requirements for trials by written declaration under Vehicle Code section 40902. The procedures established by this rule must be followed in all trials by written declaration under that section.
 
 (Subd (a) amended effective January 1, 2007.)
 
-**(b) Procedure **
+**(b) Procedure**
 
 (1) *Definition of due date*
 
@@ -1288,95 +1290,91 @@ As used in this subdivision, "due date" means the last date on which the defenda
 
 (2) *Extending due date*
 
-If the clerk receives the defendant's written request for a trial by written declaration by the appearance date indicated on the *Notice to Appear, *the clerk must, within 15 calendar days after receiving the defendant's written request, extend the appearance date 25 calendar days and must give or mail notice to the defendant of the extended due date on the *Request for Trial by Written Declaration *(form TR-205) with a copy of the *Instructions to Defendant *(form TR-200) and any other required forms.
+If the clerk receives the defendant’s written request for a trial by written declaration by the appearance date indicated on the *Notice to Appear*, the clerk must, within 15 calendar days after receiving the defendant’s written request, extend the appearance date 25 calendar days and must give notice to the defendant of the extended due date on the *Request to Challenge* *Traffic Ticket Without Going to Court* (form TR-205) with any other required forms..
 
 (3) *Election*
 
-The defendant must file a *Request for Trial by Written Declaration *(form TR-205) with the clerk by the appearance date indicated on the *Notice to Appear *or the extended due date as provided in (2). The *Request for Trial by Written Declaration *(form TR-205) must be filed in addition to the defendant's written request for a trial by written declaration, unless the defendant's request was made on the election form.
+The defendant must file a *Request to Challenge Traffic Ticket Without Going to Court *(form TR-205) with the clerk by the appearance date on the *Notice to Appear* or the extended due date as provided in (2). The *Request to Challenge Traffic Ticket Without Going to Court *(form TR-205) must be filed in addition to the defendant’s written request for a trial by written declaration, unless the defendant’s request was made on the election form.
 
 (4) *Bail*
 
-The defendant must deposit bail with the clerk by the appearance date indicated on the *Notice to Appear *or the extended due date as provided in (2).
+Bail must be deposited with the clerk by the appearance date indicated on the *Notice to Appear* or the extended due date as provided in (2).
 
 (5) *Instructions to arresting officer*
 
-If the clerk receives the defendant's *Request for Trial by Written Declaration *(form TR-205) and bail by the due date, the clerk must deliver or mail to the arresting officer's agency *Notice and Instructions to Arresting Officer *(form TR-210) and *Officer's Declaration *(form TR-235) with a copy of the *Notice to Appear *and a specified return date for receiving the officer's declaration. After receipt of the officer's declaration, or at the close of the officer's return date if no officer's declaration is filed, the clerk must submit the case file with all declarations and other evidence received to the court for decision.
+If the clerk receives the defendant’s *Request to Challenge* *Traffic Ticket Without Going to Court* (form TR-205) and bail by the due date, the clerk must deliver to the arresting officer’s agency* Officer’s Declaration* (form TR-235) with a copy of the *Notice to Appear *and a specified return date for receiving the officer’s declaration. After receipt of the officer’s declaration, or at the close of the officer’s return date if no officer’s declaration is filed, the clerk must submit the case file with all declarations and other evidence received to the court for decision..
 
 (6) *Court decision*
 
-After the court decides the case and returns the file and decision, the clerk must immediately deliver or mail the *Decision and Notice of Decision *(form TR-215) to the defendant and the arresting agency.
+After the court decides the case and returns the file and decision, the clerk must immediately deliver *Court’s Decision on Request to Challenge Ticket* (form TR-215) to the defendant and the arresting agency.
 
 (7) *Trial de novo*
 
-If the defendant files a *Request for New Trial (Trial de Novo) *(form TR-220) within 20 calendar days after the date of delivery or mailing of the Decision and Notice of Decision (form TR-215), the clerk must set a trial date within 45 calendar days of receipt of the defendant's written request for a new trial. The clerk must deliver or mail to the defendant and to the arresting officer's agency the *Order and Notice to Defendant of New Trial (Trial de Novo) *(form TR-225). If the defendant's request is not timely received, no new trial may be held and the case must be closed.
+If the defendant files a *Request for New Trial (Trial de Novo) *(form TR-220) by the date indicated on the *Court’s Decision on Request to Challenge Ticket* (form TR-215), the clerk must set a trial date within 45 calendar days of receipt of the defendant’s written request for a new trial. The clerk must deliver to the defendant and to the arresting officer’s agency the *Order and Notice to Defendant of New Trial (Trial de Novo)* (form TR-225). If the defendant’s request is not timely received, no new trial may be held and the case must be closed.
 
 (8) *Case and time standard*
 
-The clerk must deliver or mail the *Decision and Notice of Decision *(form TR-215) within 90 calendar days after the due date. Acts for which no specific time is stated in this rule must be performed promptly so that the *Decision and Notice of Decision *can be timely delivered or mailed by the clerk. Failure of the clerk or the court to comply with any time limit does not void or invalidate the decision of the court, unless prejudice to the defendant is shown.
+The clerk must deliver the *Court’s Decision on Request to Challenge Ticket* (form TR-215) within 90 calendar days after the due date. Acts for which no specific time is stated in this rule must be performed promptly so that the form can be timely delivered by the clerk. Failure of the clerk or the court to comply with any time limit does not void or invalidate the decision of the court, unless prejudice to the defendant is shown.
 
-(Subd (b) amended effective January 1, 2007; previously amended effective January 1, 2000, and July 1, 2000.)
+(Subd (b) amended effective January 1, 2027; previously amended effective January 1, 2000, July 1, 2000, and January 1, 2007.)
 
-**(c) Due dates and time limits **
+**(c) Due dates and time limits**
 
-Due dates and time limits must be as stated in this rule, unless changed or extended by the court. The court may extend any date, but the court need not state the reasons for granting or denying an extension on the record or in the minutes.
+Due dates and time limits must be as stated in this rule, unless changed by the court. The court may extend any date, but the court need not state the reasons for granting or denying an extension on the record or in the minutes.
 
-(Subd (c) amended effective January 1, 2007.)
+(Subd (c) amended effective January 1, 2027; previously amended effective January 1, 2007.)
 
-**(d) Ineligible defendants **
+**(d) Ineligible defendants**
 
 If the defendant requests a trial by written declaration and the clerk or the court determines that the defendant is not eligible for a trial by written declaration, the clerk must extend the due date 25 calendar days and notify the defendant by mail of the determination and due date.
 
 (Subd (d) amended effective January 1, 2007.)
 
-**(e) Noncompliance **
+**(e) Noncompliance**
 
 If the defendant does not comply with this rule (including submitting the required bail amount, signing and filing all required forms, and complying with all time limits and due dates), the court may deny a trial by written declaration and may proceed as otherwise provided by statute and court rules.
 
 (Subd (e) amended effective January 1, 2007.)
 
-**(f) Evidence **
+**(f) Evidence**
 
 Testimony and other relevant evidence may be introduced in the form of a *Notice to Appear *issued under Vehicle Code section 40500; a business record or receipt; a sworn declaration of the arresting officer; and, on behalf of the defendant, a sworn declaration of the defendant.
 
 (Subd (f) amended effective January 1, 2007.)
 
-**(g) Fines, assessments, or penalties **
+**(g) Fines, assessments, or penalties**
 
-The statute and the rules do not prevent or preclude the court from imposing on a defendant who is found guilty any lawful fine, assessment, or other penalty, and the court is not limited to imposing money penalties in the bail amount, unless the bail amount is the maximum and the only lawful penalty.
+The statute and the rules do not prevent the court from imposing on a defendant who is found guilty any lawful fine, assessment, or other penalty, and the court is not limited to imposing money penalties in the bail amount, unless the bail amount is the maximum and the only lawful penalty.
 
-(Subd (g) amended effective January 1, 2007.)
+(Subd (g) amended effective January 1, 2027; previously amended effective January 1, 2007.)
 
-**(h) Additional forms and procedures **
+**(h) Additional forms and procedures**
 
 The clerk may approve and prescribe forms, time limits, and procedures that are not in conflict with or not inconsistent with the statute or this rule.
 
-**(i) Forms **
+**(i) Forms**
 
 The following forms are to be used to implement the procedures under this rule:
 
-(1) *Instructions to Defendant *(form TR-200)
+(1) *Request to* *Challenge Traffic Ticket Without Going to Court *(form TR-205)
 
-(2) *Request for Trial by Written Declaration *(form TR-205)
+(2) *Court’s Decision on Request to Challenge Ticket* (form TR-215)
 
-(3) *Notice and Instructions to Arresting Officer *(form TR-210)
+(3) *Request for New Trial (Trial de Novo)* (form TR-220)
 
-(4) *Officer's Declaration *(form TR-235)
+(4) *Order and Notice to Defendant of New Trial (Trial de Novo) *(form TR-225)
 
-(5) *Decision and Notice of Decision *(form TR-215)
+(5) *Officer’s Declaration* (form TR-235)
 
-(6) *Request for New Trial (Trial de Novo) *(form TR-220)
+(Subd (i) amended effective January 1, 2027; previously amended effective January 1, 2000, and January 1, 2007.)
 
-(7) *Order and Notice to Defendant of New Trial (Trial de Novo) *(form TR-225)
-
-(Subd (i) amended effective January 1, 2007; previously amended effective January 1, 2000.)
-
-**(j) Local forms **
+**(j) Local forms**
 
 A court may adopt additional forms as may be required to implement this rule and the court's local procedures not inconsistent with this rule.
 
 (Subd (j) amended effective January 1, 2007.)
 
-Rule 4.210 amended and renumbered effective January 1, 2007; adopted as rule 828 effective January 1, 1999; previously amended effective January 1, 2000, and July 1, 2000.
+Rule 4.210 amended effective January 1, 2027; adopted as rule 828 effective January 1, 1999; previously amended effective January 1, 2000, and July 1, 2000; previously. amended and renumbered effective January 1, 2007.
 
 <a id="rule-4-220"></a>
 #### Rule 4.220. Remote video proceedings in traffic infraction cases
@@ -1494,11 +1492,11 @@ If, at the announced session of court, the court sets a date for execution of th
 Rule 4.315 amended effective January 1, 2007; adopted as rule 490 effective July 1, 1989; previously amended effective July 1, 1990; previously renumbered effective January 1, 2001.
 
 <a id="rule-4-320"></a>
-#### Rule 4.320. Records of criminal convictions (Gov. Code, §§ 69844.5, 71280.5)
+#### Rule 4.320. Records of criminal convictions (Gov. Code, §§ 69844.5)
 
 Source: https://courts.ca.gov/cms/rules/index/four/rule4_320
 
-**(a) Information to be submitted **
+**(a) Information to be submitted**
 
 In addition to the information that the Department of Justice requires from courts under Penal Code section 13151, each trial court must also report, electronically or manually, the following information, in the form and manner specified by the Department of Justice:
 
@@ -1516,13 +1514,13 @@ For purposes of this rule, a change of plea form signed by the defendant, defens
 
 (Subd (a) amended effective January 1, 2007; previously amended effective January 1, 2001.)
 
-**(b) Certification required **
+**(b) Certification required**
 
 The reporting clerk or a deputy clerk must certify that the report submitted to the Department of Justice under Penal Code section 13151 and this rule is a correct abstract of the information contained in the court's records in the case.
 
 (Subd (b) amended effective January 1, 2007.)
 
-Rule 4.320 amended effective January 1, 2007; adopted as rule 895 effective July 1, 1998; previously amended and renumbered effective January 1, 2001.
+Rule 4.320 amended effective January 1, 2027; adopted as rule 895 effective July 1, 1998; previously amended and renumbered effective January 1, 2001; amended effective January 1, 2007.
 
 <a id="rule-4-325"></a>
 #### Rule 4.325. Ignition interlock installation orders: "interest of justice" exceptions
@@ -2184,11 +2182,15 @@ Source: https://courts.ca.gov/cms/rules/index/four/rule4_420
 
 (Subd (c) adopted effective March 14, 2022.)
 
-**(d) **In selecting between the middle and lower terms of imprisonment, the sentencing judge may consider circumstances in aggravation or mitigation, and any other factor reasonably related to the sentencing decision. The court may consider factors in aggravation and mitigation, whether or not the factors have been stipulated to by the defendant or found true beyond a reasonable doubt at trial by a jury or the judge in a court trial. The relevant circumstances may be obtained from the case record, the probation officer's report, other reports and statements properly received, statements in aggravation or mitigation, and any evidence introduced at the sentencing hearing.
+**(d) **Even when the facts underlying an aggravating circumstance have been properly pled and proved as described in paragraph (b), the court has the discretion to determine what weight, if any, that aggravating circumstance merits.
 
-(Subd (d) relettered and amended effective March 14, 2022; adopted as Subd (b); previously amended effective July 28, 1977, January 1, 1991, January 1, 2007, May 23, 2007, January 1, 2008, and January 1, 2017.)
+(Subd (d) adopted effective January 1, 2027.)
 
-**(e)** Notwithstanding section 1170(b)(1), and unless the court finds that the aggravating circumstances outweigh the mitigating circumstances such that imposition of the lower term would be contrary to the interests of justice, the court must order imposition of the lower term if any of the following was a contributing factor in the commission of the offense:
+**(e)** In selecting between the middle and lower terms of imprisonment, the sentencing judge may consider circumstances in aggravation or mitigation, and any other factor reasonably related to the sentencing decision. The court may consider factors in aggravation and mitigation, whether or not the factors have been stipulated to by the defendant or found true beyond a reasonable doubt at trial by a jury or the judge in a court trial. The relevant circumstances may be obtained from the case record, the probation officer’s report, other reports and statements properly received, statements in aggravation or mitigation, and any evidence introduced at the sentencing hearing.
+
+(Subd (e) relettered effective January 1, 2027; adopted as Subd (b); previously amended effective July 28, 1977, January 1, 1991, January 1, 2007, May 23, 2007, January 1, 2008, and January 1, 2017; relettered and amended as subd (d) effective March 14, 2022.)
+
+**(f)**** **Notwithstanding section 1170(b)(1), and unless the court finds that the aggravating circumstances outweigh the mitigating circumstances such that imposition of the lower term would be contrary to the interests of justice, the court must order imposition of the lower term if any of the following was a contributing factor in the commission of the offense:
 
 (1) The defendant has experienced psychological, physical, or childhood trauma, including, but not limited to, abuse, neglect, exploitation, or sexual violence;
 
@@ -2196,25 +2198,25 @@ Source: https://courts.ca.gov/cms/rules/index/four/rule4_420
 
 (3) Prior to the instant offense, or at the time of the commission of the offense, the defendant is or was a victim of intimate partner violence or human trafficking.
 
-(Subd (e) adopted effective March 14, 2022.)
+(Subd (f) relettered effective January 1, 2027; adopted as subd (e) effective March 14, 2022.)
 
-**(f) **Paragraph (e) does not preclude the court from imposing the lower term even if there is no evidence of the circumstances listed in paragraph (e).
+**(g)** Paragraph (f) does not preclude the court from imposing the lower term even if there is no evidence of the circumstances listed in paragraph (f).
 
-(Subd (f) adopted effective March 14, 2022.)
+(Subd (g) relettered effective January 1. 2027; adopted as sub (f) effective March 14, 2022.)
 
-**(g)** To comply with section 1170(b)(5), a fact charged and found as an enhancement may be used as a reason for imposing a particular term only if the court has discretion to strike the punishment for the enhancement and does so. The use of a fact of an enhancement to impose the upper term of imprisonment is an adequate reason for striking the additional term of imprisonment, regardless of the effect on the total term.
+**(h)**** **To comply with section 1170(b)(5), a fact charged and found as an enhancement may be used as a reason for imposing a particular term only if the court has discretion to strike the punishment for the enhancement and does so. The use of a fact of an enhancement to impose the upper term of imprisonment is an adequate reason for striking the additional term of imprisonment, regardless of the effect on the total term.
 
-(Subd (g) relettered and amended effective March 14, 2022; adopted as Subd (c) effective January 1, 1991; previously amended effective January 1, 2018.
+(Subd (h) relettered effective January 1, 2027; adopted as Subd (c) effective January 1, 1991; previously amended effective January 1, 2018; previously relettered and amended as subd (g) effective March 14, 2022.)
 
-**(h)** A fact that is an element of the crime on which punishment is being imposed may not be used to impose a particular term.
+**(i)** A fact that is an element of the crime on which punishment is being imposed may not be used to impose a particular term.
 
-(Subd (h) relettered effective March 14, 2022; adopted as Subd (d) effective January 1, 1991; previously amended effective January 1, 2007, May 23, 2007, and January 1, 2018.)
+(Subd (i) relettered effective January 1, 2027; adopted as Subd (d) effective January 1, 1991; previously amended effective January 1, 2007, May 23, 2007, and January 1, 2018; previously relettered as subd (h) effective March 14, 2022.)
 
-**(i) **The reasons for selecting one of the three authorized terms of imprisonment referred to in section 1170(b) must be stated orally on the record.
+**(j) **The reasons for selecting one of the three authorized terms of imprisonment referred to in section 1170(b) must be stated orally on the record.
 
-(Subd (i) relettered effective March 14, 2022; previously amended and relettered effective January 1, 1991; previously amended effective July 28, 1977, January 1, 2007, May 23, 2007, and January 1, 2017.)
+(Subd (j) relettered effective January 1, 2027; previously amended and relettered effective January 1, 1991; previously amended effective July 28, 1977, January 1, 2007, May 23, 2007, and January 1, 2017;previously relettered effective March 14, 2022;.)
 
-Rule 4.420 amended effective March 14, 2022; adopted as rule 439 effective July 1, 1977; previously amended and renumbered as rule 420 effective January 1, 1991; previously renumbered effective January 1, 2001; previously amended effective July 28, 1977, January 1, 2007, May 23, 2007, January 1, 2008, January 1, 2017, and January 1, 2018.
+Rule 4.420 amended effective January 1, 2027; adopted as rule 439 effective July 1, 1977; previously amended and renumbered as rule 420 effective January 1, 1991; previously renumbered effective January 1, 2001; previously amended effective July 28, 1977, January 1, 2007, May 23, 2007, January 1, 2008, January 1, 2017, January 1, 2018, and March 14, 2022.
 
 Advisory Committee Comment
 
@@ -2222,13 +2224,17 @@ It is not clear whether the reasons stated by the judge for selecting a particul
 
 The rule makes it clear that a fact charged and found as an enhancement may, in the alternative, be used as a factor in aggravation.
 
-*People v. Riolo *(1983) 33 Cal.3d 223, 227 (and note 5 on 227) held that section 1170.1(a) does not require the judgment to state the base term (upper, middle, or lower) and enhancements, computed independently, on counts that are subject to automatic reduction under the one-third formula of section 1170.1(a).
+*People v. Riolo* (1983) 33 Cal.3d 223, 227 (and fn. 5 on p. 227) held that section 1170.1(a) does not require the judgment to state the base term (upper, middle, or lower) and enhancements, computed independently, on counts that are subject to automatic reduction under the one-third formula of section 1170.1(a).
 
 Even when sentencing is under section 1170.1, however, it is essential to determine the base term and specific enhancements for each count independently, in order to know which is the principal term count. The principal term count must be determined before any calculation is made using the one-third formula for subordinate terms.
 
 In addition, the base term (upper, middle, or lower) for each count must be determined to arrive at an informed decision whether to make terms consecutive or concurrent; and the base term for each count must be stated in the judgment when sentences are concurrent or are fully consecutive (i.e., not subject to the one-third rule of section 1170.1(a)).
 
 Case law suggests that in determining the "interests of justice" the court should consider the constitutional rights of the defendant and the interests of society represented by the people; the defendant's background and prospects, including the presence or absence of a record; the nature and circumstances of the crime and the defendant's level of involvement; the factors in aggravation and mitigation including the specific factors in mitigation of Penal Code section 1170(b)(6); and the factors that would motivate a "reasonable judge" in the exercise of their discretion. The court should not consider whether the defendant has simply pled guilty, factors related to controlling the court's calendar, or antipathy toward the statutory scheme. (See *People v. Romero *(1996) 13 Cal.4th 947; *People v. Dent *(1995) 38 Cal.App.4th 1726; *People v. Kessel *(1976) 61 Cal.App.3d 322; *People v. Orin *(1975) 13 Cal.3d 937.)
+
+**Subdivision (c).** Consideration of the fact of a defendant’s prior conviction under subdivision (c) is limited to consideration of the bare fact of the prior conviction and its elements. (See *People v. Wiley* (2025) 17 Cal.5th 1069, 1085–1086.)
+
+**Subdivision (d). **This subdivision is based on existing statutory and decisional authority and is not intended to expand or limit the scope of the court’s discretion in sentencing. (See Pen. Code, § 1170(b); *People v. Wiley* (2025) 17 Cal.5th 1069, 1086; *People v. Lynch* (2024) 16 Cal.5th 730, 767.)
 
 <a id="rule-4-421"></a>
 #### Rule 4.421. Circumstances in aggravation
@@ -2237,7 +2243,7 @@ Source: https://courts.ca.gov/cms/rules/index/four/rule4_421
 
 Circumstances in aggravation include factors relating to the crime and factors relating to the defendant.
 
-**(a) Factors relating to the crime **
+**(a) Factors relating to the crime**
 
 Factors relating to the crime, whether or not charged or chargeable as enhancements include that:
 
@@ -2259,9 +2265,9 @@ Factors relating to the crime, whether or not charged or chargeable as enhanceme
 
 (9) The crime involved an attempted or actual taking or damage of great monetary value;
 
-(10) The crime involved a large quantity of contraband; and
+(10) The crime involved a large quantity of contraband;
 
-(11) The defendant took advantage of a position of trust or confidence to commit the offense.
+(11) The defendant took advantage of a position of trust or confidence to commit the offense; and.
 
 (12) The crime constitutes a hate crime under section 422.55 and:
 
@@ -2269,9 +2275,9 @@ Factors relating to the crime, whether or not charged or chargeable as enhanceme
 
 (B) The crime is not subject to sentencing under section 1170.8.
 
-(Subd (a) amended effective May 23, 2007; previously amended effective January 1, 1991, and January 1, 2007.)
+(Subd (a) amended effective January 1, 2027; previously amended effective January 1, 1991, and January 1, 2007, and May 23, 2007.)
 
-**(b) Factors relating to the defendant **
+**(b) Factors relating to the defendant**
 
 Factors relating to the defendant include that:
 
@@ -2287,25 +2293,27 @@ Factors relating to the defendant include that:
 
 (Subd (b) amended effective January 1, 2017; previously amended effective January 1, 1991, January 1, 2007, and May 23, 2007.)
 
-**(c) Other factors **
+**(c) Other factors**
 
 Any other factors statutorily declared to be circumstances in aggravation or that reasonably relate to the defendant or the circumstances under which the crime was committed.
 
 (Subd (c) amended effective January 1, 2018; adopted effective January 1, 1991; previously amended effective January 1, 2007, and May 23, 2007.)
 
-Rule 4.421 amended effective January 1, 2018; adopted as rule 421 effective July 1, 1977; previously renumbered effective January 1, 2001; previously amended effective January 1, 1991, January 1, 2007, May 23, 2007, and January 1, 2017.
+Rule 4.421 amended effective January 1, 2027; adopted as rule 421 effective July 1, 1977; previously renumbered effective January 1, 2001; previously amended effective January 1, 1991, January 1, 2007, May 23, 2007, January 1, 2017, and January 1, 2018.
 
 Advisory Committee Comment
 
-Courts may not impose a sentence greater than the middle term except when aggravating factors justifying the imposition of the upper term have been stipulated to by the defendant or found true beyond a reasonable doubt at trial by the jury or the judge in a court trial. These requirements do not apply to consideration of aggravating factors for the lower or middle term. If the court finds that any of the factors listed in section 1170(b)(6)(A-C) were a contributing factor to the commission of the offense, the court must impose the lower term (see rule 4.420(e)) unless the court finds that the aggravating factors outweigh the mitigating factors to such a degree that imposing the lower term would be contrary to the interests of justice. In this instance, since the court is not addressing the imposition of the upper term, the court may consider factors in aggravation that have not been stipulated to by the defendant or found true beyond a reasonable doubt at trial by the jury or the judge in a court trial.
+Courts may not impose a sentence greater than the middle term except when aggravating factors justifying the imposition of the upper term have been stipulated to by the defendant or found true beyond a reasonable doubt at trial by the jury or the judge in a court trial. These requirements do not apply to consideration of aggravating factors for the lower or middle term. If the court finds that any of the factors listed in section 1170(b)(6)(A)–(C) were a contributing factor to the commission of the offense, the court must impose the lower term (see rule 4.420(f)) unless the court finds that the aggravating factors outweigh the mitigating factors to such a degree that imposing the lower term would be contrary to the interests of justice. In this instance, since the court is not addressing the imposition of the upper term, the court may consider factors in aggravation that have not been stipulated to by the defendant or found true beyond a reasonable doubt at trial by the jury or the judge in a court trial.
 
-In determining whether to impose the upper term for a criminal offense, the court may consider as an aggravating factor that a defendant has suffered one or more prior convictions, based on a certified record of conviction. This exception may not be used to select the upper term of an enhancement.
+In determining whether to impose the upper term for a criminal offense, the court may consider as an aggravating factor that a defendant has suffered one or more prior convictions, based on a certified record of conviction —but in doing so may not consider more than the bare fact of the prior conviction and its elements. This exception may not be used to select the upper term of an enhancement.
 
 This rule does not deal with the dual use of the facts; the statutory prohibition against dual use is included, in part, in the comment to rule 4.420.
 
-Refusal to consider the personal characteristics of the defendant in imposing sentence may raise serious constitutional questions. The California Supreme Court has held that sentencing decisions must take into account "the nature of the offense and/or the offender, with particular regard to the degree of danger both present to society." (In re Rodriguez (1975) 14 Cal.3d 639, 654, quoting In *re Lynch *(1972) 8 Cal.3d 410, 425.) In *Rodriguez *the court released petitioner from further incarceration because "it appears that neither the circumstances of his offense *nor his personal characteristics *establish a danger to society sufficient to justify such a prolonged period of imprisonment." (*Id*. at p. 655, fn. omitted, italics added.) "For the determination of sentences, justice generally requires . . . that there be taken into account the circumstances of the offense together with the character and propensities of the offender." (*Pennsylvania ex rel. Sullivan v. Ashe *(1937) 302 U.S. 51, 55, quoted with approval in *Gregg v. Georgia *(1976) 428 U.S. 153, 189.)
+Refusal to consider the personal characteristics of the defendant in imposing sentence may raise serious constitutional questions. The California Supreme Court has held that sentencing decisions must take into account “the nature of the offense and/or the offender, with particular regard to the degree of danger both present to society.” (*In re Rodriguez *(1975) 14 Cal.3d 639, 654, quoting *In re Lynch *(1972) 8 Cal.3d 410, 425.) In* Rodriguez *the court released petitioner from further incarceration because “it appears that neither the circumstances of his offense *nor his personal characteristics *establish a danger to society sufficient to justify such a prolonged period of imprisonment.” (*Id*. at p. 655, fn. 14 Cal.3d 639, 654, quoting In* re Lynch *(1972) 8 Cal.3d 410, 425.) In* Rodriguez *the court released petitioner from further incarceration because “it appears that neither the circumstances of his offense *nor his personal characteristics *establish a danger to society sufficient to justify such a prolonged period of imprisonment.” (*Id*. at p. 655, fn. omitted, italics added.) “For the determination of sentences, justice generally requires . . . that there be taken into account the circumstances of the offense together with the character and propensities of the offender.” (*Pennsylvania ex rel. Sullivan v. Ashe *(1937) 302 U.S. 51, 55, quoted with approval in *Gregg v. Georgia *(1976) 428 U.S. 153, 189.)
 
 Other statutory factors in aggravation are listed, for example, in sections 422.76, 1170.7, 1170.71, 1170.8, and 1170.85, and may be considered to impose the upper term if stipulated to by the defendant or found true beyond a reasonable doubt at trial by a jury or the judge in a court trial.
+
+**Subdivision (c).** Under *Lovelace v. Superior Court *(2025) 108 Cal.App.5th 1081, 1096–1105, only factors in aggravation statutorily declared or enumerated in subdivision (a) or (b) may be relied upon to justify the imposition of an upper term. *Lovelace *does not, however, prevent the court from relying upon nonenumerated factors in aggravation under the residual clause of subdivision (c) that “reasonably relate to the defendant or the circumstances under which the crime was committed” to justify the imposition of a middle term or in making other discretionary sentencing decisions. (*Ibid.*; rules 4.420(e), 4.408(a).)
 
 <a id="rule-4-423"></a>
 #### Rule 4.423. Circumstances in mitigation
@@ -3247,27 +3255,37 @@ Source: https://courts.ca.gov/cms/rules/index/four/rule4_551
 
 (B) The custodian of any record pertaining to the petitioner's case, directing the custodian to produce the record or a certified copy to be filed with the clerk of the court.
 
-(2) A copy of the request must be sent to the petitioner. The informal response, if any, must be served on the petitioner by the party of whom the request is made. The informal response must be in writing and must be served and filed within 15 days. If any informal response is filed, the court must notify the petitioner that he or she may reply to the informal response within 15 days from the date of service of the response on the petitioner. If the informal response consists of records or copies of records, a copy of every record and document furnished to the court must be furnished to the petitioner.
+(2) A copy of the request must be sent to the petitioner or, if represented, petitioner’s counsel.
 
-(3) After receiving an informal response, the court may not deny the petition until the petitioner has filed a timely reply to the informal response or the 15-day period provided for a reply under (b)(2) has expired.
+(3) The informal response must be in writing and must be served and filed within 15 days. If the petitioner is not represented by counsel in the habeas corpus proceeding, the informal response must be served on the petitioner. If the petitioner is represented by counsel in the habeas corpus proceeding, the informal response must be served on the petitioner’s counsel. If any informal response is filed, the court must notify the petitioner that a reply may be filed within 15 days from the date of service of the response on the petitioner or counsel. If the informal response consists of records or copies of records, a copy of every record and document furnished to the court must be furnished to the petitioner or counsel.
 
-(Subd (b) amended effective January 1, 2007; adopted effective January 1, 2002.)
+(4) After receiving an informal response, the court may not deny the petition until the petitioner has filed a timely reply to the informal response or the 15-day period provided for a reply under (b)(2) has expired.
+
+(Subd (b) amended effective July 1, 2026; adopted January 1, 2002; previously amended effective January 1, 2007.)
 
 **(c) Order to show cause **
 
-(1) The court must issue an order to show cause if the petitioner has made a prima facie showing that the petitioner is entitled to relief. In doing so, the court takes petitioner’s factual allegations as true and makes a preliminary assessment regarding whether the petitioner would be entitled to relief if the petitioner’s factual allegations were proved. If so, the court must issue an order to show cause.
+(1) Except as provided in (2), the court must issue an order to show cause if the petitioner has made a prima facie showing that the petitioner is entitled to relief. In doing so, the court takes petitioner’s factual allegations as true and makes a preliminary assessment regarding whether the petitioner would be entitled to relief if the petitioner’s factual allegations were proved. If so, the court must issue an order to show cause.
 
-(2) An order to show cause is a determination that the petitioner has made a showing that they may be entitled to relief. It does not grant the relief sought in the petition.
+(2) When a petition raises a claim under Penal Code section 745(a), the court must issue an order to show cause if the petitioner has made a prima facie showing, which means that the petitioner has produced facts that, if true, establish that there is a substantial likelihood that a violation of section 745(a) has occurred. A prima facie determination must be based on the petitioner’s showing and the record.
 
-*(Subd (c) amended effective September 1, 2024; adopted effective January 1, 2002.; previously amended effective January 1, 2007.)*
+(3) An order to show cause is a determination that the petitioner has made a showing that they may be entitled to relief. It does not grant the relief sought in the petition.
+
+*(Subd (c) amended effective July 1, 2026; adopted January 1, 2002.; previously amended effective January 1, 2007; and September 1, 2024.)*
 
 **(d) Appointment of counsel**
 
-(1) On issuing an order to show cause, the court must appoint counsel for any unrepresented petitioner who desires but cannot afford counsel.
+(1) When a petition raises a claim under Penal Code section 745(a) and requests appointment of counsel, the court must appoint counsel if the petitioner cannot afford counsel and either:
 
-(2) When a petition raises a claim under Penal Code section 745(a) and requests appointment of counsel, the court must appoint counsel if the petitioner cannot afford counsel and either the petition alleges facts that would establish a violation of section 745(a) or the State Public Defender requests that counsel be appointed. Newly appointed counsel may amend a petition filed before their appointment.
+(A) The State Public Defender requests that counsel be appointed.; or
 
-*(Subd (d) adopted effective September 1, 2024.)*
+(B) The petition pleads a plausible allegation of a violation of section 745(a). This inquiry is limited to the facial sufficiency of the allegations of the petition alone.
+
+(2) Newly appointed counsel may amend a petition filed before their appointment.
+
+(3) On issuing an order to show cause, the court must appoint counsel for any unrepresented petitioner who desires but cannot afford counsel.
+
+*(Subd (d) amended effective July 1, 2026; adopted effective September 1, 2024.)*
 
 **(e) Return **
 
@@ -3303,15 +3321,17 @@ On motion of any party or on the court's own motion, for good cause stated in th
 
 (Subd (i) amended and relettered effective September 1, 2024; adopted as subd (f) effective January 1, 1982; previously amended and relettered as subd (h) effective January 1, 2002.)
 
-Rule 4.551 amended effective September 1, 2024; adopted as rule 260 effective January 1, 1982; previously renumbered as rule 4.500 effective January 1, 2001; previously amended and renumbered effective January 1, 2002; previously amended effective January 1, 2004, January 1, 2007, January 1, 2009, and January 22, 2019.
+*Rule 4.551 amended effective July 1, 2026; adopted as rule 260 effective January 1, 1982; previously renumbered as rule 4.500 effective January 1, 2001; previously amended and renumbered effective January 1, 2002; previously amended effective January 1, 2004, January 1, 2007, January 1, 2009, January 22, 2019, and September 1, 2024.*
 
 Advisory Committee Comment
 
-The court must appoint counsel on the issuance of an order to show cause. (*In re Clark *(1993) 5 Cal.4th 750, 780 and *People v. Shipman *(1965) 62 Cal.2d 226, 231-232.) The Court of Appeal has held that under Penal Code section 987.2, counties bear the expense of appointed counsel in a habeas corpus proceeding challenging the underlying conviction. (*Charlton v. Superior Court *(1979) 93 Cal.App.3d 858, 862.) Penal Code section 987.2 authorizes appointment of the public defender, or private counsel if there is no public defender available, for indigents in criminal proceedings.
-
-The issue of whether the prima facie showing for a petition for writ of habeas corpus under section 1473(e) is the same as in section 745(h)(2) or defined in subdivision (c)(1) of this rule (see *In re Marquez* (2007) 153 Cal.App.4th 1, 11) is unresolved.
+Except for claims raising a violation of Penal Code section 745(a) that are addressed in subdivision (d)(1), the court must appoint counsel on the issuance of an order to show cause. (*In re Clark* (1993) 5 Cal.4th 750, 780 and *People v. Shipman *(1965) 62 Cal.2d 226, 231–232.) The Court of Appeal has held that under Penal Code section 987.2, counties bear the expense of appointed counsel in a habeas corpus proceeding challenging the underlying conviction. (*Charlton v. Superior Court *(1979) 93 Cal.App.3d 858, 862.) Penal Code section 987.2 authorizes appointment of the public defender, or private counsel if there is no public defender available, for indigents in criminal proceedings.
 
 **Subdivision (a)(4) and (7).** The committee’s revisions reflect the language in section 1473(e) and are not intended to limit a court’s discretion and authority in habeas corpus proceedings that do not include claims under section 745.
+
+**Subdivision (b).** As in other cases, when considering a petition raising a claim under Penal Code section 745(a), the court may request an informal response from the state. In addition, for claims under Penal Code section 745(a), the court should consider simultaneously appointing counsel for an unrepresented petitioner under the standards of section 1473(e)(5).
+
+**Subdivision (d).** The standard set out in paragraph (1)(B) is to be construed as a minimal pleading requirement consistent with the Legislature’s statement of intent in Assembly Bill 1071 (Stats. 2025, ch. 721).
 
 <a id="rule-4-552"></a>
 #### Rule 4.552. Habeas corpus jurisdiction

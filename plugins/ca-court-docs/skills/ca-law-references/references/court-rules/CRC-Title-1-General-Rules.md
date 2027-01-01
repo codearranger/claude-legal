@@ -2,7 +2,7 @@
 
 - Citation: Cal. Rules of Court, General Rules
 - Source: https://courts.ca.gov/cms/rules/index/one
-- Pulled: 2026-05-14
+- Pulled: 2027-01-01
 - Rules: 27
 
 > Verbatim rule text scraped from courts.ca.gov.
@@ -72,9 +72,9 @@ Rule 1.2 adopted effective January 1, 2007.
 
 Source: https://courts.ca.gov/cms/rules/index/one/rule1_3
 
-The rules in the California Rules of Court are adopted by the Judicial Council of California under the authority of article VI, section 6, of the Constitution of the State of California, unless otherwise indicated. The rules in division 5 of title 8 and in title 9 were adopted by the Supreme Court.
+The rules in the California Rules of Court are adopted by the Judicial Council of California under the authority of article VI, section 6, of the Constitution of the State of California, unless otherwise indicated. The rules in division 7 of title 8 and in title 9 were adopted by the Supreme Court.
 
-Rule 1.3 amended effective January 1, 2008; adopted effective January 1, 2007.
+*Rule 1.3 amended effective January 1, 2027; adopted effective January 1, 2007; previously amended effective January 1, 2008.*
 
 <a id="rule-1-4"></a>
 #### Rule 1.4. Contents of the rules
@@ -227,9 +227,9 @@ As used in the California Rules of Court, unless the context or subject matter o
 
 (21) "Declaration" includes "affidavit."
 
-(22) "California Courts Web Site" means the Web site established by the Judicial Council that includes news and information, reference materials, rules and forms, and a self-help center. The address is: *www.courts.ca.gov*.
+(22) "California Courts website” means the website established by the Judicial Council that includes news and information, reference materials, rules and forms, and a self-help center. The address is* **courts.ca.gov*.
 
-Rule 1.6 amended effective January 1, 2014; adopted as rule 200.1 effective January 1, 2003; previously amended and renumbered effective January 1, 2007; previously amended effective July 1, 2007, July 1, 2008, and July 1, 2013.
+*Rule 1.6 amended effective January 1, 2027; adopted as rule 200.1 effective January 1, 2003; previously amended and renumbered effective January 1, 2007; previously amended effective July 1, 2007, July 1, 2008, July 1, 2013, and January 1, 2014.*
 
 ### Chapter 2. Timing and Holidays
 
