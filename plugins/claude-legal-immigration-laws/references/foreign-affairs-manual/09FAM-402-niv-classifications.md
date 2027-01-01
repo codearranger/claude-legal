@@ -2,8 +2,8 @@
 
 - Citation: Foreign Affairs Manual (FAM), U.S. Department of State
 - Volume index: https://fam.state.gov/Volumes/Details/09FAM
-- Sections mirrored: 18
-- Pulled: 2026-05-28
+- Sections mirrored: 12
+- Pulled: 2027-01-01
 
 > Verbatim text reduced from fam.state.gov Word-exported HTML (windows-1252). The FAM is agency guidance, not binding law.
 
@@ -13,651 +13,7 @@ Classification-by-classification guidance for nonimmigrant visa categories (B, F
 
 ---
 
-## 402.1 OVERVIEW OF NIV CLASSIFICATIONS
-
-*Source: https://fam.state.gov/FAM/09FAM/09FAM040201.html*
-
-#### 9 FAM 402 Nonimmigrant Visa Classifications
-
-#### 9 FAM 402.1
-
-Overview of NIV Classifications
-
-(CT:VISA-1902; 02-01-2024) (Office of Origin: CA/VO)
-
-#### 9 FAM 402.1-1 Statutory and REgulatory Authorities
-
-#### 9 FAM 402.1-1(A) Immigration and Nationality Act
-
-(CT:VISA-1; 11-18-2015)
-
-INA 101(a)(15) (8 U.S.C. 1101(a)(15)); INA 101(a)(26) (8 U.S.C. 1101(a)(26)); INA 291 (8 U.S.C. 1363).
-
-#### 9 FAM 402.1-1(B) Code of Federal Regulations
-
-(CT:VISA-1; 11-18-2015)
-
-22 CFR 41.11; 22 CFR 41.22(b).
-
-#### 9 FAM 402.1-2 Introduction to NIV Classification
-
-(CT:VISA-1902; 02-01-2024)
-
-a. A visa issued to a nonimmigrant applicant within one of the classes described in this section must bear an appropriate visa symbol to show the classification of the applicant. The symbol must be inserted in the space provided on the visa. The following visa symbols must be used:
-
-Symbol
-
-Class
-
-Section of law
-
-A1
-
-Ambassador, Public Minister, Career Diplomat or Consular Officer, or Immediate Family
-
-INA 101(a)(15)(A)(i).
-
-A2
-
-Other Foreign Government Official or Employee, or Immediate Family
-
-INA 101(a)(15)(A)(ii).
-
-A3
-
-Attendant, Servant, or Personal Employee of A1 or A2, or Immediate Family
-
-INA 101(a)(15)(A)(iii).
-
-B1
-
-Temporary Visitor for Business
-
-INA 101(a)(15)(B).
-
-B2
-
-Temporary Visitor for Pleasure
-
-INA 101(a)(15)(B).
-
-B1/B2
-
-Temporary Visitor for Business & Pleasure
-
-INA 101(a)(15)(B).
-
-C1
-
-Noncitizen in Transit
-
-INA 101(a)(15)(C).
-
-C1/D
-
-Combined Transit and Crewmember Visa
-
-INA 101(a)(15)(C) and (D).
-
-C2
-
-Noncitizen in Transit to United Nations Headquarters District Under Sec. 11.(3), (4), or (5) of the Headquarters Agreement
-
-INA 101(a)(15)(C).
-
-C3
-
-Foreign Government Official, Immediate Family, Attendant, Servant or Personal Employee, in Transit
-
-INA 212(d)(8).
-
-CW1
-
-Commonwealth of the Northern Mariana Islands - Only Transitional Worker
-
-Section 6(d) of Public Law 94–241, as added by Section 702(a) of Public Law 110–229; 48 U.S.C. 1806(d).
-
-CW2
-
-Spouse or Child of CW1
-
-Section 6(d) of Public Law 94–241, as added by Section 702(a) of Public Law 110–229; 48 U.S.C. 1806(d).
-
-D
-
-Crewmember (Sea or Air)
-
-INA 101(a)(15)(D).
-
-E1
-
-Treaty Trader, Spouse or Child
-
-INA 101(a)(15)(E)(i).
-
-E2
-
-Treaty Investor, Spouse or Child
-
-INA 101(a)(15)(E)(ii).
-
-E2C
-
-Commonwealth of the Northern Mariana Islands Investor, Spouse or Child
-
-Section 6(c) of Public Law 94–241, as added by Section 702(a) of Public Law 110–229; 48 U.S.C. 1806(d).
-
-E3
-
-Australian National
-
-Coming to the United States Solely to Perform Services in a Specialty Occupation
-
-INA 101(a)(15)(E)(iii).
-
-E3D
-
-Spouse or Child of E3
-
-INA 101(a)(15)(E)(iii).
-
-E3R
-
-Returning E3
-
-INA 101(a)(15)(E)(iii).
-
-F1
-
-Student in an Academic or Language Training Program
-
-INA 101(a)(15)(F)(i).
-
-F2
-
-Spouse or Child of F1
-
-INA 101(a)(15)(F)(ii).
-
-F3
-
-Canadian or Mexican National Commuter Student in an Academic or Language Training Program
-
-INA 101(a)(15)(F)(iii).
-
-G1
-
-Principal Resident Representative of Recognized Foreign Government to International Organization, Staff, or Immediate Family
-
-INA 101(a)(15)(G)(i).
-
-G2
-
-Other Representative of Recognized Foreign Member Government to International Organization, or Immediate Family
-
-INA 101(a)(15)(G)(ii).
-
-G3
-
-Representative of Nonrecognized or Nonmember Foreign Government to International Organization, or Immediate Family
-
-INA 101(a)(15)(G)(iii).
-
-G4
-
-International Organization Officer or Employee, or Immediate Family
-
-INA 101(a)(15)(G)(iv).
-
-G5
-
-Attendant, Servant, or Personal Employee of G1 through G4, or Immediate Family
-
-INA 101(a)(15)(G)(v).
-
-H1B
-
-Temporary Worker in a Specialty Occupation
-
-INA 101(a)(15)(H)(i)(b).
-
-H1B1
-
-Chilean or Singaporean Temporary Worker in a Specialty Occupation
-
-INA 101(a)(15)(H)(i)(b1).
-
-H1C
-
-Registered Nurse in Health Professional Shortage Area
-
-INA 101(a)(15)(H)(i)(c).
-
-H2A
-
-Temporary Worker Performing Agricultural Services
-
-INA 101(a)(15)(H)(ii)(a).
-
-H2B
-
-Temporary Non-Agricultural Worker
-
-INA 101(a)(15)(H)(ii)(b).
-
-H3
-
-Trainee or Special Education Exchange Visitor
-
-INA 101(a)(15)(H)(iii).
-
-H4
-
-Spouse or Child of Temporary Worker Classified H1B, H1B1, H1C, H2A, H2B, or H–3
-
-INA 101(a)(15)(H)(iv).
-
-I
-
-Representative of Foreign Information Media, Spouse and Child
-
-INA 101(a)(15)(I).
-
-J1
-
-Exchange Visitor
-
-INA 101(a)(15)(J).
-
-J2
-
-Spouse or Child of J1
-
-INA 101(a)(15)(J).
-
-K1
-
-Fiancé(e) of United States Citizen
-
-INA 101(a)(15)(K)(i).
-
-K2
-
-Child of Fiancé(e) of U.S. Citizen
-
-INA 101(a)(15)(K)(iii).
-
-K3
-
-Spouse of U.S. citizen awaiting availability of immigrant visa
-
-INA 101(a)(15)(K)(ii).
-
-K4
-
-Child of K3
-
-INA 101(a)(15)(K)(iii).
-
-L1
-
-Intracompany Transferee (Executive, Managerial, and Specialized Knowledge Personnel Continuing Employment)
-
-INA 101(a)(15)(L).
-
-L2
-
-Spouse or Child of L1
-
-INA 101(a)(15)(L).
-
-M1
-
-Vocational Student or Other Nonacademic Student
-
-INA 101(a)(15)(M)(i).
-
-M2
-
-Spouse or Child of M1
-
-INA 101(a)(15)(M)(ii).
-
-M3
-
-Canadian or Mexican National Commuter Student (Vocational Student or Other Nonacademic Student)
-
-INA 101(a)(15)(M)(iii).
-
-N8
-
-Parent of an Individual Classified by DHS as SK3 or SN3
-
-INA 101(a)(15)(N)(i).
-
-N9
-
-Child of N8 or Individual Classified by DHS as SK1, SK2, SK4, SN1, SN2 or SN4
-
-INA 101(a)(15)(N)(ii).
-
-NATO1
-
-Principal Permanent Representative of Member State to NATO (including any of its Subsidiary Bodies) Resident in the U.S. and Resident Members of Official Staff; Secretary General, Assistant Secretaries General, and Executive Secretary of NATO; Other Permanent NATO Officials of Similar Rank, or Immediate Family
-
-Art. 12, 5 UST 1094; Art. 20, 5 UST 1098.
-
-NATO2
-
-Other Representative of Member State to NATO (including any of its Subsidiary Bodies) including Representatives, Advisers, and Technical Experts of Delegations, or Immediate Family; Dependents of Member of a Force Entering in Accordance with the Provisions of the NATO Status-of-Forces Agreement or in Accordance with the provisions of the “Protocol on the Status of International Military Headquarters”; Members of Such a Force if Issued Visas
-
-Art. 13, 5 UST 1094; Art. 1, 4 UST 1794; Art. 3, 4 UST 1796.
-
-NATO3
-
-Official Clerical Staff Accompanying Representative of Member State to NATO (including any of its Subsidiary Bodies), or Immediate Family
-
-Art. 14, 5 UST 1096.
-
-NATO4
-
-Official of NATO (Other Than Those Classifiable as NATO1), or Immediate Family
-
-Art. 18, 5 UST 1098.
-
-NATO5
-
-Experts, Other Than NATO Officials Classifiable Under NATO4, Employed in Missions on Behalf of NATO, and their Dependents
-
-Art. 21, 5 UST 1100.
-
-NATO6
-
-Member of a Civilian Component Accompanying a Force Entering in Accordance with the Provisions of the NATO Status-of-Forces Agreement; Member of a Civilian Component Attached to or Employed by an Allied Headquarters Under the “Protocol on the Status of International Military Headquarters” Set Up Pursuant to the North Atlantic Treaty; and their Dependents
-
-Art. 1, 4 UST 1794; Art. 3, 5 UST 877.
-
-NATO7
-
-Attendant, Servant, or Personal Employee of NATO1, NATO2, NATO 3, NATO4, NATO5, and NATO6 Classes, or Immediate Family
-
-Arts. 12–20, 5 UST 1094–1098.
-
-O1
-
-Worker with Extraordinary Ability or Achievement in Sciences, Arts, Education, Business or Athletics
-
-INA 101(a)(15)(O)(i).
-
-O2
-
-Person Accompanying and Assisting in the Artistic or Athletic Performance by O1
-
-INA 101(a)(15)(O)(ii).
-
-O3
-
-Spouse or Child of O1 or O2
-
-INA 101(a)(15)(O)(iii).
-
-P1
-
-Internationally Recognized Athlete or Member of Internationally Recognized Entertainment Group
-
-INA 101(a)(15)(P)(i).
-
-P2
-
-Artist or Entertainer in a Reciprocal Exchange Program
-
-INA 101(a)(15)(P)(ii).
-
-P3
-
-Artist or Entertainer in a Culturally Unique Program
-
-INA 101(a)(15)(P)(iii).
-
-P4
-
-Spouse or Child of P1, P2, or P3
-
-INA 101(a)(15)(P)(iv).
-
-Q1
-
-Participant in an International Cultural Exchange Program
-
-INA 101(a)(15)(Q)(i).
-
-R1
-
-Member of a Religious Denomination Performing Religious Work
-
-INA 101(a)(15)(R).
-
-R2
-
-Spouse or Child of R1
-
-INA 101(a)(15)(R).
-
-S5
-
-Person Supplying Critical Information Relating to a Criminal Organization or Enterprise
-
-INA 101(a)(15)(S)(i).
-
-S6
-
-Person Supplying Critical Information Relating to Terrorism
-
-INA 101(a)(15)(S)(ii).
-
-S7
-
-Qualified Family Member of S5 or S6
-
-INA 101(a)(15)(S).
-
-T1
-
-Victim of a Severe Form of Trafficking in Persons
-
-INA 101(a)(15)(T)(i).
-
-T2
-
-Spouse of T1
-
-INA 101(a)(15)(T)(ii).
-
-T3
-
-Child of T1
-
-INA 101(a)(15)(T)(ii).
-
-T4
-
-Parent of T1 Under 21 Years of age; Or Parent of T1 (Any Age) Who Faces Present Danger of Retaliation
-
-INA 101(a)(15)(T)(ii).
-
-T5
-
-Unmarried Sibling Under 18 Years of Age of T1 Under 21 Years of Age; or Unmarried Sibling Under 18 Years of Age of a T1 (Any Age), Who Face Present Danger of Retaliation
-
-INA 101(a)(15)(T)(ii)
-
-T6
-
-Adult or Minor Child of a Derivative Beneficiary of T1 (Any Age) Who Face Present Danger of Retaliation
-
-INA 101(a)(15)(T)(ii)
-
-TN
-
-USMCA Professional
-
-INA 214(e)(1).
-
-TD
-
-Spouse or Child of TN
-
-INA 214(e)(1).
-
-U1
-
-Victim of Criminal Activity
-
-INA 101(a)(15)(U)(i).
-
-U2
-
-Spouse of U1
-
-INA 101(a)(15)(U)(ii).
-
-U3
-
-Child of U1
-
-INA 101(a)(15)(U)(ii).
-
-U4
-
-Parent of U1 Under 21 Years of Age
-
-INA 101(a)(15)(U)(ii).
-
-U5
-
-Unmarried Sibling Under Age 18 of U1 Under 21 Years of Age
-
-INA 101(a)(15)(U)(ii).
-
-V1
-
-Spouse of a Lawful Permanent Resident Awaiting Availability of Immigrant Visa
-
-INA 101(a)(15)(V)(i) or INA 101(a)(15)(V)(ii).
-
-V2
-
-Child of a Lawful Permanent Resident Awaiting Availability of Immigrant Visa
-
-INA 101(a)(15)(V)(i) or INA 101(a)(15)(V)(ii).
-
-V3
-
-Child of V1 or V2
-
-INA 101(a)(15)(V)(i) or INA 101(a)(15)(V)(ii) & INA 203(d).
-
-[Source: 22 CFR 41.12 (78 FR 68992, Nov. 18, 2013, as amended at 85 FR 38321, June 26, 2020), as amended further at 86 FR 61064, November 5, 2021, as amended further at 88 FR 45068, July 14, 2023]
-
-b. NIV Classification Summary Chart, provides a reference summary of NIV classifications, legal and statutory authorities, and FAM section for each classification.
-
-#### 9 FAM 402.1-3 Choice of Classification
-
-(CT:VISA-1318; 07-20-2021)
-
-a. Principal Purpose of Admission: An applicant desiring to come to the United States for one principal purpose, and one or more incidental purposes, must be classified in accordance with the principal purpose. For example, you must classify an applicant seeking to enter the United States as a student who desires, prior to entering an approved school, to make a tourist trip of not more than 30 days within the United States, as F-1 or M-1. Also, when a family member’s primary purpose to come to the United States is to accompany the principal, the classification of the accompanying family member is either of a derivative of the principal if the classification provides or as a B-2, if not. This is the case even if the accompanying family member decides to attend school. See 9 FAM 402.1-5(C) below.
-
-b. Choice When More Than One Classification Possible: When it appears that an applicant can properly be classified under two or more nonimmigrant classifications, you must explain to the applicant the terms and requirements of each, including documentary requirements, maximum lengths of stay which may be authorized upon admission, and any other pertinent factors. You must then base the classification of the visa on the applicant’s stated preference. See the Visa "Reciprocity Schedule.”
-
-c. No Alternative to A and G Classification: The provisions of 22 CFR 41.22(b) relating to the A and G classifications are always controlling. You must not suggest alternative classifications.
-
-#### 9 FAM 402.1-4 Classification of Spouse
-
-#### 9 FAM 402.1-4(A) Derivative Classification of Spouse Accompanying the Principal
-
-(CT:VISA-1318; 07-20-2021)
-
-In all nonimmigrant classifications except B, C, D, K, and V, the principal's spouse is entitled to derivative nonimmigrant classification. You must be satisfied that a valid marital relationship exists. If the spouse is applying in company with the principal, the determination that the principal is eligible for one of the nonimmigrant classifications is sufficient to establish that the spouse is eligible for the corresponding derivative classification.
-
-#### 9 FAM 402.1-4(B) Principal Must be Maintaining Status for Spouse to Receive Derivative Classification
-
-(CT:VISA-1318; 07-20-2021)
-
-If the spouse is seeking to follow to join a principal already in the United States, you must be satisfied that the principal is, in fact, maintaining the nonimmigrant status from which the spouse seeks derivative classification. In questionable cases, you may request verification from the Department of Homeland Security (DHS) or from the Department for holders of A, G, and NATO visas. If, while processing an application, you learn that the principal is not in fact maintaining the status claimed (for example, is not pursuing a full course of study, participating in an exchange program, or performing the specified services or undertaking the specified training), such information must be reported to the appropriate DHS district office. See 9 FAM 402.1-4(C) below concerning nonimmigrant intent.
-
-#### 9 FAM 402.1-4(C) Establishment of Nonimmigrant Status Also Required for Derivative Classification
-
-(CT:VISA-1318; 07-20-2021)
-
-A spouse applying for a visa based on a derivative classification must establish the requisite nonimmigrant intent to the same extent as the principal applicant. Thus, an applicant for a(n) F-2, J-2, H-4 (except the derivatives of an H-1), M-2, O-3, and P-4 visa must establish having a residence in a foreign country which the applicant has no intention of abandoning. If the spouse is applying for a visa in the same company with the principal, both must be evaluated collectively. Differing conclusions concerning their entitlement to nonimmigrant classification would be rare and must be based on clearly defined, objective differences in their situations. If the derivative applicant is seeking to join a principal already in the United States, a different situation may exist from that which existed at the time of the issuance of the principal's visa and could justify a determination by you that the derivative applicant does not have the requisite nonimmigrant intent.
-
-#### 9 FAM 402.1-4(D) Choice of Alternate Classification When Derivative Status is Too Limiting for Spouse
-
-(CT:VISA-1; 11-18-2015)
-
-A spouse eligible for derivative classification may also qualify for and be issued another type of visa. For instance, the spouse of an F-1 student may wish to work. Since F-2 visa holders may not work, the spouse may wish to apply for an immigrant visa (IV), temporary worker visa, or another type of visa, which allows work for pay.
-
-#### 9 FAM 402.1-4(E) Derivative Nonimmigrant Classification for Spouse of Permanent Resident Signing INA 247(b) Waiver
-
-(CT:VISA-1318; 07-20-2021)
-
-A permanent resident may accept a position or establish a business, which, if the individual were a nonimmigrant, would lead to A, E, or G classification. To retain permanent residence, the individual must sign a waiver of rights, privileges, exemptions, and immunities under INA 247(b). However, the spouse of such a person may be granted derivative A, E, or G status if the spouse is a nonimmigrant or does not wish to maintain permanent residence. As an example, a permanent resident who is a citizen of a small country might be named to the country’s permanent U.N. delegation in a non-diplomatic agent position. They could retain permanent residence by signing the waiver. The spouse may, however, be granted derivative G-1 status if the spouse does not wish to maintain permanent residence or has never had it. For instance, if the principal has married after becoming a permanent resident and the spouse does not wish to remain permanently in the United States because of illness in the family abroad, a derivative G classification would be the only way for the spouse to join the principal for visits from time to time.
-
-#### 9 FAM 402.1-4(F) Classification of Spouse Accompanying Crew Member
-
-(CT:VISA-1318; 07-20-2021)
-
-The spouse of a crewmember entering the United States as a nonimmigrant under INA 101(a)(15)(D), who is coming to the United States solely to accompany the principal, is classifiable B-2. See 9 FAM 402.2-4(A).
-
-#### 9 FAM 402.1-4(G) Classification of Party to Proxy Marriage
-
-(CT:VISA-1318; 07-20-2021)
-
-a. INA 101(a)(35) provides that the term “spouse”, “wife”, or “husband” does not include a party to a proxy marriage which has not been consummated.
-
-b. Therefore, a spouse by a proxy marriage, which has not been consummated, cannot derive a nonimmigrant classification from a spouse in the United States. In such cases, a B-2 visa may be issued to an otherwise qualified proxy spouse, provided you conclude that the individual in the United States is maintaining the appropriate nonimmigrant status and that the spouse seeks to travel to the United States to join the individual. After admission to the United States in B-2 status and consummation of the marriage, the spouse by proxy marriage can then apply to DHS for a change to the appropriate derivative nonimmigrant status.
-
-#### 9 FAM 402.1-5 Classification of Child
-
-#### 9 FAM 402.1-5(A) Derivative Classification of Child Accompanying or Following to Join the Principal
-
-(CT:VISA-1318; 07-20-2021)
-
-The provisions of 9 FAM 402.1-4(A) and (B) above are applicable to a child of a principal, provided the child is a “child” as defined in INA 101(b)(1)(A) through (E).
-
-#### 9 FAM 402.1-5(B) Adopted Children
-
-(CT:VISA-1318; 07-20-2021)
-
-a. Children adopted by American citizens who do not intend to live in the United States may visit the United States on NIVs (see 9 FAM 402.2-4(B)(4)) and, in some cases, qualify for a B-2 visa to participate in expeditious naturalization procedures (9 FAM 402.2-4(B)(7)).
-
-b. Adopted children:
-
-(1) Adopted children who meet INA 101(b)(1)(E) criteria may also qualify for nonimmigrant status as the derivative child of a principal NIV applicant. For example, the principal applicant for a nonimmigrant F visa may bring their adopted child to the United States under the nonimmigrant F-2 classification if the otherwise-qualified child was adopted before age 16 and has already spent two years in the applicant’s residence and custody.
-
-(2) Unless INA 101(b)(1)(E) requirements are met, the adopted child does not qualify as a derivative child; INA 101(b)(1)(F) criteria cannot be applied to nonimmigrant derivative cases. However, as stated in 9 FAM 402.3-4(J)(3), to qualify for derivative A or G NIV status as a member of the principal applicant’s immediate family, a legal son or daughter need not have qualified as a “child” as defined in INA 101(b)(1).
-
-c. You must carefully review NIV applications for children who have been adopted or will be adopted by U.S. citizens and who intend to live in the United States with their adoptive parents. Such children may wish to visit the United States for a short time and return to their country of residence for IV processing, thereby satisfying INA 214(b) provisions and qualifying for a B-2 visa. However, for cases where you are not satisfied that the child will return to their residence abroad, a NIV should not be issued to the child. Such an issuance would violate the law, circumvent scrutiny intended to protect the child and adoptive parents, and place the child in an untenable immigration predicament since DHS regulations generally prohibit the approval of an immigrant petition for a child who is in the United States either without documentation or in nonimmigrant status.
-
-d. In rare cases where there are significant humanitarian concerns (i.e., natural disaster, civil disorder/war, etc.), adoptive parents may seek humanitarian parole for an adoptive child who will be legally able to adjust status in the United States based on an immigrant classification (see 9 FAM 202.3-3).
-
-e. You should also recognize that you may also very occasionally encounter cases of adopted children who are not eligible for any immigrant or NIV classification, usually due to their advanced age or the circumstances of the adoption.
-
-#### 9 FAM 402.1-5(C) Classification of Children Who Will also be Attending School
-
-(CT:VISA-1318; 07-20-2021)
-
-A child entitled to derivative nonimmigrant classification from the principal is not required to qualify under INA 101(a)(15)(F) as a nonimmigrant student, even though the child will attend school in the United States while accompanying the principal.
-
-#### 9 FAM 402.1-6 Issuance of Nonimmigrant Visas (NIV) to Spouses and/or Children When Principal is in Status but Has No Visa
-
-(CT:VISA-1665; 12-08-2022)
-
-Derivative beneficiaries are entitled to apply for visas to follow and/or join principals who are maintaining status in the United States, even when the principal was never issued a visa in the classification being sought by the dependent. Take, for instance, a world-class soccer player, who changes their status from F-1 to O-1. The spouse and/or children are entitled to apply for nonimmigrant O-3 visas. Typical documentation for establishing entitlement to visas in such an instance might include marriage and birth certificates for the spouse and dependent(s), a copy of the principal beneficiary's approval notice, and any Form I-797, Notice of Action notices relating to the dependents' own change of status filings. Another example would be a foreign national who entered the United States on a B-1 visa and subsequently changed status to F-1. The spouse and/or child of the F-1 would be entitled to seek F-2 visas. In such cases, the dependent would need to present a properly endorsed Form I-20, Certificate of Eligibility for Nonimmigrant (F-1) Student Status - for Academic and Language Students, as evidence that the principal is enrolled, or will be enrolled within 60 days, in a full course of study or is in approved practical training.
-
----
-
-## 402.2 TOURISTS AND BUSINESS VISITORS AND MEXICAN BORDER CROSSING CARDS - B VISAS AND BCCS [REDACTED]
+## 402.2 (U) TOURISTS AND BUSINESS VISITORS AND MEXICAN BORDER CROSSING CARDS &#8211; B VISAS AND BCCS
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM040202.html*
 
@@ -1523,7 +879,7 @@ e. (U) Unless they are being destroyed at post in accordance with paragraph b ab
 
 ---
 
-## 402.3 OFFICIALS AND EMPLOYEES OF FOREIGN GOVERNMENTS AND INTERNATIONAL ORGANIZATIONS - A, C-2, C-3, G, NATO VISAS, AND DIPLOMATIC TYPE AND OFFICIAL TYPE VISAS [REDACTED]
+## 402.3 (U) OFFICIALS AND EMPLOYEES OF FOREIGN GOVERNMENTS AND INTERNATIONAL ORGANIZATIONS &#8211; A, C-2, C-3, G, NATO VISAS, AND DIPLOMATIC TYPE AND OFFICIAL TYPE VISAS
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM040203.html*
 
@@ -1531,7 +887,7 @@ e. (U) Unless they are being destroyed at post in accordance with paragraph b ab
 
 (U) Officials and Employees of Foreign Governments and International Organizations – A, C-2, C-3, G, NATO Visas, and diplomatic type and official type visas
 
-(CT:VISA-2189; 02-12-2026) (Office of Origin: CA/VO)
+(CT:VISA-2196; 07-10-2026) (Office of Origin: CA/VO)
 
 #### 9 FAM 402.3-1 (U) Authorities
 
@@ -1577,9 +933,9 @@ e. (U) Further Additional Protocol to the PfP SOFA ("PfP SOFA 2").
 
 #### 9 FAM 402.3-2(A) (U) Foreign Government Officials; A Visas
 
-(CT:VISA-2070; 09-17-2024)
+(CT:VISA-2195; 07-08-2026)
 
-(U) Diplomats and other foreign government officials traveling to the United States to engage solely in official duties or activities on behalf of their national government must obtain A-1 or A-2 visas before entering the United States; they cannot travel using visitor visas or under the Visa Waiver Program (VWP). With certain exceptions, such as the Head of State or Head of Government (and their immediate family) -- who qualify for an A-1 visa regardless of the purpose of travel -- the applicant's position within their country’s government and purpose of travel determine whether they qualify for an A-1 or A-2 visa. Foreign military (armed service personnel and civilians) from non-NATO member countries may also be classifiable A-2. See 9 FAM 402.3-5 below for details.
+(U) Diplomats and other foreign government officials traveling to the United States to engage solely in official duties or activities on behalf of their national government must obtain A-1 or A-2 visas before entering the United States; they cannot travel using visitor visas or under the Visa Waiver Program (VWP). With certain exceptions, such as the Head of State or Head of Government (and their immediate family) -- who qualify for an A-1 visa regardless of the purpose of travel -- the applicant's position within their country’s government and purpose of travel determine whether he or she qualifies for an A-1 or A-2 visa. Foreign military (armed service personnel and civilians) from non-NATO member countries may also be classifiable A-2. See 9 FAM 402.3-5 below for details.
 
 #### 9 FAM 402.3-2(B) (U) Officials in Transit; C Visas
 
@@ -1711,13 +1067,13 @@ f. UNAVAILABLE.
 
 #### 9 FAM 402.3-4(C) (U) Issuing Visas Only Upon Appropriate Request and In Appropriate Travel Document
 
-(CT:VISA-2070; 09-17-2024)
+(CT:VISA-2195; 07-08-2026)
 
 a. (U) Written Requests:
 
-(1) (U) With limited exceptions (see paragraph d. and e. below), you may issue a visa in the A, C-2, C-3, G, or NATO categories only upon receipt of a note from the appropriate foreign office, mission, international organization, or NATO authority. Scan the note into the application record in the NIV system.
+(1) (U) With limited exceptions (see paragraph d. and e. below), you may issue a visa in the A, C-2, C-3, G, or NATO categories only upon receipt of a note from the appropriate foreign office, mission, international organization, or NATO authority. Scan the note into the application record in the NIV system;
 
-(2) (U) You must receive requests for World Bank officers and employees via efax from World Bank Headquarters (HRVisa@worldbank.org) before issuing visas.
+(2) (U) You must receive requests for World Bank officers and employees via efax from World Bank Headquarters (HRVisa@worldbank.org) before issuing visas; and
 
 (3) (U) All officers and employees of the United Nations require a cable/note from the United Nations Transportation office, except that a designated international organization listed in 9 FAM 402.3-7(M), other than the United Nations itself, may provide its own request. See 9 FAM 402.3-7(D)(3) and 9 FAM 402.3-7(D)(5) below. The United Nations' Organizational Chart (publicly available online) is also a useful reference in determining which offices are considered part of the United Nations.
 
@@ -1745,29 +1101,29 @@ d. (U) In emergency situations, you may issue a visa upon the oral request of a 
 
 e. (U) An application for an A visa should not be accepted for an applicant who is not a resident of the consular district without the requisite diplomatic note unless the applicant is a current head of state or head of government whose eligibility for A-1 status is not in question.
 
-f. (U) Travel Documents: An A, C-2, C-3, G, or NATO visa must only be placed in a travel document that meets the definition of a “passport” as defined in INA 101(a)(30), that is a travel document issued by a competent authority showing the bearer’s origin, identity and nationality if any, which is valid for admission of the bearer into a foreign country. In addition, the following three travel documents have been designated by the Secretary of State to be the "equivalent of a diplomatic passport".
+f. (U) Travel Documents: An A, C-2, C-3, G, or NATO visa must only be placed in a travel document that meets the definition of a “passport” as defined in INA 101(a)(30), that is a travel document issued by a competent authority showing the bearer’s origin, identity and nationality if any, which is valid for admission of the bearer into a foreign country. In addition, the following three travel documents have been designated by the Secretary of State to be the "equivalent of a diplomatic passport":
 
-(1) (U) European Union Laissez-Passer (EULP): The EULP is a bound booklet in passport format. The cover is dark blue in color and bears the gold embossed seal of the European Union (EU). Only an A-1, A-2, or G-3 visa may be placed in an EULP. The EULP has been designated by the Secretary of State as equivalent to a diplomatic passport, therefore the A-1, A-2, and G-3 visas issued in the EULP may be issued as diplomatic type visas. Before issuance of a visa in the EULP, you must receive written confirmation from the appropriate EU office indicating that the applicant is traveling on official EU business. Visa validity for the visa issued in a EULP should correspond with the reciprocity schedule of the applicant’s country of nationality in which case both the EULP and national passport should be presented with the visa application. The visa validity should not exceed the validity of the EULP. See also 9 FAM 403.9-3(A)(3).
+(1) (U) European Union Laissez-Passer (EULP): The EULP is a bound booklet in passport format. The cover is dark blue in color and bears the gold embossed seal of the European Union (EU). Only an A-1, A-2, or G-3 visa may be placed in an EULP. The EULP has been designated by the Secretary of State as equivalent to a diplomatic passport, therefore the A-1, A-2, and G-3 visas issued in the EULP may be issued as diplomatic type visas. Before issuance of a visa in the EULP, you must receive written confirmation from the appropriate EU office indicating that the applicant is traveling on official EU business. Visa validity for the visa issued in a EULP should correspond with the reciprocity schedule of the applicant’s country of nationality in which case both the EULP and national passport should be presented with the visa application. The visa validity should not exceed the validity of the EULP. See also 9 FAM 403.9-3(A)(3);
 
-(2) (U) United Nations Laissez-Passer (UNLP): The UNLP is a bound booklet in passport format. The cover bears the gold embossed seal of the United Nations, and is either red or light blue in color, depending upon the rank of the recipient. The red cover UNLP has been designated by the Secretary of State as “equivalent to a diplomatic passport” and should be treated as a diplomatic passport. The blue UNLP has not been designated as “equivalent to a diplomatic passport” but may still be used as a regular passport. Applicants presenting a red cover UNLP and falling within one of the categories listed in 9 FAM 402.3-10(C)(1) paragraph (f) below may be issued a diplomatic type G-4 visa. See 9 FAM 402.3-7(D)(6) for further guidance on issuing G-4 visas in a UNLP.
+(2) (U) United Nations Laissez-Passer (UNLP): The UNLP is a bound booklet in passport format. The cover bears the gold embossed seal of the United Nations, and is either red or light blue in color, depending upon the rank of the recipient. The red cover UNLP has been designated by the Secretary of State as “equivalent to a diplomatic passport” and should be treated as a diplomatic passport. The blue UNLP has not been designated as “equivalent to a diplomatic passport” but may still be used as a regular passport. Applicants presenting a red cover UNLP and falling within one of the categories listed in 9 FAM 402.3-10(C)(1) paragraph (f) below may be issued a diplomatic type G-4 visa. See 9 FAM 402.3-7(D)(6) for further guidance on issuing G-4 visas in a UNLP;
 
-(3) (U) The Palestinian Authority (PA VIP) passport is a red bound booklet in passport format typically issued to Palestinian political, economic, religious and security high leaders, including officials and representatives of the Palestinian Authority (PA) and officials of the Palestine Liberation Organization (PLO). Individuals may hold both PA and PLO roles. The PA VIP passport has been designated by the Secretary of State as “equivalent to a diplomatic passport.” PA VIP passport holders traveling on behalf of the PA or PLO for official PA or PLO business presenting an official note from the appropriate office within the PA or PLO may be issued diplomatic type B-1 visas for their official travel. The official note should list the applicant’s name and date of birth, position and title, place of assignment or visit, purpose of travel, brief description of duties, travel date, anticipated length of stay or tour of duty in the United States, and the names, relationships, and dates of birth of any dependents who will be accompanying or joining the principal applicant.
+(3) (U) The Palestinian Authority (PA VIP) passport is a red bound booklet in passport format typically issued to Palestinian political, economic, religious and security high leaders, including officials and representatives of the Palestinian Authority (PA) and officials of the Palestine Liberation Organization (PLO). Individuals may hold both PA and PLO roles. The PA VIP passport has been designated by the Secretary of State as “equivalent to a diplomatic passport.” PA VIP passport holders traveling on behalf of the PA or PLO for official PA or PLO business presenting an official note from the appropriate office within the PA or PLO may be issued diplomatic type B-1 visas for their official travel. The official note should list the applicant’s name and date of birth, position and title, place of assignment or visit, purpose of travel, brief description of duties, travel date, anticipated length of stay or tour of duty in the United States, and the names, relationships, and dates of birth of any dependents who will be accompanying or joining the principal applicant; and
 
 (4) (U) Travel documents issued by international organizations (other than the EU, the United Nations, or PA VIP passport as listed above) do not meet the definition of a “passport” as defined in INA 101(a)(30). Therefore, visas must not be placed in these travel documents. Such travel documents include, but are not limited to, the travel documents issued by the Organization of American States (OAS) (see 9 FAM 402.3-7(E)(2)), the World Bank, and INTERPOL. See also 9 FAM 403.9-3(A)(2).
 
 #### 9 FAM 402.3-4(D) (U) Confirmation of Official Position and Purpose of Travel; Questionable Applications
 
-(CT:VISA-2070; 09-17-2024)
+(CT:VISA-2195; 07-08-2026)
 
-(U) If a foreign mission, or an individual attached to such a mission, has presented a diplomatic note which fraudulently portrays an applicant qualifying for A or G visa classification, you may confirm their official position and the reason for travel with the appropriate office, such as the Ministry of Foreign Affairs. You may also call the applicant in for an interview. This should be done in situations where fraud concerns warrant a delay in processing. If you have any questions, contact CA/VO/DO/DL and L/CA.
+(U) If a foreign mission, or an individual attached to such a mission, has presented a diplomatic note which fraudulently portrays an applicant qualifying for A or G visa classification, you may confirm his or her official position and the reason for travel with the appropriate office, such as the Ministry of Foreign Affairs. You may also call the applicant in for an interview. This should be done in situations where fraud concerns warrant a delay in processing. If you have any questions, contact CA/VO/DO/DL and L/CA.
 
 #### 9 FAM 402.3-4(E) (U) Waiver of Personal Appearance/Interviews
 
-(CT:VISA-2143; 03-26-2025)
+(CT:VISA-2195; 07-08-2026)
 
 a. (U) Under the provisions of 22 CFR 41.102(b)(1) and (2), you are authorized to waive personal appearances/interviews for A-1, A-2, C-2, C-3, G-1 through G-4, and NATO-1 through NATO-6 applicants, as well as applicants for diplomatic type or, in certain cases, official type visas. An applicant may qualify for a diplomatic type or official type visa even if not classifiable as A, C-2, C-3, G, or NATO. See 9 FAM 402.3-10 below regarding visa type. Pursuant to 22 CFR 41.103(a)(3) even if a personal appearance of a visa applicant is waived, the filing of an application is not waived.
 
-b. (U) Normally you should waive the personal interview requirement for bona fide A-1, A-2, C-2, C-3 (except domestic workers), G-1 through G-4, and NATO-1 through NATO-6 visa applicants who are citizens of, or on assignment to, the receiving state where they applied for a visa. However, you may wish to interview an individual if a review of the application and supporting documentation raises questions concerning the applicant’s eligibility for the visa classification, including cases where it is not clear whether an A-2 or G-1 applicant is a government employee or a domestic worker classifiable A-3 or G-5 is a personal or government employee (see 9 FAM 402.3-5(D)(1) paragraph c below). You may also wish to interview non-resident visa applicants, particularly those who could have applied for a visa in their home country and who do not have a clear reason for seeking their visa elsewhere. As a reminder, in accordance with 9 FAM 403.2-4(C), neither residence nor physical presence is required for diplomatic type applications for A-1, A-2, C-2, C-3 (except domestic workers), G-1 through G-4, and NATO-1 through NATO-6 classifications, but you have discretion to request an interview for any such applicants, in accordance with guidance at 9 FAM 403.2-4(C).
+b. (U) Normally you should waive the personal interview requirement for a bona fide A-1, A-2, C-2, C-3 (except domestic workers), G-1 through G-4, and NATO-1 through NATO-6 visa applicant who is a citizens of, or on assignment to, the receiving state where he or she applied for a visa. However, you may wish to interview an individual if a review of the application and supporting documentation raises questions concerning the applicant’s eligibility for the visa classification, including cases where it is not clear whether an A-2 or G-1 applicant is a government employee or a domestic worker classifiable A-3 or G-5 is a personal or government employee (see 9 FAM 402.3-5(D)(1) paragraph c below). You may also wish to interview a non-resident visa applicant, particularly if he or she could have applied for a visa in his or her home country and he or she does not have a clear reason for seeking the visa elsewhere. As a reminder, in accordance with 9 FAM 403.2-4(C), neither residence nor physical presence is required for diplomatic type applications for A-1, A-2, C-2, C-3 (except domestic workers), G-1 through G-4, and NATO-1 through NATO-6 classifications, but you have discretion to request an interview for any such applicants, in accordance with guidance at 9 FAM 403.2-4(C).
 
 c. (U) Waiver of personal appearance does not automatically include waiver of fingerprints; these are two separate requirements. A-1, A-2, C-3 (except domestic workers), G-1, G-2, G-3, G-4, and NATO-1 through NATO-6 visa applicants are exempt from fingerprint requirements. Qualification for a diplomatic type or official type visa (of any other NIV classification) does not provide waiver or exemption from fingerprinting requirements. See 9 FAM 303.7-4(B) for additional information regarding fingerprint waiver or exemption.
 
@@ -1781,11 +1137,11 @@ b. (U) Reciprocity Fees: Except in limited cases, reciprocity fees are charged b
 
 #### 9 FAM 402.3-4(G) (U) Visa Validity - Full Validity vs. Limited Validity
 
-(CT:VISA-2070; 09-17-2024)
+(CT:VISA-2195; 07-08-2026)
 
 a. (U) General Guidance: General guidance relating to visa validity can be found in 9 FAM 403.9-4(B). Follow the general guidance except as provided in this section for certain A, C, G, or NATO visa applicants.
 
-b. (U) Principal Applicants: Principal applicants who qualify for A, C-2, C-3, G, or NATO visas should be issued the full validity allowed by reciprocity. In some instances, however, due to fraud concerns, prior abuse of A or G visas, and/or the purpose of travel, a limited visa may be justified. For example, a government employee with limited prior travel who will visit the United States on a one-time basis for a short period does not necessarily require a multi-year visa to conduct their official duties.
+b. (U) Principal Applicants: Principal applicants who qualify for A, C-2, C-3, G, or NATO visas should be issued the full validity allowed by reciprocity. In some instances, however, due to fraud concerns, prior abuse of A or G visas, and/or the purpose of travel, a limited visa may be justified. For example, a government employee with limited prior travel who will visit the United States on a one-time basis for a short period does not necessarily require a multi-year visa to conduct his or her official duties.
 
 c. (U) Immediate Family: The validity of an A, C-3, G, or NATO visa issued to an immediate family member of the principal applicant should not exceed the validity of the principal applicant's visa, unless the family member is independently classifiable as a principal applicant entitled to A, C-3, G, or NATO visa classification.
 
@@ -1793,13 +1149,13 @@ d. (U) A-3, G-5, and NATO-7: See 9 FAM 402.3-9(B)(7) below regarding visa validi
 
 #### 9 FAM 402.3-4(H) (U) Visa Annotations
 
-(CT:VISA-2070; 09-17-2024)
+(CT:VISA-2195; 07-08-2026)
 
 (U) Annotate A, C-2, C-3, G, and NATO visas. Annotations for each visa classification should follow the guidance provided below. Additional annotations may also be needed (see paragraph (14) below).
 
 (1) (U) Foreign Government Officials Assigned to a Mission in the United States for 90 Days or More:
 
-(a) (U) Annotate the visa of a principal applicant to reflect their place of employment. For example:
+(a) (U) Annotate the visa of a principal applicant to reflect his or her place of employment. For example:
 
 EMBASSY OF Z WASHINGTON, DC
 
@@ -1813,7 +1169,7 @@ PRINCIPAL APPLICANT: JOHN DOE, EMBASSY OF Z WASHINGTON, DC
 
 (3) (U) International Organization Officers and Employees (Whether Assigned to the IO in the United States or Traveling Temporarily for IO Related Activities):
 
-(a) (U) Annotate the visa of a principal applicant to reflect their place of employment and/or purpose of travel. For example:
+(a) (U) Annotate the visa of a principal applicant to reflect his or her place of employment and/or purpose of travel. For example:
 
 NAME OF DESIGNATED IO NEW YORK, NY
 
@@ -1897,7 +1253,7 @@ VALID FOR IMMEDIATE AND CONTINUOUS TRANSIT ONLY
 
 (13) (U) NATO-1 - NATO-6 Visas: Annotate NATO-1 - NATO-6 visas as follows:
 
-(a) (U) Annotate the visa of a principal applicant to reflect their place of employment or assignment.
+(a) (U) Annotate the visa of a principal applicant to reflect his or her place of employment or assignment.
 
 (b) (U) Annotate the visa of an immediate family member or dependent of a NATO principal to reflect the principal's name and place of employment or assignment.
 
@@ -1907,7 +1263,15 @@ VALID FOR IMMEDIATE AND CONTINUOUS TRANSIT ONLY
 
 #### 9 FAM 402.3-4(I)(1) UNAVAILABLE.
 
+(CT:VISA-2195; 07-08-2026)
+
+UNAVAILABLE.
+
 #### 9 FAM 402.3-4(I)(2) UNAVAILABLE.
+
+(CT:VISA-2070; 09-17-2024)
+
+UNAVAILABLE.
 
 #### 9 FAM 402.3-4(I)(3) (U) Domestic Renewal of A, G, and NATO Visas
 
@@ -1929,11 +1293,11 @@ d. (U) G nonimmigrants (except G-5) who are part of the United Nations (UN) comm
 
 #### 9 FAM 402.3-4(I)(4) (U) Change of Status to A or G in the United States
 
-(CT:VISA-2144; 04-10-2025)
+(CT:VISA-2195; 07-08-2026)
 
-a. (U) An applicant in the United States in a nonimmigrant status other than A or G who accepts employment with a foreign mission or an international organization (IO), or who is in the United States in A or G status and changes employment from one to another such that they require a different visa classification, must first obtain a change of status to the correct A or G nonimmigrant status before commencing their employment with that foreign mission or IO. Applicants from the Embassy and Consulate communities who are requesting a change of status to A or G nonimmigrant status should submit Form I-566, Interagency Record of Request -- A, G or NATO Dependent Employment Authorization or Change/Adjustment to/from A, G or NATO Status, to the Office of Foreign Missions (OFM) (OFM-FMS@state.gov). For Ambassadors and DCMs, submit the I-566 forms to the Office of the Chief of Protocol for endorsement (DiplomaticAffairs@state.gov). Upon receipt of a favorably endorsed Form I-566 from OFM, the diplomatic mission or IO should then submit a completed change of status application package to CA/VO/DO/DL, who will coordinate with USCIS. Foreign missions and IOs may contact CA/VO/DO/DL at (202) 485-7681, Monday through Friday (excluding holidays), between the hours of 2:00 p.m. to 4:00 p.m. (Eastern Time), for information on required documentation. Information on the process can also be found online at travel.state.gov.
+a. (U) An applicant in the United States in a nonimmigrant status other than A or G who accepts employment with a foreign mission or an international organization (IO), or who is in the United States in A or G status and changes employment from one to another such that he or she requires a different visa classification, must first obtain a change of status to the correct A or G nonimmigrant status before commencing employment with that foreign mission or IO. Applicants from the Embassy and Consulate communities who are requesting a change of status to A or G nonimmigrant status should submit Form I-566, Interagency Record of Request -- A, G or NATO Dependent Employment Authorization or Change/Adjustment to/from A, G or NATO Status, to the Office of Foreign Missions (OFM) (OFM-FMS@state.gov). For Ambassadors and DCMs, submit the I-566 forms to the Office of the Chief of Protocol for endorsement (DiplomaticAffairs@state.gov). Upon receipt of a favorably endorsed Form I-566 from OFM, the diplomatic mission or IO should then submit a completed change of status application package to CA/VO/DO/DL, who will coordinate with USCIS. Foreign missions and IOs may contact CA/VO/DO/DL at (202) 485-7681, Monday through Friday (excluding holidays), between the hours of 2:00 p.m. to 4:00 p.m. (Eastern Time), for information on required documentation. Information on the process can also be found online at travel.state.gov.
 
-b. (U) For applicants that are part of the UN community, USUN (USUNAccreditations@state.gov) will coordinate all steps of the change of status process for individuals seeking to change into G nonimmigrant status to serve in the UN community. In such cases, once the applicant receives a USCIS I-797 Notice of Action approval notice of the change of status, applicants may apply for a visa via CA/VO/DO/DL (DiplomaticVisas@state.gov).
+b. (U) For applicants that are part of the UN community, USUN (USUNAccreditations@state.gov) will coordinate all steps of the change of status process for individuals seeking to change into G nonimmigrant status to serve in the UN community. In such cases, once the applicant receives a USCIS I-797 Notice of Action approval notice of the change of status, he or she may apply for a visa via CA/VO/DO/DL (DiplomaticVisas@state.gov).
 
 #### 9 FAM 402.3-4(I)(5) (U) A-3 and G-5 Renewals
 
@@ -1965,7 +1329,7 @@ c. UNAVAILABLE.
 
 #### 9 FAM 402.3-4(J)(1) (U) Immediate Family Members Also Classifiable A or G
 
-(CT:VISA-2144; 04-10-2025)
+(CT:VISA-2195; 07-08-2026)
 
 a. (U) A Visa Classification Trumps Other NIV Classes: In accordance with 22 CFR 41.22(b), an applicant who is entitled to classification under INA 101(a)(15)(A) must be issued an A visa, even if eligible for another nonimmigrant classification and must enter the United States in that status. Therefore, immediate family members of the principal applicant must also receive A visas, if eligible, unless the family member is independently classifiable as a principal applicant under INA 101(a)(15)(G) (e.g., tandem couples).
 
@@ -1985,7 +1349,7 @@ c. (U) NATO Immediate Family Members/Dependents: Some NATO categories include "i
 
 (e) (U) NATO-7.
 
-(2) (U) The following NATO visa classes include "dependents" and therefore, the below guidance related to "immediate family" does not apply:
+(2) (U) The following NATO visa classes include "dependents" and therefore, the guidance below related to "immediate family" does not apply:
 
 (a) (U) NATO-2 (Limited to the following principals: Members of a Force Entering in Accordance with the Provisions of the NATO Status of Forces Agreement or in Accordance with the provisions of the “Protocol on the Status of International Military Headquarters”);
 
@@ -2001,7 +1365,7 @@ c. (U) NATO Immediate Family Members/Dependents: Some NATO categories include "i
 
 #### 9 FAM 402.3-4(J)(3) (U) Category 2: Unmarried Sons and Daughters
 
-(CT:VISA-2070; 09-17-2024)
+(CT:VISA-2195; 07-08-2026)
 
 a. (U) The term “immediate family” includes unmarried legal sons and daughters of the principal applicant, who are not members of some other household and who will reside regularly in the household of the principal applicant, if such unmarried sons and daughters are:
 
@@ -2011,11 +1375,11 @@ a. (U) The term “immediate family” includes unmarried legal sons and daughte
 
 b. (U) Such legal sons and daughters need not previously have qualified as a “child” as defined in INA 101(b)(1). For example: children who are subject to a full and final adoption by the principal applicant are immediate family members and do not need to meet the two-year requirement of INA 101(b)(1)(E), the orphan definition of INA 101(b)(1)(F) or INA 101(b)(1)(G).
 
-c. (U) If a son or daughter does not qualify under this section, they may still qualify as immediate family under "Other Members of Household" below.
+c. (U) If a son or daughter does not qualify under this section, he or she may still qualify as immediate family under "Other Members of Household" below.
 
 #### 9 FAM 402.3-4(J)(4) (U) Category 3: Other Members of the Principal Applicant’s Household
 
-(CT:VISA-2070; 09-17-2024)
+(CT:VISA-2195; 07-08-2026)
 
 a. (U) The term "immediate family" may also include any other applicant who:
 
@@ -2023,9 +1387,9 @@ a. (U) The term "immediate family" may also include any other applicant who:
 
 (2) (U) is not a member of some other household; and
 
-(3) (U) is recognized as an immediate family member of the principal applicant by the sending government or designated International Organization (IO) as demonstrated by eligibility for rights and benefits, such as the issuance of a diplomatic or official passport or other similar documentation, or travel or other allowances. Inclusion in a diplomatic note is not sufficient to satisfy this requirement. There must be some further evidence showing that the sending government or designated IO recognizes the applicant as an immediate family member. Some examples may typically include participation in a government or international organization-sponsored healthcare plan, a housing benefit, evacuation benefit. If you have questions about whether a member of household meets the criteria, you can email diplomaticvisas@state.gov.
+(3) (U) is recognized as an immediate family member of the principal applicant by the sending government or designated International Organization (IO) as demonstrated by eligibility for rights and benefits, such as the issuance of a diplomatic or official passport or other similar documentation, or travel or other allowances. Inclusion in a diplomatic note is not sufficient to satisfy this requirement. There must be some further evidence showing that the sending government or designated IO recognizes the applicant as an immediate family member. Some examples may typically include participation in a government or international organization-sponsored healthcare plan, a housing benefit, and evacuation benefit. If you have questions about whether a member of household meets the criteria, you can email diplomaticvisas@state.gov.
 
-b. (U) Applicants who may qualify as immediate family under this category are limited to applicant relatives related by blood, marriage, or adoption to the principal applicant or their spouse (see category 1 above); same-sex domestic partners in limited circumstances (see paragraph c below); and applicant relatives related by blood, marriage, or adoption to the qualifying same-sex domestic partner. The term "domestic partner" under this section means a same-sex domestic partner.
+b. (U) Applicants who may qualify as immediate family under this category are limited to applicant relatives related by blood, marriage, or adoption to the principal applicant or the principal applicant’s spouse (see category 1 above); same-sex domestic partners in limited circumstances (see paragraph c below); and applicant relatives related by blood, marriage, or adoption to the qualifying same-sex domestic partner. The term "domestic partner" under this section means a same-sex domestic partner.
 
 c. (U) Same-Sex Domestic Partners: In limited cases, a same-sex domestic partner (other than a same-sex spouse) and a relative of the same-sex domestic partner (who is related to the same-sex domestic partner by blood, marriage, or adoption) may qualify as immediate family subject to the following requirements:
 
@@ -2049,27 +1413,27 @@ f. (U) Notification to the Department: You do not need to seek Departmental auth
 
 #### 9 FAM 402.3-4(J)(6) (U) Applicants Who Are Members of Some Other Household
 
-(CT:VISA-2070; 09-17-2024)
+(CT:VISA-2195; 07-08-2026)
 
 a. (U) An applicant who has been a member of a household other than the household of the principal applicant would not normally qualify as "immediate family" as that term is defined in 22 CFR 41.21(a)(3), regardless of other circumstances. For example, a nephew of college age who has resided in the household of the principal applicant's sibling would not qualify as immediate family of the principal applicant simply to join the principal applicant's household with the intention of attending college in the United States. F-1 classification under sponsorship of the principal applicant might be appropriate in such a situation.
 
-b. (U) However, the fact that an applicant has been, even recently, a member of some other household does not preclude a finding that, during the visa application, the applicant is a member of the household of the principal applicant. For example, a recently widowed, divorced, or aging parent may have closed a former household with the intention of becoming part of the principal applicant's household. This could also occur because, due to advanced age or infirmity, the parent has experienced significant difficulty in maintaining their own household. The test in adjudicating these cases is whether the applicant, for reasons of age, health, or change in circumstances, has a compelling reason to join the household of the principal applicant rather than maintain or reestablish an independent household.
+b. (U) However, the fact that an applicant has been, even recently, a member of some other household does not preclude a finding that, during the visa application, the applicant is a member of the household of the principal applicant. For example, a recently widowed, divorced, or aging parent may have closed a former household with the intention of becoming part of the principal applicant's household. This could also occur because, due to advanced age or infirmity, the parent has experienced significant difficulty in maintaining his or her own household. The test in adjudicating these cases is whether the applicant, for reasons of age, health, or change in circumstances, has a compelling reason to join the household of the principal applicant rather than maintain or reestablish an independent household.
 
 c. (U) If you are satisfied that the applicant is currently a member of the principal applicant's household, you do not need to submit an AO to the Department but should document your findings in the case record.
 
 #### 9 FAM 402.3-4(J)(7) (U) Immediate Family of Foreign Official Who Has Requested Status of Lawful Permanent Resident
 
-(CT:VISA-2070; 09-17-2024)
+(CT:VISA-2195; 07-08-2026)
 
-a. (U) An applicant who is a member of the immediate family of a principal applicant classifiable as A-2, or G-1 through G-4 (other than diplomatic agents), may receive that classification even when the principal has requested permission to obtain or retain the status of permanent resident under INA 247(b). The principal must have filed Form I-508 with USCIS pertaining to the waiver of their rights, privileges, exemptions, and immunities if their permanent resident status is obtained or retained.
+a. (U) An applicant who is a member of the immediate family of a principal applicant classifiable as A-2, or G-1 through G-4 (other than diplomatic agents), may receive that classification even when the principal has requested permission to obtain or retain the status of permanent resident under INA 247(b). The principal must have filed Form I-508 with USCIS pertaining to the waiver of his or her rights, privileges, exemptions, and immunities if permanent resident status is obtained or retained.
 
 b. (U) An LPR cannot serve as a diplomatic agent or as a consular officer in the United States. Contact L/CA for any questions regarding immediate family members of an LPR seeking an A-1 or G visa (other than a G-4 visa).
 
 #### 9 FAM 402.3-4(J)(8) (U) Individuals Who Do Not Qualify as Immediate Family
 
-(CT:VISA-1626; 09-08-2022)
+(CT:VISA-2195; 07-08-2026)
 
-(U) Individuals who do not qualify as immediate family, as described above, may otherwise potentially qualify for a B-2 visa (see 9 FAM 402.2-4(B)(5)) or some other NIV based on their purpose of travel.
+(U) Individuals who do not qualify as immediate family, as described above, may otherwise potentially qualify for B-2 visas (see 9 FAM 402.2-4(B)(5)) or some other NIV based on the purpose of travel).
 
 #### 9 FAM 402.3-5 (U) Foreign Government Officials – A Visas
 
@@ -2097,19 +1461,19 @@ b. (U) An LPR cannot serve as a diplomatic agent or as a consular officer in the
 
 #### 9 FAM 402.3-5(B)(2) (U) A Visa Classification vs. Diplomatic Type Visas
 
-(CT:VISA-1944; 03-07-2024)
+(CT:VISA-2195; 07-08-2026)
 
-a. (U) As described in 9 FAM 402.3-10(B) below, A visa classification should not be confused with the issuance of “diplomatic” type visas; visa classification is distinct from visa type (regular, official, or diplomatic). Heads of state or heads of government (and their immediate family members) are always accorded A-1 visa classification regardless of their purpose of travel. Otherwise, visa classification is determined by the purpose of travel and the intended official duties, and not by the official’s title, rank, or type of passport (diplomatic, official, or regular) they are carrying. However, the type of passport is relevant for issuance of a diplomatic type visa as 22 CFR 41.26 requires the applicant possess a diplomatic passport or the equivalent of a diplomatic passport to qualify for a diplomatic type visa (regardless of visa classification). The definition of “equivalent of a diplomatic passport” is defined at 22 CFR 41.26(a)(3) as a passport issued by a competent authority that does not issue diplomatic passports (e.g., an entity other than a foreign government authorized to issue travel documents to indicate the holder’s status as an official, officer, or employee of the issuing entity) and as designated by the Secretary of State (22 CFR 41.26(a)(3)). The United Nations Laissez-Passer (UNLP) and European Union Laissez-Passer (EULP) and Palestinian Authority VIP (PA VIP) passport have been designated as the “equivalent of a diplomatic passport” by the Secretary of State. See 9 FAM 402.3-4(C) for more information.
+a. (U) As described in 9 FAM 402.3-10(B) below, A visa classification should not be confused with the issuance of “diplomatic” type visas; visa classification is distinct from visa type (regular, official, or diplomatic). Heads of state or heads of government (and their immediate family members) are always accorded A-1 visa classification regardless of their purpose of travel. Otherwise, visa classification is determined by the purpose of travel and the intended official duties, and not by the official’s title, rank, or type of passport (diplomatic, official, or regular) he or she is carrying. However, the type of passport is relevant for issuance of a diplomatic type visa as 22 CFR 41.26 requires the applicant possess a diplomatic passport or the equivalent of a diplomatic passport to qualify for a diplomatic type visa (regardless of visa classification). The definition of “equivalent of a diplomatic passport” is defined at 22 CFR 41.26(a)(3) as a passport issued by a competent authority that does not issue diplomatic passports (e.g., an entity other than a foreign government authorized to issue travel documents to indicate the holder’s status as an official, officer, or employee of the issuing entity) and as designated by the Secretary of State (22 CFR 41.26(a)(3)). The United Nations Laissez-Passer (UNLP) and European Union Laissez-Passer (EULP) and Palestinian Authority VIP (PA VIP) passport have been designated as the “equivalent of a diplomatic passport” by the Secretary of State. See 9 FAM 402.3-4(C) for more information.
 
 b. (U) Foreign government officials coming to the United States on official business on behalf of their government, whether on permanent assignment or temporary duty (TDY) of less than 90 days, are classifiable as A-1 or A-2, as are their immediate family members. Foreign government officials coming to perform non-governmental functions of a commercial or competitive nature do not qualify for A-1 or A-2 visas, but may fall into the B, E, or L categories, and may be issued diplomatic type visas in those categories if qualified.
 
-c. (U) National, Not Local Level: A-1 and A-2 visa classifications only pertain to officials who are traveling to the United States on behalf of their national government, and the immediate family of such officials. Local government officials who intend to come to the United States exclusively on behalf of their state, province, borough, or other local political entity would not qualify for an A-1 or A-2 visa. A foreign government official who is assigned to a third country (or the immediate family of such foreign official) and who wishes to visit and/or vacation in the United States would not qualify for an A visa. Based on the applicant’s purpose of travel to the United States (vacation or visit), they may be issued a diplomatic type or official type B-2 visa if qualified.
+c. (U) National, Not Local Level: A-1 and A-2 visa classifications only pertain to officials who are traveling to the United States on behalf of their national government, and the immediate family of such officials. Local government officials who intend to come to the United States exclusively on behalf of their state, province, borough, or other local political entity would not qualify for an A-1 or A-2 visa. A foreign government official who is assigned to a third country (or the immediate family of such foreign official) and who wishes to visit and/or vacation in the United States would not qualify for an A visa. Based on the applicant’s purpose of travel to the United States (vacation or visit), he or she may be issued a diplomatic type or official type B-2 visa if qualified.
 
 #### 9 FAM 402.3-5(B)(3) (U) Exemptions from Most Ineligibility Provisions for A-1 and A-2 Visa Classes
 
-(CT:VISA-2070; 09-17-2024)
+(CT:VISA-2195; 07-08-2026)
 
-a. (U) A-1 and A-2 visa applicants are subject to limited grounds of ineligibility. Of the INA 212(a) ineligibilities, only INA 212(a)(3)(A), INA 212(a)(3)(B), and INA 212(a)(3)(C) apply. Thus, an applicant who demonstrates that they are qualified for an A-1 or A-2 visa may not be refused as an intending immigrant or on grounds of health, criminal activities, or prior visa violations. If an applicant appears to be ineligible on grounds other than INA 212(a) (for example under a Presidential Proclamation), send an AO to L/CA. Before issuing an A -1 or A-2 visa to an applicant who would otherwise be ineligible under INA 212(a)(2)(E) if such applicant were applying for a visa other than an A-1 or A-2 visa, submit an AO request to L/CA. See 9 FAM 302.3-7(C). If you have concerns about an applicant who would be ineligible for another visa classification but is exempt from ineligibility because they are applying for an A-1 or A-2 visa, submit an AO request to L/CA.
+a. (U) A-1 and A-2 visa applicants are subject to limited grounds of ineligibility. Of the INA 212(a) ineligibilities, only INA 212(a)(3)(A), INA 212(a)(3)(B), and INA 212(a)(3)(C) apply. Thus, an applicant who demonstrates that he or she is qualified for an A-1 or A-2 visa may not be refused as an intending immigrant or on grounds of health, criminal activities, or prior visa violations. If an applicant appears to be ineligible on grounds other than INA 212(a) (for example under a Presidential Proclamation), send an AO to L/CA. Before issuing an A -1 or A-2 visa to an applicant who would otherwise be ineligible under INA 212(a)(2)(E) if such applicant were applying for a visa other than an A-1 or A-2 visa, submit an AO request to L/CA. See 9 FAM 302.3-7(C). If you have concerns about an applicant who would be ineligible for another visa classification but is exempt from ineligibility because he or she is applying for an A-1 or A-2 visa, submit an AO request to L/CA.
 
 b. UNAVAILABLE.
 
@@ -2133,13 +1497,13 @@ d. UNAVAILABLE.
 
 #### 9 FAM 402.3-5(C)(2) (U) Applicant Accredited by a Foreign Government as an Officer at a Diplomatic or Consular Post
 
-(CT:VISA-2070; 09-17-2024)
+(CT:VISA-2195; 07-08-2026)
 
 a. (U) An applicant duly accredited by a foreign government recognized de jure by the United States as an officer of a permanent diplomatic mission or consular post established in the United States with the consent of the Department, who seeks to enter the United States solely to perform duties appropriately performed by such an officer is classifiable A-1. (Officers of diplomatic missions usually have the title of “Ambassador,” “Minister,” “Counselor,” “Secretary,” or “Attaché” such as military, commercial, financial, agriculture, or scientific; and those of consular posts, “Consul General,” "Deputy Consul General," “Consul,” "Deputy Consul," or “Vice Consul.”) See 9 FAM 402.3-5(F), Honorary Consul, below.
 
 b. (U) Such applicant should be at least 20 years old when entering the United States, is expected to perform services for the foreign government full-time (at least 35 hours per week) and reside in the metropolitan area of the diplomatic mission or consular post where the individual will be serving.
 
-c. (U) Diplomatic Exchange Programs: Applicants participating in a qualifying diplomatic exchange program who will be assigned to their foreign government’s embassy or to an EU institution in the United States as a diplomatic agent described in paragraph a above and who, as part of their assignment, will temporarily perform duties at the Department that are typically performed by a diplomatic agent, are also classifiable A-1. Such applicants should provide a qualifying diplomatic note that indicates they will be assigned to the foreign government’s embassy or EU institution in the United States and a letter from the Department bureau or office indicating that the applicant will perform duties typically performed by diplomatic agents during their temporary assignment at the Department. Approved programs covered by this note include the Transatlantic Diplomatic Fellows (TDF) program, with participants from EU and NATO countries, the EU, and Switzerland; the East Asia Pacific MFA Exchange Program, with participants from Japan, South Korea, Australia, and New Zealand; and the Mexico City Exchange Program. Participants of other programs must not be issued an A-1 visa without an AO from L/CA. All other foreign government officials seconded to a U.S. government agency are classifiable A-2 (see 9 FAM 402.3-5(D)(3) below).
+c. (U) Diplomatic Exchange Programs: An applicants participating in a qualifying diplomatic exchange program who will be assigned to his or her foreign government’s embassy or to an EU institution in the United States as a diplomatic agent described in paragraph a above and who, as part of his or her assignment, will temporarily perform duties at the Department that are typically performed by a diplomatic agent, are also classifiable A-1. Such applicants should provide a qualifying diplomatic note that indicates they will be assigned to the foreign government’s embassy or EU institution in the United States and a letter from the Department bureau or office indicating that the applicant will perform duties typically performed by diplomatic agents during his or her temporary assignment at the Department. Approved programs covered by this note include the Transatlantic Diplomatic Fellows (TDF) program, with participants from EU and NATO countries, the EU, and Switzerland; the East Asia Pacific MFA Exchange Program, with participants from Japan, South Korea, Australia, and New Zealand; and the Mexico City Exchange Program. Participants of other programs must not be issued an A-1 visa without an AO from L/CA. All other foreign government officials seconded to a U.S. government agency are classifiable A-2 (see 9 FAM 402.3-5(D)(3) below).
 
 d. (U) De jure recognition is not synonymous with diplomatic relations, and de jure recognition may continue even though diplomatic relations have been severed. Consequently, an A-1 visa may be issued to an applicant who seeks to enter the United States to perform official duties for a government which has severed diplomatic relations with the United States, if:
 
@@ -2151,41 +1515,25 @@ d. (U) De jure recognition is not synonymous with diplomatic relations, and de j
 
 (4) (U) You have consulted with L/CA regarding the application.
 
-e. (U) Per Department policy, as of August 2, 2021, except for Chiefs of Mission, Charges D'Affaires, and Deputy Chiefs of Missions, all individuals assigned to a bilateral foreign mission (including assignment as a representative of the sending country to a designated international organization) as a diplomatic agent, consular officer, or consular employee are expected to hold their position for no more than five years total (not per assignment). Additionally, individuals are not eligible for bilateral accreditation if previously assigned to a foreign mission (which includes international organizations) in the United States during the 36 months before the individual’s application for a diplomatic visa. In other words, there should be a three-year break outside the United States between such assignments.
+e. (U) Per Department policy, as of August 2, 2021, except for Chiefs of Mission, Charges D'Affaires, and Deputy Chiefs of Missions, all individuals assigned to a bilateral foreign mission (including assignment as a representative of the sending country to a designated international organization) as a diplomatic agent, consular officer, or consular employee are expected to hold their positions for no more than five years total (not per assignment). Additionally, individuals are not eligible for bilateral accreditation if previously assigned to a foreign mission (which includes international organizations) in the United States during the 36 months before the individual’s application for a diplomatic visa. In other words, there should be a three-year break outside the United States between such assignments.
 
 f. (U) Such individuals may no longer be eligible for acceptance and accreditation for any mission in the United States, whether they seek to work for the same government or another government.
 
 g. (U) For non-renewal applications, if there is reason to believe the individual has already worked in the United States in a position(s) for a total of five or more years and has not remained outside of the United States for a 36-month period before the application, contact OFM for guidance at OFM-policy@state.gov.
 
-h. (U) For renewal applications, you must check The Office of Foreign Missions Information System (TOMIS) to confirm that the applicant is listed as an “active” “A1” and how long they have been registered as such. TOMIS is available in the Consular Consolidated Database (CCD) under the “Other Agencies/Bureaus” menu. The following time-bound exceptions currently apply to actively registered A1s:
+h. (U) For renewal applications, you must check The Office of Foreign Missions Information System (TOMIS) to confirm that the applicant is listed as an “active” “A1” and how long he or she has been registered as such. TOMIS is available in the Consular Consolidated Database (CCD) under the “Other Agencies/Bureaus” menu. The following time-bound exceptions currently apply to actively registered A1s:
 
-(1) (U) Current bilaterally accredited individuals in the United States who are not Chiefs of Mission, Charges d'Affaires, or Deputy Chiefs of Mission, and who have been in their current assignment in excess of 48 months (four years) as of August 2, 2021, will be permitted to maintain their current status for an additional 24 months from August 2, 2021.
+(1) (U) Current bilaterally accredited individuals in the United States who are not Chiefs of Mission, Charges d'Affaires, or Deputy Chiefs of Mission, and who have been in their current assignment in excess of 48 months (four years) as of August 2, 2021, will be permitted to maintain their current statuses for an additional 24 months from August 2, 2021.
 
-(2) (U) Current bilaterally accredited individuals in the United States who are not Chiefs of Mission, Charges d'Affaires, or Deputy Chiefs of Mission, and who have been in their current assignment for less than 48 months (four years) but more than 36 months (three years) as of August 2, 2021, will be expected to complete their assignment no later than 72 months (six years) from the individual’s accreditation date.
+(2) (U) Current bilaterally accredited individuals in the United States who are not Chiefs of Mission, Charges d'Affaires, or Deputy Chiefs of Mission, and who have been in their current assignments for less than 48 months (four years) but more than 36 months (three years) as of August 2, 2021, will be expected to complete their assignments no later than 72 months (six years) from the individuals’ accreditation dates.
 
-(3) (U) Current bilaterally accredited individuals in the United States who are not Chiefs of Mission, Charges d'Affaires, or Deputy Chiefs of Mission, and who have been in their current assignment for less than 36 months (three years) as of August 2, 2021, will be expected to complete their assignment no later than 60 months from the individual’s accreditation date.
+(3) (U) Current bilaterally accredited individuals in the United States who are not Chiefs of Mission, Charges d'Affaires, or Deputy Chiefs of Mission, and who have been in their current assignments for less than 36 months (three years) as of August 2, 2021, will be expected to complete their assignments no later than 60 months from the individuals’ accreditation dates.
 
 #### 9 FAM 402.3-5(C)(3) UNAVAILABLE.
 
-(CT:VISA-2181; 09-15-2025)
+(CT:VISA-2195; 07-08-2026)
 
-a. UNAVAILABLE.
-
-(1) (U) Full name;
-
-(2) (U) Date of birth;
-
-(3) (U)Passport number and expiration date;
-
-(4) (U) Job title (e.g. Defense, Army, Marine, Naval, Air, Space, Cyber, etc. attaché);
-
-(5) (U) Expected date of arrival;
-
-(6) (U)Description of duties; and
-
-(7) (U) Predecessor's full name and expected date of departure
-
-b. UNAVAILABLE.
+UNAVAILABLE.
 
 #### 9 FAM 402.3-5(C)(4) (U) Certain Officials of Foreign Governments Traveling Temporarily for Official Business
 
@@ -2219,29 +1567,29 @@ b. UNAVAILABLE.
 
 #### 9 FAM 402.3-5(D)(1) (U) Applicant Accredited by a Foreign Government as an Employee at a Diplomatic or Consular Post
 
-(CT:VISA-2070; 09-17-2024)
+(CT:VISA-2195; 07-08-2026)
 
 a. (U) An applicant duly accredited by a foreign government recognized de jure by the United States who seeks to enter the United States solely to serve as an employee of a permanent diplomatic mission or consular post established in the United States by that government, who is not within any of the categories entitled to A-1 classification, and whose duties are those normally performed by employees of permanent diplomatic missions or consular posts established in the United States, is classifiable A-2. Accordingly, A-2 visas are usually appropriate for foreign government officials or employees not holding a diplomatic rank or a consular officer title, and instead working essentially full-time as administrative and technical staff and service staff at embassies, as consular employees and service staff at consulates, or as qualifying miscellaneous foreign government office (MFGO) personnel. MFGOs must be registered with the Office of Foreign Missions (OFM); contact CA/VO/DO/DL or L/CA if you have any questions about an individual. Such applicant should be at least 20 years old when entering the United States, is expected to perform services for the foreign government on a full-time basis (at least 35 hours per week) and reside in the metropolitan area of the mission where the individual will be serving.
 
-(1) (U) Per Department policy, as of August 2, 2021, all individuals assigned to a bilateral foreign mission (including assignment as a representative of the sending country to a designated international organization) as administrative and technical staff or service staff are expected to hold their position for no more than five years total, not per assignment. Additionally, individuals are not eligible for bilateral accreditation if previously assigned to a foreign mission (which includes international organizations) in the United States during the 36 months before the individual’s application for a diplomatic visa. In other words, there should be a three-year break outside the United States between such assignments.
+(1) (U) Per Department policy, as of August 2, 2021, all individuals assigned to a bilateral foreign mission (including assignment as a representative of the sending country to a designated international organization) as administrative and technical staff or service staff are expected to hold their positions for no more than five years total, not per assignment. Additionally, individuals are not eligible for bilateral accreditation if previously assigned to a foreign mission (which includes international organizations) in the United States during the 36 months before the individual’s application for a diplomatic visa. In other words, there should be a three-year break outside the United States between such assignments;
 
-(2) (U) Such individuals may no longer be eligible for acceptance and accreditation for any mission in the United States after August 2, 2021, whether they seek to work for the same government or another government. For non-renewal applications, if there is reason to believe the individual has already worked in the United States in a position(s) for a total of five or more years and has not remained outside of the United States for a 36-month period before the application, contact OFM for guidance at OFM-policy@state.gov.
+(2) (U) Such individuals may no longer be eligible for acceptance and accreditation for any mission in the United States after August 2, 2021, whether they seek to work for the same government or another government. For non-renewal applications, if there is reason to believe the individual has already worked in the United States in a position(s) for a total of five or more years and has not remained outside of the United States for a 36-month period before the application, contact OFM for guidance at OFM-policy@state.gov; and
 
-(3) (U) For renewal applications, check TOMIS to confirm that the applicant is listed as an “active” “A2” and how long they have been registered as such. TOMIS is available in the CCD under the “Other Agencies/Bureaus” menu. The following time-bound exceptions apply to currently registered A2s:
+(3) (U) For renewal applications, check TOMIS to confirm that the applicant is listed as an “active” “A2” and how long he or she has been registered as such. TOMIS is available in the CCD under the “Other Agencies/Bureaus” menu. The following time-bound exceptions apply to currently registered A2s:
 
-(a) (U) Current bilaterally accredited individuals in the United States who have been in their current assignment in excess of 48 months (four years) as of August 2, 2021, will be permitted to maintain their current status for an additional 24 months from August 2, 2021.
+(a) (U) Current bilaterally accredited individuals in the United States who have been in their current assignments in excess of 48 months (four years) as of August 2, 2021, will be permitted to maintain their current statuses for an additional 24 months from August 2, 2021.
 
-(b) (U) Current bilaterally accredited individuals in the United States who have been in their current assignment for less than 48 months (four years) but more than 36 months (three years) as of August 2, 2021, will be expected to complete their assignment no later than 72 months (six years) from the individual’s accreditation date.
+(b) (U) Current bilaterally accredited individuals in the United States who have been in their current assignments for less than 48 months (four years) but more than 36 months (three years) as of August 2, 2021, will be expected to complete their assignments no later than 72 months (six years) from the individuals’ accreditation dates.
 
-(c) (U) Current bilaterally accredited individuals in the United States who have been in their current assignment for less than 36 months (three years) as of August 2, 2021, will be expected to complete their assignment no later than 60 months from the individual’s accreditation date.
+(c) (U) Current bilaterally accredited individuals in the United States who have been in their current assignments for less than 36 months (three years) as of August 2, 2021, will be expected to complete their assignments no later than 60 months from the individuals’ accreditation dates.
 
 b. (U) Locally Engaged Staff – Permanently Resident in the United States for Purposes of the Vienna Conventions:
 
-(1) (U) A-2 visas are occasionally appropriate for applicant staff members and employees who were hired by a permanent diplomatic mission or consular post in the United States but are not career members of the sending state’s foreign service (or equivalent). Often these applicants have not been assigned or appointed by the sending state’s Ministry of Foreign Affairs and may not be extended the same benefits as other government employees, including, for example, issuance of a diplomatic or official passport and reimbursement for the cost of travel expenses to and from the United States. These applicants may also not have a specified length of tour, consistent with the sending state’s foreign service transfer policy. These individuals are employees and staff members of the mission and are working in a capacity that would require A-2 NIV status. These individuals may be third country nationals, and a consular interview is recommended in most cases. Per Department policy, as of August 23, 2016, all locally engaged staff employed by a foreign embassy or consular post and sponsored by the post for an A2 NIV are expected to hold their position for no more than five years total, not per assignment. After serving a total of five years, these individuals may no longer qualify as locally engaged staff members for any mission in the United States, whether they seek to work for the same government or another government. Individuals who have held an A-2 position as a locally engaged staff member before August 23, 2016, may continue to serve as a locally engaged staff member until August 22, 2021.
+(1) (U) A-2 visas are occasionally appropriate for applicant staff members and employees who were hired by a permanent diplomatic mission or consular post in the United States but are not career members of the sending state’s foreign service (or equivalent). Often these applicants have not been assigned or appointed by the sending state’s Ministry of Foreign Affairs and may not be extended the same benefits as other government employees, including, for example, issuance of a diplomatic or official passport and reimbursement for the cost of travel expenses to and from the United States. These applicants may also not have a specified length of tour, consistent with the sending state’s foreign service transfer policy. These individuals are employees and staff members of the mission and are working in a capacity that would require A-2 NIV status. These individuals may be third country nationals, and a consular interview is recommended in most cases. Per Department policy, as of August 23, 2016, all locally engaged staff employed by foreign embassies or consular posts and sponsored by the posts for A2 NIVs are expected to hold their positions for no more than five years total, not per assignment. After serving a total of five years, these individuals may no longer qualify as locally engaged staff members for any mission in the United States, whether they seek to work for the same government or another government. Individuals who have held an A-2 position as a locally engaged staff member before August 23, 2016, may continue to serve as a locally engaged staff member until August 22, 2021.
 
 (2) UNAVAILABLE.
 
-c. (U) A-2 versus A-3: Consider the differences between A-2 service staff and A-3 domestic workers and ask for detailed descriptions of the duties to be performed and/or request an interview to determine proper visa classification. (These standards also apply to G-1 service staff and G-5 domestic workers). These applicants may be either service staff (A-2), personal attendants (A-3), or domestic workers (A-3), depending on the facts of their employment and duties. An applicant may qualify for an A-2 visa as service staff they are engaged in certain duties owed to the sending government in furtherance of the official functions of the mission pertaining to the maintenance of the residence and representational duties performed at the residence of the head of a diplomatic mission or the principal officer of a consular post (or a permanent representative to the UN for G-1 visa applicants). In contrast, “attendants” are paid from the funds of the sending government (or IO for some G-5 visa applicants) and are accompanying or following-to-join a principal to whom a duty of service is owed in their personal capacity; they are therefore classifiable as A-3. Personal or domestic employees employed by the principal in a domestic or personal capacity – such as to cook, clean, or take care of children – in the private residence of a mission member are classifiable as A-3. Domestic workers do not qualify for A-2 visas even if the sending government pays them. Contact L/CA or CA/VO/DO/DL if you have any questions or concerns about an applicant’s eligibility for an A-2 (or G-1) visa as service staff.
+c. (U) A-2 versus A-3: Consider the differences between A-2 service staff and A-3 domestic workers and ask for detailed descriptions of the duties to be performed and/or request an interview to determine proper visa classification. (These standards also apply to G-1 service staff and G-5 domestic workers). These applicants may be either service staff (A-2), personal attendants (A-3), or domestic workers (A-3), depending on the facts of their employment and duties. An applicant may qualify for an A-2 visa as service staff he or she is engaged in certain duties owed to the sending government in furtherance of the official functions of the mission pertaining to the maintenance of the residence and representational duties performed at the residence of the head of a diplomatic mission or the principal officer of a consular post (or a permanent representative to the UN for G-1 visa applicants). In contrast, “attendants” are paid from the funds of the sending government (or IO for some G-5 visa applicants) and are accompanying or following-to-join a principal to whom a duty of service is owed in a personal capacity; attendants are therefore classifiable as A-3. Personal or domestic employees employed by the principal in a domestic or personal capacity – such as to cook, clean, or take care of children – in the private residence of a mission member are classifiable as A-3. Domestic workers do not qualify for A-2 visas even if the sending government pays them. Contact L/CA or CA/VO/DO/DL if you have any questions or concerns about an applicant’s eligibility for an A-2 (or G-1) visa as service staff.
 
 d. (U) Interns: Interns applying for a visa to work at an embassy, consulate, or miscellaneous foreign government office (MFGO) may qualify for an A-2 visa if the intern's visa application is accompanied by a diplomatic note that contains either (1) an express statement that the mission considers the applicant its employee during the internship, or (2) an acknowledgement that the mission will exercise ultimate authority over the continuation of the intern's assignment and the control and direction of the official duties to be performed for the duration of the intern's U.S. assignment. The duration of the internship and status as paid/unpaid are not relevant for classifying an intern as an A-2.
 
@@ -2271,7 +1619,7 @@ c. (U) If you determine there is a U.S. Government interest in A-2 visa issuance
 
 #### 9 FAM 402.3-5(D)(4) (U) Personnel of Foreign Armed Services from Non-NATO Member Countries
 
-(CT:VISA-2119; 01-15-2025)
+(CT:VISA-2195; 07-08-2026)
 
 a. (U) Personnel of foreign armed services from other than NATO countries, traveling to the United States in connection with their military status for education or training at any of the U.S. military schools or on a U.S. military installation, are treated as foreign government officials for visa classification purposes and are therefore classifiable as A-2. For classification questions for Taiwan authorities armed forces personnel, please see 9 FAM 402.3-5(I).
 
@@ -2289,11 +1637,11 @@ UNAVAILABLE.
 
 #### 9 FAM 402.3-5(E) (U) Qualifying for A-1 or A-2 Classification: Purpose of Travel and Official Duties in the United States Determines Classification
 
-(CT:VISA-2070; 09-17-2024)
+(CT:VISA-2195; 07-08-2026)
 
-a. (U) Qualification for A-1 or A-2 classification is determined by the purpose for which the applicant seeks to enter the United States and the nature of the official duties the applicant will perform while there. Therefore, the fact that an applicant is an official or employee of a foreign government or is the holder of a diplomatic, official, or service passport does not in itself, except for a head of state or head of government (and their immediate family) as provided in 9 FAM 402.3-5(C)(1) above, qualify the applicant for an A-1 or A-2 visa.
+a. (U) Qualification for A-1 or A-2 classification is determined by the purpose for which the applicant seeks to enter the United States and the nature of the official duties the applicant will perform while there. Therefore, the fact that an applicant is an official or employee of a foreign government or is the holder of a diplomatic, official, or service passport does not in itself, except for heads of state or heads of government (and their immediate family) as provided in 9 FAM 402.3-5(C)(1) above, qualify the applicant for an A-1 or A-2 visa.
 
-b. (U) The fact that there may be government interest or control in an organization is not in itself controlling on the matter of A-2 entitlement. There must be some further showing that the duties or services to be performed by the applicant are themselves of an inherently governmental character or nature. Where an organization is essentially engaged in commercial and/or competitive activities (e.g., banking, mining, or transportation), an official traveling on behalf of such organization would usually not be qualified for an A-2 visa. Depending upon the purpose of travel to the United States, B-1, L-1, or E classification may be appropriate. Review all applications for A-2 visas for officials of organizations which are not directly engaged in functions of a governmental nature as measured by U.S. standards.
+b. (U) The fact that there may be government interest or control in an organization is not in itself controlling on the matter of A-2 entitlement. There must be some further showing that the duties or services to be performed by the applicant are of an inherently governmental character or nature. Where an organization is essentially engaged in commercial and/or competitive activities (e.g., banking, mining, or transportation), an official traveling on behalf of such organization would usually not be qualified for an A-2 visa. Depending upon the purpose of travel to the United States, B-1, L-1, or E classification may be appropriate. Review all applications for A-2 visas for officials of organizations which are not directly engaged in functions of a governmental nature as measured by U.S. standards.
 
 c. (U) If any difficulty is encountered in resolving a case, submit the case to L/CA for an AO. The AO request should include a full report as to the nature, structure and purpose of the organization concerned, together with your analysis and comments.
 
@@ -2313,9 +1661,9 @@ c. (U) If any difficulty is encountered in resolving a case, submit the case to 
 
 #### 9 FAM 402.3-5(H)(1) (U) No A Visa for Lawful Permanent Residents (LPRs)
 
-(CT:VISA-2070; 09-17-2024)
+(CT:VISA-2195; 07-08-2026)
 
-a. (U) You must not issue an A visa to an LPR. An LPR cannot serve as a diplomatic agent or as a consular officer in the United States. Accordingly, you must not issue an A-1 or G-1 visa for assignment as a diplomatic agent or consular officer to an individual who is an LPR unless such individual relinquishes their LPR status. If an LPR with an urgent TDY official travel purpose on behalf of a foreign government that meets A-2 or G-2 entitlement and eligibility requirements needs to travel more quickly than obtaining a returning resident visa would permit, you may issue an A-2 or G-2 visa for TDY purposes, but should consider limiting and annotating the visa to reflect the nature of the LPR's travel, and to provide additional information to POE officials. You should advise the LPR that travel in an NIV status is at odds with LPR status and that if they intend to remain an LPR they may need to address that with DHS.
+a. (U) You must not issue an A visa to an LPR. An LPR cannot serve as a diplomatic agent or as a consular officer in the United States. Accordingly, you must not issue an A-1 or G-1 visa for assignment as a diplomatic agent or consular officer to an individual who is an LPR unless such individual relinquishes his or her LPR status. If an LPR with an urgent TDY official travel purpose on behalf of a foreign government that meets A-2 or G-2 entitlement and eligibility requirements needs to travel more quickly than obtaining a returning resident visa would permit, you may issue an A-2 or G-2 visa for TDY purposes, but should consider limiting and annotating the visa to reflect the nature of the LPR's travel, and to provide additional information to POE officials. You should advise the LPR that travel in an NIV status is at odds with LPR status and that if he or she intends to remain an LPR he or she may need to address that with DHS.
 
 b. (U) You should contact L/CA for any questions regarding immediate family members of an LPR seeking an A-1 visa. An LPR can serve as administrative and technical staff/support staff as an LPR, and without an A-2 visa. The immediate family members of these LPRs may be issued A-2 visas, if they are eligible to receive visas (see 9 FAM 402.3-4(J)(7) above).
 
@@ -2329,21 +1677,21 @@ b. (U) You should contact L/CA for any questions regarding immediate family memb
 
 #### 9 FAM 402.3-5(I)(1) (U) TECRO Employees and Representatives of Taiwan May Not Receive A or G Visas
 
-(CT:VISA-2047; 08-14-2024)
+(CT:VISA-2195; 07-08-2026)
 
 a. (U) Since January 1, 1979, the United States has recognized the government of the People's Republic of China (PRC) as the sole legal government of China and has maintained diplomatic relations with the PRC. The United States does not recognize Taiwan as an independent, sovereign state or maintain diplomatic relations with Taiwan. Pursuant to the United States' one China policy, the Taiwan Relations Act, and Executive Order 13014, the people of the United States maintain economic, cultural, and other relations with the people of Taiwan through the American Institute in Taiwan (AIT) and its counterpart organization, the Taipei Economic and Cultural Representative Office in the United States (TECRO). TECRO also maintains Taipei Economic and Cultural Offices (TECOs) throughout the United States. These subsidiary offices maintain U.S.-Taiwan relations on a subnational level. All references to TECRO below should be understood to also include TECOs.
 
 b. (U) Representatives of Taiwan including employees of TECRO may not receive "A" or "G" NIV. Moreover, U.S. visas may never be placed in diplomatic or official passports issued by Taiwan. Contact the American Institute in Taiwan's Taipei (AIT/T) Consular Section for more information.
 
-c. (U) As discussed below, individuals assigned to TECRO as “designated employees” of TECRO, and their qualifying immediate family members are classifiable as E-1. See 9 FAM 402.3-5(I)(2) through 9 FAM 402.3-5(I)(6) below. In addition, individuals employed by or seconded as employees of TECRO for a temporary travel purpose in support of TECRO’s trade-related operations in the United States for training, liaising, or foreign military sales, are classifiable as E-1. In rare circumstances, you may encounter an applicant employed by or seconded to TECRO whose temporary travel purpose appears to be related to TECRO’s trade function but is not for training, liaising, or foreign military sales. For these applicants, contact your post’s VO/F analyst, with a copy to VO/DO/DL at diplomaticvisas@state.gov and L/CA at legal-ca-diplomaticvisas@state.gov, including detailed information on the individual’s planned trade related activities in the United States for a determination of whether the travel purpose qualifies as a core TECRO trade function and the applicant meets the requirements to be considered an essential employee with special qualifications that make the services to be rendered essential to TECRO’s economic and trade operations.
+c. (U) As discussed below, individuals assigned to TECRO as “designated employees” of TECRO, and their qualifying immediate family members are classifiable as E-1. See 9 FAM 402.3-5(I)(2) through 9 FAM 402.3-5(I)(6) below. In addition, individuals employed by or seconded as employees of TECRO for a temporary travel purpose in support of TECRO’s trade-related operations in the United States for defense-related training, liaising, or foreign military sales, are classifiable as E-1. In rare circumstances, you may encounter an applicant employed by or seconded to TECRO whose temporary travel purpose appears to be related to TECRO’s trade function but is not for defense-related training, liaising, or foreign military sales. For these applicants, contact your post’s VO/F analyst, with a copy to VO/DO/DL at diplomaticvisas@state.gov and L/CA at legal-ca-diplomaticvisas@state.gov, including detailed information on the individual’s planned trade related activities in the United States for a determination of whether the travel purpose qualifies as a core TECRO trade function and the applicant meets the requirements to be considered an essential employee with special qualifications that make the services to be rendered essential to TECRO’s economic and trade operations.
 
 d. (U) Except as provided in paragraph (c), representatives of Taiwan traveling to the United States on short-term business on behalf of Taiwan authorities are classifiable as B-1/B-2. Representatives of Taiwan transiting the United States are classifiable as B-1/B-2 or C-1. See 9 FAM 402.3-5(I)(7).
 
-#### 9 FAM 402.3-5(I)(2) (U) Individuals Assigned to Taipei Economic and Cultural Representative Office (TECRO) in the United States or other TECRO Employees With Temporary Travel Essential to TECRO’s Trade Related Operations in the United States
+#### 9 FAM 402.3-5(I)(2) (U) Individuals Assigned to Taipei Economic and Cultural Representative Office (TECRO) in the United States or other TECRO Employees with Temporary Travel Essential to TECRO’s Trade Related Operations in the United States
 
-(CT:VISA-2070; 09-17-2024)
+(CT:VISA-2195; 07-08-2026)
 
-a. (U) E-1 Visa Classification: Individuals assigned to TECRO as “designated employees” and their immediate family members are issued E-1 visas, if eligible, and are admitted to the United States in E-1 nonimmigrant status for duration of status. In addition, individuals designated or seconded as employees of TECRO for a temporary travel purpose in support of TECRO’s trade-related operations in the United States, including for training, liaising, or foreign military sales, are classifiable as E-1. For non-defense-related trade travel, contact your posts VO/F analyst, with a copy to VOVO/DO/DL at diplomaticvisas@state.gov and L/CA at legal-ca-diplomaticvisas@state.gov in accordance with guidance at 9 FAM 402.3-5(I)(1) paragraph c above.
+a. (U) E-1 Visa Classification: Individuals assigned to TECRO as “designated employees” and their immediate family members are issued E-1 visas, if eligible, and are admitted to the United States in E-1 nonimmigrant status for duration of status. In addition, individuals designated or seconded as employees of TECRO for a temporary travel purpose in support of TECRO’s trade-related operations in the United States, including for defense-related training, liaising, or foreign military sales, are classifiable as E-1. For non-defense-related trade travel, contact your posts VO/F analyst, with a copy to VO/DO/DL at diplomaticvisas@state.gov and L/CA at legal-ca-diplomaticvisas@state.gov in accordance with guidance at 9 FAM 402.3-5(I)(1) paragraph c above.
 
 b. (U) No Fee: There are no MRV fees or reciprocity fees for TECRO E-1 applicants.
 
@@ -2373,17 +1721,17 @@ TECRO SPECIALIZED TRAVEL PURPOSEUS-VISIT EXEMPT PER 8CFR235.1(F)(1)(IV)(B)
 
 DURATION OF STATUS AUTHORIZED PER TRA 4(A)
 
-g. (U) All TECRO E-1 applications including those for temporary travel in support of TECRO trade operations, must be accompanied by a TECRO note with information regarding their intended travel purpose. If the travel purpose is for temporary travel the note must state that the traveler is an employee of or seconded to TECRO for the duration of the travel and must describe the trade related TECRO operations that the temporary travel supports. Taiwan typically issues "G-series" passports to individuals assigned to TECRO and their immediate family members. If you receive a TECRO E-1 application from an individual for assignment to TECRO who does not possess a G-series passport, contact the AIT Taipei Consular Section and CA/VO/DO/DL for guidance on where to place the foil. Individuals employed by or seconded as employees of TECRO for a temporary travel purpose may present a “G-series” passport or a regular passport. See the reciprocity schedule for additional information regarding Taiwan passports. As a "G-series" passport or a personal passport is not a diplomatic or official passport, you may place a TECRO E-1 visa in it.
+g. (U) All TECRO E-1 applications including those for temporary travel in support of TECRO trade operations, must be accompanied by a TECRO note with information regarding the intended travel purpose. If the travel purpose is for temporary travel the note must state that the traveler is an employee of or seconded to TECRO for the duration of the travel and must describe the trade-related TECRO operations that the temporary travel supports. Taiwan typically issues "G-series" passports to individuals assigned to TECRO and their immediate family members. If you receive a TECRO E-1 application from an individual for assignment to TECRO who does not possess a G-series passport, contact the AIT Taipei Consular Section and CA/VO/DO/DL for guidance on where to place the foil. Individuals employed by or seconded as employees of TECRO for a temporary travel purpose may present a “G-series” passport or a regular passport. See the reciprocity schedule for additional information regarding Taiwan passports. As a "G-series" passport or a personal passport is not a diplomatic or official passport, you may place a TECRO E-1 visa in it.
 
 #### 9 FAM 402.3-5(I)(3) (U) TECRO Immediate Family Members Entitled to E-1 Nonimmigrant Visa Classification
 
-(CT:VISA-2047; 08-14-2024)
+(CT:VISA-2195; 07-08-2026)
 
 a. (U) Under INA 101(a)(15)(E) and INA 101(b)(1) children of treaty traders and investors who reach the age of 21 become ineligible for "E" nonimmigrant classification. However, section 4(A) of the Taiwan Relations Act (TRA) preserves for immediate family members, including certain dependent sons and daughters of TECRO representatives over the age of 21, the entitlements "applied with respect to Taiwan before January 01, 1979," the date of Taiwan's derecognition by the United States.
 
 b. (U) Accordingly, unmarried dependent sons and daughters of TECRO representatives are classifiable E-1 and may be issued E-1 visas after the age of 21, if they continue to meet the definition of "immediate family" as defined in 22 CFR 41.21(a)(3). See 9 FAM 402.3-4(J)(3) and (4).
 
-c. (U) Individuals who qualify as "immediate family" of the principal TECRO E-1 visa holder in the "Other Members of the Principal Alien's Household" category, as defined at 22 CFR 41.21(a)(3)(iii), are also classifiable E-1. A G-series passport or travel orders is evidence of eligibility for rights and benefits as other members of household. See 9 FAM 402.3-4(J)(4). Individuals accompanying TECRO representatives who do not meet the definition of "immediate family" as described in 9 FAM 402.3-4(J) may potentially qualify for a B-2 visa (see 9 FAM 402.2-4(B)(5)) or another NIV based on their purpose of travel.
+c. (U) Individuals who qualify as "immediate family" of the principal TECRO E-1 visa holder in the "Other Members of the Principal Alien's Household" category, as defined at 22 CFR 41.21(a)(3)(iii), are also classifiable E-1. A G-series passport or travel orders is evidence of eligibility for rights and benefits as other members of household. See 9 FAM 402.3-4(J)(4). Individuals accompanying TECRO representatives who do not meet the definition of "immediate family" as described in 9 FAM 402.3-4(J) may potentially qualify for B-2 visas (see 9 FAM 402.2-4(B)(5)) or other NIVs based on the purpose of travel.
 
 #### 9 FAM 402.3-5(I)(4) (U) Individuals Assigned to TECRO and/or Immediate Family Members Authorized Admission for Duration of Status (D/S)
 
@@ -2393,9 +1741,9 @@ c. (U) Individuals who qualify as "immediate family" of the principal TECRO E-1 
 
 #### 9 FAM 402.3-5(I)(5) (U) Correction of Admit Until Date to Duration of Status
 
-(CT:VISA-2070; 09-17-2024)
+(CT:VISA-2195; 07-08-2026)
 
-a. (U) In the event that an individual assigned to TECRO, and their immediate family members, are admitted by CBP at the POE for a specified period, a correction should be made to properly annotate the Form I-94 with "D/S".
+a. (U) In the event that an individual assigned to TECRO, and his or her immediate family members, are admitted by CBP at the POE for a specified period, a correction should be made to properly annotate the Form I-94 with "D/S".
 
 b. (U) TECRO must submit an email through AIT to CA/VO/DO/DL diplomaticvisas@state.gov requesting a “Correction to D/S” and include a copy of the current I-94 and copy of the passport bio page.
 
@@ -2443,7 +1791,7 @@ d. (U) Passport/Passport Waiver: All B visas must be placed in a regular passpor
 
 #### 9 FAM 402.3-6(B) (U) In General
 
-(CT:VISA-2070; 09-17-2024)
+(CT:VISA-2195; 07-08-2026)
 
 a. (U) C-2 Visas:
 
@@ -2551,9 +1899,9 @@ c. (U) Interns: Interns applying for a visa to work at a mission to an IO or at 
 
 #### 9 FAM 402.3-7(C) UNAVAILABLE.
 
-(CT:VISA-2070; 09-17-2024)
+(CT:VISA-2195; 07-08-2026)
 
-a. (U) G-1, G-2, G-3, and G-4 applicants are subject to limited grounds of ineligibility. Of the INA 212(a) ineligibilities, only INA 212(a)(3)(A), INA 212(a)(3)(B), and INA 212(a)(3)(C) apply. Thus, an applicant who demonstrates that they are qualified for a G-1, G-2, G-3, or G-4 visa may not be refused as an intending immigrant or on grounds of health, criminal activities, or prior visa violations. If a person may be ineligible on grounds other than INA 212(a) (for example under a Presidential Proclamation), send an AO to L/CA. Before issuing a G-1, G-2, G-3, or G-4 visa to an applicant who would otherwise be ineligible under INA 212(a)(2)(E) if such applicant were applying for a visa other than a G-1, G-2, G-3, or G-4 visa, you must submit an AO to L/CA. See 9 FAM 302.3-7(C).
+a. (U) G-1, G-2, G-3, and G-4 applicants are subject to limited grounds of ineligibility. Of the INA 212(a) ineligibilities, only INA 212(a)(3)(A), INA 212(a)(3)(B), and INA 212(a)(3)(C) apply. Thus, an applicant who demonstrates that he or she is are qualified for a G-1, G-2, G-3, or G-4 visa may not be refused as an intending immigrant or on grounds of health, criminal activities, or prior visa violations. If a person may be ineligible on grounds other than INA 212(a) (for example under a Presidential Proclamation), send an AO to L/CA. Before issuing a G-1, G-2, G-3, or G-4 visa to an applicant who would otherwise be ineligible under INA 212(a)(2)(E) if such applicant were applying for a visa other than a G-1, G-2, G-3, or G-4 visa, you must submit an AO to L/CA. See 9 FAM 302.3-7(C).
 
 b. UNAVAILABLE.
 
@@ -2735,7 +2083,7 @@ August 1997 to present
 
 #### 9 FAM 402.3-7(D)(6) (U) United Nations Laissez-Passer (UNLP)
 
-(CT:VISA-2144; 04-10-2025)
+(CT:VISA-2195; 07-08-2026)
 
 a. (U) Issuing G-4 Visa in United Nations Laissez-Passer (UNLP):
 
@@ -2745,7 +2093,7 @@ a. (U) Issuing G-4 Visa in United Nations Laissez-Passer (UNLP):
 
 b. (U) Validity of G-4 Visa in UNLP: The validity of a G-4 visa placed in a UNLP must be restricted to cover the official travel certified in the letter or telegram from the Chief of the Transportation Section, United Nations Secretariat. The visa may be for multiple entries, unless the letter or telegram from the Chief of the Transportation Section, United Nations Secretariat, specifies limited or single entry. If the letter or telegram is not clear on these points, contact CA/VO/DO/DL at diplomaticvisas@state.gov, who will coordinate with USUN.
 
-c. (U) Placing G-4 Visa in National Passport Rather Than in UNLP: When issuing a G-4 visa to the Secretary General, all undersecretaries, and all assistant secretaries general of the United Nations in a national passport, rather than in a UNLP, the G-4 visa may be issued for the time prescribed by the reciprocity schedule of their nationality (a maximum of 60 months) with multiple entries.
+c. (U) Placing G-4 Visa in National Passport Rather Than in UNLP: When issuing a G-4 visa to the Secretary General, all undersecretaries, and all assistant secretaries general of the United Nations in a national passport, rather than in a UNLP, the G-4 visa may be issued for the time prescribed by the reciprocity schedule of their respective nationality (a maximum of 60 months) with multiple entries.
 
 d. (U) For all others at the United Nations or United Nations Secretariat, refer to the reciprocity schedule of the country concerned.
 
@@ -2781,9 +2129,9 @@ e. UNAVAILABLE.
 
 #### 9 FAM 402.3-7(E)(3) (U) Personnel at the Inter-American Defense Board (IADB) and Inter-American Defense College (IADC)
 
-(CT:VISA-1290; 05-26-2021)
+(CT:VISA-2195; 07-08-2026)
 
-a. (U) G-1 Visas Classification: IADB Members of the Council of Delegates and persons assigned to serve on the delegations as diplomatic advisors and accredited as such at their representative OAS mission are classifiable G-1.
+a. (U) G-1 Visas Classification: IADB Members of the Council of Delegates and persons assigned to serve on the delegations as diplomatic advisors and accredited as such at a representative OAS mission are classifiable G-1.
 
 b. (U) G-4 Visa Classification: The following staff positions at the IADB are classifiable as G-4: The Chair and Vice-Chair at the IADB; the Director of Staff at the IADB; the Secretary of the IADB; and members of the international staff of the IADB, including commissioned military officers from the various OAS member states and civil members of the international staff. Staff members and advisors for the IADC, including the Vice Director and Chief of Studies at the IADC and military officers who are advisors at the IADC (i.e., staff of the IADB at the IADC) are also classifiable G-4. For students at the IADC, see 9 FAM 402.3-5(D)(5) above.
 
@@ -2883,7 +2231,7 @@ b. (U) Such an applicant who expects to spend time in the United States for pers
 
 #### 9 FAM 402.3-7(M) (U) List of Designated International Organizations
 
-(CT:VISA-1838; 09-26-2023)
+(CT:VISA-2196; 07-10-2026)
 
 (U) The following is an alphabetical listing of the international organizations that have been designated by Executive Order pursuant to various treaties or under the International Organizations Immunities Act (IOIA) of December 29, 1945. A G-1, G-2, G-3, or G-4 visa may only be issued to an applicant who is traveling to the United States (or in some cases transiting the United States) for activities of one of these international organizations. If you have questions regarding whether an office or entity is part of one of these organizations, contact your L/CA portfolio holder.
 
@@ -2910,6 +2258,10 @@ E.O. 11334 (Mar. 7, 1967)
 African Union
 
 E.O. 13377 (April 13, 2005)
+
+Board of Peace
+
+E.O. 14375 (Jan. 16, 2026)
 
 Border Environmental Cooperation Commission
 
@@ -3229,7 +2581,7 @@ E.O. 13042 (April 9, 1997)
 
 #### 9 FAM 402.3-7(N) (U) Adjudication Considerations for Organization for Security and Co-operation in Europe (OSCE)-Affiliated Applicants
 
-(CT:VISA-2070; 09-17-2024)
+(CT:VISA-2195; 07-08-2026)
 
 UNAVAILABLE.
 
@@ -3413,6 +2765,10 @@ Article I - In this Agreement the expression:
 
 #### 9 FAM 402.3-8(F) UNAVAILABLE.
 
+(CT:VISA-2195; 07-08-2026)
+
+UNAVAILABLE.
+
 #### 9 FAM 402.3-8(G) (U) Issuing NATO-7 Visas to Personal or Domestic Employees
 
 (CT:VISA-1290; 05-26-2021)
@@ -3461,7 +2817,7 @@ c. (U) Reciprocity: NATO-7 visas are not limited to nationals from NATO party co
 
 #### 9 FAM 402.3-9(B)(1) (U) Applicants Entitled to A-3, C-3, G-5, or NATO-7 Visa Classification
 
-(CT:VISA-2070; 09-17-2024)
+(CT:VISA-2195; 07-08-2026)
 
 a. (U) Eligibility Requirements: If the applicant qualifies for the visa classification, you may issue an A-3, C-3, G-5, or NATO-7 visa, respectively, to the personal employee of an applicant in the A-1 or A-2 category (A-3 visa), C-3 category (C-3 visa), G-1 through G-4 category (G-5 visa), or NATO-1 through NATO-6 category (NATO-7 visa). To qualify for the A-3, C-3, G-5, or NATO-7 visa as a domestic employee the following requirements must be met:
 
@@ -3471,13 +2827,13 @@ a. (U) Eligibility Requirements: If the applicant qualifies for the visa classif
 
 (3) (U) The applicant will receive the minimum wage and working conditions will be accordance with U.S. labor laws (see 9 FAM 402.3-9(B)(4) below); and,
 
-(4) (U) The applicant overcomes the burden of proof in demonstrating to you that they will perform a specific job as described in the contract and can perform such work, the applicant overcomes any presumptions of ineligibility, if applicable, and the applicant and the employer have entered a bona fide employer-employee relationship (see 9 FAM 402.3-9(B)(5) below).
+(4) (U) The applicant overcomes the burden of proof in demonstrating to you that he or she will perform a specific job as described in the contract and can perform such work, the applicant overcomes any presumptions of ineligibility, if applicable, and the applicant and the employer have entered a bona fide employer-employee relationship (see 9 FAM 402.3-9(B)(5) below).
 
 (5) (U) The applicant must present a diplomatic note from the appropriate foreign government office, mission, international organization, or NATO authority that meets the requirements in 9 FAM 402.3-4(C), and the diplomatic note must be scanned into the NIV application record;
 
 (6) (U) Conduct a personal interview with the applicant outside the presence of the employer or any recruitment agent;
 
-(7) (U) Ensure that the applicant is aware of their rights as set out in the William Wilberforce Trafficking Victims Protection Reauthorization Act of 2008 (WWTVPRA) (Public Law 110-457) pamphlet, including that you confirm at the visa interview that the applicant has received, read, and understood the contents of the information pamphlet, and that you provide a copy of the pamphlet, and offer to answer any questions the applicant may have as needed (see 9 FAM 402.3-9(C) below); and,
+(7) (U) Ensure that the applicant is aware of his or her rights as set out in the William Wilberforce Trafficking Victims Protection Reauthorization Act of 2008 (WWTVPRA) (Public Law 110-457) pamphlet, including that you confirm at the visa interview that the applicant has received, read, and understood the contents of the information pamphlet, and that you provide a copy of the pamphlet, and offer to answer any questions the applicant may have as needed (see 9 FAM 402.3-9(C) below); and,
 
 (8) (U) These applicants are not exempt from any visa ineligibility ground (see 9 FAM 402.3-9(B)(6) below).
 
@@ -3487,7 +2843,7 @@ c. (U) Personal Employees of Permanent Residents Not Eligible: You may not issue
 
 #### 9 FAM 402.3-9(B)(2) (U) TOMIS Pre-Notification Required
 
-(CT:VISA-2070; 09-17-2024)
+(CT:VISA-2195; 07-08-2026)
 
 a. (U) TOMIS Pre-Notification Required For Most A-3 and G-5 Applicants: Unless the applicant is covered by an exception in paragraph e, below, you may not issue an A-3 or G-5 visa to an applicant who is not pre-notified to Protocol or USUN (for domestic employees employed by personnel accredited to and/or employed by the UN). The foreign mission or international organization must submit a pre-notification form to Protocol or to USUN via e-Gov for review. You should direct all pre-notification questions to Protocol (DomesticWorkers@state.gov) or USUN (UNDomesticWorkers@state.gov), respectively.
 
@@ -3497,7 +2853,7 @@ c. (U) Immediate Family Members of Domestic Employees:
 
 (1) (U) Immediate family members of domestic employees seeking a derivative A-3 or G-5 visa are rare and should be closely scrutinized. In determining whether an immediate family member qualifies as a derivative, remember that immediate family members are not authorized to work in the United States, including in the home of the foreign government official, employee or IO employee. Accordingly, you must ensure that the wages earned by the domestic employee are sufficient to support any accompanying or following-to-join immediate family members of the domestic employee. You should also ensure that the proposed place of residence of the domestic employee and any immediate family members in the United States are consistent with the place of employment. Also consider whether the proposed place of residence, such as the home of the domestic worker's employer, places minor children at risk for potential exploitation, e.g., by requiring the child to engage in uncompensated work around the residence. Except in cases specified in paragraph e, confirm that all immediate family members of the domestic employee accompanying or following-to-join the domestic employee are pre-notified to Protocol (or USUN) and, if not included in the domestic employee’s initial pre-notification request are separately pre-notified to Protocol (or USUN) before issuing visas to such immediate family members. The immediate family members' names will be listed in TOMIS under the A-3 or G-5 principal's record once Protocol (or USUN) has received and accepted the immediate family member's pre-notification.
 
-(2) (U) If the foreign mission or international organization separately notified Protocol or USUN of the immediate family member as a domestic employee of such mission member and the applicant independently qualifies as a domestic employee, you may issue the family member a visa in their own right.
+(2) (U) You may issue the family member a visa if the foreign mission or international organization separately notified Protocol or USUN of the immediate family member as a domestic employee of such mission member and the applicant independently qualifies as a domestic employee.
 
 d. (U) Refusing Visas if Not in TOMIS: If an A-3 or G-5 visa applicant is not listed in TOMIS as either “pre-notified” or “active”, refuse the case under INA 221(g) pending the individual’s inclusion in TOMIS (see exception to TOMIS requirement below in paragraph e). You may not issue an A-3 or G-5 visa to an applicant who is required to be registered in TOMIS upon mere presentation of a diplomatic note. You also may not issue B-1 visas to allow the domestic employee to travel on an “emergency” basis. Check TOMIS periodically to see if the employee has been added. If the employer or applicant advises that a pre-notification request was submitted and it is not showing in TOMIS, contact Protocol (DomesticWorkers@state.gov) or USUN (UNDomesticWorkers@state.gov), respectively, copying CA/VO/DO/DL.
 
@@ -3505,7 +2861,7 @@ e. (U) Exception to TOMIS Pre-Notification Requirement: A-3 and G-5 applicants a
 
 #### 9 FAM 402.3-9(B)(3) (U) Contract Requirements
 
-(CT:VISA-2070; 09-17-2024)
+(CT:VISA-2195; 07-08-2026)
 
 a. (U) You may not issue or renew an A-3, C-3, G-5, or NATO-7 visa unless the visa applicant has executed a contract with the employer or prospective employer and such contract includes each of the provisions described in paragraph (c) below. In each case, an employee applying for an A-3, C-3, G-5, or NATO-7 visa must present a copy of the employment contract, which must be in a language understood by the applicant and signed by both the applicant and the employer. If the contract is not in English, an accurate English-language translation must be attached. As appropriate, you should ask questions about the terms of the contract and the intended employment to confirm that the applicant understands the terms of the contract and is traveling for the stated purpose. Scan the employment contract and, as applicable, an English translation of the contract, and attach the scanned document to the application record in NIV.
 
@@ -3543,7 +2899,7 @@ c. (U) Required Contract Terms: The Department strongly encourages employers of 
 
 (b) (U) that any change to the contract must be in writing and signed by both parties; and
 
-(c) (U) that the employer must promptly send an updated copy of the contract to their foreign mission or international organization, which should share it with the Department.
+(c) (U) that the employer must promptly send an updated copy of the contract to his or her foreign mission or international organization, which should share it with the Department.
 
 (3) (U) Employer Obligations: The contract must include provisions addressing the following requirements:
 
@@ -3559,7 +2915,7 @@ c. (U) Required Contract Terms: The Department strongly encourages employers of 
 
 (f) (U) The employer will pay for any other costs of travel required of the employee by the employer without deducting these costs from the employee’s salary or using any other means to recover the costs.
 
-(g) (U) Compliance with Department of State registration program and assistance with status extension: The employer will comply with any registration requirements of the Department and submit through their foreign mission or international organization extensions of status for the employee with sufficient time to allow such requests to be processed before the expiration of the I-94.
+(g) (U) Compliance with Department of State registration program and assistance with status extension: The employer will comply with any registration requirements of the Department and submit through his or her foreign mission or international organization extensions of status for the employee with sufficient time to allow such requests to be processed before the expiration of the I-94.
 
 (4) (U) Employee Obligation to Comply with U.S. Immigration Law:
 
@@ -3587,7 +2943,7 @@ The employee will depart the United States at the end of the employment, as requ
 
 (e) (U) The contract must state that the employee will not be paid for sleeping time and other periods when the employee is free from all duties and when the employee can leave the property or remain on the property, without employment duties.
 
-(f) (U) The contract must state that if the employee is required to work during their scheduled sleeping or other free time, this period must be counted and compensated as hours worked. Any hours that the employee is required to remain in the residence in case needed for work are working hours.
+(f) (U) The contract must state that if the employee is required to work during his or her scheduled sleeping or other free time, this period must be counted and compensated as hours worked. Any hours that the employee is required to remain in the residence in case needed for work are working hours.
 
 (g) (U) Free to Leave Residence: The contract must state that the employee is free to leave the employer’s residence during any non-work hours.
 
@@ -3615,7 +2971,7 @@ The employee will depart the United States at the end of the employment, as requ
 
 (g) (U) Deductions: The contract must state that the employer agrees that no money will be taken out of the employee’s salary except as required by law (e.g., tax and social security obligations, where applicable).
 
-(h) (U) Room and Board: The contract must indicate whether the employee will/will not live at the employer’s residence (if the employer has a residence in the United States). If the employee will live at the employer’s residence, the employer must agree to provide free room and board in addition to their salary and must agree, at a minimum, to ensure that the employee has adequate and reasonable accommodations provided to them, including a private bed and access to a bathroom, kitchen facilities, and proper food storage.
+(h) (U) Room and Board: The contract must indicate whether the employee will/will not live at the employer’s residence (if the employer has a residence in the United States). If the employee will live at the employer’s residence, the employer must agree to provide free room and board in addition to a salary and must agree, at a minimum, to ensure that the employee has adequate and reasonable accommodations, including a private bed and access to a bathroom, kitchen facilities, and proper food storage.
 
 (i) (U) Tax Obligations: The parties must agree to follow all relevant tax and social security obligations.
 
@@ -3625,7 +2981,7 @@ The employee will depart the United States at the end of the employment, as requ
 
 (a) (U) The contract must state that the employee has the right to a workplace that is free from intimidation, harassment, and abuse of any kind, and has the right to leave employment if intimidated, harassed, or abused.
 
-(b) (U) The contract must state that the employer must not prohibit the employee from reporting intimidation, harassment, or abuse and must not retaliate in any way against the employee for enforcing their legal rights.
+(b) (U) The contract must state that the employer must not prohibit the employee from reporting intimidation, harassment, or abuse and must not retaliate in any way against the employee for enforcing his or her legal rights.
 
 (10) (U) Resignation and Termination:
 
@@ -3659,7 +3015,7 @@ The employee will depart the United States at the end of the employment, as requ
 
 (b) (U) The contract may not require binding arbitration to resolve disputes under the employment contract.
 
-d. (U) Noncompliant Contracts and Refusals: You usually refuse cases under INA 221(g) to allow the applicant an opportunity to address a contract-related deficiency, for example, where the applicant does not submit a contract, one of the above requirements in paragraph c is missing from the contract, or one of the provisions in the contract is not compliant with the minimum terms as stated above, e.g., the contract does not guarantee at least the minimum wage and working conditions that are compliant with U.S. labor laws or the applicant is stating that they are paid a wage other than that presented in the contract. Alternatively, if you have reason to believe the applicant is unable or unwilling to address a contract-related deficiency, you may refuse the case under INA 214(b) because the applicant has not shown entitlement to A-3, C-3, G-5, or NATO-7 nonimmigrant status. For questions about wage standards or other contract requirements, contact your L/CA portfolio holder and CA/VO/DO/DL for assistance.
+d. (U) Noncompliant Contracts and Refusals: You usually refuse cases under INA 221(g) to allow the applicant an opportunity to address a contract-related deficiency, for example, where the applicant does not submit a contract, one of the above requirements in paragraph c is missing from the contract, or one of the provisions in the contract is not compliant with the minimum terms as stated above, e.g., the contract does not guarantee at least the minimum wage and working conditions that are compliant with U.S. labor laws or the applicant is stating that he or she is paid a wage other than that presented in the contract. Alternatively, if you have reason to believe the applicant is unable or unwilling to address a contract-related deficiency, you may refuse the case under INA 214(b) because the applicant has not shown entitlement to A-3, C-3, G-5, or NATO-7 nonimmigrant status. For questions about wage standards or other contract requirements, contact your L/CA portfolio holder and CA/VO/DO/DL for assistance.
 
 #### 9 FAM 402.3-9(B)(4) Minimum Wage Requirements
 
@@ -3709,17 +3065,17 @@ b. (U) The above chart only includes state and local areas where domestic worker
 
 #### 9 FAM 402.3-9(B)(5) (U) Burden of Proof, Presumption of Ineligibility, and Other Considerations
 
-(CT:VISA-2070; 09-17-2024)
+(CT:VISA-2195; 07-08-2026)
 
-a. (U) Burden of Proof: In accordance with INA 291, the burden of proof for A-3, C-3, G-5, or NATO-7 visa eligibility is on the applicant. Assess the credibility of the applicant and the evidence submitted to determine qualification for an A-3, C-3, G-5, or NATO-7 visa. The applicant must demonstrate to your satisfaction that they will credibly engage in A-3, C-3, G-5, or NATO-7 activity under the contractual agreement (generally domestic or household work but can also include services as a personal employee) and thereby maintain lawful status while in the United States.
+a. (U) Burden of Proof: In accordance with INA 291, the burden of proof for A-3, C-3, G-5, or NATO-7 visa eligibility is on the applicant. Assess the credibility of the applicant and the evidence submitted to determine qualification for an A-3, C-3, G-5, or NATO-7 visa. The applicant must demonstrate to your satisfaction that he or she will credibly engage in A-3, C-3, G-5, or NATO-7 activity under the contractual agreement (generally domestic or household work but can also include services as a personal employee) and thereby maintain lawful status while in the United States.
 
-b. (U) Applicant will perform a specific job described in the contract and can perform the work required: To benefit from A-3, G-5, or NATO-7 status, the applicant must be coming to the United States to perform a specific job as described in the employment contract, and must be capable of doing so, regardless of whether the applicant has ever performed such a job in the past. For example, an applicant with a degree in computer science who is coming to work as a domestic employee may be issued an A-3, G-5, or NATO-7 visa if they clearly have the intent and ability to perform the job. However, if you believe that the applicant is presented as a domestic employee for an employer in A, G, or NATO status, but will pursue other work, then the A-3, G-5, or NATO-7 visa should be denied under INA 214(b). You should also determine whether such applicant is ineligible under INA 212(a)(6)(C)(i) for misrepresenting themself as a domestic employee. Similarly, an A-3, G-5, or NATO-7 visa applicant who has recently had a period of unlawful presence in the United States, or who may have previously sought another visa and was refused under INA 214(b), must be scrutinized to determine whether they intend to take up the stated employment. However, if the previous period of unlawful presence is too short to render the applicant ineligible under INA 212(a)(9)(B) or (9)(C) or a prior 214(b) refusal exists, it is not a basis to refuse the current A-3, G-5, or NATO-7 visa application in which the applicant otherwise qualifies for the visa, and you believe the applicant plans to take up the stated employment. See 9 FAM 402.3-9(B)(6) below regarding applicable ineligibilities.
+b. (U) Applicant will perform a specific job described in the contract and can perform the work required: To benefit from A-3, G-5, or NATO-7 status, the applicant must be coming to the United States to perform a specific job as described in the employment contract, and must be capable of doing so, regardless of whether the applicant has ever performed such a job in the past. For example, an applicant with a degree in computer science who is coming to work as a domestic employee may be issued an A-3, G-5, or NATO-7 visa if he or she clearly has the intent and ability to perform the job. However, if you believe that the applicant is presented as a domestic employee for an employer in A, G, or NATO status, but will pursue other work, then the A-3, G-5, or NATO-7 visa should be denied under INA 214(b). You should also determine whether such applicants are ineligible under INA 212(a)(6)(C)(i) for misrepresenting themselves as domestic employees. Similarly, an A-3, G-5, or NATO-7 visa applicant who has recently had a period of unlawful presence in the United States, or who may have previously sought another visa and was refused under INA 214(b), must be scrutinized to determine whether he or she intends to take up the stated employment. However, if the previous period of unlawful presence is too short to render the applicant ineligible under INA 212(a)(9)(B) or (9)(C) or a prior 214(b) refusal exists, it is not a basis to refuse the current A-3, G-5, or NATO-7 visa application in which the applicant otherwise qualifies for the visa, and you believe the applicant plans to take up the stated employment. See 9 FAM 402.3-9(B)(6) below regarding applicable ineligibilities.
 
 c. (U) Presumption that Applicant is Not Eligible; Employer’s Ability to Pay/Comply with Working Conditions:
 
-(1) (U) Do not issue a visa unless you have reason to believe the employer will comply with all requirements relating to wages and working conditions. Assume that the applicant is not eligible if the employer is not the principal officer or deputy principal officer or does not carry the diplomatic rank of minister or higher, due to concerns about the employer's ability to compensate the applicant as required under U.S. law. To rebut this presumption, the employer or the employee may provide additional information to demonstrate that the employer has sufficient funds to comply with minimum wage requirements as reflected in the contract. The sending government or international organization may also be able to provide you with general information as to how their organization compensates its employees based on rank or position. Deny the visa under INA 214(b) if you are not convinced the employer can in fact meet the terms of the contract. In assessing the sufficiency of the employer's funds, consider the number of current or proposed employees and whether the employer can pay the applicant.
+(1) (U) Do not issue a visa unless you have reason to believe the employer will comply with all requirements relating to wages and working conditions. Assume that the applicant is not eligible if the employer is not the principal officer or deputy principal officer or does not carry the diplomatic rank of minister or higher, due to concerns about the employer's ability to compensate the applicant as required under U.S. law. To rebut this presumption, the employer or the employee may provide additional information to demonstrate that the employer has sufficient funds to comply with minimum wage requirements as reflected in the contract. The sending government or international organization may also be able to provide you with general information as to how it compensates its employees based on rank or position. Deny the visa under INA 214(b) if you are not convinced the employer can in fact meet the terms of the contract. In assessing the sufficiency of the employer's funds, consider the number of current or proposed employees and whether the employer can pay the applicant.
 
-(2) (U) IO officers and employees (G-4 visa holders) rarely hold the rank of minister or higher and therefore their compensation is unlikely to be sufficient to cover the cost of a personal employee. Accordingly, you must determine that the employer has sufficient funds to provide the required minimum wages and work conditions to the G-5 visa applicant to issue the visa.
+(2) (U) IO officers and employees (G-4 visa holders) rarely hold the rank of minister or higher and therefore their compensation is unlikely to be sufficient to cover the cost of a personal employees. Accordingly, you must determine that the employer has sufficient funds to provide the required minimum wages and work conditions to the G-5 visa applicant to issue the visa.
 
 d. UNAVAILABLE.
 
@@ -3727,25 +3083,25 @@ e. (U) True Employer-Employee Relationship and Employing Family Members: You may
 
 (1) (U) Whether the applicant’s background, education skills, and employment history are consistent with the work described in the contract; and
 
-(2) (U) Whether the prospective employer and employee have a personal or familial relationship that might suggest they do not intend to enter a bona fide employee-employer relationship. Familial relationship should be indicated in the contract and duly scrutinized.
+(2) (U) Whether the prospective employer and employee have a personal or familial relationship that might suggest they do not intend to enter a bona fide employee-employer relationship. Familial relationships should be indicated in the contract and duly scrutinized.
 
 #### 9 FAM 402.3-9(B)(6) (U) Applicable Ineligibilities; Refusals and Advisory Opinions
 
-(CT:VISA-2143; 03-26-2025)
+(CT:VISA-2195; 07-08-2026)
 
-a. (U) Applicants for A-3, C-3 (personal or domestic employees only), G-5, or NATO-7 visas are subject to all INA visa ineligibilities, including INA 214(b). An A-3, C-3 (only personal or domestic employees), G-5, and NATO-7 visa applicant must establish that they qualify for the visa and must demonstrate that they:
+a. (U) Applicants for A-3, C-3 (personal or domestic employees only), G-5, or NATO-7 visas are subject to all INA visa ineligibility, including INA 214(b). An A-3, C-3 (only personal or domestic employees), G-5, and NATO-7 visa applicant must establish that he or she qualifies for the visa and must demonstrate that he or she:
 
-(1) (U) Are not intending immigrants;
+(1) (U) Is not an intending immigrant;
 
-(2) (U) Have a residence abroad they do not intend to abandon; and
+(2) (U) Has a residence abroad he or she does not intend to abandon; and
 
-(3) (U) Intend to depart from the United States upon completion of the approved activities.
+(3) (U) Intends to depart from the United States upon completion of the approved activities.
 
-b. (U) General rules for examining residence abroad are outlined in 9 FAM 401.1-3(E), Residence Abroad Defined. A-3, C-3 (only personal or domestic employees), G-5, and NATO-7 visa applicants commonly will not possess ties of property or family in the country in which they are working when applying for the visa. Often the applicant has accompanied the employer on assignment and is not applying where they normally reside. In that case, the applicant need not demonstrate an intention to return to the country of initial visa application or where they normally reside. Given that these personal employees may stay in the United States for a longer period than most other nonimmigrant visitors, the residence abroad requirement should not focus too heavily on the usual “ties”. You may issue the visa if you are satisfied during the visa application that the applicant possesses the present intent to depart the United States at the conclusion of their approved activities and you are satisfied the applicant otherwise is qualified for the visa.
+b. (U) General rules for examining residence abroad are outlined in 9 FAM 401.1-3(E), Residence Abroad Defined. A-3, C-3 (only personal or domestic employees), G-5, and NATO-7 visa applicants commonly will not possess ties of property or family in the country in which they are working when applying for the visa. Often the applicant has accompanied the employer on assignment and is not applying where they normally reside. In that case, the applicant need not demonstrate an intention to return to the country of initial visa application or where they normally reside. Given that these personal employees may stay in the United States for a longer period than most other nonimmigrant visitors, the residence abroad requirement should not focus too heavily on the usual “ties”. You may issue the visa if you are satisfied during the visa application that the applicant possesses the present intent to depart the United States at the conclusion of his or her approved activities and you are satisfied the applicant otherwise is qualified for the visa.
 
 c. (U) Before issuing an A-3, C-3, G-5, or NATO-7 visa to an immediate family member of a domestic employee, you must be satisfied that the relationship between the domestic employee and the applicant exists and that the applicant can be expected to depart from the United States upon the termination of the domestic employee’s duties or status, as appropriate. You must also be satisfied that such immediate family member will not seek unlawful employment while in the United States. See 9 FAM 402.3-9(B)(2) above.
 
-d. (U) You are not required to obtain an AO before refusing an A-3, C-3, G-5, or NATO-7 visa application under INA 214(b) in cases where you believe the applicant does not intend to take up the position, or where a satisfactory contract is not provided, either initially or upon your request for an amended contract. You should not hesitate to seek advice in questions of eligibility.
+d. (U) You are not required to obtain an AO before refusing an A-3, C-3, G-5, or NATO-7 visa application under INA 214(b) in cases where you believe the applicant does not intend to take up the position, or where a satisfactory contract is not provided, either initially or upon your request for an amended contract. You should not hesitate to seek advice on questions of eligibility.
 
 e. (U) Mandatory AO for Principal Applicants Under the Age of 18: You must obtain an AO from L/CA before issuing an A-3, G-5, or NATO-7 visa to a domestic employee principal applicant under the age of 18. The AO should include the date the applicant expects to begin working as a domestic employee in the United States, where the applicant will be performing such duties (state, city, and county if possible) and a description of the duties as described in the contract to allow L/CA to review local labor laws.
 
@@ -3765,7 +3121,7 @@ g. (U) Additionally, if a A-3, C-3, G-5, or NATO-7 application raises fraud conc
 
 #### 9 FAM 402.3-9(C)(1) (U) Information Pamphlet on Legal Rights of A-3, G-5, NATO-7, H, J, and Domestic Employees
 
-(CT:VISA-1852; 10-17-2023)
+(CT:VISA-2195; 07-08-2026)
 
 a. (U) The WWTVPRA requires the Secretary of State, in consultation with the Secretary of Homeland Security, the Attorney General, and the Secretary of Labor, to develop and distribute an information pamphlet and video on legal rights and available resources to applicants applying for A-3, G-5, H, or J visas, as well as to any personal or domestic employee (such as B-1 domestic or NATO-7) who is accompanying or following to join an employer. 8 U.S.C. 1375b. As a matter of policy, this information must also be provided to TN and certain interview waiver applicants in the H and J classifications.
 
@@ -3785,7 +3141,7 @@ b. (U) The contents of the information pamphlet, “Know Your Rights,” include
 
 (c) (U) The right to report abuse without retaliation;
 
-(d) (U) The right of the nonimmigrant not to relinquish possession of their passport to the employer;
+(d) (U) The right of the nonimmigrant not to relinquish possession of his or her passport to the employer;
 
 (e) (U) The requirement for an employment contract between the employer and the nonimmigrant; and
 
@@ -3799,19 +3155,19 @@ b. (U) The contents of the information pamphlet, “Know Your Rights,” include
 
 (c) (U) A general description of the types of victims’ services available for individuals subject to trafficking in persons or worker exploitation.
 
-c. (U) The pamphlet has been translated into certain foreign languages, based on the languages spoken by the greatest concentration of employment-based and education-based NIV applicants. The pamphlet is posted on the Department's travel information Web site and must be posted, in English and any relevant local language that the pamphlet has been translated into, on the Web site of every consular section. In addition to the physical pamphlet, the "Know Your Rights" pamphlet is available in the form of a Quick Response (QR) code, which permits applicants to access an online version of the information pamphlet by scanning the code with their smartphone camera. The QR code is not intended to replace the physical pamphlet, but instead, serves as an additional method of distribution and is designed to maximize the methods by which applicants receive this important information.
+c. (U) The pamphlet has been translated into certain foreign languages, based on the languages spoken by the greatest concentration of employment-based and education-based NIV applicants. The pamphlet is posted on the Department's travel information Web site and must be posted, in English and any relevant local language that the pamphlet has been translated into, on the Web site of every consular section. In addition to the physical pamphlet, the "Know Your Rights" pamphlet is available in the form of a Quick Response (QR) code, which permits applicants to access an online version of the information pamphlet by scanning the code with a smartphone camera. The QR code is not intended to replace the physical pamphlet, but instead, serves as an additional method of distribution and is designed to maximize the methods by which applicants receive this important information.
 
 #### 9 FAM 402.3-9(C)(2) (U) Your Responsibilities under the William Wilberforce Trafficking Victims Protection Act Reauthorization (WWTVPRA)
 
-(CT:VISA-2070; 09-17-2024)
+(CT:VISA-2195; 07-08-2026)
 
-a. (U) The WWTVPRA requires you to ensure that applicants for A-3, G-5, NATO-7, H, or J visas or a personal or domestic employee accompanying or following to join an employer (such as B-1 domestic), are made aware of their legal rights under Federal immigration, labor, and employment laws. This includes information on the illegality of slavery, peonage, trafficking in persons, sexual assault, extortion, blackmail, and worker exploitation in the United States. 8 U.S.C. 1375b(e).
+a. (U) The WWTVPRA requires you to ensure that an applicant for A-3, G-5, NATO-7, H, or J visas or a personal or domestic employee accompanying or following to join an employer (such as B-1 domestic), is made aware of his or her legal rights under federal immigration, labor, and employment laws. This includes information on the illegality of slavery, peonage, trafficking in persons, sexual assault, extortion, blackmail, and worker exploitation in the United States. 8 U.S.C. 1375b(e).
 
 During the NIV interview:
 
 (1) (U) Ask applicants if they prefer the QR code, the physical pamphlet, or both, confirm that the applicant has received, read, and understood the information prepared by the Department and offer to answer any questions the applicant may have regarding its contents; or
 
-(2) (U) If the applicant has not received, read, or understood the contents of the pamphlet, provide the information to the applicant in the manner preferred (QR code, pamphlet, or both) and verbally disclose to them the contents using a language that the applicant understands. Offer to answer any questions that the applicant may have about its contents as well as legal rights and victim services in the United States. Such a disclosure should include:
+(2) (U) If the applicant has not received, read, or understood the contents of the pamphlet, provide the information to the applicant in the manner preferred (QR code, pamphlet, or both) and verbally disclose the contents using a language that the applicant understands. Offer to answer any questions that the applicant may have about its contents as well as legal rights and victim services in the United States. Such a disclosure should include:
 
 (a) (U) The legal rights of employment-based nonimmigrants under Federal immigration, labor, and employment laws;
 
@@ -3833,7 +3189,7 @@ c. (U) You are also required to review the contents of the mandatory employment 
 
 d. (U) All applicants for A-3, G-5, or NATO-7 visas must be interviewed, regardless of whether the applicant has been issued a previous visa in the same classification to work for the same employer. Conduct the interview of an A-3, G-5, or NATO-7 applicant outside the presence of the employer or recruitment agent.
 
-e. (U) No interview is required when the A-3, G-5 or NATO-7 applicant applies to extend their stay (I-94) domestically to continue working for the same employer. However, the employee must provide a copy of the updated contract to the Department (CA/VO/DO/DL) that meets the requirements in 9 FAM 402.3-9(B)(3) paragraph c.
+e. (U) No interview is required when the A-3, G-5 or NATO-7 applicant applies to extend his or her stay (I-94) domestically to continue working for the same employer. However, the employee must provide a copy of the updated contract to the Department (CA/VO/DO/DL) that meets the requirements in 9 FAM 402.3-9(B)(3) paragraph c.
 
 #### 9 FAM 402.3-9(C)(3) (U) Suspension of Processing of A-3 and G-5 Applications from Certain Foreign Missions and International Organizations
 
@@ -3863,9 +3219,9 @@ c. (U) All visa processing posts will be advised when the Secretary has determin
 
 #### 9 FAM 402.3-10(C) (U) Diplomatic Type Visas
 
-(CT:VISA-3017; 01-02-2025)
+(CT:VISA-2195; 07-08-2026)
 
-(U) A diplomatic type visa is depicted on the visa foil under "Visa Type" with the letter "D", followed by the visa classification. Regardless of visa classification an applicant would qualify for a diplomatic type visa if they present a diplomatic passport or the equivalent of a diplomatic passport along with their application and is within one of the categories listed in 22 CFR 41.26(c).
+(U) A diplomatic type visa is depicted on the visa foil under "Visa Type" with the letter "D", followed by the visa classification. Regardless of visa classification an applicant would qualify for a diplomatic type visa if he or she present a diplomatic passport or the equivalent of a diplomatic passport along with his or her application and is within one of the categories listed in 22 CFR 41.26(c).
 
 #### 9 FAM 402.3-10(C)(1) (U) Qualifying for a Diplomatic Type Visa Under 22 CFR 41.26
 
@@ -3985,9 +3341,9 @@ c. (U) At the POE, the holder of a diplomatic type visa may receive expeditious 
 
 #### 9 FAM 402.3-10(C)(4) (U) Exemption from MRV Fees
 
-(CT:VISA-1626; 09-08-2022)
+(CT:VISA-2195; 07-08-2026)
 
-a. (U) In accordance with 22 CFR 22.1, all qualifying applicants for diplomatic type visas are exempt from the application (MRV) fee, regardless of visa classification. This includes applications submitted for either official or non-official travel. The word “qualifying” refers to an applicant who, if issued a visa, would receive a diplomatic type visa as defined in 22 CFR 41.26. In this context, the word “qualifying” is not related to whether the visa is issued or refused. Thus, if, for example, a career foreign diplomat applied for a visa using a diplomatic passport or the equivalent (which would qualify them for a diplomatic type visa under 22 CFR 41.26(c)(1)(vii)) to travel to the United States for pleasure (B visa classification), and you determine the applicant ineligible for a visa under, say, INA 214(b), the applicant would nevertheless be exempt from paying the MRV fee. If the visa were issued, it would be a diplomatic type B visa, and the applicant would be exempt from paying the MRV fee.
+a. (U) In accordance with 22 CFR 22.1, all qualifying applicants for diplomatic type visas are exempt from the application (MRV) fee, regardless of visa classification. This includes applications submitted for either official or non-official travel. The word “qualifying” refers to an applicant who, if issued a visa, would receive a diplomatic type visa as defined in 22 CFR 41.26. In this context, the word “qualifying” is not related to whether the visa is issued or refused. Thus, if, for example, a career foreign diplomat applied for a visa using a diplomatic passport or the equivalent (which would qualify him or her for a diplomatic type visa under 22 CFR 41.26(c)(1)(vii)) to travel to the United States for pleasure (B visa classification), and you determine the applicant ineligible for a visa under, say, INA 214(b), the applicant would nevertheless be exempt from paying the MRV fee. If the visa were issued, it would be a diplomatic type B visa, and the applicant would be exempt from paying the MRV fee.
 
 b. (U) In addition to the MRV fee exemption based on visa type in the preceding paragraph, there are also MRV fee exemptions based on visa classification. See 9 FAM 402.3-4(F) above.
 
@@ -4001,15 +3357,15 @@ c. (U) Applicants for diplomatic type visas are not exempt from reciprocity fees
 
 #### 9 FAM 402.3-10(D) (U) Official Type Visas
 
-(CT:VISA-1838; 09-26-2023)
+(CT:VISA-2195; 07-08-2026)
 
-(U) An official type visa is depicted on the visa foil under “Visa Type” with the letter “O”, followed by the visa classification. Regardless of visa classification, an otherwise eligible applicant would qualify for an official type visa if within one of the categories listed in 22 CFR 41.27(c). While the applicant is not required to have a diplomatic, official, service, or other passport which confirms their position or status with a foreign government or international organization to qualify for an official type visa, many applicants will have a passport reflecting their position with a foreign government or international organization when also applying for an A, C-3, G, or NATO visa and you should consider the lack of such passport when assessing the applicant’s eligibility for the visa classification sought. An applicant may still qualify for an official type visa of any visa classification if you can otherwise confirm the applicant is within one of the categories listed in 22 CFR 41.27(c). However, as noted in 9 FAM 402.3-10(D)(3) below, a diplomatic or official passport is required for the applicant to qualify for interview waiver.
+(U) An official type visa is depicted on the visa foil under “Visa Type” with the letter “O”, followed by the visa classification. Regardless of visa classification, an otherwise eligible applicant would qualify for an official type visa if within one of the categories listed in 22 CFR 41.27(c). While the applicant is not required to have a diplomatic, official, service, or other passport which confirms his or her position or status with a foreign government or international organization to qualify for an official type visa, many applicants will have a passport reflecting his or her position with a foreign government or international organization when also applying for an A, C-3, G, or NATO visa and you should consider the lack of such passport when assessing the applicant’s eligibility for the visa classification sought. An applicant may still qualify for an official type visa of any visa classification if you can otherwise confirm the applicant is within one of the categories listed in 22 CFR 41.27(c). However, as noted in 9 FAM 402.3-10(D)(3) below, a diplomatic or official passport is required for the applicant to qualify for interview waiver.
 
 #### 9 FAM 402.3-10(D)(1) (U) Qualifying for an Official Type Visa Under 22 CFR 41.27
 
-(CT:VISA-3017; 01-02-2025)
+(CT:VISA-2195; 07-08-2026)
 
-a. (U) To qualify for an official type visa (regardless of visa classification) under this section of the regulation, an applicant must be in one of the categories listed in 22 CFR 41.27(c), which includes, but is not limited to, an official who would normally qualify for a diplomatic type visa under 22 CFR 41.26(c) or an official in the A or G (other than G-3) visa classification, but cannot be issued a diplomatic type visa because they do not present a diplomatic passport or the equivalent of a diplomatic passport as required by 22 CFR 41.26 and 9 FAM 402.3-10(C)(1) above.
+a. (U) To qualify for an official type visa (regardless of visa classification) under this section of the regulation, an applicant must be in one of the categories listed in 22 CFR 41.27(c), which includes, but is not limited to, an official who would normally qualify for a diplomatic type visa under 22 CFR 41.26(c) or an official in the A or G (other than G-3) visa classification, but cannot be issued a diplomatic type visa because he or she did not present a diplomatic passport or the equivalent of a diplomatic passport as required by 22 CFR 41.26 and 9 FAM 402.3-10(C)(1) above.
 
 (1) (U) Applicants presenting the PA VIP passport must hold a position that is similar in rank to those listed at 41.27 (c)to qualify for an official type visa.
 
@@ -4047,131 +3403,25 @@ c. (U) Qualifying for an Official Type Visa Under 22 CFR 41.27(c)(1): An applica
 
 d. (U) Qualifying for an Official Type Visa Under 22 CFR 41.27(c)(2): 22 CFR 41.27(c)(2) permits the Department, the Chief of a U.S. Diplomatic Mission, the Deputy Chief of Mission (DCM), the Counselor for Consular Affairs or the principal officer of a consular post not under the jurisdiction of a diplomatic mission to authorize the issuance of an official type visa to any individual applicant or a class of applicants if the applicant does not qualify for a diplomatic type visa. In practice, this authority is used very rarely, in exceptional cases. Officers are strongly encouraged to consult CA/VO/DO/DL and CA/VO/F before exercising their authority under this section of the regulation.
 
-e. (U) For issuance of A or G visa classifications, you may place an official type A or G visa in an official passport or a regular passport. For example, if a member of the national legislature of a country that has diplomatic relations with the United States is traveling to the United States on official business, but only possesses an official or regular passport the member could be issued an A-2 official type visa.
+e. (U) For issuance of A or G visa classifications, you may place an official type A or G visa in an official passport or a regular passport. For example, if a member of the national legislature of a country that has diplomatic relations with the United States is traveling to the United States on official business but only possesses an official or regular passport the member could be issued an A-2 official type visa.
 
 f. (U) As with diplomatic type visas, submit visa cases of nationals of countries not having diplomatic relations with the United States to the Department. See 9 FAM 402.3-10(C)(3) above.
 
 #### 9 FAM 402.3-10(D)(2) (U) No Exemption from Fees
 
-(CT:VISA-2070; 09-17-2024)
+(CT:VISA-2195; 07-08-2026)
 
-(U) The exemption from MRV fees for diplomatic type visas in 9 FAM 402.3-10(C)(4) above does not apply to official type visas, unless they qualify for a fee exemption on some other basis, such as receiving an A, G, or NATO visa. See 22 CFR 22.1, 22 CFR 41.107(C), and 9 FAM 402.3-4(F). Applicants for official type visas are also not exempt from reciprocity fees based solely on their qualification for an official type visa. Look at the visa classification itself and the applicant's country of nationality to determine whether a reciprocity fee applies.
+(U) The exemption from MRV fees for diplomatic type visas in 9 FAM 402.3-10(C)(4) above does not apply to official type visas, unless the applicant qualifies for a fee exemption on some other basis, such as receiving an A, G, or NATO visa. See 22 CFR 22.1, 22 CFR 41.107(C), and 9 FAM 402.3-4(F). Applicants for official type visas are also not exempt from reciprocity fees based solely on their qualification for an official type visa. Look at the visa classification itself and the applicant's country of nationality to determine whether a reciprocity fee applies.
 
 #### 9 FAM 402.3-10(D)(3) (U) Exemption from Personal Appearance Only in Cases Where Applicant Is Applying with Diplomatic or Official Passport
 
-(CT:VISA-1681; 12-30-2022)
+(CT:VISA-2195; 07-08-2026)
 
-(U) At your discretion, personal appearance may be waived for an official type visa applicant only in cases where the applicant is applying with their diplomatic, equivalent of a diplomatic, or official passport and the visa will be placed in such passport. See 9 FAM 403.5-4(A). Waiver of personal appearance does not mean that the applicant is exempt from fingerprint requirements. The applicant must qualify for fingerprint exemption on some other basis, see 9 FAM 303.7-4(B).
-
----
-
-## 402.4 TRANSIT VISAS - C VISAS
-
-*Source: https://fam.state.gov/FAM/09FAM/09FAM040204.html*
-
-#### 9 FAM 402.4
-
-Transit visas – C Visas
-
-(CT:VISA-1912; 02-14-2024) (Office of Origin: CA/VO)
-
-#### 9 fam 402.4-1 statutory and regulatory citATIONS
-
-#### 9 FAM 402.4-1(A) Immigration and Nationality Act
-
-(CT:VISA-1691; 01-26-2023)
-
-INA 101(a)(15)(C) (8 U.S.C. 1101(a)(15)(C)); INA 212(d)(4)(C) (8 U.S.C. 1182(d)(4)(C)); INA 248 (8 U.S.C. 1258).
-
-#### 9 FAM 402.4-1(B) Code of Federal Regulation
-
-(CT:VISA-1; 11-18-2015)
-
-22 CFR 41.71.
-
-#### 9 FAM 402.4-2 overview
-
-(CT:VISA-1550; 05-25-2022)
-
-Transit (C) visas are NIVs for persons traveling in immediate and continuous transit through the United States en route to another country, with few exceptions.
-
-#### 9 FAM 402.4-3 Categories of C Visas
-
-(CT:VISA-1828; 09-12-2023)
-
-22 CFR 41.12 identifies the following C visa classification symbols for travelers in transit through the United States in accordance with INA 101(a)(15)(C):
-
-C-1
-
-Noncitizen in Transit
-
-INA 101(a)(15)(C).
-
-C-1/D
-
-Combined Transit and Crewmember Visa
-
-INA 101(a)(15)(C) and (D).
-
-C-2
-
-Noncitizen in Transit to United Nations Headquarters District Under Sect. 11.(3), (4), or (5) of the Headquarters Agreement
-
-INA 101(a)(15)(C).
-
-C-3
-
-Foreign Government Official, Immediate Family, Attendant, Servant or Personal Employee, in Transit
-
-INA 212(d)(8).
-
-#### 9 FAM 402.4-4 Qualifying for C Visas
-
-(CT:VISA-1550; 05-25-2022)
-
-a. An applicant is classifiable as a transiting nonimmigrant under INA 101(a)(15)(C) if you are satisfied that the applicant:
-
-(1) Intends to pass in immediate and continuous transit through the United States;
-
-(2) Is in possession of a common carrier ticket or other evidence of transportation arrangements to the applicant's destination;
-
-(3) Is in possession of sufficient funds to carry out the purpose of the transit journey, or has sufficient funds otherwise available for that purpose; and
-
-(4) Has permission to enter some country other than the United States following the transit through the United States, unless the applicant submits satisfactory evidence that such advance permission is not required.
-
-b. As used in INA 101(a)(15)(C), the term “immediate” is defined as a reasonably expeditious departure of the individual in the normal course of travel as the elements permit and assumes a prearranged itinerary without any unreasonable layover privileges. (Page 43, House Report No. 1365 accompanying H.R. 5678, 82nd Congress, 2d Session.) If the traveler seeks layover privileges for purposes other than for transit through the United States, such as to visit friends or engage in sightseeing, they will have to qualify for the type of visa required for that purpose. 8 CFR 214.2(c)(3) provides that the period of stay cannot exceed 29 days. Although the C-2 and C-3 visa classifications are exempt from most visa ineligibilities (see 9 FAM 402.4-7 and 9 FAM 402.4-8 below), the INA 214(b) and INA 212(a) ineligibilities do apply to both the C-1 and C-1/D visa classifications.
-
-#### 9 FAM 402.4-5 Visa for Passenger on Vessel Entering at U.S. Port
-
-(CT:VISA-1691; 01-26-2023)
-
-A passenger embarking at a foreign port on a vessel which is proceeding to a foreign destination other than the United States and who has no intention of landing in the United States is nevertheless required to be in possession of a transit visa or other NIV if, during the course of the journey, the vessel makes port in the United States, since this constitutes an entry as contemplated in INA 101(a)(13).
-
-#### 9 FAM 402.4-6 C-1 Visas for Crewmembers
-
-(CT:VISA-1912; 02-14-2024)
-
-a. Crewmembers joining vessel or aircraft: See 9 FAM 402.8-5.
-
-b. Coasting Officers: See 9 FAM 402.8-4(A) for proper documentation of coasting officers.
-
-c. Transit Without Visa (TWOV) for Crewmembers: The Transit Without Visa (TWOV) program has been suspended indefinitely.
-
-#### 9 FAM 402.4-7 C-2 Visa for Transit to United Nations Headquarters District
-
-(CT:VISA-1691; 01-26-2023)
-
-See 9 FAM 402.3-6 UN Invitees/Foreign Government Officials in Transit – C-2 and C-3 Visas.
-
-#### 9 FAM 402.4-8 C-3 Visas for Accredited Foreign Officials in Transit
-
-(CT:VISA-1691; 01-26-2023)
-
-See 9 FAM 402.3-6 UN Invitees/Foreign Government Officials in Transit – C-2 and C-3 Visas.
+(U) At your discretion, personal appearance may be waived for an official type visa applicant only in cases where the applicant is applying with his or her diplomatic, equivalent of a diplomatic, or official passport and the visa will be placed in such passport. See 9 FAM 403.5-4(A). Waiver of personal appearance does not mean that the applicant is exempt from fingerprint requirements. The applicant must qualify for fingerprint exemption on some other basis, see 9 FAM 303.7-4(B).
 
 ---
 
-## 402.5 STUDENTS AND EXCHANGE VISITORS - F, M, AND J VISAS [REDACTED]
+## 402.5 (U) STUDENTS AND EXCHANGE VISITORS &#8211; F, M, AND J VISAS
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM040205.html*
 
@@ -5793,7 +5043,7 @@ b. (U) You should refer former exchange visitors who wish to learn more about ap
 
 ---
 
-## 402.6 WITNESSES, INFORMANTS AND VICTIMS - S, T, AND U VISAS [REDACTED]
+## 402.6 (U) WITNESSES, INFORMANTS AND VICTIMS &#8211; S, T, AND U VISAS
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM040206.html*
 
@@ -6489,51 +5739,7 @@ Unavailable
 
 ---
 
-## 402.7 FIANCÉ(E) AND OTHER NIV FAMILY MEMBERS PROCESSED AS IF IMMIGRANTS - K AND N VISAS
-
-*Source: https://fam.state.gov/FAM/09FAM/09FAM040207.html*
-
-#### 9 FAM 402.7
-
-FIANCÉ(e) and other NIV Family Members Processed as if Immigrants – K and N visas
-
-(CT:VISA-1156; 09-16-2020) (Office of Origin: CA/VO)
-
-#### 9 FAM 402.7-1 Statutory and REgulatory Authorities
-
-#### 9 FAM 402.7-1(A) Immigration and Nationality Act
-
-(CT:VISA-1; 11-18-2015)
-
-INA 101(a)(15)(K) (8 U.S.C. 1101(a)(15)(K)); INA 101(a)(15)(N) (8 U.S.C. 1101(a)(15)(N); INA 101(a)(27)(I) (8 U.S.C. 1101(a)(27)(I)); INA 101(a)(27)(L) (8 U.S.C. 1101(a)(27)(L)); INA 101(b)(1) (8 U.S.C. 1101(b)(1)); INA 203(a) (8 U.S.C. 1153(a)); INA 203(d) (8 U.S.C. 1153(d)); INA 204(a)(1) (8 U.S.C. 1154(a)(1)); INA 212(a) (8 U.S.C. 1182(a)); INA 212(d)(3)(A) (8 U.S.C. 1182(d)(3)(A)); INA 214(b) (8 U.S.C. 1184(b)).
-
-#### 9 FAM 402.7-1(B) Code of Federal Regulations
-
-(CT:VISA-1; 11-18-2015)
-
-8 CFR 214.2(k); 8 CFR 214.2(n)(4); 22 CFR 41.81; 22 CFR 41.82; 22 CFR 41.86.
-
-#### 9 FAM 402.7-2 OVERVIEW of K and N Visas
-
-(CT:VISA-910; 08-05-2019)
-
-K and N visas are nonimmigrant visa classifications but are processed similarly to immigrant visas. Information on these classifications is therefore found in the appropriate sections of 9 FAM 502.1 through 9 FAM 502.7.
-
-#### 9 FAM 402.7-3 FIANCÉ(e)/Spouse of American Citizen - K Visas
-
-(CT:VISA-631; 07-12-2018)
-
-See 9 FAM 502.7-3.
-
-#### 9 FAM 402.7-4 PARENT or Child of SK or SN Special Immigrant - N Visas
-
-(CT:VISA-631; 07-12-2018)
-
-See 9 FAM 502.7-4.
-
----
-
-## 402.8 CREW - D AND C1/D VISAS [REDACTED]
+## 402.8 [REDACTED] CREW &#8211; D AND C1/D VISAS
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM040208.html*
 
@@ -6781,7 +5987,7 @@ b. (U) Full Validity, Combined Transit/Crewmember Visas:
 
 ---
 
-## 402.9 TREATY TRADERS, INVESTORS, AND SPECIALTY OCCUPATIONS - E VISAS [REDACTED]
+## 402.9 (U) TREATY TRADERS, INVESTORS, AND SPECIALTY OCCUPATIONS - E VISAS
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM040209.html*
 
@@ -8663,7 +7869,7 @@ Tab No.
 
 ---
 
-## 402.10 TEMPORARY WORKERS AND TRAINEES - H VISAS [REDACTED]
+## 402.10 (U) TEMPORARY WORKERS AND TRAINEES - H VISAS
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM040210.html*
 
@@ -9379,143 +8585,7 @@ c. (U) DOL has helpful Fact Sheets on immigration related issues and on H-1B iss
 
 ---
 
-## 402.11 INFORMATION MEDIA REPRESENTATIVES - I VISAS
-
-*Source: https://fam.state.gov/FAM/09FAM/09FAM040211.html*
-
-#### 9 FAM 402.11
-
-Information Media Representatives - I Visas
-
-(CT:VISA-1971; 04-22-2024) (Office of Origin: CA/VO)
-
-#### 9 FAM 402.11-1 STATUTORY AND REGULATORY Authorities
-
-#### 9 FAM 402.11-1(A) Immigration and Nationality Act
-
-(CT:VISA-1; 11-18-2015)
-
-INA 101(a)(15)(I) (8 U.S.C. 1101(a)(15)(I)).
-
-#### 9 FAM 402.11-1(B) Code of Federal Regulations
-
-(CT:VISA-1; 11-18-2015)
-
-22 CFR 41.52.
-
-#### 9 FAM 402.11-2 I Visas - Overview
-
-(CT:VISA-663; 08-22-2018)
-
-Media (I) visas are for bona fide representatives of the foreign media, including members of the press, radio, film, and other foreign information media, traveling temporarily to the United States to engage in activities associated with their profession that are essential to the work of the foreign information media. Activities in the United States while on an I visa must be for an information media organization that has its home office in a foreign country. Activities in the United States generally must be associated with gathering and reporting journalistic information, as defined below.
-
-#### 9 FAM 402.11-3 DefinitionS of “Information Media Representative” AND "JOURNALISTIC INFORMATION"
-
-(CT:VISA-1377; 09-22-2021)
-
-a. An “Information Media Representative” potentially eligible for an I visa is an applicant who:
-
-(1) Is a bona fide representative of the foreign press, radio, film, or other foreign information media and is traveling temporarily to the United States to represent, as an employee or under contract to perform services for, an organization that: (a) is engaged in the regular gathering, production or dissemination, via print, radio, television, Internet distribution, or other media, of journalistic information; and (b) has a home office in a foreign country; and
-
-(2) Seeks to enter the United States temporarily solely to engage in such a vocation.
-
-b. "Information media representative" includes journalists, researchers, producers, presenters and other on-air personnel, and individuals whose activities provide essential support to the foreign information media function (e.g., media film crews, video tape editors, and persons in similar occupations).
-
-Others who may qualify as information media representatives, if otherwise eligible, include:
-
-(1) Employees of independent production companies, as well as self-employed and freelance information media representatives, as explained below at 9 FAM 402.11-11 below;
-
-(2) In some cases, representatives of new media, such as bloggers and other representatives of publications on other electronic media platforms (see 9 FAM 402.11-10, below); and
-
-(3) Employees of foreign government tourist bureaus. See 9 FAM 402.11-13 below.
-
-c. Others who are associated with such activities, but are not directly involved in the gathering, production, or dissemination of journalistic information, such as a proofreader, generally are not "information media representatives" but may qualify for another visa classification.
-
-d. "Journalistic Information" is content that is primarily informational in nature, such as the reporting on recent or important events, investigative reporting, or producing educational materials, such as documentaries. It does not include content that is primarily designed to provide entertainment rather than information, including scripted or contrived situations, such as most “reality television” shows. It also does not include most personal content, such as discussions of personal experiences in the United States, materials aimed at fan engagement, or works produced for promotional or marketing purposes (except as described in 9 FAM 402.11-13).
-
-#### 9 FAM 402.11-4 Purpose and length of travel
-
-(CT:VISA-1377; 09-22-2021)
-
-I visas are appropriate for foreign information media representatives coming to the United States for the duration of qualifying employment, including on long-term assignments, such as serving as the Washington bureau chief for their organization, or for very short-term projects. The I visa can serve either purpose if the applicant is coming solely to engage in qualifying activities. Officers should carefully assess the proposed scope of the applicant's employment abroad and the ability of the organization for which the applicant works or is under contract to cover the applicant's expenses for the entirety of the duration of stay. If you have concerns that an applicant may intend to engage in activities not permissible in I nonimmigrant status, you should refuse the visa under INA 214(b).
-
-#### 9 FAM 402.11-5 Residence ABROAD NOT REQUIRED
-
-(CT:VISA-663; 08-22-2018)
-
-There is no requirement in the INA that applicants for an I visa establish that they have a residence in a foreign country which they have no intention of abandoning, although the organization the applicant is representing must have a home office in a foreign country. Because I visa applicants are subject to INA 214(b), however, they must satisfy you that they will engage only in activities permissible in I nonimmigrant status.
-
-#### 9 FAM 402.11-6 Home Office Abroad Required
-
-(CT:VISA-1377; 09-22-2021)
-
-An applicant must be representing an organization that has a home office outside of the United States to qualify for an I visa. If the home office abroad will cease to function or greatly limit its operations after the applicant is in the United States, the applicant would not qualify for the I visa, as the applicant could not demonstrate the required ties to an organization that has a home office abroad. For an applicant who primarily serves as a freelance information media worker (see 9 FAM 402.11-11 below), the organization contracting the applicant must have a home office abroad.
-
-#### 9 FAM 402.11-7 I Visa reciprocity AND USE OF ANNOTATIONS
-
-(CT:VISA-1971; 04-22-2024)
-
-a. Pursuant to INA 101(a)(15)(I), I visas may be granted only based on reciprocity. Therefore, be sure to refer to the Reciprocity Schedule, which can be found on travel.state.gov, to determine the maximum validity for the applicant's visa. For guidance on reporting limitations placed on representatives of U.S. information media representatives by foreign governments, see 9 FAM 402.11-15 below.
-
-b. While you should not routinely annotate I visas, even for short "one off" assignments such as covering a specific sports event or conference, annotating may be appropriate in some cases. Annotations stating the name of the foreign media outlet and U.S. office location may be useful for applicants with longer term assignments, or to indicate "freelance" employment for those journalists serving multiple outlets. Posts should consult CA/VO/F with any related questions.
-
-#### 9 FAM 402.11-8 Spouse and Children of I Visa RECIPIENTS
-
-(CT:VISA-1377; 09-22-2021)
-
-The spouse and children accompanying or following to join an applicant qualified for an I visa or joining a principal in the United States in I nonimmigrant status, may also be eligible for I visas.
-
-#### 9 FAM 402.11-9 I Visa Classification when applicant eligible for both I visa and E visa
-
-(CT:VISA-1377; 09-22-2021)
-
-An applicant who meets the definition of “information media representative” in 9 FAM 402.11-3 above shall be classified as a nonimmigrant under INA 101(a)(15)(I), even if they may also be classifiable as a nonimmigrant under the provisions of INA 101(a)(15)(E)(i) as an E-1 treaty trader or 101(a)(15)(E)(ii) as an E-2 treaty investor, in accordance with 22 CFR 41.52(b).
-
-#### 9 FAM 402.11-10 NEW MEDIa - Blogging and other electronic media platforms
-
-(CT:VISA-1377; 09-22-2021)
-
-a. Foreign Information Media Representatives who Primarily Provide Content through New Media (Blogging or Electronic Media Platforms): An applicant seeking to enter the United States to represent an organization engaged in the regular dissemination of journalistic information through online media, such as blogs or social media platforms, may be classified under INA 101(a)(15)(I) if they otherwise meet the definition of “information media representative” in 9 FAM 402.11-3 above, including the requirement that the information media organization has its home office in a foreign country. A representative of new media must be engaging in the gathering, production or dissemination of journalistic information, as defined in 9 FAM 402.11-3, paragraph d above to qualify for an I visa. Whether content is journalistic information will depend on the nature of the content featured on the new media outlet. For example, a political blogger traveling to the United States to cover an election could qualify for an I visa because election coverage is journalistic information. In this example the applicant would still need to demonstrate that they meet the other requirements of an information media representative, including that they represent an organization involved in the regular gathering, production, or dissemination of journalistic information that has a home office in another country.
-
-b. Similarly, a professional travel blogger traveling to the United States to obtain and produce materials on national parks in the United States could also qualify for an I visa if all aspects of the definition of an information media representative are established, including the requirement that the media content generated will be informational in nature. However, a blogger traveling to the United States to report on their own activities at a national park would not qualify for an I visa if the applicant does not represent an organization involved in the regular gathering, production, or dissemination of journalistic information and the media content is not primarily informational in nature. Individuals who are not professional bloggers but maintain a personal blog and will produce content on their blog based on their personal experiences in the United States, such as providing information and reviews of their personal vacation, generally would not qualify for an I visa but may qualify for a B visa. See 9 FAM 402.2-4. Likewise, a blogger promoting a line or products would not qualify for an I visa.
-
-#### 9 FAM 402.11-11 self-employed and freelance media representatives
-
-(CT:VISA-1377; 09-22-2021)
-
-a. Self-Employed Information Media Representatives: A self-employed applicant may qualify for an I visa if the applicant satisfies the definition of “information media representative” in 9 FAM 402.11-3 above, including the requirement that the applicant has a home office in another country. See 9 FAM 402.11-6 above. To maintain the home office in another country, a self-employed applicant must demonstrate that they intend to depart the United States within a reasonable time frame consistent with the intended purpose of travel.
-
-b. Freelance Information Media Worker: An applicant who primarily serves as a freelance information media worker seeking to travel to the United States under contract to an organization engaged in the regular dissemination of journalistic information may qualify for an I visa under INA 101(a)(15)(I) if the applicant otherwise satisfies the definition of “information media representative” in 9 FAM 402.11-3 above. The applicant must present a valid contract for services. The organization contracting the freelance worker must have a home office abroad.
-
-#### 9 FAM 402.11-12 Film/Video Work
-
-(CT:VISA-1377; 09-22-2021)
-
-Informational Film/Video: NIV applicants engaged in the production or distribution of film and/or video may be classified under INA 101(a)(15)(I) only when the works meet the definition of journalistic information in 9 FAM 402.11-3, paragraph d, above. Applicants seeking to engage in film/video work that falls outside that definition may be eligible for visas under INA 101(a)(15)(O) or INA 101(a)(15)(P) if all applicable requirements are met for those visa classifications. See 9 FAM 402.13 and 9 FAM 402.14. Film or video materials involving scripted or contrived situations, such as most “reality television” shows, generally do not qualify as journalistic information and, therefore, would not qualify the applicant for I visa classification. Similarly, applicants traveling to engage in film/video work for promotional or marketing purposes would not qualify for an I visa.
-
-#### 9 FAM 402.11-13 foreign government tourist bureaus and trade missions
-
-(CT:VISA-1377; 09-22-2021)
-
-a. Employee of Foreign Government Tourist Bureau: Duly accredited representatives of tourist bureaus, controlled, operated, or subsidized in whole or in part by a foreign government, who engage primarily in disseminating factual tourist information about the country for which they are employed as a representative may qualify for an I visa under INA 101(a)(15)(I) if the applicant otherwise satisfies the definition of “information media representative” in 9 FAM 402.11-3 above.
-
-b. Member of Foreign Government Trade Promotion Mission: Employees and other representatives of a foreign government's trade promotional mission(s) in the United States do not qualify for an I visa, because they are engaged primarily in commercial and/or economic activities. If the trade promotional mission is governmental in nature and the applicant is assigned to an Embassy, Consulate, or Miscellaneous Foreign Government Office registered with the Office of Foreign Missions (OFM), then the applicant may be eligible for an A visa under INA 101(a)(15)(A). If an employee or representative of a foreign government is traveling to a trade office in the United States that is not registered as a Miscellaneous Foreign Government Office (MFGO) and is not located at an embassy or consulate, contact L/CA and CA/VO/DO/DL for additional guidance.
-
-#### 9 FAM 402.11-14 Classification of certain INFORMATION media representatives proceeding to the united nations
-
-(CT:VISA-1377; 09-22-2021)
-
-Foreign information media representatives may seek to travel to the United Nations to cover various UN-related events. If the applicant meets the definition of “information media representative” in 9 FAM 402.11-3 above and is not otherwise eligible for an A or G visa, the applicant would be classifiable under INA 101(a)(15)(I). In limited cases, the applicant may be classifiable under INA 101(a)(15)(C) as C-2. See 22 CFR 41.71 and 9 FAM 402.3-6(F). If you are considering denying the visa application of an information media representative proceeding to the United Nations, you must first submit an AO request via email to L/CA as such applicant may fall under Section 11 of the Headquarters Agreement, whereby the United States has an obligation to not impose any impediments to transit to or from the UN headquarters district.
-
-#### 9 FAM 402.11-15 Foreign Government Limitations on Employment of Representatives of U.S. Information Media
-
-(CT:VISA-1555; 06-03-2022)
-
-You must report promptly to the Department through your CA/VO/F post liaison any restrictions, registration requirements, or limitations imposed by a foreign government on the employment of representatives of U.S. information media. This information should remain current so that the Department may ensure that the issuance of visas to applicants pursuant to INA 101(a)(15)(I) is “upon a basis of reciprocity".
-
----
-
-## 402.12 INTRACOMPANY TRANSFEREES - L VISAS [REDACTED]
+## 402.12 (U) INTRACOMPANY TRANSFEREES - L VISAS
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM040212.html*
 
@@ -10217,7 +9287,7 @@ Personal or domestic employees seeking to accompany or follow to join L nonimmig
 
 ---
 
-## 402.13 EXTRAORDINARY ABILITY - O VISAS [REDACTED]
+## 402.13 (U) EXTRAORDINARY ABILITY - O VISAS
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM040213.html*
 
@@ -10503,7 +9573,7 @@ c. (U) Verification that the Principal is Maintaining Status: When an applicant 
 
 ---
 
-## 402.14 ATHLETES, ARTISTS, AND ENTERTAINERS - P VISAS [REDACTED]
+## 402.14 (U) ATHLETES, ARTISTS, AND ENTERTAINERS &#8211; P VISAS
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM040214.html*
 
@@ -10841,7 +9911,7 @@ c. (U) Employment Prohibited: Individuals in P-4 status are generally not author
 
 ---
 
-## 402.15 INTERNATIONAL CULTURAL EXCHANGE PARTICIPANTS - Q VISAS [REDACTED]
+## 402.15 (U) INTERNATIONAL CULTURAL EXCHANGE PARTICIPANTS &#8211; Q VISAS
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM040215.html*
 
@@ -11095,501 +10165,7 @@ b. (U) Brief trips to the United States for business or pleasure do not interrup
 
 ---
 
-## 402.16 RELIGIOUS OCCUPATIONS - R VISAS [REDACTED]
-
-*Source: https://fam.state.gov/FAM/09FAM/09FAM040216.html*
-
-#### 9 FAM 402.16
-
-(U) Religious Occupations – R Visas
-
-(CT:VISA-1940; 03-06-2024) (Office of Origin: CA/VO)
-
-#### 9 FAM 402.16-1 (U) Statutory and Regulatory Authorities
-
-#### 9 FAM 402.16-1(A) (U) Immigration and Nationality Act
-
-(CT:VISA-1; 11-18-2015)
-
-(U) INA 101(a)(15)(R) (8 U.S.C. 1101(a)(15)(R)); INA 101(a)(27)(C)(ii) (8 U.S.C. 1101(a)(27)(C)(ii).
-
-#### 9 FAM 402.16-1(B) (U) Code of Federal Regulations
-
-(CT:VISA-1; 11-18-2015)
-
-8 CFR 214.2(r); 22 CFR 41.58.
-
-#### 9 FAM 402.16-2 (U) Overview
-
-(CT:VISA-1851; 10-16-2023)
-
-a. (U) Section 209 of the Immigration Act of 1990, Public Law 101-649, created for the first time a separate NIV classification at INA 101(a)(15)(R) specifically for religious workers. Many nonimmigrant religious workers had previously sought admission to the United States as visitors for business, temporary workers, or exchange visitors. For guidance on B-1 classification for certain religious workers, see 9 FAM 402.2-5(C)(1).
-
-b. (U) The Immigration Act of 1990 also amended INA 101(a)(27)(C), the special immigrant category for ministers of religion, from which the standards for the R classification are derived.
-
-c. (U) R-1 NIVs may be issued only to applicants who are beneficiaries of approved Form I-129 petitions.
-
-#### 9 FAM 402.16-3 (U) Classification symbols
-
-(CT:VISA-1828; 09-12-2023)
-
-(U) 22 CFR 41.12 identifies the following R visa classification symbols for applicants in religious occupations in accordance with INA 101(a)(15)(R):
-
-R1
-
-Member of a Religious Denomination Performing Religious Work
-
-R2
-
-Spouse or Child of R1
-
-#### 9 FAM 402.16-4 (U) Effect of an approved individual petition on visa adjudication
-
-(CT:VISA-1851; 10-16-2023)
-
-a. (U) An approved petition is prima facie evidence that the requirements for visa classification, which are examined by a USCIS adjudicator during the petition process, have been met. The approval of a petition by USCIS does not, however, relieve the applicant of the burden of establishing visa eligibility. While most petitions are valid, you should confirm that the facts in the petition are true during the visa interview. Remember that USCIS interacts solely with the petitioner; the interview is the first point during the petition-based visa process where a USG representative can interact with the beneficiary of the petition. Additionally, you benefit from cultural and local knowledge that adjudicators at USCIS do not possess, making it easier to spot exaggerations or misrepresentation in qualifications.
-
-b. (U) You must suspend action on an application and submit a memo to the approving USCIS office via the Kentucky Consular Center if you know or have reason to believe that an applicant applying for a visa under INA 101(a)(15)(R) is not entitled to the classification as approved. For more information on returning an R petition to USCIS for reconsideration and revocation see 9 FAM 601.13.
-
-#### 9 FAM 402.16-5 (U) Verifying Petition Approval
-
-(CT:VISA-1851; 10-16-2023)
-
-a. (U) PIMS or PCQS are the resources available to you to confirm that a petition has been approved. You may use an approved Form I-129 or Form I-797 presented by the applicant as sufficient proof to schedule a visa interview or may schedule an interview based on the applicant’s confirmation that the petition has been approved, but an R visa must not be issued to a potentially eligible applicant unless the petition is approved in PIMS or PCQS.
-
-b. Unavailable
-
-c. (U) If PIMS does not contain the petition approval, you can check PCQS (found in the CCD under the Other Agencies/Bureaus tab) for confirmation that USCIS has approved the petition before sending an email to KCC to confirm that such petition has been approved and is in PIMS. In PCQS, under Search Criteria, select Receipt Number; then enter the number from the Form I-797; e.g., EAC1234567890. Select Receipt Number in the search type and select CLAIMS 3 as the system. Navigate to the CLAIMS 3 record and confirm USCIS approved the petition along with the validity dates. The presence of a CLAIMS 3 record alone is not indicative of its approval. If you find a petition approval in PCQS that was not in PIMS, you should send an email to PIMS@state.gov as follows: "Petition with Receipt Number EAC1234567890 was found in PCQS but not in PIMS." In the event the case is not available within two days, you should contact the KCCFPM@state.gov mailbox. You may not issue an R visa to an eligible applicant without verification of petition approval either through PIMS or PCQS.
-
-d. (U) If you are unable to immediately locate information on a specific petition either through PIMS or PCQS, you must send an email to PIMS@state.gov. KCC will research approval of the petition and, if able to confirm its approval, will make the details available through the CCD within two working days. If the petition is not available before the visa interview, you may submit requests to KCC no more than five working days before the scheduled interview date. You must check PIMS before submitting a request to PIMS@state.gov. KCC will check the USCIS CLAIMS database and will upload the CLAIMS report into PIMS so that you can proceed with the scheduled interview. Always conduct a PIMS query before sending in these special requests, to avoid overburdening KCC.
-
-#### 9 FAM 402.16-6 (U) INA 214(b) refusals and R Nonimmigrants
-
-(CT:VISA-1638; 10-13-2022)
-
-a. (U) An R applicant is presumed to be an immigrant until they establish to your satisfaction that they are entitled to R nonimmigrant status. The standards for applying 214(b) described at 9 FAM 302.1-2(B)(4) apply to R applicants. Under 8 CFR 214.2(r)(15), R status requires an intention to depart the United States upon the expiration or termination of R status. However, an applicant for an R visa does not have to have a residence abroad which they do not intend to abandon.
-
-b. (U) Further, "dual intent' is permissible for R visa holders, meaning that DHS has determined that a filed or approved request for permanent labor certification or the filing or approval of an IV preference petition may not be the sole basis for denial of R status. The applicant may come to the United States for a temporary period as an R nonimmigrant and depart voluntarily at the end of their authorized stay and, at the same time, lawfully seek to be become an LPR of the United States.
-
-c. (U) A refusal under INA 214(b) is appropriate in situations where you conclude that the applicant does not intend to depart the United States upon conclusion of R status.
-
-d. (U) Referring Approved R Petition to USCIS for Reconsideration: For guidance on sending a petition to USCIS for reconsideration, refer to 9 FAM 601.13.
-
-#### 9 FAM 402.16-7 (U) Classification Criteria
-
-(CT:VISA-1851; 10-16-2023)
-
-(U) The criteria for classification of a nonimmigrant R religious worker are:
-
-(1) (U) The applicant is a member of a religious denomination having a bona fide nonprofit religious organization in the United States (see 9 FAM 402.16-8 below);
-
-(2) (U) The religious denomination and its affiliate, if applicable, are exempt from taxation (see 9 FAM 402.16-8 below);
-
-(3) (U) The applicant has been a member of the organization for two years immediately preceding application for admission (see 9 FAM 402.16-9 below);
-
-(4) (U) The applicant is coming to the United States to work at least in a part time position (average of at least 20 hours per week);
-
-(5) (U) The applicant is entering the United States solely as a minister or to perform a religious vocation or occupation (in either a professional or nonprofessional capacity) (see 9 FAM 402.16-10 and 9 FAM 402.16-11 below);
-
-(6) (U) The applicant is coming to or remaining in the United States at the request of the petitioner to work for the petitioner;
-
-(7) (U) The applicant will not work in the United States in any capacity not approved in a DHS-approved petition;
-
-(8) (U) For R-2 visas, the applicant must be the spouse or child of an R-1 nonimmigrant who is accompanying or following-to-join the R-1 nonimmigrant (see 9 FAM 402.16-13 below); and
-
-(9) (U) If the applicant has spent five years in this classification, they must have resided and been physically present outside the United States for the immediate prior year, except for brief visits for business or pleasure (see 9 FAM 402.16-14(B) below).
-
-#### 9 FAM 402.16-8 (U) Religious Denominations, Organizations, and Affiliated Organizations
-
-(CT:VISA-1; 11-18-2015)
-
-a. (U) An R-1 nonimmigrant must be coming to work for a bona fide nonprofit, religious organization or organization affiliated with a religious denomination in the United States. Such an organization:
-
-(1) (U) Is exempt from taxation in accordance with section 501(c)(3) of the Internal Revenue Code of 1986, subsequent amendment, or equivalent sections of prior enactments of the Internal Revenue Code; and
-
-(2) (U) Possesses a currently valid determination letter from the Internal Revenue Service (IRS) confirming tax exempt status.
-
-b. (U) A bona fide organization which is affiliated with a religious denomination means an organization which is closely associated with the religious denomination and is exempt from taxation under 501(c)(3) of the Internal Revenue Code of 1986, subsequent amendment, or equivalent sections of prior enactments of the Internal Revenue Code.
-
-c. (U) A religious denomination is a religious group or community of believers that is governed or administered under a common type of ecclesiastical government and will generally be found to have one or more of the following elements or comparable indications of its bona fides:
-
-(1) (U) A recognized common creed or statement of faith shared among its members;
-
-(2) (U) A common form of worship;
-
-(3) (U) A common formal code of doctrine and discipline;
-
-(4) (U) Common religious services and ceremonies;
-
-(5) (U) Common established places of religious worship or religious congregations; or
-
-(6) (U) Comparable indicia of a bona fide religious denomination.
-
-#### 9 FAM 402.16-9 (U) Member of Religious Denomination
-
-(CT:VISA-1851; 10-16-2023)
-
-The applicant must establish at the time of application for admission that they have been a member of the same religious denomination as the U.S. religious organization where the applicant will work for the two previous years.
-
-#### 9 FAM 402.16-10 (U) Ministers of Religion
-
-(CT:VISA-1; 11-18-2015)
-
-(U) Only individuals authorized by a religious denomination, and fully trained according to the denomination’s standards, to conduct religious worship and to perform other duties usually performed by authorized members of the clergy of that denomination may be classified as ministers of religion. The term does not include lay preachers or other persons not authorized to perform such duties. In all cases, there must be a rational connection between the activities performed and the religious calling of a minister. Ministers of religion must work solely as ministers in the United States but may engage in administrative duties incidental to the duties of a minister.
-
-#### 9 FAM 402.16-11 (U) Other Religious Workers
-
-(CT:VISA-1281; 05-14-2021)
-
-(U) In addition to ministers, applicants coming to the United States to perform a religious vocation or occupation, in either a professional or nonprofessional capacity, may qualify as R-1 nonimmigrants.
-
-#### 9 FAM 402.16-11(A) (U) Religious Vocations
-
-(CT:VISA-1281; 05-14-2021)
-
-(U) Religious vocation means a formal lifetime commitment, through vows, investitures, ceremonies, or similar indicia, to a religious way of life. The religious denomination must have a class of individuals whose lives are dedicated to religious practices and functions, as distinguished from the secular members of the religion. Examples of persons with a religious vocation include, but are not limited to nuns, monks, and religious brothers and sisters. An applicant who has taken vows and has made a lifelong commitment to a religion is presumed to be engaging in activities relating to a traditional religious function regardless of the nature of the activity. Persons with religious vocations may engage in any type of activity within their religious vocations, denomination, or its affiliate. For vocation-based R-1 applicants, the emphasis is therefore on what the applicant's status is within the religious organization, rather than on what the applicant will do in the United States.
-
-#### 9 FAM 402.16-11(B) (U) Religious Occupations
-
-(CT:VISA-1638; 10-13-2022)
-
-a. (U) Religious occupation means an occupation that meets all the following requirements:
-
-(1) (U) The duties must primarily relate to a traditional religious function and be recognized as a religious occupation within the denomination;
-
-(2) (U) The duties must be primarily related to, and must clearly involve, inculcating or carrying out the religious creed and beliefs of the denomination;
-
-(3) (U) The duties do not include positions that are primarily administrative or support such as janitors, maintenance workers, clerical employees, fund raisers, persons solely involved in the solicitation of donations, or similar positions, although limited administrative duties that are only incidental to religious functions are permissible; and
-
-(4) (U) Religious study or training for religious work does not constitute a religious occupation, but a religious worker may pursue study or training incident to status (see 9 FAM 402.16-11(C) below).
-
-b. (U) The activity of a lay person who will be engaged in a religious occupation must relate to a traditional religious function. The very nature of such activity must, therefore, embody the tenets of the religion and have religious significance, i.e., the performance of the activity constitutes “practice” of that religion. Consequently, working within a religious facility does not, in itself, qualify a lay-person for R-1 classification. The applicant must further establish that their prospective activity relates primarily, if not exclusively, to matters of the spirit as they apply to their religion. It is not necessary that the applicant be engaged in a religious occupation at the time of the visa application or have prior experience with religious work.
-
-#### 9 FAM 402.16-11(C) (U) Religious Training
-
-(CT:VISA-1281; 05-14-2021)
-
-(U) Training does not constitute work and therefore does not qualify as a religious occupation. If training is involved, you must examine the case to determine whether the applicant is coming to the United States for training or to perform in a religious occupation. However, an applicant who has a religious vocation (as described in 9 FAM 402.16-11(A) above) may qualify for R-1 status even if they are engaged in training.
-
-#### 9 FAM 402.16-12 (U) B Visas for Certain Religious Activity
-
-(CT:VISA-1281; 05-14-2021)
-
-(U) Certain religious work can be undertaken in B visa status; see 9 FAM 402.2-5(C)(1). In addition, other religious activities (e.g., private worship, prayer, meditation, informal (avocational) religious study, and attendance at religious services or conferences) that do not constitute religious "work" would therefore not be appropriate for R classification unless the applicant has a religious vocation. The applicant, however, may qualify for B-1 or B-2 visa status. Other than in the narrow contexts described in 9 FAM 402.2-5(C)(1) religious workers cannot work on a B visa, and if the applicant will be paid a salary from a U.S. source, B classification may not be used, and the applicant must qualify for R-1 or some other work visa.
-
-#### 9 FAM 402.16-13 (U) Spouse and Children
-
-(CT:VISA-1914; 02-14-2024)
-
-a. (U) Derivative Classification: The spouse and unmarried children under 21 years of age of a religious worker classified R-1 are entitled to derivative R-2 classification and to the same length and limitation of stay as the principal if they are accompanying or following-to-join the principal in the United States. R-2 nonimmigrants are not required to demonstrate a residence abroad which they have no intention of abandoning.
-
-b. (U) Employment Prohibited: An individual in R-2 status is not authorized to accept employment. You must take this into account in evaluating whether a family member has furnished adequate evidence of their support while in the United States. An R-2 nonimmigrant is permitted to study during their stay in the United States.
-
-#### 9 FAM 402.16-14 (U) Validity of R Visas
-
-#### 9 FAM 402.16-14(A) (U) Visa Validity Determined by Petition
-
-(CT:VISA-1638; 10-13-2022)
-
-a. (U) The validity of an R visa may not exceed the validity of the R visa petition or the period for which the individual’s authorized stay in R status was extended (see 8 CFR 214.2(r)(4)(i) and 9 FAM 402.16-16 below). If the permitted visa validity is less than the validity of the approved petition or extension of stay, the validity permitted by the reciprocity schedule prevails. If the applicant's prior visa and petition have expired, the applicant is not eligible to receive a new visa until the pending petition has been approved.
-
-b. (U) You are authorized to accept R visa petitions and issue visas to qualified applicants up to 90 days in advance of applicants’ beginning of employment status as noted on the Form I-797, Notice of Action. You must inform applicants that they may enter the United States on or after the effective date of the R-1 approval notice and not before and may wish to annotate the visa to reflect this.
-
-c. (U) While there is no change of employers or gap in authorized status allowed for an individual in R-1 status, an applicant may obtain an R-1 visa that is valid for the time remaining on the first petition (and/or any extensions) extending through the validity of the second petition, so long as there is no gap in the period covered by the two petitions.
-
-#### 9 FAM 402.16-14(B) (U) Maximum Validity of R Status
-
-(CT:VISA-1940; 03-06-2024)
-
-(U) Generally, five years is the maximum allowable stay that will be granted to an R visa holder by DHS. After five years the applicant must reside and be physically present outside of the United States for one year to be eligible for an R-1 visa again. This limitation does not apply, however, for R-1 nonimmigrants who did not reside continually in the United States and whose employment in the United States was seasonal or intermittent or was for an aggregate of six months or less per year. In addition, this limitation does not apply to applicants who reside abroad and regularly commute to the United States to engage in part-time employment.
-
-#### 9 FAM 402.16-15 (U) Annotating R Visas
-
-(CT:VISA-1281; 05-14-2021)
-
-(U) You must annotate the number of the applicant’s approved petition (or the number of the principal’s petition in the case of R-2 dependents) on the visa, followed by the name and location of the religious denomination or affiliate for which the applicant will be providing services. Follow the standard operating instructions for annotating visas; for more details see 9 FAM 403.9-5(E).
-
-#### 9 FAM 402.16-16 (U) Admission, Extension of stay, and Readmission
-
-(CT:VISA-1851; 10-16-2023)
-
-a. (U) Individuals will normally be admitted in R-1 status for an initial stay of 30 months. Any request for an extension of stay in R status must be made by submitting a Form I-129, Petition for a Nonimmigrant Worker, to DHS. An individual may be granted an extension of R-1 stay or readmission in R-1 status for the validity of the petition if the total period spent in the United States does not exceed a maximum of five years.
-
-b. (U) An individual who has spent five years in the United States in R status as described in 9 FAM 402.16-14(B) above may not be issued a visa or be readmitted to the United States as an R nonimmigrant unless they have resided and been physically present outside the United States for the previous year, except for brief visits for business or pleasure. Such visits do not end the period during which an individual is residing abroad, but time spent in the United States during such visits does not count towards fulfilling the one-year abroad requirement.
-
-#### 9 FAM 402.16-17 (U) Change of Employers
-
-(CT:VISA-1281; 05-14-2021)
-
-(U) A different or additional organizational unit of the religious denomination or affiliate seeking to employ or engage the services of a religious worker must file a new Form I-129, Petition for a Nonimmigrant Worker, with the jurisdictional USCIS Service Center, along with evidence that the individual will continue to qualify as a religious worker.
-
----
-
-## 402.17 USMCA PROFESSIONALS - TN AND TD VISAS
-
-*Source: https://fam.state.gov/FAM/09FAM/09FAM040217.html*
-
-#### 9 FAM 402.17
-
-USMCA Professionals – TN and TD Visas
-
-(CT:VISA-3001; 11-20-2024) (Office of Origin: CA/VO)
-
-#### 9 FAM 402.17-1 Statutory and Regulatory Authorities
-
-#### 9 FAM 402.17-1(A) Immigration and Nationality Act
-
-(CT:VISA-1; 11-18-2015)
-
-INA 214(e) (8 U.S.C. 1184(e)); INA 214(j) (8 U.S.C. 1184(j)).
-
-#### 9 FAM 402.17-1(B) Code of Federal Regulations
-
-(CT:VISA-1; 11-18-2015)
-
-22 CFR 41.59.
-
-#### 9 FAM 402.17-1(C) Treaties and International Agreements
-
-(CT:VISA-1427; 12-06-2021)
-
-United States-Mexico-Canada Agreement (USMCA).
-
-#### 9 FAM 402.17-2 Overview
-
-(CT:VISA-1427; 12-06-2021)
-
-The United States-Mexico-Canada Agreement (USMCA) created special economic and trade relationships for the United States, Canada, and Mexico. The nonimmigrant USMCA Professional (TN) visa allows citizens of Canada and Mexico, as USMCA professionals, to work in the United States in prearranged, professional level, business activities for U.S. or foreign employers.
-
-#### 9 FAM 402.17-2(A) Background
-
-(CT:VISA-1636; 10-13-2022)
-
-a. The Agreement between the United States of America, the United Mexican States, and Canada, commonly known as the United States–Mexico–Canada Agreement (USMCA) is a free trade agreement between Canada, Mexico, and the United States. It replaced the North American Free Trade Agreement (NAFTA) implemented in 1994. USMCA entered into force on July 1, 2020. INA 214(e) provides for the admission to the United States of Mexican and Canadian citizens, and the spouse and children of such individuals if accompanying or following to join the individual, who are coming to engage in professional activities provided for under USMCA.
-
-b. Chapter 16 of USMCA, entitled "Temporary Entry for Business Persons" facilitates the movement of business travelers among the United States, Canada, and Mexico. This chapter contains the visa-related provisions relating to the temporary entry of business persons. USMCA allows investment, trade, and professional commerce services to take place, and thus affects four NIV categories in the U.S. Immigration and Nationality Act: Temporary Visitors for business (B-1); Treaty Trader and Investors (E); Intra-company transferees (L), and USMCA professionals (TN).
-
-#### 9 FAM 402.17-2(B) Countries that Benefit from USMCA
-
-(CT:VISA-1427; 12-06-2021)
-
-Only citizens of the USMCA parties (Canada, Mexico, and the United States) may benefit from the agreement. Permanent resident status in any USMCA party country does not in itself confer any benefits under this chapter of the agreement.
-
-#### 9 FAM 402.17-3 Classification Symbols
-
-(CT:VISA-1828; 09-12-2023)
-
-22 CFR 41.12 identifies the following visa classification symbols for USMCA professionals in accordance with INA 214(e):
-
-TN
-
-USMCA Professional
-
-TD
-
-Spouse or Child of TN
-
-#### 9 FAM 402.17-4 Professional Requirements
-
-#### 9 FAM 402.17-4(A) Member of a Profession
-
-(CT:VISA-3001; 11-20-2024)
-
-a. This category ("TN") extends visa classification only to citizens of a USMCA signatory country who are members of a profession listed in Appendices 1 and 2 of Annex 16-A of USMCA, Chapter 16.
-
-b. The applicant must meet the specific requirements, education, and/or experience, etc. listed in the annex related to that profession. Significantly, the TN classification of members of a profession is a stand-alone category and should not be confused with the H-1B classification. TN professions are listed in Appendix 2 of Annex 16-A. With certain exceptions, each TN profession requires a baccalaureate degree as an entry-level requirement. If a baccalaureate is required, experience cannot be substituted for that degree. In some professions, alternative criteria to a bachelor’s degree are listed, and sometimes experience and criteria are required in addition to the degree. The list is occasionally expanded upon agreement of all USMCA parties.
-
-c. You should always review Appendix 2 of Annex 16-A of USMCA, Chapter 16 to make sure that the applicant’s job title is listed, and that the applicant possesses the education and/or experience level that is commensurate with that job title. You also should confirm that the applicant will perform the duties associated with the listed profession, and not the duties of a similar but distinct profession for which TN classification is inappropriate. For example, on November 20, 2017, USCIS released a policy memorandum for evaluating applications where "Economist" is listed as the profession. The memo specifically notes that the applicant must engage in activities consistent with the profession of an economist. The profession of economist must not primarily include the activity of other occupations, such as, but not limited to, those performed by financial analysts, market research analysts, and marketing specialists. The memo also notes that, when determining TN eligibility, the focus should be on the nature of the duties of the occupation itself, rather than job title used. For assistance in determining the nature of various jobs and professions, you can consult the Department of Labor’s O*NET OnLine. O*NET provides information on occupations, including the skills, knowledge, and personal characteristics required to perform the work, including a thorough breakdown of what is required to perform a job effectively, along with the characteristics of careers, workplace conditions, and the needed educational background.
-
-#### 9 FAM 402.17-4(B) License Not Required
-
-(CT:VISA-1427; 12-06-2021)
-
-a. The list of professions reveals requirements for admission into the United States under immigration provisions. Such requirements for admission or classification as a USMCA professional do not include licensure in the United States. Licensure to practice a given profession in the United States is a post-entry requirement subject to enforcement by the appropriate state or other non-Federal authority.
-
-b. Proof of licensure to practice a given profession in the United States may be offered along with a job offer letter or other documentation in support of an application for TN classification. But admission/classification must not be denied based solely on the fact that the applicant does not already hold a license to practice in the United States.
-
-c. For a TN position as a nurse providing health care services, 22 CFR 40.53(a) requires that in addition to meeting all other requirements of law and regulation, the applicant must have a certification issued by the Commission On Graduates of Foreign Nursing Schools or another credentialing service that has been approved by the Secretary of Homeland Security for such purpose, which certificate complies with the provisions of INA 212(a)(5)(C) and INA 212(r) and the regulations found at 8 CFR 212.15.
-
-#### 9 FAM 402.17-5 Employment Required
-
-#### 9 FAM 402.17-5(A) Employment
-
-(CT:VISA-1852; 10-17-2023)
-
-The applicant must engage in a prearranged business activity at a professional level for a U.S. or foreign employer.
-
-(1) Employment Agency: Working for a third-party agency is not a basis for refusal, but the employee must be going to work at a U.S. entity, and all the elements required as evidence of a pre-arranged professional employment must be met. Thus, an agency cannot hire a TN professional with the hopes of finding an appropriate job placement for them. To qualify for a TN visa, the TN professional with an employment agency must be coming to fill a specific, identified position.
-
-(2) Part Time Employment: An individual entering the United States in TN status may be employed on a part-time basis.
-
-(3) Self-Employment: An applicant cannot qualify for a TN visa to establish a business or practice in the United States in which the professional will be, in substance, self-employed (including by rendering services to a corporation or entity of which the applicant is the sole or controlling shareholder or owner). If the applicant seeks self-employment, the applicant should pursue that employment under another visa category, possibly to include the Treaty Trader (E-1) or Investor (E-2) visa classification.
-
-(4) Fellows/Interns: A TN visa can be issued for fellowships or internships only if the duties reflect a position that is truly at a professional level. If the applicant is seeking to work in a lesser capacity such as trainee or intern, in the sense of being a true novice, and therefore is not in fact working in the position listed in Appendix 2 of Annex 16-A, it is correct to refuse the applicant 214b. However, the application should not be refused solely because the title is "intern" if the duties are in fact at a professional level.
-
-(5) The TN visa is designed to allow for a citizen of a USMCA-signatory country to enter the United States to engage in professional employment for a U.S. entity. A U.S. entity is any business entity located and legally operating in the United States, regardless of the nationality of ownership. However, that entity must be a bona fide entity in that it must not serve to disguise the applicant’s self-employment in the United States. A citizen of Mexico or Canada whose primary purpose of travel is to engage in professional employment for a U.S. entity is permitted to reside temporarily in the United States during that employment if you are satisfied that the applicant’s proposed stay is temporary (see 9 FAM 402.17-7 below). If a TN visa applicant intends to reside temporarily in the United States, but will work primarily in Mexico or Canada, you must consider whether the applicant’s primary purpose of travel to the United States is to engage in professional employment for a U.S. entity, or instead whether that professional employment is merely incidental to the applicant’s primary purpose of residing in the United States.
-
-(6) The same guidance would hold true for employees intending to telework. If there is a legitimate business need for the employee to telework from a location within the United States, this would be allowable in TN status. However, because eligibility for TN status is based on the primary location of the business, a TN visa applicant would not be allowed to reside in the United States and telework to a location in a foreign country for the convenience of the employee.
-
-(7) Changing or Adding Employers or Status:
-
-(a) Individuals in TN status may change or add employers while in the United States by filing Form I-129, Petition for a Nonimmigrant Worker, with the appropriate USCIS service center as designated on the Form I-129 instructions. A new Form I-129 is unnecessary where the TN’s jobsite is changed but the employer and the worker's duties remain the same.
-
-(b) A Canadian citizen wishing to change or add employers may also depart the United States and apply for readmission with DHS at the POE.
-
-(c) An individual in TN status may work for multiple employers at the same time. A qualified employee in TN status, may depart the United States and, via a new NIV application, request the addition of the new employer(s) to a TN visa. More than one employer can be included on a single TN visa; each employer should be annotated on the visa.
-
-(d) Alternatively, the individual in TN status wishing to add employers may also file a Form I-129 directly to the appropriate USCIS service center.
-
-(8) Terminating Employment: There is no requirement that the TN employer or worker notify the Department of the termination of the employment relationship. If the employer chooses to do so, these letters should not form the sole basis of a visa revocation. The TN visa is not employer-specific and, should their employment end, the TN worker may begin a position with a different employer, so long as that position constitutes business activities at a professional level as required for TN classification.
-
-#### 9 FAM 402.17-5(B) Evidence of Professional Employment
-
-(CT:VISA-1636; 10-13-2022)
-
-a. The applicant must present evidence sufficient to satisfy you of the applicant's intent to engage in prearranged business activities for a U.S. employer(s) or entity(ies) at a professional level. This evidence may be in the form of an employment letter from a U.S. or foreign employer, or contract providing a detailed description of the business activities which the individual will be engaged in, and must state the following:
-
-(1) A detailed listing of the activities in which the applicant will be engaged;
-
-(2) Purpose of entry;
-
-(3) Anticipated length of stay;
-
-(4) Educational qualifications or appropriate credentials demonstrating professional status; and
-
-(5) Arrangements for remuneration.
-
-b. You should verify that the information on all mandatory fields is accurate, and you should scan the evidence (employment letter or contract) into the NIV case record.
-
-#### 9 FAM 402.17-5(C) Education and/or Experience Requirement
-
-(CT:VISA-1636; 10-13-2022)
-
-a. Education: The applicant's employer must submit evidence that the applicant meets the minimum education requirements or has the alternative credentials set forth in Appendix 2 of Annex 16.A.2 of Chapter 16 of USMCA, which provides specific guidance on the professional qualifications required for entry into each profession.
-
-(1) Mexican citizens may present either a cedula professional (a professional credential issued by the Public Education Secretariat [SEP]) or a título (a university diploma) as evidence of the completion of a degree program for categories which require the equivalent of a bachelor’s degree (“licenciatura”). An applicant may present a cedula professional issued by one of the Mexican state governments, which is also a recognized credential. A carta de pasante does not provide sufficient evidence of the bearer’s completion of a bachelor’s degree equivalent as it only attests to the bearer’s completion of the coursework required for a degree and not the full completion of all degree requirements for the licenciatura.
-
-(2) When Appendix 2 of Annex 16-A.A.2 requires a degree, the degree does not necessarily need to be in the specific field if there is significant overlap with the subject of the degree and the work to be performed. For example, a TD applicant who is to perform the work of a Biochemist in the U.S. and possesses a degree in chemistry may be as qualified to perform the duties of the position as an applicant with a biochemistry degree.
-
-b. Experience: Evidence attesting to the applicant's experience should be in the form of letters from former employers. If the applicant cannot provide letters from former employers, then you may consider if other satisfactory evidence can establish the applicant’s work experience. However, the expectation is that most applicants can provide letters from former employers. If the applicant was self-employed, business records must be submitted attesting to that self-employment.
-
-c. Degree: When a specific degree is required for TN classification a combination of education and experience may not be used as a substitute for the specific degree.
-
-#### 9 FAM 402.17-6 ENTRY DOCUMENTATION
-
-(CT:VISA-1852; 10-17-2023)
-
-a. Canadian Citizens:
-
-(1) Since Canadian citizens, unlike Mexican citizens, are not obliged to be in possession of an NIV to enter the United States (except in the E and K categories), the issuance of a TN or TD visa should be rare. You must remember, however, that although Canadians do not need visas, they may, and should, be issued to qualified applicants upon request.
-
-(2) In rare cases, you may need to issue a TN visa to a Canadian. For example, a Canadian without TN status, who resides in a third country with a non-Canadian spouse or family members, and who plans to enter the United States as a USMCA professional simultaneously with the family member(s) will need a TN visa to confer derivative (TD) status on their dependents. In such cases, the Canadian could not wait to have their case adjudicated by DHS at a POE, since the non-Canadian dependent would require a visa to board a flight and to apply for entry into the United States.
-
-b. Mexican Citizens: A Mexican citizen seeking TN status must apply for and be issued a visa. The validity of the visa must coincide with the reciprocity schedule.
-
-c. Required Documentation: Both nationalities must submit the following documentation:
-
-(1) Proof of citizenship: A passport as proof of citizenship.
-
-(2) Employment Letter: Evidence of an offer of employment by submission of an employment letter. The employment letter must describe in detail the duties that are to be performed to show that the applicant will be employed in one of the professional occupations listed in Appendix 2 of Annex 16-A of USMCA Chapter 16 (see 9 FAM 402.17-4(A) above), the anticipated length of stay, and arrangements for remuneration.
-
-(a) Unlike H-1B visas, there is no prevailing wage requirement for TN visas. You should, however, verify that the salary proposed is indicative of professional-level employment in the United States.
-
-(b) While the job letter may include the USMCA profession in which the applicant will be employed, you must determine the actual job title USMCA based on the duties in the job position description. For example, an employment letter might offer the applicant the job title of “computer system analyst” but the totality of the information presented may lead you to find that the applicant’s job duties more closely align to that of data entry or computer programming—neither of which are specified USMCA professions. In this example, you would correctly determine that, despite the job title specified in the employment letter, the applicant does not qualify for the TN visa.
-
-(3) Education or Work Experience: Evidence that the applicant meets the minimum education and/or work experience requirements set forth in Appendix 2 of Annex 16-A.A.2 of Chapter 16 (see 9 FAM 402.17-5(C) above). The educational requirements listed should correlate with the job title as determined by you.
-
-#### 9 FAM 402.17-7 TEMPORARY ENTRY
-
-(CT:VISA-1636; 10-13-2022)
-
-The agreement encompasses only business persons coming to the United States temporarily. INA 214(b), therefore, is fully applicable to TN visa applicants. Chapter 16 provides the following definition: "Temporary entry means an entry into the United States without the intent to establish permanent residence." The department's regulation (22 CFR 41.59(c)) amplifies this definition to provide additional guidance. The essence of the requirement is that the applicant is seeking "temporary" entry into the United States. You must be satisfied that the applicant's proposed stay is temporary. A temporary stay has a reasonable, finite end that does not equate to permanent residence. The circumstances surrounding an application should reasonably and convincingly indicate that the employee's temporary work assignment in the United States will end predictably and that the employee will depart upon completion of the assignment. An intent to immigrate in the future that is in no way connected to the proposed immediate trip need not in itself result in a finding that the immediate trip is not temporary. Repeated renewal of a TN visa that leads to extended stay in the United States, may still be temporary, if there is no immediate intent to immigrate.
-
-#### 9 FAM 402.17-8 DENIAL OF TN STATUS IN CERTAIN LABOR DISPUTES
-
-(CT:VISA-1636; 10-13-2022)
-
-a. A citizen of Canada or Mexico may be denied TN status if:
-
-(1) The Secretary of Labor certifies to, or otherwise informs the commissioner, that a strike or other labor dispute involving a work stoppage of workers in the employee's occupational classification is in progress at the place where they are, or intend to be, employed.
-
-(2) Temporary entry of that employee may affect adversely either:
-
-(a) The settlement of any labor dispute that is in progress at the place or intended place of employment; or
-
-(b) The employment of any person who is involved in such dispute.
-
-b. If the employee has already commenced employment in the United States and is participating in a strike or other labor dispute involving a work stoppage of workers, they are not failing to maintain their status solely on account of past, present, or future participation in a strike or other labor dispute involving a work stoppage of workers. This holds whether such strike or other labor dispute has been certified by the Secretary of Labor, or whether DHS has been otherwise informed that such a strike or labor dispute is in progress. The applicant is subject to the following terms and conditions.
-
-c. If it is determined that an applicant shall be denied a TN visa, or is denied entry to the United States, the applicant must be notified in writing of the reason(s) for the refusal. In addition, L/CA must be immediately informed of any denial that is due to a labor dispute, so that a designated representative of the applicant's home country government may be promptly notified in writing of the reason for the refusal.
-
-#### 9 FAM 402.17-9 Maximum Period of Admission in the United States
-
-(CT:VISA-1636; 10-13-2022)
-
-You must treat a Canadian or Mexican citizen seeking admission as a TN professional as if seeking classification under INA 101(a)(15). Therefore, the INA 214(b) presumption of immigrant intent applies if he fails to meet all the requirements of the TN visa category.
-
-(1) Visas shall be issued in accordance with the reciprocity schedule. The maximum period of each admission, however, of a TN is three years.
-
-(2) The admission period of a dependent (TD) must coincide with the TN principal's. See 9 FAM 402.17-7 above for definition of "temporary."
-
-(3) There is no statutory limitation on stay for those employees in TN status such as there are for H-1B or L-1 visa holders.
-
-#### 9 FAM 402.17-10 Spouses and Minor Children – TD Visas
-
-(CT:VISA-1636; 10-13-2022)
-
-a. Spouses and minor unmarried children, under age 21, who are accompanying or following-to-join TN professionals may be admitted to the United States in the TD classification. TD visa applicants, like TN visa applicants, are subject to INA 214(b). Dependents are not permitted to accept employment in the United States while in TD status unless they are otherwise authorized to do so by DHS. They are, however, permitted to attend school on a full-time basis. As with any derivative status, TD applicants must demonstrate a bona fide spousal or parent-child relationship to a TN status holder.
-
-b. Because TD visa holders may apply for employment authorization from DHS, you should account for that fact when assessing a possible ineligibility under INA 212(a)(4) for public charge. If you have concerns related to a family’s ability to provide for themselves in the United States, you may, in consultation with L/CA, seek a finding of ineligibility under INA 212(a)(4) (See 9 FAM 302.8-2).
-
-c. There is no processing fee for classifying dependents of Canadian TNs. If the TN status holder is a Canadian who obtained TN status without the use of a visa, they should be able to show a valid Form I-94, Arrival and Departure Record, which demonstrates that DHS authorized their TN status. Principals normally exempt from visa requirements need not obtain visas to support the dependent (TD) visa application.
-
-d. Family members applying for a TD visa who possess either Mexican or Canadian citizenship should be issued multiple entry visas valid for the maximum validity authorized by reciprocity schedules or for the length of the principal's visa and/or authorized stay, whichever is less. (See reciprocity schedules for fees.)
-
-e. Non-Canadian or non-Mexican family members of TN status holders are entitled to TD visas: the visas may be issued in non-Canadian or non-Mexican passports. However, only the Canadian and Mexican reciprocity schedules provide data for TN and TD visas. Therefore, number of entries, fees, and validity for non-Canadian or non-Mexican TD visa applicants must be based on the reciprocity schedule of the TN principal. For example, a Chinese national married to a Canadian would be issued a TD visa in their Chinese passport; based on the Canadian reciprocity schedule, the applicant would be the recipient of a visa valid for multiple entries, with no fee. There are three exceptions to this policy for family members holding Iranian, Iraqi, or Libyan nationality and have been granted refugee or permanent resident status in Canada or Mexico. In these cases, the family member may only be issued a visa for one entry valid for 3 months. Libyan TD applicants must also pay a visa issuance fee.
-
-#### 9 FAM 402.17-11 USMCA Professionals not Subject to INA 212(e)
-
-(CT:VISA-1636; 10-13-2022)
-
-The two-year home residency requirement for some former J-1 holders applies only to IV applicants, and to H and L NIV applicants. TN applicants and their TD family members who are former exchange visitors subject to INA 212(e) are not prohibited from receiving visas and entering the United States as USMCA professionals, even if their professional activities might be similar or identical to those of an H or L recipient.
-
-#### 9 FAM 402.17-12 Defining business activities at a professional level
-
-(CT:VISA-1636; 10-13-2022)
-
-a. In 8 CFR 214.6(c), “business activity at a professional level” is defined as “those undertakings which require that, for successful completion, the individual has at least a baccalaureate degree or appropriate credentials demonstrating status as a professional in a profession set forth in Appendix 2 of Annex 16-A.” Applying this language is very straightforward when the applicant is a professional who intends to do the basic work of a profession in the United States (e.g., an architect who goes to work as an architect).
-
-b. Manager/Supervisor Positions: Management and/or executive positions can meet the requirements outlined for classification as a USMCA professional. However, you must confirm that the management or executive position requires professional-level knowledge to meet the job requirements. For example, an architect whose primary job will be to supervise other architects may be approvable even though the TN worker will not directly be engaging in architectural design, but rather using their professional expertise to assess the work of other architects, which requires at least a B.A. or professional credential in architecture. If the supervisory position is more administrative in nature, e.g., ensuring compliance with company regulations and policies, this would likely not require the professional credentialing to be successful. As such, it may not meet the requirements for TN classification.
-
-c. Knowledge of English: There is no statutory requirement of English language ability for TN visa issuance. However, English language ability can be one of several factors to consider when determining if the applicant will be performing professional-level work in the TN category. For example, if an applicant is going to work in an office with English-speaking staff and they do not speak English, you must assess whether they will be able to perform the duties required of a TN professional. Ultimately, you must make a factual determination as to whether the proposed employment of the visa applicant meets the professional nature definition. If it does not, you may refuse the application under INA 214(b).
-
-d. As stated in 9 FAM 402.17-7 above, TN visa applicants must demonstrate that their stay is temporary in nature. Applicants who cannot successfully demonstrate the temporary nature of their stay and their maintenance of a residence abroad should be appropriately refused under INA 214(b).
-
-e. There is no statutory limitation on time in TN status such as there is for H-1B or L-1 status.
-
-f. In cases where the TN applicant also holds a valid B1/B2 visa or Border Crossing Card (BCC), you should not cancel this visa upon issuance of a TN visa. These visas are valid for different travel purposes as a TN visa holder is unable to travel to the United States for the sole purpose of tourism. However, if the TN visa applicant holding a valid B1/B2 visa or BCC is found to no longer overcome the presumption of immigrant intent, the B1/B2 visa or BCC should be revoked under INA 214(b). See 9 FAM 403.11-3(A). If the TN visa applicant who holds a valid B1/B2 visa or BCC is found ineligible because the applicant does not meet the professional qualifications for the visa but does demonstrate that they have a residence abroad that they do not intend to abandon, you should not cancel the B1/B2 visa or BCC.
-
-#### 9 FAM 402.17-13 Your Responsibility to Inform Applicants of Legal Rights
-
-(CT:VISA-1852; 10-17-2023)
-
-The William Wilberforce Trafficking Victims’ Protection Reauthorization Act of 2008 (WWTVPRA) requires consular officers to ensure certain NIV applicants are aware of their legal rights under federal immigration, labor, and employment laws. This includes information on the illegality of slavery, peonage, trafficking in persons, sexual assault, extortion, blackmail, and worker exploitation in the United States. A briefing on the material may be provided by any consular section employee or contractor prior to the interview. The Wilberforce information is available in the form of a physical "Know Your Rights" information pamphlet or a Quick Response (QR) code, which permits applicants to access an online version of the information pamphlet by scanning the code with their smartphone camera. At the time of the nonimmigrant visa interview for a TN or TD applicant, you must ask applicants if they prefer the QR code, the physical pamphlet, or both, and confirm that the applicant has received, read, and understood the information prepared by the Department. See 9 FAM 402.3-9(C)(1) for information about WWTVPRA enforcement and your responsibilities. You must enter a mandatory case note in the NIV system stating the QR code and/or pamphlet was provided and that the applicant indicated they understood its contents.
-
-#### 9 FAM 402.17-14 TN Visa annotations
-
-(CT:VISA-1666; 12-09-2022)
-
-You should annotate any approved TN visa according to the template below. In cases where a TN worker has more than one employer, the second employer should be listed on line 2 of the annotation (under the first employer).
-
-Employer Name
-
-USMCA Professional Category
-
----
-
-## 402.18 NONIMMIGRANT VISAS SPECIFICALLY FOR THE COMMONWEALTH OF THE NORTHERN MARIANA ISLANDS - CW AND E-2C VISAS [REDACTED]
+## 402.18 (U) NONIMMIGRANT VISAS SPECIFICALLY FOR THE COMMONWEALTH OF THE NORTHERN MARIANA ISLANDS &#8211; CW AND E-2C VISAS
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM040218.html*
 

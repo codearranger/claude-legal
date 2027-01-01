@@ -2,8 +2,8 @@
 
 - Citation: Foreign Affairs Manual (FAM), U.S. Department of State
 - Volume index: https://fam.state.gov/Volumes/Details/09FAM
-- Sections mirrored: 14
-- Pulled: 2026-05-28
+- Sections mirrored: 11
+- Pulled: 2027-01-01
 
 > Verbatim text reduced from fam.state.gov Word-exported HTML (windows-1252). The FAM is agency guidance, not binding law.
 
@@ -13,1235 +13,7 @@ Section-by-section treatment of the INA § 212(a) inadmissibility grounds (docum
 
 ---
 
-## 302.1 INELIGIBILITY BASED ON INADEQUATE DOCUMENTATION OF QUALIFICATION - INA 212(A)(5), INA 212(A)(7), INA 214(B), INA 221(G), AND INA 222(G) [REDACTED]
-
-*Source: https://fam.state.gov/FAM/09FAM/09FAM030201.html*
-
-#### 9 fam 302 (U) grounds of ineligibility
-
-#### 9 FAM 302.1
-
-(U) Ineligibility based on Inadequate documentation of qualification - INA 212(a)(5), INA 212(a)(7), INA 214(b), INA 221(g), and INA 222(g)
-
-(CT:VISA-2150; 04-29-2025) (Office of Origin: CA/VO)
-
-#### 9 FAM 302.1-1 (U) Statutory and regulatory authority
-
-#### 9 FAM 302.1-1(A) (U) Immigration and Nationality Act
-
-(CT:VISA-160; 08-19-2016)
-
-(U) INA 101(a)(15) (8 U.S.C. 1101(a)(15)); INA 101(a)(41) (8 U.S.C. 1101(a)(41)); INA 212(a)(5)(A) (8 U.S.C. 1182(a)(5)(A)); INA 212(a)(5)(B) (8 U.S.C. 1182(a)(5)(B)); INA 212(a)(5)(C) (8 U.S.C. 1182(a)(5)(C)); INA 212(a)(5)(D) (8 U.S.C. 1182(a)(5)(D)); INA 212(a)(7)(A) (8 U.S.C. 1182(a)(7)(A)); INA 212(a)(7)(B) (8 U.S.C. 1182(a)(7)(B)); INA 212(d)(3)(A) (8 U.S.C. 1182(d)(3)(A)); INA 212(k) (8 U.S.C. 1182(k)); INA 212(r) (8 U.S.C. 1182(r); INA 214(b) (8 U.S.C. 1184(b), INA 221(g) (8 U.S.C. 1201(g); INA 222(g) (8 U.S.C. 1202(g)); INA 291 (8 U.S.C. 1363).
-
-#### 9 FAM 302.1-1(B) (U) Code of Federal Regulations
-
-(CT:VISA-160; 08-19-2016)
-
-(U) 8 CFR 205.2(c); 8 CFR 212.15(g)(2); 20 CFR 656.5; 20 CFR 656.15; 20 CFR 656.16; 20 CFR 656.17; 20 CFR 656.18; 20 CFR 656.20; 20 CFR 656.30; 22 CFR 40.6; 22 CFR 40.51; 22 CFR 40.52; 22 CFR 40.53; 22 CFR 40.71; 22 CFR 40.72; 22 CFR 40.201; 8 CFR 41.101
-
-#### 9 FAM 302.1-1(C) (U) Public Laws
-
-(CT:VISA-160; 08-19-2016)
-
-(U) Immigration and Nationality Act Amendments of 1976, Public Law 94-571; Armed Forces Immigration Adjustment Act of 1991, Public Law 102-110; Omnibus Consolidated Appropriations Act, 1997, Public Law 104-208, sec. 343.
-
-#### 9 FAM 302.1-2 (U) Presumption of Immigrant Status - ina 214(b)
-
-#### 9 FAM 302.1-2(A) (U) Grounds
-
-(CT:VISA-1349; 08-27-2021)
-
-(U) An applicant (other than a H-1B, L, and V applicant) is presumed to be an immigrant until they establish to your satisfaction that they are entitled to nonimmigrant status under INA 101(a)(15).
-
-#### 9 FAM 302.1-2(B) (U) Application
-
-#### 9 FAM 302.1-2(B)(1) (U) In General
-
-(CT:VISA-1349; 08-27-2021)
-
-(U) NIV cases are most often refused under INA 214(b), a ground of refusal that applies only to NIV applications.
-
-#### 9 FAM 302.1-2(B)(2) (U) How Do I Apply INA 214(b)?
-
-(CT:VISA-1790; 06-29-2023)
-
-(U) With limited exceptions, all visa applicants are presumed to be intending immigrants and ineligible for an NIV until they satisfy you that they qualify for one of the NIV categories defined in INA 101(a)(15). INA 291 places the burden of proof on the applicant, which means the applicant must convince you that they are qualified for the requested visa; if you are not convinced, the applicant is not eligible for an NIV.
-
-#### 9 FAM 302.1-2(B)(3) (U) Refusals Under INA 214(b) Versus a Finding of Permanent Ineligibility
-
-(CT:VISA-2004; 05-31-2024)
-
-a. (U) In General: An INA 214(b) refusal is not a permanent ineligibility, in contrast to an INA 212(a)(6)(C)(i) refusal, for example, which is a permanent ineligibility. INA 214(b) is a basis for refusal of a visa to an applicant who has not established entitlement to an NIV classification by proving to you that they fall within one of the visa categories reflected in INA 101(a)(15). An NIV applicant who is refused a visa under INA 214(b) may be eligible for an IV or another NIV classification or may even reapply for the same visa classification and establish eligibility to your satisfaction on the new application.
-
-b. (U) Applying Both INA 214(b) and INA 212(a): In a case where an applicant is not qualified for the visa, refuse the visa application under all ineligibilities that apply. This means that if an applicant is ineligible under both INA 214(b) and a permanent ground of ineligibility (or multiple grounds of ineligibility) enter all that apply (for example, if an applicant ineligible under INA 214(b) and INA 212(a)(6)(C)(i) you would enter both refusals.) Therefore, in NIV cases where an applicant is ineligible under a permanent ground of ineligibility, you must still make the finding as to whether the applicant overcomes INA 214(b).
-
-#### 9 FAM 302.1-2(B)(4) (U) Standards for Applying INA 214(b)
-
-(CT:VISA-1581; 07-12-2022)
-
-a. (U) NIV Qualification Standards: When adjudicating NIV applications, you should apply the standards for qualifying for an NIV found in the relevant subsections of INA 101(a)(15) and corresponding regulations and FAM guidance, not in INA 214(b) itself. INA 214(b) does not provide any independent standards for qualifying for an NIV. The applicant's failure to convince you that they meet any one of the specific requirements of the applicable NIV category will result in an INA 214(b) denial. See 9 FAM 401.1-3(E) for more information on INA 214(b) and immigrant intent.
-
-b. (U) Example: For example, failure to possess sufficient funds to cover educational expenses results in a 214(b) denial of a student visa since that is a requirement of the F-1 visa classification; failure to make a substantial investment results in a 214(b) denial of a treaty investor visa since that is the requirement of the E-2 visa classification; and the failure to possess the intent not to abandon a foreign residence results in a 214(b) denial of a B visa since that is a requirement of the B visa classification. In each of these cases, the visa is denied under 214(b) because the applicant has not met the requirements of that visa classification.
-
-c. (U) Overcoming: The 214(b) basis of refusal may be overcome in a later visa application if the applicant demonstrates to your satisfaction that they meet the requirements of the NIV classification.
-
-#### 9 FAM 302.1-2(B)(5) (U) INA 214(b) Not Applicable in All Categories
-
-(CT:VISA-2004; 05-31-2024)
-
-(U) Congress expressly excluded H-1B, L, and V visas from the statutory presumption of immigrant intent contained in INA 214(b). When adjudicating visa applications in these categories, review FAM guidance and other statutory provisions, including INA 212(a) grounds of ineligibility that are applicable to these categories of visas.
-
-#### 9 FAM 302.1-2(B)(6) (U) INA 214(b) More than Just Ties
-
-(CT:VISA-2150; 04-29-2025)
-
-a. (U) INA 214(b) does not simply mean that applicants must have "ties" to their home country. A refusal under INA 214(b) means that the applicant has failed to qualify for an NIV. The most common reason that an applicant fails to qualify is a failure to convince you that they are not an intending immigrant, which is required for most NIV classifications. However, while a failure to overcome the presumption of being an intending immigrant is the most common reason for an INA 214(b) finding, there are other reasons that an applicant could fail to qualify for an NIV and thus be found ineligible under INA 214(b).
-
-b. Unavailable
-
-c. (U) If you are not satisfied that the applicant meets the standards required by the visa classification for which they are applying, refuse the applicant under INA 214(b). This is true even in cases where the applicant has convinced you that they are not an intending immigrant, and even in cases where the applicant is also ineligible under another section of the law (for example, INA 212(a)(2)(C), INA 212(a)(3), INA 212(a)(6)(C), or INA 212(a)(6)(E)).
-
-#### 9 FAM 302.1-2(C) (U) Advisory Opinions
-
-(CT:VISA-1150; 09-14-2020)
-
-(U) An AO is not required for an INA 214(b) refusal; however, if you have a question about the interpretation or application of a law or regulation, you may request guidance from your adviser in L/CA.
-
-#### 9 FAM 302.1-2(D) (U) Waiver
-
-#### 9 FAM 302.1-2(D)(1) Waivers for Immigrants
-
-(CT:VISA-1581; 07-12-2022)
-
-(U) INA 214(b) does not apply to IV applicants.
-
-#### 9 FAM 302.1-2(D)(2) (U) Waivers for Nonimmigrants
-
-(CT:VISA-773; 05-03-2019)
-
-(U) There is no waiver available for a refusal under INA 214(b). An applicant may overcome a 214(b) refusal. For more information on overcoming a refusal, see 9 FAM 306.2-2.
-
-#### 9 FAM 302.1-2(E) Unavailable
-
-(CT:VISA-2004; 05-31-2024)
-
-Unavailable
-
-#### 9 FAM 302.1-3 (U) Documentation Requirements for Immigrant Visa Applicants - INA 212(a)(7)(A)
-
-#### 9 FAM 302.1-3(A) (U) Grounds
-
-(CT:VISA-2004; 05-31-2024)
-
-(U) To comply with INA 212(a)(7)(A), an immigrant must possess a valid, unexpired U.S. IV (and any other documents needed for admission as an immigrant) and valid, unexpired travel document when seeking permission for admission into the United States. INA 212(a)(7)(A) is generally applied by a CBP officer at the POE. INA 212(a)(7)(A) is not applicable to NIV applicants.
-
-#### 9 FAM 302.1-3(B) (U) Application
-
-(CT:VISA-2004; 05-31-2024)
-
-a. (U) You may not issue a visa to the holder of an improperly issued travel document, whether it was obtained either by providing fraudulent biographical data or if it was issued by other than a competent authority as described in 9 FAM 403.9-3(A)(1). Likewise, you may not issue a visa in an expired passport unless the applicant is able to present collateral documentation, which together with the expired passport, meets the requirements of INA 101(a)(30) and INA 212(a)(7)(B)(i)(I).
-
-b. (U) In addition to a valid travel document, immigrants must have valid documentation to demonstrate eligibility for a visa. Ensure that the IV application complies with the documentation requirements of INA 222(a) through (d).
-
-#### 9 FAM 302.1-3(C) (U) Advisory Opinions
-
-(CT:VISA-1790; 06-29-2023)
-
-(U) INA 212(a)(7)(A) is applied by CBP at the POE. You may encounter visa applicants whom CBP has found ineligible under INA 212(a)(7)(A). An AO is not required in these cases; however, if you have a question about the interpretation or application of law or regulation, you may request an AO from your adviser in L/CA.
-
-#### 9 FAM 302.1-3(D) (U) Waivers
-
-#### 9 FAM 302.1-3(D)(1) (U) Waivers for Immigrants
-
-(CT:VISA-2004; 05-31-2024)
-
-(U) No waiver is available when the visa application is submitted, and this ground of refusal is generally not applied by you since it has to do with the applicant presenting themselves for admission to the United States. However, under INA 212(k), DHS has the discretionary authority to admit an IV holder at the POE, despite this ineligibility. You may issue over a previous finding of INA 212(a)(7)(A) ineligibility if the applicant has overcome the basis of the ineligibility (e.g., the applicant did not have a valid travel document in the past, but now does.). Follow guidance in 9 FAM 303.3-5(E)(5) in these cases.
-
-#### 9 FAM 302.1-3(D)(2) (U) Waivers for Nonimmigrants
-
-(CT:VISA-1581; 07-12-2022)
-
-(U) INA 212(a)(7)(A) is not applicable to NIV applicants.
-
-#### 9 FAM 302.1-3(E) Unavailable
-
-(CT:VISA-2004; 05-31-2024)
-
-Unavailable
-
-#### 9 fam 302.1-4 (U) documentation requirements for Nonimmigrant visa applicants - INA 212(a)(7)(B)
-
-#### 9 FAM 302.1-4(A) (U) Grounds
-
-(CT:VISA-1790; 06-29-2023)
-
-(U) A nonimmigrant without a passport valid for at least six months from the date of the individual's application for admission is ineligible under INA 212(a)(7)(B). Likewise, if an applicant applies for admission at a U.S. POE and is not in possession of either a valid NIV or a border crossing card, CBP will normally find that applicant ineligible under INA 212(a)(7)(B). In rare instances waivers of and exemptions from these documentary requirements are possible and are detailed in 9 FAM 201.1. INA 212(a)(7)(B) is not applicable to IV applicants.
-
-#### 9 FAM 302.1-4(B) (U) Application
-
-#### 9 FAM 302.1-4(B)(1) (U) Passports and Visas
-
-(CT:VISA-1240; 03-09-2021)
-
-(U) Reserved.
-
-#### 9 FAM 302.1-4(C) (U) Advisory Opinions
-
-(CT:VISA-1790; 06-29-2023)
-
-(U) INA 212(a)(7)(B) is applied by CBP at the POE; however, you may encounter visa applicants whom CBP has previously identified as ineligible pursuant to INA 212(a)(7)(B). An AO is not required in these cases; however, if you have a question about the interpretation or application of law or regulation, you may request an AO from your adviser in L/CA.
-
-#### 9 FAM 302.1-4(D) (U) Waiver
-
-#### 9 FAM 302.1-4(D)(1) (U) Waivers for Immigrants
-
-(CT:VISA-1581; 07-12-2022)
-
-(U) INA 212(a)(7)(B) is not applicable to IV applicants.
-
-#### 9 FAM 302.1-4(D)(2) (U) Waivers for Nonimmigrants
-
-(CT:VISA-1349; 08-27-2021)
-
-(U) For more information about the waiver or exemptions from passport and visa requirements, see 9 FAM 201.1 and 9 FAM 305.3-1(C). You may issue over a previous finding of INA 212(a)(7)(B) ineligibility if the applicant has overcome the basis of the ineligibility (e.g., the applicant now has a valid travel document). Follow guidance in 9 FAM 303.3-5(E)(5) in these cases.
-
-#### 9 FAM 302.1-4(E) Unavailable
-
-#### 9 FAM 302.1-4(E)(1) Unavailable
-
-(CT:VISA-2004; 05-31-2024)
-
-Unavailable
-
-#### 9 FAM 302.1-4(E)(2) Unavailable
-
-(CT:VISA-160; 08-19-2016)
-
-Unavailable
-
-#### 9 FAM 302.1-5 (U) Labor Certification Requirements - INA 212(a)(5)(A)
-
-#### 9 FAM 302.1-5(A) (U) Grounds
-
-(CT:VISA-1581; 07-12-2022)
-
-(U) INA 212(a)(5)(A) makes ineligible any employment-based second and third preference category IV applicants whose intended employment in the United States has not been certified by the Department of Labor (DOL) or who are clearly unqualified for their certified employment. There are some exceptions for second preference applicants. See 9 FAM 302.1-5(B)(2) below.
-
-#### 9 FAM 302.1-5(B) (U) Application
-
-#### 9 FAM 302.1-5(B)(1) (U) In General
-
-(CT:VISA-1581; 07-12-2022)
-
-a. (U) The DOL has responsibility for granting labor certifications for two categories of employment-based immigrants: preference groups 2 and 3. Second preference includes immigrants who are members of the professions holding advanced degrees and immigrants of exceptional ability in the sciences, arts, or business. Third preference includes professionals, skilled, and other unskilled workers.
-
-b. (U) General Background on Labor Certification by DOL: The DOL has authority over labor certification for permanent employment of a noncitizen worker. Several steps in the recruitment process are designed to ensure that the employment of a noncitizen worker will not adversely affect the job opportunities, conditions, or wages for U.S. workers.
-
-#### 9 FAM 302.1-5(B)(2) (U) Labor Certification
-
-(CT:VISA-2004; 05-31-2024)
-
-(U) In general, an applicant in the second and third preferences must possess an individual labor certification, an application for Schedule A certification, or evidence that they qualify for the Labor Market Information Pilot Program. However, in the case of a second preference applicant, the Secretary of DHS may waive the job offer requirement, and thus a labor certification, for applicants of exceptional ability in the sciences, arts, professions, or business and for certain noncitizen physicians (see 9 FAM 502.4-3(E)) when it is deemed to be in the national interest.
-
-#### 9 FAM 302.1-5(B)(3) (U) Obtaining Labor Certification
-
-(CT:VISA-2004; 05-31-2024)
-
-a. (U) In General: The DOL attempts to minimize the operational impact of its statutory responsibilities with “Schedules” for types of cases in which either a definite approval or a very probable disapproval will result, without having to undertake the individual analysis required in the great majority of cases.
-
-b. (U) Schedule A Certifications:
-
-(1) (U) The DOL’s Schedule A (see 20 CFR 656.5) sets forth occupational and professional groups in which there is a nationwide shortage of workers willing, able, qualified (or equally qualified in the case of applicants who are members of the teaching profession or who have exceptional ability in the sciences or the arts), and available and in which the employment of applicants will not, presumably, affect adversely the wages and working conditions of workers in the United States similarly employed.
-
-(2) (U) An employer for an applicant in an occupation that qualifies for Schedule A may file an application for certification with the appropriate DHS office. Schedule A, as amended by the Immigration Act of 1990, lists two such occupational groups as follows:
-
-(a) (U) Group I - Physical Therapists and Nurses; and
-
-(b) (U) Group II - Applicants of Exceptional Ability in Sciences or Arts.
-
-(c) (U) Because the Immigration Act of 1990 requires all applicants for employment-based classification to be the beneficiary of a petition filed with DHS, you no longer have responsibility for determining whether an applicant is within one of these occupational groups. Refer applicants who may qualify under Schedule A to the appropriate DHS office.
-
-c. (U) Individual Job Offer Certifications: An employer who wishes to file a labor certification for a beneficiary who does not qualify for Schedule A certification must file a DOL Application for Alien Employment Certification form and any attachments required with the local Employment Service office (see 20 CFR 656.17 or 20 CFR 656.18) serving the area where the beneficiary is to be employed.
-
-#### 9 FAM 302.1-5(B)(4) (U) Approved Labor Certifications
-
-(CT:VISA-2004; 05-31-2024)
-
-a. (U) Validity of Approved Labor Certifications:
-
-(1) (U) DOL regulations (20 CFR 656.30(a)) provide that all labor certifications, unless invalidated by a DHS official or upon a determination of fraud or willful misrepresentation, are valid for an indefinite period and do not require re-certification. See 9 FAM 302.1-5(B)(10) below for pertinent procedures.
-
-(2) (U) Return the petition to the approving office of DHS under cover of a memorandum explaining why the petition is being returned if:
-
-(a) (U) The applicant’s registration was terminated because they failed to apply for a visa within one year of notification of the availability of a visa (see INA 203(g)); or
-
-(b) (U) If the employer has withdrawn the offer of employment or the applicant has decided not to accept the employment offered within 180 days of petition approval (see 9 FAM 302.1-5(B)(4) paragraph b below). Do not return withdrawal requests received more than 180 days after petition approval; instead allow the applicant's registration to be terminated before returning the petition to DHS.
-
-b. (U) Limitations on Labor Certifications:
-
-(1) (U) Cases Involving Individual Job Offers: In all cases involving an individual job offer certification, the applicant or the applicant’s employer may act at any time to terminate the validity of the certification. If the employer withdraws the offer of employment or if the applicant decides not to accept the employment, the validity of the certification is terminated. Such action could occur at any time after the certification is issued. In all cases, a job offer certification is valid only for the job, and the geographic location set forth by the prospective employer in Form ETA-9089, Application for Permanent Employment Certification, or Form ETA-750, Application for Alien Employment Certification.
-
-(2) (U) Cases Involving Schedule A Certifications or Sheepherders: A labor certification for a Schedule A occupation or sheepherders is valid only for the occupation set forth on the Form ETA-750, Application for Alien Employment Certification, or the Form ETA-9089, Application for Permanent Employment Certification, and only for the beneficiary named on the original application unless a substitution was approved before July 16, 2007. The certification is valid throughout the United States unless the certification contains a geographic limitation.
-
-(3) (U) Limitations on Pre-1977 Certifications: Public Law 94-571 contains a savings clause for beneficiaries who filed for third preference status before January 1, 1977, regardless of when their application was approved. Public Law 102-110 provided for the up-grading of former third preference applicants to employment-based second preference. Such beneficiaries are exempt from the necessity of having a job offer to retain their eligibility for an IV under INA 203(b)(2).
-
-c. (U) Verifying Individual Job Offer Cases:
-
-(1) (U) Applicant Going to Certified Employment: To be admissible under INA 212(a)(5)(A):
-
-(a) (U) An applicant for whom an individual offer of employment has been certified must still be going to that specific employment when admission is sought at a POE;
-
-(b) (U) To ensure that the applicant is aware that admissibility is so conditioned, when issuing IVs to applicants with certified individual employment offers, require the applicant to read and sign a statement and attach a copy of the following statement to the IV.
-
-STATEMENT TO BE SIGNED BEFORE CONSULAR OFFICER
-
-Prior to Visa Issuance, by Immigrant Whose Application for Labor Certification Includes Job Offer on Form ETA 9089 or ETA-750, Part A “Offer of Employment”
-
-I am aware that my eligibility for an immigrant visa and for admission to the United States is based upon the fact that I have been offered a job by the employer who executed the job offer and/or visa petition in my behalf, and also upon my intention to enter into his/her employ. To the best of my knowledge and belief the job described in the job offer and/or visa petition is still available to me. If I am informed of any change in this employment before I leave for the United States, I will immediately notify the nearest United States Consul of such change. I intend to proceed to that employer and commence the job described promptly after my arrival in the United States.
-
-______________________
-
-SIGNATURE
-
-______________________
-
-DATE
-
-(c) (U) Reproduce the statement locally and translate it as required. When a visa applicant informs you of a material change in plans (for example, a change of employer, type of work to be performed, or location of employment), require the applicant to obtain certification for the new employment or otherwise satisfy certification requirements before a visa may be issued. If a material change of plans becomes known after a visa has been issued, withdraw the visa for revocation pursuant to 9 FAM 504.12, and inform the applicant.
-
-(2) (U) Continuing Availability of Certified Employment: In certain cases, involving labor certification, it may be necessary to confirm that the original offer of employment remains open to the applicant. In any case in which the instruction packet (formerly known as “Packet 3” (see 9 FAM 504.1-2)) is mailed to the applicant more than nine months after the date of certification of the job offer, ensure that the applicant receives a copy of the notice shown in 9 FAM 302.1-5(B)(4) paragraph c(1)(b). This notice requires the applicant to obtain from the employer in the United States a written statement that the employment offered to the applicant is still available. You should reproduce the notice locally and translate it as required. When translated copies are reproduced, the English-language text should be reproduced as well, since applicants send the form to prospective employers.
-
-d. (U) Commencement of Validity Period: The DOL’s regulations (see 20 CFR 656.30(a)) provide that:
-
-(1) (U) Labor certification involving job offers is considered validated on the date the local employment service office date-stamped the application;
-
-(2) (U) The validity date of labor certifications for Schedule A occupations or sheepherders is the date the application was dated by the Immigration Officer; and
-
-(3) (U) The filing date, established under 20 CFR 656.17(c), of an approved labor certification may be used as priority date by the DHS and the Department, as appropriate.
-
-e. (U) Substitution of Beneficiary on Approval Labor Certification: If the DHS service center determines that a substituted beneficiary meets the requirements set forth in the original certification as of the date it was filed with the state employment office and the Form I-140, Immigrant Petition for Alien Worker, is otherwise approved, the petition should be approved and processed like any other Form I-140 petition. The priority date must be the date on which the labor certification was filed with any office within the employment service system of the DOL.
-
-f. (U) Change in Petitioner's Name, Ownership, or Location:
-
-(1) (U) When a New Petition is Required: A new Form I-140, Immigrant Petition for Alien Worker, must be filed if:
-
-(a) (U) The petitioning employer:
-
-(i) (U) Has been bought out by, or merged into, another corporation;
-
-(ii) (U) Has experienced a major organizational change; or
-
-(iii) (U) Has changed its name;
-
-(b) (U) The assets of a corporate petitioner have been sold; or
-
-(c) (U) There is a change in the location of the business entity where the applicant will be employed.
-
-(2) (U) When There is No “Significant” Change in Ownership: If, however, the petitioner is a sole proprietor or a partnership, and there is a change in the name of the business entity for which the applicant would work, without a significant change in the ownership of the business, no new petition is required if the position described in the petition still exists.
-
-(3) (U) New Petition When Location of Employment Changes: A new petition is required in non-Schedule A cases where the petitioning employer has moved the location of the business to a different city or town. A non-Schedule A labor certification is valid only in the standard metropolitan statistical area (MSA) which includes the place of employment shown on the Form ETA-750, Application for Alien Employment Certification, or Form ETA-9089, Application for Permanent Employment Certification. If the employer moves to a different location in the same standard metropolitan statistical area, the certification remains valid. Nevertheless, DHS requires that a new Form I-140, Immigrant Petition for Alien Worker, be filed whenever there is a change of location in a non-Schedule A case.
-
-(4) (U) Referring the Case for an AO: If you have difficulty determining whether there has been a "significant" change in ownership, the case should be referred to L/CA.
-
-g. (U) How to Process Labor Certifications with Apparent Irregularities:
-
-(1) (U) Undisclosed Family Relationship: While it is not prohibited for an employer to petition a beneficiary with familial ties, the relationship must be disclosed on the application for labor certification. When a familial relationship is disclosed, DOL will scrutinize such cases to ensure there is no undue influence over the recruitment process and to determine that recruitment efforts were genuine. See 9 FAM 302.1-5(B)(10) paragraph d regarding the totality of the circumstances test as outlined by the Board of Labor Certification Appeals. If you find that a familial relationship between the prospective employer and the applicant exists and was not disclosed to DOL, you should reach out to L/CA for guidance.
-
-(2) (U) Suspicions That Petitioner Did Not Make Good Faith Effort to Fill the Position with Other Qualified Candidates: You may encounter cases where it may appear that the petitioner did not advertise the position or did not seriously consider other potentially qualified candidates. You have limited authority to revoke labor certifications. You should only revoke in cases where the applicant engaged in a material misrepresentation. See 9 FAM 302.1-5(B)(10) paragraph b. You do not have authority to address possible violations by the petitioner in the recruitment process. In such cases, you should continue processing the application as a petition return based on these concerns will not provide a sufficient basis for USCIS to revoke the petition.
-
-#### 9 FAM 302.1-5(B)(5) (U) Employment Intent Upon Admission
-
-(CT:VISA-2004; 05-31-2024)
-
-a. (U) Labor Certification Based on Job Offer: Any applicant whose certification was based on an offer of employment must proceed immediately to the employment specified in the visa petition and/or job offer. Require the applicant to read and sign a statement affirming such intention and attach the signed statement to the applicant’s visa so that they are aware that eligibility is conditioned on their intent to proceed to the specified employment. Reproduce the statement (see 9 FAM 302.1-5(B)(4) paragraph c(1)(b)) locally and translate it as required. An applicant who is unable or unwilling to proceed to the specified employment is ineligible under INA 212(a)(5)(A).
-
-b. (U) Applicant Not Going to Specified Employment or Seeking Work Outside Stated Profession: You should not issue a visa if there is reason to believe that the applicant is not going to the employment specified in the job offer or does not intend to engage in work related to the profession concerned. Tell the applicant what steps may be taken to show eligibility for the visa category based on the intended employment, if it appears that the intended employment could qualify.
-
-c. (U) Applicant Appears Overqualified for Position: The belief that an applicant will not accept a menial job because of their socio-economic status is not sufficient to justify the cancellation of Part B of a labor certification or to justify a finding of ineligibility under INA 212(a)(5)(A).
-
-#### 9 FAM 302.1-5(B)(6) (U) Your Responsibility Regarding Certification
-
-(CT:VISA-1581; 07-12-2022)
-
-a. (U) In General: The DOL grants a labor certification to certify that there are not sufficient U.S. workers able, willing, qualified, and available to accept the opportunity in the area of intended employment and that employment of the foreign worker will not adversely affect the wages and working conditions of similarly employed U.S. workers. USCIS will approve an I-140 based on information submitted by the employer about the beneficiary. The certifying office has no means of verifying that the beneficiary does, in fact, possess the skills, training, experience, or other qualifications claimed in the documents. Therefore, if you, based upon the interview or an investigation, have reason to doubt whether the applicant possesses such skills, training, experience, or other qualifications, you have a responsibility to resolve such doubts. See 9 FAM 302.1-5(B)(10) below. The DOL has stressed that experience gained with the certified employer should be considered without prejudice in assessing the applicant’s qualifications for the certified job.
-
-b. (U) Authority for Denial Under INA 212(a)(5)(A):
-
-(1) (U) Drawing upon the Board of Immigration Appeals (BIA) and the Board of Alien Labor Certification Appeals (BALCA) precedents, we have concluded that a "Totality of the Circumstances Test," rather than a "per se rule" should be used to determine whether an applicant intends to comply with the labor certification. Before you deny an applicant for lack of intent to accept employment, you should have objective reasons to believe the applicant does not intend to accept the employment. These objective reasons should be evaluated using the "totality of circumstances" standard.
-
-(2) (U) The factors listed below, although not exclusive, tend to indicate that an applicant will not accept the prospective employment:
-
-(a) (U) Admission or statements that indicate that the applicant will not undertake the employment or will do so for only briefly;
-
-(b) (U) Evidence that the applicant has bought or leased housing in a distant or different location in the United States from where the prospective employment will be located without credible explanation;
-
-(c) (U) Evidence that the applicant has bought a business in the United States or other evidence that the applicant intends to engage in some other full-time activity in the United States other than the prospective employment; or
-
-(d) (U) Evidence that the applicant has never worked before or has never worked in the same type of business as that of the prospective employment.
-
-(3) (U) In the case of professionals, an applicant may legitimately intend to accept the employment even though commencement may not be immediate. It may be necessary for the applicant to complete licensing procedures first. The applicant must intend to commence work in the foreseeable future.
-
-#### 9 FAM 302.1-5(B)(7) (U) Work Experience
-
-(CT:VISA-2004; 05-31-2024)
-
-a. (U) Requirements for Labor Certification Approval: In cases where work experience was required for the approval of the labor certification, the experience must have been gained before filing the labor certification. If you have reason to believe that an applicant had the required experience when the labor certification was filed, even if that experience was not indicated when it was filed, the labor certification has been properly approved.
-
-b. (U) Experience Gained While in Unlawful Status: There is no law or regulation which precludes experience gained by an applicant while in unlawful status from being applied to fulfill job requirements for certification if the experience was gained before filing the labor certification.
-
-#### 9 FAM 302.1-5(B)(8) (U) Labor Certification Indicates Higher Wage than Applicant Currently Earning
-
-(CT:VISA-1581; 07-12-2022)
-
-(U) In a situation where an applicant is already working for the employer who filed the labor certification, and the applicant is currently earning a salary lower than the labor certification indicates the applicant will be paid, the DOL has determined that the higher wage need not be paid until the applicant immigrates to the United States.
-
-#### 9 FAM 302.1-5(B)(9) (U) English Proficiency
-
-(CT:VISA-2004; 05-31-2024)
-
-(U) Proficiency in English is not essential to certification under Schedule A nor for job offer positions, except for graduates of medical schools. Evaluate the importance of English proficiency, particularly for secretaries, stenographers, and teachers, in relation to the public charge provisions in INA 212(a)(4). Proficiency in English is essential if an employer specifies on Part A of Form ETA-750, Application for Alien Employment Certification, that knowledge of English is required for satisfactory job performance, or in the case of a graduate of a medical school.
-
-#### 9 FAM 302.1-5(B)(10) (U) Misrepresentations in Labor Certification Cases
-
-(CT:VISA-2004; 05-31-2024)
-
-a. (U) In General:
-
-(1) (U) The labor certification and employer’s statements made in the certification process are assumed to be valid in the absence of any evidence to the contrary. You are not required to re-adjudicate every labor certification. However, there are some indicators that may justify further scrutiny, such as:
-
-(a) (U) The fraud rate in cases of a particular profession in the consular district;
-
-(b) (U) Inconsistencies between the applicant’s general demeanor and the claimed profession; or
-
-(c) (U) Obvious discrepancies among the petition’s supporting documentation that warrant investigation by the fraud prevention unit.
-
-(2) (U) If you determine that the certification was obtained by employer fraud or misrepresentation of a material fact, you should document your findings in a memo and return the petition to U.S. Citizenship and Immigration Services (USCIS) with a recommendation for revocation.
-
-(3) (U) The DOL has delegated authority to consular officers to invalidate a labor certification when the beneficiary committed a material misrepresentation in the labor certification application. Invalidation of the labor certification automatically revokes the petition in accordance with the DHS regulations at 8 CFR 205.1(a)(3)(iii), and the DOL, 20 CFR 656.30 or 656.31.
-
-(4) (U) If you determine that the certification was obtained by fraud or misrepresentation of a material fact on the part of the applicant, submit an AO request to the Department. If the Department concurs, then you may:
-
-(a) (U) Invalidate the labor certification;
-
-(b) (U) Cancel any priority date obtained therefrom; and
-
-(c) (U) Refuse the visa application under INA 212(a)(5)(A).
-
-b. (U) Misrepresentation by the Employee: Since misrepresentation by the employee is concealment of an independent ground of ineligibility (i.e., INA 212(a)(5)(A)), a material misrepresentation of the employee’s qualifications for the position that result in an AO concurring in cancellation of the labor certification would also result in the visa applicant being found ineligible under INA 212(a)(6)(C)(i).
-
-c. (U) Misrepresentation by the Employer: A misrepresentation by the employer alone would not make the applicant ineligible under INA 212(a)(6)(C). However, if the employer is not a U.S. citizen, it might bring the employer within the purview of INA 212(a)(6)(E).
-
-d. (U) Cases in Which the Employee Will Be Self-Employed: If it appears that the applicant will be self-employed or self-petitioned, that will provide a basis for returning the petition to USCIS with a recommendation for petition revocation and invalidation of the labor certification. The DOL considers the following factors under a totality of the circumstances test when determining whether an applicant has sought self-employment certification:
-
-(1) (U) Whether the applicant can control or influence hiring decisions regarding the job for which the labor certification is sought;
-
-(2) (U) Whether the applicant is related to corporate directors, officers, or employees;
-
-(3) (U) Whether the applicant was an incorporator or founder of the company;
-
-(4) (U) Whether the applicant is involved in the management of the company;
-
-(5) (U) Whether the applicant is one of a small number of employees;
-
-(6) (U) Whether the applicant has qualifications for the job that are identical to specialized or unusual job duties and requirements stated on the application;
-
-(7) (U) Whether the applicant is so inseparable from the sponsoring employer because of their pervasive presence and personal attributes that the employer would be unlikely to continue operation without the applicant; or
-
-(8) (U) Whether the business was established for the sole purpose of obtaining labor certification for the applicant.
-
-e. Unavailable
-
-#### 9 FAM 302.1-5(B)(11) (U) Defining Full-time Employment
-
-(CT:VISA-1349; 08-27-2021)
-
-(U) Full-time employment usually consists of 35 to 40 hours of work a week. The controlling principle, however, is what is prevailing for the occupation. Airline pilots, for example, may work considerably less than 40 hours a week, but this would probably be considered full-time employment.
-
-#### 9 FAM 302.1-5(B)(12) (U) Requests for Employment Information
-
-(CT:VISA-1581; 07-12-2022)
-
-a. (U) The DOL and its regional and State offices are not equipped to provide information on job openings for prospective immigrants.
-
-b. (U) The U.S. Employment Service is a domestic service only and cannot assist people abroad in locating employment in this country. Therefore, you and other employees engaged in visa work must not suggest that they write to such agencies requesting advice and assistance in finding prospective employment and must, as necessary, advise them against such action.
-
-#### 9 FAM 302.1-5(B)(13) (U) Procedures for Obtaining Labor Certification
-
-(CT:VISA-2004; 05-31-2024)
-
-(U) For detailed DOL information about Schedule A labor certifications, see 20 CFR 656.5.
-
-#### 9 FAM 302.1-5(B)(14) (U) Disposition of Unused Labor Certifications
-
-(CT:VISA-2004; 05-31-2024)
-
-a. (U) Applicant Ineligible: When there is a refusal or a quasi-refusal and Form ETA-750, Application for Alien Employment Certification, or Form ETA-9089, Application for Permanent Employment Certification, and supporting documents are pertinent to the applicant’s ineligibility, retain them in the refusal file. Consular sections, however, may only retain the original of Form ETA-750-A “Offer of Employment,” or Form ETA-9089 if it appears that the employer made incorrect statements therein or that the offer of employment was not made in good faith. Inform the employer that the applicant is ineligible and that the pertinent form and documents have been retained as part of the file.
-
-b. (U) Certification Unused for Other Reasons: If the certification will not be used because the job offer has been withdrawn or because the applicant decides not to accept the employment offered, Return the petition and the supporting documents to the approving office of USCIS under cover of a memorandum.
-
-#### 9 FAM 302.1-5(B)(15) (U) Spouse or Child of Principal Applicant Exempt from Labor Certification
-
-(CT:VISA-1349; 08-27-2021)
-
-(U) The spouse or child of an applicant who has been granted an approved labor certification and is therefore not ineligible under INA 212(a)(5)(A) does not need a certification regardless of sex, dependency, or future employment plans. Although only one spouse needs a certification or must be in a status which renders INA 212(a)(5)(A) inapplicable, the other spouse and the children would be exempt from the certification requirement only if accompanying or following to join the principal applicant. They would not be exempt if they precede the principal applicant.
-
-#### 9 FAM 302.1-5(B)(16) (U) Address of U.S. Department of Labor Regional Officers
-
-(CT:VISA-507; 03-02-2018)
-
-a. (U) Region I–Boston serves: (Connecticut, Maine, Massachusetts, New Hampshire, New Jersey, New York, Rhode Island, Vermont, Puerto Rico, and Virgin Islands): U.S. Department of Labor, Employment and Training Administrator John F. Kennedy Federal Building Room E 350 Boston, MA 02203 Phone: (617) 788-0170 Fax: (617) 788-0101
-
-b. (U) Region II- Philadelphia serves: (Delaware, Washington D.C., Maryland, Pennsylvania, Virginia, and West Virginia): U.S. Department of State, Employment and Training Administration Suite 825 East, The Curtis Center 170 South Independence Mall West Philadelphia, PA 19106 Phone: (215) 861-5205
-
-c. (U) Region III- Atlanta serves: (Alabama, Florida, Georgia, Kentucky, Mississippi, North Carolina, South Carolina, and Tennessee): Regional Administrator U.S. Department of Labor/ETA, Atlanta Federal Center 61 Forsyth St. Rm. 6M12 Atlanta, Georgia Phone: (404) 302-5300 Fax: (404) 302-5382
-
-d. (U) Region IV – Dallas serves: (Arkansas, Louisiana, New Mexico, Oklahoma, Colorado, Montana, North Dakota, South Dakota, Utah, Wyoming, and Texas): Regional Administrator U.S. Department of Labor/ETA, 525 Griffin Street Room 317 Dallas, TX 75202 Phone: (972) 850-4600 Fax: (972) 850-4605
-
-e. (U) Region V – Chicago serves: (Illinois, Indiana, Michigan, Minnesota, Ohio, Iowa, Kansas, Missouri, Nebraska, and Wisconsin): Acting Regional Administrator U.S. Department of Labor/ETA, 230 South Dearborn Street, 6th floor Chicago, IL 60604 Phone: (312) 596-5403 Fax: (312) 569-5401
-
-f. (U) Region VI – San Francisco serves: (Arizona, California, Hawaii, Nevada, Alaska, Idaho, Oregon, Washington, and Guam): Regional Administration U.S. Department of Labor/ETA, 90 7th Street, Suite 17-300 San Francisco, CA 94103 Phone: (415) 625-7900 Fax: (415) 625-7903 (West) (415) 625-7923 (East)
-
-The telephone numbers set forth in this section are not toll-free.
-
-#### 9 FAM 302.1-5(C) (U) Advisory Opinions
-
-(CT:VISA-1150; 09-14-2020)
-
-a. (U) Significant Changes in Ownership: If you have difficulty determining whether there has been a "significant" change in ownership, refer the case to L/CA for an AO.
-
-b. (U) Invalidating Labor Certifications: In all cases where you believe the certification should be invalidated, request an AO from L/CA. The request must detail the basis for the doubts.
-
-#### 9 FAM 302.1-5(D) (U) Waiver
-
-#### 9 FAM 302.1-5(D)(1) (U) Waivers for Immigrants
-
-(CT:VISA-2004; 05-31-2024)
-
-(U) No waiver is available when visa application is submitted. However, under INA 212(k), DHS may waive this ineligibility for an IV holder at the POE.
-
-#### 9 FAM 302.1-5(D)(2) (U) Waivers for Nonimmigrants
-
-(CT:VISA-160; 08-19-2016)
-
-(U) INA 212(a)(5) does not apply to nonimmigrants.
-
-#### 9 FAM 302.1-5(E) Unavailable
-
-#### 9 FAM 302.1-5(E)(1) Unavailable
-
-(CT:VISA-2004; 05-31-2024)
-
-Unavailable
-
-#### 9 FAM 302.1-5(E)(2) Unavailable
-
-(CT:VISA-160; 08-19-2016)
-
-Unavailable
-
-#### 9 FAM 302.1-6 (U) UNQUALIFIED Physicians - INA 212(a)(5)(B)
-
-#### 9 FAM 302.1-6(A) (U) Grounds
-
-(CT:VISA-1349; 08-27-2021)
-
-(U) INA 212(a)(5)(B) renders ineligible an applicant who is coming to the United States for the principal purpose of performing services as a member of the medical profession if the applicant is a graduate of a medical school not accredited, unless the applicant:
-
-(1) (U) Passed parts I and II of the National Board of Medical Examiners Examination (NBMEE) or an equivalent as determined by the Secretary of Health and Human Services; and
-
-(2) (U) Is competent in oral and written English. INA 212(a)(5)(B) is applicable only to “graduates of a medical school” as defined in INA 101(a)(41) and only to such graduates who are beneficiaries of employment-based second or third preference petitions. This section is not applicable to an applicant who is an immediate relative, a family-sponsored preference immigrant, or a refugee. Moreover, it is not applicable to an applicant entitled to derivative preference status as the spouse of an employment-based preference petition beneficiary.
-
-#### 9 FAM 302.1-6(B) (U) Application
-
-#### 9 FAM 302.1-6(B)(1) (U) Defining “Graduates of a Medical School”
-
-(CT:VISA-1349; 08-27-2021)
-
-a. (U) Graduates of a Medical School: The term “graduates of a medical school” is defined in INA 101(a)(41). An applicant who has graduated from a foreign medical school is commonly referred to as a “foreign medical graduate” or, usually, “FMG.”
-
-b. (U) National or International Renown: The phrase “national or international renown” has not been defined. Determining whether an applicant is of national or international renown is made on a case-by-case basis. In general, evidence required to support a claim to international renown is like that required to support a claim to qualification for labor certification under Schedule A, Group II Aliens of Exceptional Ability in Sciences or Arts. Evidence required to support a claim to national renown, while not required to be of the same high standard, would have to show a degree of excellence comparable to that which would result in national renown in the United States.
-
-#### 9 FAM 302.1-6(B)(2) (U) Meeting Requirements
-
-(CT:VISA-1790; 06-29-2023)
-
-a. (U) In General: An applicant subject to the provisions of INA 212(a)(5)(B) may meet the requirements of that section in one of several ways, as described in below.
-
-b. (U) Graduating from Accredited Medical School: An applicant may meet the requirements of INA 212(a)(5)(B) by establishing that the medical school from which they graduated has been accredited by a body authorized to do so by the Secretary of Education. The only body so authorized is the Liaison Committee for Medical Education (LCME). The LCME was founded in 1942 and has confined itself to evaluating and accrediting medical schools in the United States and Canada. In this connection, any case involving an applicant who graduated from a medical school in Canada or the United States before the accreditation system began in 1942 will require individual verification of the status of the medical school as of the time the applicant graduated.
-
-c. (U) National Board of Medical Examiners (NBME) Examination:
-
-(1) (U) NBME Examination Applicable to U.S. and Canadian Medical Schools: The policy of the NBME is that only students at, or graduates of, U.S. or Canadian medical schools are eligible to take the NBME Part I and Part II Examination. See 9 FAM 302.1-6(B)(2) paragraph c(2) below concerning the American University Medical School at Beirut. The NBME exam (and the FMGES) have been replaced by the United States Medical Licensing Examination (USMLE).
-
-(2) (U) NBME Examination at American University in Beirut Before 1982: Although the American University Medical School in Beirut, Lebanon is not a U.S. or Canadian medical school, through 1982 it had a special relationship with American education authorities under which its graduates were permitted to take the NBME Examination. Medical students took Part I of the Examination in the next-to-last year of study and Part II shortly after graduation. This arrangement was terminated in 1982 and graduates thereafter will not have taken the examination.
-
-d. (U) Examinations Equivalent to NBME Examination: In 1992, the Federation of State Medical Boards and the National Board of Medical Examiners announced that all licensure programs would be replaced by the United States Medical Licensing Examination (USMLE). This examination has been determined by the Secretary of Health and Human Services to be the equivalent of Parts I and II of the NBME under INA 212(a)(5)(B).
-
-e. (U) Special Provisions for Certain Foreign Medical Graduates: Special provisions have been enacted by the Congress relating to foreign medical graduates (FMG’s) in the United States as of January 9, 1978. An FMG who, as of that date, was both fully and permanently licensed to practice medicine in a State of the United States (as defined in INA 101(a)(36)) and practicing medicine in a State is considered to have passed Parts I and II of the NBME Examination.
-
-#### 9 FAM 302.1-6(B)(3) (U) Competence in Written and Oral English
-
-(CT:VISA-1928; 02-29-2024)
-
-a. (U) English not Required for Applicant of National or International Renown: An applicant of national or international renown in the field of medicine (see 9 FAM 302.1-6(B)(1) above) is not required to demonstrate competence in written or oral English.
-
-b. (U) English Proficiency Examination: An applicant required to demonstrate competence in oral and written English must do so by passing the USMLE English proficiency examination.
-
-c. (U) Evidence of English Language Competence in Some Cases: Applicants were allowed to take the 1977 Visa Qualifying Exam (VQE) (the first time it was given) without first demonstrating competence in oral and written English. This is also true of the 1982 and 1983 VQE. In 1978, 1979, 1980, and 1981, however, an applicant had to demonstrate the requisite competence to be allowed to take the VQE. Thus, an applicant who took the 1978, 1979, 1980, or 1981 VQE is presumed to have met the requirement for competence in oral and written English, while an applicant who took the 1977, 1982, or 1983 VQE will have to present separate evidence that the applicant meets the oral and written English competence requirement.
-
-d. (U) English Language Competence for Foreign Medical Graduates Licensed in United States as of January 9, 1978: An applicant who benefits from the special provision described in 9 FAM 302.1-6(B)(2) paragraph e above (relating to FMG’s fully licensed and practicing in the United States as of January 9, 1978) will have to establish by separate evidence the requisite competence in oral and written English.
-
-#### 9 FAM 302.1-6(B)(4) (U) Adjudicating
-
-(CT:VISA-1349; 08-27-2021)
-
-a. (U) Determining Applicability at Time of Adjudication of Applications for Labor Certification and/or Second or Third Employment-Based Preference Petitions: Since all applicants to whom INA 212(a)(5)(B) applies are also applicants to whom INA 212(a)(5)(A) applies, determinations under INA 212(a)(5)(B) are made in connection with the adjudication of the application for labor certification and/or, if applicable, the adjudication of the second or third preference petition. For this reason, you will not normally have occasion to make such determinations.
-
-b. (U) Employment-Based Preference Petitions for Eligibility: DHS/USCIS will not approve an employment-based preference petition on behalf of an FMG unless it has established that the beneficiary is not ineligible under INA 212(a)(5)(B). All such petitions are supposed to bear a notation signifying that this determination has been made. Approved employment-based preference petitions on behalf of FMGs that bear the appropriate notation should be given the same credence as any other approved petition and should be questioned only as provided for in 9 FAM 504.2. An employment-based preference petition approved on behalf of an FMG that does not bear the appropriate notation should be returned to the approving office of USCIS with a request that the question be addressed and that the petition be appropriately annotated.
-
-#### 9 FAM 302.1-6(C) (U) Advisory Opinions
-
-(CT:VISA-1150; 09-14-2020)
-
-(U) An AO is not required for a potential INA 212(a)(5)(B) ineligibility; however, if you have a question about the interpretation or application of law or regulation, you may request an AO from L/CA.
-
-#### 9 FAM 302.1-6(D) (U) Waiver
-
-#### 9 FAM 302.1-6(D)(1) (U) Waivers for Immigrants
-
-(CT:VISA-1581; 07-12-2022)
-
-(U) There is no waiver available for IV applicants.
-
-#### 9 FAM 302.1-6(D)(2) (U) Waivers for Nonimmigrants
-
-(CT:VISA-1581; 07-12-2022)
-
-(U) This is not applicable to NIV applicants.
-
-#### 9 FAM 302.1-6(E) Unavailable
-
-#### 9 FAM 302.1-6(E)(1) Unavailable
-
-(CT:VISA-2004; 05-31-2024)
-
-Unavailable
-
-#### 9 FAM 302.1-6(E)(2) Unavailable
-
-(CT:VISA-160; 08-19-2016)
-
-Unavailable
-
-#### 9 FAM 302.1-7 (U) UNCERTIFIED FOREIGN HEALTH-CARE WORKERS - INA 212(a)(5)(C)
-
-#### 9 FAM 302.1-7(A) (U) Grounds
-
-(CT:VISA-1581; 07-12-2022)
-
-(U) INA 212(a)(5)(C) of the Immigration and Nationality Act (INA) provides that, subject to INA 212(r), any applicant seeking to enter the United States, as an immigrant or a nonimmigrant, to work in the health-care occupations (other than physicians), is ineligible unless they present a certificate from the Commission on Graduates of Foreign Nursing Schools (CFNS) or an approved independent credentialing organization, verifying that:
-
-(1) (U) The applicant’s education, training, license, and experience meet all applicable statutory and regulatory requirements for admission into the United States specified in the application; are comparable with that of an American healthcare worker;
-
-(2) (U) The applicant has the level of competence in oral and written English language proficiency appropriate for the healthcare worker of the kind in which the applicant will be engaged, as shown by an appropriate score on one or more nationally recognized, commercially available, standardized assessments of the applicant’s ability to speak and write English (see 9 FAM 302.1-6(B)(3) above); and
-
-(3) (U) The majority of States licensing the profession in which the applicant intends to work recognize a test predicting the success on the profession’s licensing or certification examination, that the applicant has passed such examination.
-
-#### 9 FAM 302.1-7(B) (U) Application
-
-#### 9 FAM 302.1-7(B)(1) (U) Definitions - Healthcare Occupations
-
-(CT:VISA-1349; 08-27-2021)
-
-a. (U) Nurse, Professional (Medical Service) [Alternate Titles: Nurse, Certified Nurse, Licensed, Registered]: applies to persons meeting the educational, legal, and training requirements to practice as professional nurses, as required by a State Board of Nursing. This individual performs acts requiring substantial specialized judgment and skill, care, and counsel of ill, injured, or infirm persons and in promotion of health and prevention of illness. Classifications are made according to types of nursing activity such as:
-
-(1) (U) Director;
-
-(2) (U) Nursing Service (Medical Service); or
-
-(3) (U) Nurse, General Duty (Medical Service).
-
-b. (U) Physical Therapist (Medical Service) [Alternate Titles Physiotherapist]:
-
-(1) (U) Plans and administers medically prescribed physical therapy treatment for patients suffering from injuries, or muscle, nerve, joint, and bone disease, to restore function, relieve pain, and prevent disability; reviews physicians’ referrals (prescription) and patients’ conditions and medical records to determine physical therapy treatment required;
-
-(2) (U) Tests and measures patients’ strength, motor development, sensory perception, respiratory and circulatory efficiency, and records, and develops treatment programs;
-
-(3) (U) Plans and prepares written treatment program;
-
-(4) (U) Administers manual exercises; instructs, motivates, and assists patient to perform various physical activities, including use of crutches, canes, and prosthesis;
-
-(5) (U) Administers treatments involving application of physical agents, using equipment such as hydrotherapy tanks and whirlpool baths, moist packs, ultraviolet and infrared lamps, ultrasound machines, massage techniques, and body physiology;
-
-(6) (U) Records and evaluates the effects of treatment at various stages and adjusts treatments to achieve maximum benefit, and may instruct patient and family in treatment procedures to be continued at home;
-
-(7) (U) Confers with physician and other practitioners to obtain additional patient information, suggests revisions in treatment program, and integrates physical treatment with other aspects of patient's healthcare;
-
-(8) (U) Instructs and directs work activities of assistants, aides, and students;
-
-(9) (U) Plans and conducts lectures and training programs on physical therapy and related topics for medical staff, students, and community groups;
-
-(10) (U) May teach physical therapy techniques and procedures in educational institutions; and
-
-(11) (U) May write technical articles and reports for publications; may plan, direct, and coordinate physical therapy program and be the designated director.
-
-(12) (U) Physical therapist must comply with State requirement for licensure.
-
-c. (U) Occupational Therapist (Medical Service):
-
-(1) (U) Plans, organizes, and conducts occupational therapy programs in hospital, institution, or community settings to facilitate development and rehabilitation of mentally, physically, or emotionally handicapped individuals;
-
-(2) (U) Plans activities such as manual arts and crafts, practice in functional, prevocational, vocational and homemaking skills, and activities of daily living, and participation in sensorimotor, educational, recreational, and social activities to help patient or handicapped persons develop or regain physical and mental functioning;
-
-(3) (U) Consults and coordinates with other members of the rehabilitation team to select activity program consistent with needs and capabilities of the individual;
-
-(4) (U) Selects constructive activities suited to the individual's physical capacity, intelligence level, and interest;
-
-(5) (U) Prepares the individual for return to employment, assists in restoration of functions, and aids in adjustment to disability;
-
-(6) (U) Teaches individual skills and techniques required for participation in activities and evaluates individual progress; and
-
-(7) (U) May conduct, plan, direct, and coordinate training program and occupational therapy programs and be designated director, occupational therapy (Medical Service).
-
-d. (U) Speech-Language Pathologist and Audiologist (Profess. & Kin) [Alternate Titles: Speech Clinician; Speech Therapist]:
-
-(1) (U) Specializes in diagnosis and treatment of speech and language problems, and engage in scientific study of human communication: diagnose and evaluate speech and language skills as related to educational, medical, social, and psychological factors;
-
-(2) (U) Plans, directs, or conducts habilitative and rehabilitative treatment programs to restore communicative efficiency of individuals with communication problems of organic and nonorganic etiology;
-
-(3) (U) Provides counseling and guidance and language development therapy to handicapped individuals;
-
-(4) (U) Administers, scores, and interprets specialized hearing and speech tests;
-
-(5) (U) Develops, implements, and monitors individualized plans for assigned clients to meet individual needs, interests, and abilities, using audio-visual equipment, such as tape recorders, overhead projectors, filmstrips, and other demonstrative materials;
-
-(6) (U) Reviews treatment plans and assesses individual performance to modify and change, or write new programs;
-
-(7) (U) Maintains records, establishment's policy, and administrative regulations as required by law;
-
-(8) (U) May act as consultant to educational, medical, and other professional groups, and serve as consultant to classroom teachers to incorporate speech and language activities into daily schedule;
-
-(9) (U) May teach manual sign language to students incapable of speaking and instruct staff in use of special equipment designed to serve handicapped. See audiologist (Medical Service) 076.101-010 for one who specializes in diagnosis of rehabilitative services for auditory problems; and
-
-(10) (U) Attends meetings and conferences and participate in other activities to promote professional growth.
-
-e. (U) Medical Technologist (also known as Clinical Laboratory Scientists Service):
-
-(1) (U) Performs medical laboratory tests, procedures, experiments, and analyses to provide data for diagnosis, treatment, and prevention of disease and conduct chemical analyses of body fluids, such as blood, urine, and spinal fluid to determine presence of normal and abnormal components;
-
-(2) (U) Studies blood cells, their numbers, and morphology, using microscopic techniques;
-
-(3) (U) Performs blood group, type, and compatibility test for transfusion purposes;
-
-(4) (U) Analyzes test results and enters findings in computer;
-
-(5) (U) Engages in medical research under direction of the Medical Technologist, Chief (medical service) 078.161-010;
-
-(6) (U) May train and supervise students; and
-
-(7) (U) May specialize in areas such as hematology, blood-bank, serology, immunohematology, bacteriology, histology, or chemistry.
-
-f. (U) Medical-Laboratory Technician (Medical Service) [Alternate Titles: Clinical Laboratory Technicians]:
-
-(1) (U) Performs routine tests in medical laboratory to provide data for use in diagnosis and treatment of disease;
-
-(2) (U) Conducts quantitative and qualitative chemical analyses of body fluid, such as blood, urine, and spinal fluid, under the supervision of medical technologist (Medical Service) 078.261-038;
-
-(3) (U) Incubates bacteria for specified period and prepares vaccines and serums by standard laboratory methods;
-
-(4) (U) Inoculates fertilized eggs, broths, or other bacteriological media with organism;
-
-(5) (U) Performs blood counts, using microscope; conducts blood tests for transfusion purposes;
-
-(6) (U) Prepares standard volumetric solutions and reagents used in testing;
-
-(7) (U) Tests vaccines for sterility and virus inactivity;
-
-(8) (U) May draw blood from patient’s finger, ear lobe, or vein, observing principles of asepsis to obtain blood samples; and
-
-(9) (U) May specialize in hematology, blood bank, cytology, histology, or chemistry.
-
-g. Physician Assistant (Medical Service):
-
-(1) (U) Provides healthcare services to patients under the direction and responsibility of physician, examines patient, performs comprehensive physical examination, and compiles patient medical data, including health history and results of physical examination;
-
-(2) (U) Administers or orders diagnostic tests, such as x-ray, electrocardiogram, and laboratory tests, and interprets test results for deviation from normal;
-
-(3) (U) Performs therapeutic procedures, such as injections, immunizations, suturing, wound care, and managing infections;
-
-(4) (U) Develops, implements, records patient management plans, and assists provision of continuity of care; and
-
-(5) (U) Instructs and counsels patients regarding compliance with prescribed therapeutic regimens, normal growth and development, family planning, emotional problems of daily living, and health maintenance.
-
-#### 9 FAM 302.1-7(B)(2) (U) Occupations to Which INA 212(a)(5)(C) Applies
-
-(CT:VISA-160; 08-19-2016)
-
-(U) The requirement of INA 212(a)(5)(C) has been interpreted to apply only to the following seven healthcare occupations:
-
-(1) (U) Licensed Practical Nurses, Licensed Vocational Nurses, and Registered Nurses;
-
-(2) (U) Physical Therapists;
-
-(3) (U) Occupational Therapists;
-
-(4) (U) Speech-language Pathologists and Audiologists;
-
-(5) (U) Medical Technologists (also known as clinical laboratory scientists);
-
-(6) (U) Medical Technicians (also known as clinical laboratory technicians; and
-
-(7) (U) Physician Assistants.
-
-#### 9 FAM 302.1-7(B)(3) (U) Alternative Qualifications Under INA 212(r)
-
-(CT:VISA-1443; 12-29-2021)
-
-(U) In lieu of a certification under the standards of INA 212(a)(5)(C), an applicant nurse can present to you a certified statement from the CGFNS (or equivalent, independent credentialing organization approved for the certification of nurses) that:
-
-(1) (U) The applicant has a valid and unrestricted license as a nurse in a State where the applicant intends to be employed and that such State verifies that the foreign licenses of the applicant nurses are authentic and unencumbered;
-
-(2) (U) The applicant has passed the National Council Licensure Examination (NCLEX); and
-
-(3) (U) The applicant is a graduate of a nursing program that meets the following requirements:
-
-(a) (U) The language of instruction was English;
-
-(b) (U) The nursing program was in a country which:
-
-(i) (U) Was designated by CGFNS no later than 30 days after the enactment of the NRDAA, based on CGFNS' assessment that designation of such country is justified by the quality of nursing education and English language proficiency;
-
-(ii) (U) Was designated based on an assessment by unanimous agreement of CGFNS and any equivalent credentialing organizations which the DHS has approved for the certification of nurses; and
-
-(iii) (U) The nursing program was in operation on or before November 12, 1999; or has been approved by unanimous agreement of CGFNS or any equivalent credentialing organizations, which the DHS has approved for certification of nurses.
-
-#### 9 FAM 302.1-7(B)(4) (U) Health-care Workers Not Subject to INA 212(a)(5)(C)
-
-(CT:VISA-1349; 08-27-2021)
-
-a. (U) Other Healthcare Workers: Any other health-care occupations that are not mentioned in 9 FAM 302.1-7(B)(2), above, such as chiropractors, dentists, dental technicians, dental assistants, acupuncturists, psychologists, nutritionists, medical teachers, medical researchers, managers of health-care facilities, medical consultants to the insurance industry, etc., will not be required to obtain certification requirements under INA 212(a)(5)(C) and their visa cases should, therefore, be processed to conclusion.
-
-b. (U) Spouse or Dependent of Immigrant Applicant: INA 212(a)(5)(C) specifically refers to applicants who are seeking to enter the United States under INA 203(b). A dependent applicant admitted for the primary purpose of family unity whose occupation may be that of health-care worker is not subject to the provisions of INA 212(a)(5)(C).
-
-c. (U) Family-Sponsored Immigrant or Employment-Based Immigrant in a Non-Healthcare Occupation: An applicant whose usual occupation is that of health care worker who is seeking permanent status as a family-sponsored immigrant or as an employment-based immigrant who will not be providing health-care services is not subject to INA 212(a)(5)(C).
-
-#### 9 FAM 302.1-7(B)(5) (U) Certification Authority Granted to Certain Organizations
-
-(CT:VISA-1790; 06-29-2023)
-
-(U) DHS has published the final regulations relating to the credentialing of immigrants coming to the United States in all health-care occupations. Nurses, occupational therapists, physical therapists, speech language pathologists and audiologists, medical technologists (also known as clinical laboratory scientists), medical technicians (also known as clinical laboratory technicians), and physician assistants, who have been certified by the Commission on Graduates of Foreign Nursing Schools (CGFNS), as well as occupational therapists certified by the National Board for Certification in Occupational Therapy (NBCOT), and physical therapists certified by the Foreign Credentialing Commission on Physical Therapy (FCCPT), may obtain IVs, if otherwise qualified.
-
-#### 9 FAM 302.1-7(B)(6) (U) Qualifying as an Immigrant HealthCare Worker
-
-(CT:VISA-1349; 08-27-2021)
-
-a. (U) An applicant who wishes to immigrate to the United States to perform in a health-care occupation must be the beneficiary of an approved Form I-140, Immigrant Petition for Alien Worker, and must be certified by the CGFNS, the NBCOT, or the FCCPT.
-
-b. (U) Certification by these organizations is evidence that the applicants have satisfied the requirements of section 343 of Public Law 104-208, including a passing score on the appropriate English language examination.
-
-c. (U) If, however, the personal interview reveals an obvious lack of appropriate English language proficiency or appropriate knowledge of the certified healthcare field, you should submit the case to L/CA for an AO. An approved certificate does not excuse the applicant from all the other relevant statutory and regulatory requirements for visa issuance.
-
-#### 9 FAM 302.1-7(B)(7) (U) Validity of Certificates Issued by Commission on Graduates of Foreign Nursing Schools (CGFNS), National Board for Certification in Occupational Therapy (NBCOT), and Foreign Credentialing Commission on Physical Therapy (FCCPT)
-
-(CT:VISA-2004; 05-31-2024)
-
-(U) Certificates issued by CGFNS, NBCOT, and FCCPT must be valid when the visa is issued and at the time of any admission into the United States or change of status within the United States. Individual’s certification or certified statement must be used within five years of the date that it was issued.
-
-#### 9 FAM 302.1-7(B)(8) (U) English Proficiency Requirements
-
-(CT:VISA-1349; 08-27-2021)
-
-a. (U) In General: INA 212(a)(5)(C)(ii) gives the Secretary of Health and Human Services, in consultation with the Secretary of Education, the sole authority to set the level of competence in oral and written English appropriate for all health care fields in which the applicant will be engaged. Individuals who seek to meet the English language requirements will be required to do one of the English language tests mentioned in 9 FAM 302.1-7(B)(8) paragraph c.
-
-b. (U) General Exemption for Certain Individuals: According to 8 CFR 212.15(g)(2), applicants who have graduated from a college or university of professional training school located in Australia, Canada (except Quebec), Ireland, New Zealand, the United Kingdom, and the United States, are exempt from the English language requirement.
-
-c. (U) Approved English Language Tests for Certain Healthcare Workers: The HHS has approved the following tests as acceptable English language testing systems for health care workers certification in certain occupations:
-
-(1) (U) Educational Testing Service (ETS);
-
-(2) (U) Test of English in International Communication (TOEIC) Service International; and
-
-(3) (U) International English Language Testing System (IELTS).
-
-d. (U) Passing English Test Scores for Certain Healthcare Occupations:
-
-(1) (U) Occupational and physical therapists: An applicant seeking to join the labor force in the United States as an occupational or physical therapist must pass a test administered by ETS. The certifying organizations shall not accept the results of the TOEIC or the IELTS tests. The applicant must obtain the following scores on the English tests administered by ETS:
-
-(a) (U) Test of English as a Foreign Language (TOEFL);
-
-(b) (U) Paper-Based 560;
-
-(c) (U) Computer-Based 220;
-
-(d) (U) Test of Written English (TWE): 4.5; and
-
-(e) (U) Test of Spoken English: 50.
-
-(2) (U) Registered nurses and other health care workers requiring the attainment of a baccalaureate degree: An applicant coming to the United States to perform labor as a registered nurse (other than a nurse presenting a certified statement under 212 (r) of the Act) or to perform labor in another health care occupation requiring a baccalaureate degree (other than occupational or physical therapy) must obtain one of the following combinations of scores to obtain a certificate:
-
-(a) (U) ETS: TOEFL: Paper-Based 540, Computer-Based 207, TWE: 4.0; TSE: 50;
-
-(b) (U) TOEIC Service International: TOEIC: 725; plus TWE: 4.0 and TSE: 50; or
-
-(c) (U) IELTS: 6.5 overall with a spoken band score of 7.0. This would require the academic module.
-
-(3) (U) Occupations requiring less than a baccalaureate degree: An applicant coming to the United States to perform labor in a health care occupation that does not require a baccalaureate degree must obtain one of the following combinations of scores to obtain a certificate:
-
-(a) (U) ETS: TOEFL: Paper-based 530, computer-Based 197; TWE: 4.0; TSE; 50;
-
-(b) (U) TOEIC Service International: TOEIC: 700; plus TWE 4.0 and TSE: 50; or
-
-(c) (U) IELTS: 6.0 overall with a spoken band score of 7.0. This would allow either the academic or the General module.
-
-#### 9 FAM 302.1-7(C) (U) Advisory Opinions
-
-(CT:VISA-1150; 09-14-2020)
-
-(U) If the personal interview reveals an obvious lack of appropriate English language proficiency or appropriate knowledge of the certified healthcare field, submit the case to L/CA for an AO. An approved certificate does not excuse the applicant from all the other relevant statutory and regulatory requirements for visa issuance.
-
-#### 9 FAM 302.1-7(D) (U) Waivers
-
-#### 9 FAM 302.1-7(D)(1) (U) Waivers for Immigrants
-
-(CT:VISA-160; 08-19-2016)
-
-(U) No waiver is available, but this can be overcome.
-
-#### 9 FAM 302.1-7(D)(2) (U) Waivers for Nonimmigrants
-
-(CT:VISA-160; 08-19-2016)
-
-(U) To ensure that health-care facilities remain fully staffed, DHS and the Department have agreed to exercise blanket waiver authority under INA 212(d)(3)(A) for nonimmigrants and temporarily waive the certification requirement until July 26, 2004. On and after July 26, 2004, discretion must be applied on a case-by-case basis. This waiver also applies to Canadians seeking admission in Trade NAFTA (TN) status. Health-care workers who receive waivers for INA 212(a)(5)(C) ineligibilities should be issued visas limited to a single entry with six-month validity.
-
-#### 9 FAM 302.1-7(E) Unavailable
-
-#### 9 FAM 302.1-7(E)(1) Unavailable
-
-(CT:VISA-2004; 05-31-2024)
-
-Unavailable
-
-#### 9 FAM 302.1-7(E)(2) Unavailable
-
-(CT:VISA-160; 08-19-2016)
-
-Unavailable
-
-#### 9 FAM 302.1-8 (U) Failure of Application to Comply with INA - INA 221(g)
-
-#### 9 FAM 302.1-8(A) (U) Grounds
-
-(CT:VISA-1349; 08-27-2021)
-
-(U) No visa or other documentation shall be issued to an applicant if the visa application fails to comply with the provisions of the INA or implementing regulations.
-
-#### 9 FAM 302.1-8(B) (U) Application
-
-(CT:VISA-2004; 05-31-2024)
-
-a. (U) Refusal Under INA 221(g): You may refuse an applicant's visa application under INA 221(g)(2) as failing to comply with the provisions of INA or the implementing regulations if:
-
-(1) (U) The applicant fails to furnish information as required by law or regulations;
-
-(2) (U) The application contains a false or incorrect statement other than one which would constitute a ground of ineligibility under INA 212(a)(6)(C);
-
-(3) (U) The application is not supported by the documents required by law or regulations;
-
-(4) (U) The applicant refuses to be fingerprinted as required by regulations;
-
-(5) (U) The necessary fee is not paid for the issuance of the visa or, in the case of an IV, for the application therefor;
-
-(6) (U) The application otherwise fails to meet specific requirements of law or regulations for reasons for which the applicant is responsible.
-
-b. (U) Reconsideration of Refusals: A refusal of a visa application under paragraph (a)(1) of this section does not bar reconsideration of the application upon compliance by the applicant with the requirements of INA and the implementing regulations or consideration of a later application submitted by the same applicant.
-
-c. (U) A refusal under INA 221(g) is, legally, a refusal on a visa application, even if that refusal is eventually overcome.
-
-d. Unavailable
-
-#### 9 FAM 302.1-8(C) (U) Advisory Opinions
-
-(CT:VISA-1150; 09-14-2020)
-
-(U) An AO is not required for a potential INA 221(g) refusal; however, if you have a question about the interpretation or application of law or regulation, you may request an AO from L/CA.
-
-#### 9 FAM 302.1-8(D) (U) Waiver
-
-#### 9 FAM 302.1-8(D)(1) (U) Waivers for Immigrants
-
-(CT:VISA-160; 08-19-2016)
-
-(U) There is no waiver available under 221(g). However, see 9 FAM 306.2-2(A) for information on overcoming an INA 221(g) refusal.
-
-#### 9 FAM 302.1-8(D)(2) (U) Waivers for Nonimmigrants
-
-(CT:VISA-160; 08-19-2016)
-
-(U) There is no waiver available under 221(g). However, see 9 FAM 306.2-2(A) for information on overcoming an INA 221(g) refusal.
-
-#### 9 FAM 302.1-8(E) Unavailable
-
-(CT:VISA-2004; 05-31-2024)
-
-Unavailable
-
-#### 9 FAM 302.1-9 (U) Applicants Subject to INA 222(g)
-
-#### 9 FAM 302.1-9(A) (U) Grounds
-
-(CT:VISA-160; 08-19-2016)
-
-(U) INA 222(g) renders void the visas of nonimmigrants who remain in the United States "beyond the period of stay authorized by the Secretary of Homeland Security.”
-
-#### 9 FAM 302.1-9(B) (U) Application
-
-#### 9 FAM 302.1-9(B)(1) (U) In General
-
-(CT:VISA-2004; 05-31-2024)
-
-a. (U) In General: INA 222(g) applies only to applicants:
-
-(1) (U) Admitted on an NIV; and
-
-(2) (U) Who remained beyond the period of authorized stay (see 9 FAM 302.1-9(B)(1) paragraph c below). Also, see Summary of INA 222(g) Scenarios for examples of when INA 222(g) would or would not apply at 9 FAM 302.1-9(B)(6) below.
-
-b. (U) Exceptions to 222(g): INA 222(g) does not apply to applicants:
-
-(1) (U) Who entered the United States on the VWP (or some other type of visa waiver);
-
-(2) (U) Who entered via parole;
-
-(3) (U) Who entered without inspection;
-
-(4) (U) Who entered through one of the 'diplomatic visa' categories;
-
-(5) (U) Who entered through any other means, other than on an NIV;
-
-(6) (U) Who were admitted from Canada or Mexico with an I-68 or DSP-150 Border crossing card, or any other Canadian or Mexican entrants to the United States who were not issued an I-94 (and who were not later formally found to be out of status by USCIS, an immigration judge (IJ) or the Board of Immigration Appeals (BIA).); or
-
-(7) (U) Who physically could not depart the United States because they were in custody of law enforcement when their authorized stay expired (in prison, for example), see Matter of C-C-, 3 I&N Dec.221, 222 (BIA 1948).
-
-c. (U) Remaining Beyond Period Authorized by the Secretary of Homeland Security:
-
-(1) (U) In General: Under INA 222(g), an applicant who entered the United States on an NIV has overstayed their period of authorized stay if:
-
-(a) (U) They remained in the United States beyond the specific date stated on the Form I-94, Arrival-Departure Record; or
-
-(b) (U) USCIS, an IJ, or the BIA has formally found that they violated their status.
-
-(2) (U) Applicants Admitted Until Date Certain: Applicants admitted on "B" visas and most other visa categories are granted a specified period of stay and must depart on or before the date specified on the Form I-94. An applicant who departs by the date indicated on the Form I-94 would not be ineligible under INA 222(g), unless the USCIS, an IJ, or the BIA makes a finding of a status violation before such departure.
-
-(3) (U) Applicants Admitted for Duration of Stay: Although most nonimmigrants are admitted to the United States for a specified period, some applicants are admitted for "duration of status." An applicant who has been admitted to the United States for "duration of status" is ineligible under INA 222(g) only if:
-
-(a) (U) USCIS finds a status violation while adjudicating a request for an immigration benefit; or
-
-(b) (U) An IJ finds a status violation in proceedings against the applicant. In determining whether INA 222(g) applies, your assessment of whether the applicant did or did not maintain lawful status is irrelevant.
-
-(4) (U) Applicants with Pending Change of Status or Extension of Status Applications: An applicant is not ineligible under INA 222(g) even though the departure date on Form I-94, Arrival-Departure Record, passes, if:
-
-(a) (U) The applicant files a timely application for extension of stay or for a change of status; and
-
-(b) (U) The application is approved. In addition, if an applicant departs after the date on the Form I-94 passes, but before their application for extension or change of status has been decided by USCIS, they must be subject to a blanket exemption from INA 222(g), if the application was filed in a "timely manner" and is "nonfrivolous" in nature. You may consider an application nonfrivolous if it is not, on its face, a groundless excuse for the applicant to remain in the United States to engage in activities incompatible with their status. You may be satisfied that an applicant filed in a timely manner using evidence such as a record in USCIS Person Centric Query Service (PCQS) or the dated receipt or canceled check from USCIS for the payment of the application fee to extend or change status together with evidence of the expiration of the applicant's legal status.
-
-(c) (U) Nonimmigrants admitted D/S (Duration of Stay) who leave the United States while the extension of stay or change of status application is pending, are not subject to INA 222(g), if no status violation was found that would have resulted in the termination of the period of stay authorized. In addition, D/S nonimmigrants whose extension of stay or change of status applications were denied for reasons other than a status violation are not subject to INA 222(g).
-
-(5) (U) Applicants Granted Voluntary Departure: An individual who stays beyond the date indicated on their Form I-94, or an individual who is found by DHS, an IJ, or the BIA to have violated their status, is subject to INA 222(g), even if they are simultaneously or later granted voluntary departure. This remains true even though they would not be "unlawfully present" under INA 212(a)(9)(B) during the period granted for voluntary departure (VD).
-
-#### 9 FAM 302.1-9(B)(2) (U) Requirement to Obtain Future Visas in Country of Nationality INA 222(g)(2)
-
-(CT:VISA-1790; 06-29-2023)
-
-a. (U) In General:
-
-(1) (U) An applicant who has overstayed the authorized period of admission may no longer use the visa with which they entered the United States. To re-enter the United States, the applicant must obtain a new NIV in the country of the applicant’s nationality. If an applicant is in possession of two valid visas, however, only the visa used by the applicant to enter the United States (i.e., the visa which is the subject of the overstay finding) is void under INA 222(g).
-
-(2) (U) The combination B-1/B-2 NIV/BCCs are subject to INA 222(g) and become automatically void when the applicant remains in the United States beyond the authorized admission date. Combination B-1/B-2 NIV/BCCs that have become automatically void under INA 222(g) must be physically canceled. See 9 FAM 302.1-9(B)(5). BCCs, however, as defined in INA 101(a)(26) are not nonimmigrant visas per se, and do not become automatically void under INA 222(g) when the applicant remains in the United States beyond the period of authorized stay.
-
-b. (U) "Homeless" Cases: Where there is no consular office in the country of the applicant's nationality, an applicant subject to INA 222(g) may apply for a new visa at either:
-
-(1) (U) A consular office designated by the Department to accept the IV application of such applicant regardless of whether they have filed such application (see 9 FAM 504.4-8(E)); or
-
-(2) (U) A consular section in the country in which the applicant has the right of permanent residence.
-
-c. (U) Applicants with Dual Nationality: An applicant who possesses more than one nationality and who has, or immediately before the applicant's last entry into the United States had, a residence in one of the countries of the applicant's nationality must apply at a consular office in the country of such residence.
-
-d. (U) "Stateless" Applicants: An applicant determined by you to be "stateless," shall, under INA 222(g), be treated like a national of the country that issued the applicant's travel documentation.
-
-e. (U) Applicants Benefitting from the Extraordinary Circumstances Exemption:
-
-(1) (U) In General:
-
-(a) (U) An applicant subject to INA 222(g) may be exempted from the requirement of applying for future NIVs in their country of nationality, if the Department finds that "extraordinary circumstances" exist.
-
-(b) (U) The Department's regulation at 22 CFR 41.101(d)(1) defines "extraordinary circumstances" as circumstances where compelling humanitarian or national interests exist or where necessary for the effective administration of the immigration laws.
-
-(c) (U) Extraordinary circumstances shall not be found based on convenience or financial burden to the applicant, the applicant's relative, or the applicant's employer.
-
-(2) (U) Physicians Serving in Under-Served Area: The Department has determined that "extraordinary circumstances" exist for an applicant physician serving in an under-served area of the United States under INA 214(l) for whom an application for a waiver of the two-year foreign residence requirement of INA 212(e) and/or a petition to accord H-1B status was filed before the end of the applicant's authorized stay and was approved, but whose authorized stay expired during the adjudication of such application(s).
-
-(3) (U) Applicant with Residence in Third Country: An applicant subject to INA 222(g) whose current foreign residence is in a country other than the country of their nationality, should be applying under "extraordinary circumstances" if they apply for a visa at a consular section in the country of their current residence rather than in their country of nationality.
-
-(4) (U) Applicant Applying for Diplomatic Visa: INA 102 limits the applicability of provisions of the INA relating to ineligibilities to certain classes of nonimmigrants. The classes include the nonimmigrant categories A-1, A-2, G-1 through G-4, and NATO-1 through NATO-6; i.e., the “diplomatic visa” categories. Generally, applicants in these categories must, therefore, be exempted from the reapplication provisions of INA 222(g). If, however, they are formally found by USCIS to have committed a status violation while USCIS was adjudicating a request for an immigration benefit or an IJ or the BIA finds a status violation in proceedings against the applicant, then they should be subject to INA 222(g)
-
-(5) (U) Extraordinary Circumstance Findings in Individual Cases: Upon the favorable recommendation of an immigration or consular officer, if the Deputy Assistant Secretary for Visa Services determines that extraordinary circumstances exist, an applicant or group of applicants may be exempted from the requirements of INA 222(g). See 9 FAM 302.9-9(C).
-
-f. (U) Individual Exceptions: Applicants not eligible for the blanket 222(g)(2)(B) extraordinary circumstances exception may seek the exception on a case-by-case basis. If it appears to you that compelling humanitarian or national interests may exist or that an exception may be necessary for the effective administration of the immigration laws, you have the discretionary authority to recommend to the Deputy Assistant Secretary for Visa Services (VO DAS) that exceptional circumstances be found in the individual case. In determining whether to make a favorable recommendation to the VO DAS, keep in mind that extraordinary circumstances shall not be found based on convenience or financial burden to the applicant, the applicant's relative, or the applicant's employer. If the VO DAS determines that extraordinary circumstances exist, an individual exception will be granted.
-
-(1) (U) When INA 222(g)(2)(B) exception is granted: When an NIV is issued to a third country applicant based on the extraordinary circumstances exception in INA 222(g)(2)(B) (blanket or individual exception), the new visa is to be annotated “INA 222(g) overcome under extraordinary circumstances.” This annotation indicates that INA 222(g) was overcome, and that the applicant was allowed to apply for the NIV in a third country; or
-
-(2) Unavailable
-
-#### 9 FAM 302.1-9(B)(3) Unavailable
-
-(CT:VISA-1790; 06-29-2023)
-
-a. Unavailable
-
-(1) Unavailable
-
-(2) Unavailable
-
-b. Unavailable
-
-#### 9 FAM 302.1-9(B)(4) (U) Annotating the Visa
-
-(CT:VISA-1349; 08-27-2021)
-
-(U) Nonimmigrant visas (NIV) issued to applicants exempted from INA 222(g) under extraordinary circumstances should be annotated:
-
-INA 222(g) overcome where extraordinary circumstances are found by the Secretary of State to exist.
-
-#### 9 FAM 302.1-9(B)(5) (U) Refusal and Fee Retention
-
-(CT:VISA-1349; 08-27-2021)
-
-(U) If you determine that an applicant is ineligible for a visa under INA 222(g):
-
-(1) (U) The visa on which the overstay occurred should be physically cancelled (if it is still valid);
-
-(2) (U) The applicant should be advised, in writing, that they have been determined to be ineligible under INA 222(g) and must apply for a visa in their country of nationality;
-
-(3) Unavailable
-
-(4) (U) The MRV fee should be retained.
-
-#### 9 FAM 302.1-9(B)(6) (U) Summary of INA 222(g) Scenarios
-
-(CT:VISA-1790; 06-29-2023)
-
-CATEGORY
-
-Subject to INA 222(g)
-
-Not Subject to INA 222(g)
-
-Applicant admitted until specified date; maintains status; departs by date specified.
-
-Not Subject
-
-Applicant admitted until specified date; maintains status; departs after date specified.
-
-Subject
-
-Applicant admitted until specified date; violates status; departs by date specified.
-
-Not Subject
-
-Applicant admitted until specified date; violates status; departs by date specified, but is found by USCIS, an IJ, or the BIA to have violated status.
-
-Subject
-
-Applicant admitted until specified date; violates status; departs after date specified.
-
-Subject
-
-Applicant admitted until specified date; stays beyond specified date; but granted voluntary departure (V/D).
-
-Subject
-
-Applicant admitted until specified date, found by USCIS, an IJ, or the BIA to have violated status but is granted V/D; departs before both date on Form I-94, Arrival-Departure Record and date specified in V/D order.
-
-Subject
-
-Applicant admitted for duration of status (D/S), maintains status, and departs.
-
-Not subject
-
-Applicant admitted for (D/S), violates status (not found in violation by USCIS, an IJ or the BIA).
-
-Not subject
-
-Applicant admitted for (D/S), found by USCIS or IJ in violation of status.
-
-Subject
-
-Applicant admitted for (D/S), found by DHS an IJ, or the BIA in violation of status, granted voluntary departure.
-
-Subject
-
-Applicant admitted until specified date; applies for extension or change of status within applicable time limit before expiration of Form I-94; remains in U.S. after date on Form I-94; and application is approved.
-
-Not Subject
-
-Applicant admitted until specified date; applies in timely fashion for extension or change of status, remains in U.S. after date on I-94 and application is denied.
-
-Subject
-
-Applicant admitted for D/S; applies in timely fashion for extension or change of status; application is denied for reasons other than status violation.
-
-Not Subject
-
-Applicant admitted until specified date; submits a timely and non-frivolous application for extension or change of status; departs U.S. after expiration of Form I-94, but before a decision on the Form I-94 extension/change of status application.
-
-Not Subject
-
-Applicant admitted until specified date; files late application for change or extension of status; USCIS accepts late application because applicant established that filing was for good cause and otherwise satisfies the requirements for retroactive application; and application is ultimately approved:
-
-Not Subject
-
-Applicant entered on Visa Waiver Program (VWP), on parole, without inspection, or otherwise without nonimmigrant visa, (NIV) regardless of whether applicant overstays or violates status.
-
-Not Subject
-
-#### 9 FAM 302.1-9(C) (U) Advisory Opinions
-
-(CT:VISA-2004; 05-31-2024)
-
-a. (U) If you are unsure whether an applicant is subject to INA 222(g), or if you have questions as to whether “extraordinary circumstances” exist for a favorable recommendation for an exemption from INA 222(g), you may request an AO from your adviser in L/CA.
-
-b. (U) If you believe that “extraordinary circumstances” do exist, request an AO from L/CA for approval of an exception to 222(g). In the AO, explain why your findings demonstrate that extraordinary circumstances exist. L/CA will not render an AO on an "extraordinary circumstances" request unless the applicant has been found subject to INA 222(g).
-
-#### 9 FAM 302.1-9(D) (U) Waiver
-
-#### 9 FAM 302.1-9(D)(1) (U) Waivers for Immigrants
-
-(CT:VISA-1581; 07-12-2022)
-
-(U) INA 222(g) is not applicable to IV applicants.
-
-#### 9 FAM 302.1-9(D)(2) (U) Waivers for Nonimmigrants
-
-(CT:VISA-1349; 08-27-2021)
-
-(U) No waiver is available. See 9 FAM 302.1-9(B)(2) paragraph e above for examples of applicants benefitting from the extraordinary circumstances exception.
-
-#### 9 FAM 302.1-9(E) Unavailable
-
-#### 9 FAM 302.1-9(E)(1) Unavailable
-
-(CT:VISA-2004; 05-31-2024)
-
-Unavailable
-
-#### 9 FAM 302.1-9(E)(2) Unavailable
-
-(CT:VISA-160; 08-19-2016)
-
-Unavailable
-
----
-
-## 302.2 INELIGIBILITY BASED ON HEALTH AND MEDICAL GROUNDS - INA 212(A)(1) [REDACTED]
+## 302.2 (U) INELIGIBILITY BASED ON HEALTH AND MEDICAL GROUNDS - INA 212(A)(1)
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM030202.html*
 
@@ -2667,1419 +1439,17 @@ Unavailable.
 
 ---
 
-## 302.3 INELIGIBILITY BASED ON CRIMINAL ACTIVITY, CRIMINAL CONVICTIONS AND RELATED ACTIVITIES - INA 212(A)(2) [REDACTED]
-
-*Source: https://fam.state.gov/FAM/09FAM/09FAM030203.html*
-
-#### 9 FAM 302.3
-
-(U) Ineligibility based on Criminal Activity, Criminal Convictions and related activities - INA 212(a)(2)
-
-(CT:VISA-2052; 08-22-2024) (Office of Origin: CA/VO)
-
-#### 9 FAM 302.3-1 (u) Statutory and REgulatory AuthoritY
-
-#### 9 FAM 302.3-1(A) (U) Immigration and Nationality Act
-
-(CT:VISA-1; 11-18-2015)
-
-(U) INA 101(a)(48) (8 U.S.C. 1101(a)(48)); INA 212(a)(1) (8 U.S.C. 1182(a)(1)); INA 212(a)(2)(A) (8 U.S.C. 1182(a)(2)(A)); INA 212(a)(2)(B) (8 U.S.C. 1182(a)(2)(B)); INA 212(a)(2)(C) (8 U.S.C. 1182(a)(2)(C)); INA 212(a)(2)(D) (8 U.S.C. 1182(a)(2)(D)); INA 212(a)(2)(E) (8 U.S.C. 1182(a)(2)(E)); INA 212(a)(2)(H) (8 U.S.C. 1182(a)(2)(H)); INA 212(a)(2)(I) (8 U.S.C. 1182(a)(2)(I)); INA 212(d)(3)(A) (8 U.S.C. 1182(d)(3)(A)); INA 212(g) (8 U.S.C. 1182(g)); INA 212(h) (8 U.S.C. 1182(h)); INA 212(i) (8 U.S.C. 1182(i)); INA 216 (8 U.S.C. 1186a)); INA 221(g) (8 U.S.C. 1201(g)); INA 237(a)(2)(A) (8 U.S.C. 1227(a)(2)(A)).
-
-#### 9 FAM 302.3-1(B) (U) Code of Federal Regulations
-
-(CT:VISA-1; 11-18-2015)
-
-(U) 8 CFR 212.7(a)(4); 22 CFR 40.21; 22 CFR 40.22; 22 CFR 40.24; 22 CFR 40.25; 22 CFR 40.27; 22 CFR 40.28.
-
-#### 9 FAM 302.3-1(C) (U) Public Laws
-
-(CT:VISA-1; 11-18-2015)
-
-(U) Juvenile Justice and Delinquency Prevention Act of 1974, Public Law 93-415; Comprehensive Crime Control Act of 1984, Public Law 98-473; Immigration Act of 1990, Public Law 101-649, sec. 505; Omnibus Consolidated Appropriations Act, 1997, Public Law 104-208, sec. 322; USA Patriot Act, Public Law 107-56, sec. 1006; William Wilberforce Trafficking Victims Protection Reauthorization Act of 2008, Public Law 110-457.
-
-#### 9 FAM 302.3-1(D) (U) United States Code
-
-(CT:VISA-1; 11-18-2015)
-
-(U) 18 U.S.C. 16; 18 U.S.C. 1621; 18 U.S.C. 1956; 18 U.S.C. 1957; 18 U.S.C. 3607; 18 U.S.C. 5031; 22 U.S.C. 7102(8).
-
-#### 9 FAM 302.3-2 (U) Crimes Involving Moral Turpitude - INA 212(a)(2)(A)(i)(I)
-
-#### 9 FAM 302.3-2(A) (U) Grounds
-
-(CT:VISA-1350; 08-27-2021)
-
-(U) In general, applicants who have been convicted of, or admit to commission of, certain statutory offenses that involve moral turpitude, whether under U.S. law or foreign law, are ineligible under INA 212(a)(2)(A)(i)(I). See 9 FAM 302.3-2(B)(4) below for guidance on what constitutes a legally valid admission.
-
-#### 9 FAM 302.3-2(B) (U) Application
-
-#### 9 FAM 302.3-2(B)(1) (U) Applying INA 212(a)(2)(A)(i)(I)
-
-(CT:VISA-2009; 06-11-2024)
-
-a. (U) Determining Ineligibility: When adjudicating a visa application for an applicant whom you have reason to believe has committed a crime involving moral turpitude, determine whether:
-
-(1) (U) The offense committed involves moral turpitude (see 9 FAM 302.3-2(B)(2) below);
-
-(2) (U) The applicant has been convicted (see 9 FAM 302.3-2(B)(3) below); and/or
-
-(3) (U) The applicant has admitted or may admit that they have committed acts which constitute the essential elements of a crime (see 9 FAM 302.3-2(B)(4) below for guidance on legally valid admissions).
-
-b. (U) Exceptions to Ineligibility: Certain statutory exceptions may prevent a determination of INA 212(a)(2)(A)(i)(I) ineligibility resulting from a conviction for a crime involving moral turpitude. These exceptions generally do not apply to other ineligibilities that may result from the same conviction , for example INA 212(a)(2)(C)(i) or INA 212(a)(3)(B). These INA 212(a)(2)(A)(i)(I) exceptions relate to:
-
-(1) (U) Crimes that fall under the "sentencing exception" (see 9 FAM 302.3-2(B)(6) below);
-
-(2) (U) Crimes committed before age 18 (see 9 FAM 302.3-2(B)(7) and 9 FAM 302.3-2(B)(8) below); and
-
-(3) (U) Certain purely political offenses and convictions (see 9 FAM 302.3-2(B)(9) below).
-
-c. (U) Use of the Exceptions to Quickly Determine Lack of INA 212(a)(2)(A)(i)(I) Ineligibility in Some Cases: In some cases where it may be difficult to determine whether the crime in question is a crime involving moral turpitude (CIMT), it may be more efficient to determine if any of the exceptions would apply regardless of whether the crime is a CIMT. For example, if you already know that the sentencing exception will apply, or if the crime was committed when the applicant was younger than 18 years of age (see 9 FAM 302.3-2(B)(1) paragraph b above), you may be able to rule out a potential INA 212(a)(2)(A)(i)(I) ineligibility regardless of whether the crime is a true CIMT.
-
-#### 9 FAM 302.3-2(B)(2) (U) Defining Moral Turpitude
-
-(CT:VISA-2009; 06-11-2024)
-
-a. (U) Evaluating Moral Turpitude Based Upon Statutory Definition of Offense and U.S. Standards: To render an applicant ineligible under INA 212(a)(2)(A)(i)(I), the conviction or admission must be for a statutory offense which involves moral turpitude. The presence of moral turpitude is determined by the nature of the statutory offense for which the applicant was convicted, particularly in the wording of the specific law that the applicant was convicted under, and not by the acts underlying the conviction. Therefore, evidence relating to the underlying act, including the testimony of the applicant, is not relevant to a determination of whether the conviction involved moral turpitude except when the statute is divisible (see 9 FAM 302.3-2(B)(5) below) or a political offense (see 9 FAM 302.3-2(B)(9) below). The presence of moral turpitude in a statutory offense, whether a U.S. state law, U.S. Federal law, or a foreign law, is determined according to U.S. Federal law.
-
-b. (U) Defining Moral Turpitude: Statutory definitions of crimes in the United States consist of various components, which must be met before a conviction can be supported. Some of these components have been determined in previous judicial or administrative decisions to involve moral turpitude. A conviction for a statutory offense will involve moral turpitude if one or more of the parts of that offense have been determined to involve moral turpitude. The most common offenses involving moral turpitude include:
-
-(1) (U) Fraud;
-
-(2) (U) Larceny; or
-
-(3) (U) Intent to harm persons or things.
-
-c. (U) Common Crimes Involving Moral Turpitude: Categorized below are some of the more common crimes involving moral turpitude. Each category is followed by a separate list of related crimes, which are often held not to involve moral turpitude. These lists are not meant to be exhaustive and will not encompass every CIMT. If you have a question as to whether a section of law, foreign or domestic, is a CIMT, submit an AO request to your usual L/CA liaison.
-
-(1) (U) Crimes Committed Against Property:
-
-(a) (U) Most crimes committed against property that involve moral turpitude include the element of fraud. The act of fraud involves moral turpitude if it is aimed against either individuals or the government. Fraud generally involves:
-
-(i) (U) Making false representation;
-
-(ii) (U) Knowledge of such false representation by the perpetrator;
-
-(iii) (U) Reliance on the false representation by the person defrauded;
-
-(iv) (U) An intent to defraud; and
-
-(v) (U) The actual act of committing fraud
-
-(b) (U) Other crimes committed against property involving moral turpitude involve an inherently evil intent. The following list comprises crimes frequently committed against property, which may generally be held to involve moral turpitude:
-
-(i) (U) Arson;
-
-(ii) (U) Blackmail;
-
-(iii) (U) Burglary;
-
-(iv) (U) Embezzlement;
-
-(v) (U) Extortion;
-
-(vi) (U) False pretenses;
-
-(vii) (U) Forgery;
-
-(viii) (U) Fraud;
-
-(ix) (U) Larceny (grand or petty);
-
-(x) (U) Malicious destruction of property;
-
-(xi) (U) Receiving stolen goods (with guilty knowledge);
-
-(xii) (U) Robbery;
-
-(xiii) (U) Theft (when it involves the intention of permanent taking);
-
-(xiv) (U) Transporting stolen property (with guilty knowledge);
-
-(xv) (U) Animal Fighting; and
-
-(xvi) (U) Credit card/Identity fraud;
-
-(c) (U) Crimes against property which generally do not fall within the definition of crimes involving moral turpitude include:
-
-(i) (U) Damaging private property (where intent to damage is not required);
-
-(ii) (U) Breaking and entering (if the statute does not require a specific or implicit intent to commit a crime involving moral turpitude);
-
-(iii) (U) Passing bad checks (where intent to defraud is not required by the statute);
-
-(iv) (U) Possessing stolen property (if guilty knowledge is not essential for a conviction under the statute);
-
-(v) (U) Joy riding (where the intention to take the vehicle permanently is not required under the statute); and
-
-(vi) (U) Juvenile delinquency.
-
-(2) (U) Crimes Committed Against Governmental Authority:
-
-(a) (U) Moral Turpitude Crimes: Common crimes committed against governmental authority which generally fall within the definition of crimes involving moral turpitude include but are not limited to:
-
-(i) (U) Bribery;
-
-(ii) (U) Counterfeiting;
-
-(iii) (U) Fraud against revenue or other government functions;
-
-(iv) (U) Mail fraud;
-
-(v) (U) Perjury;
-
-(vi) (U) Harboring a fugitive from justice (with guilty knowledge); and
-
-(vii) (U) Tax evasion (willful).
-
-(b) (U) Crimes Without Moral Turpitude: Crimes committed against governmental authority, which would not constitute crimes involving moral turpitude, are, in general, violation of laws which are both regulatory in character and which do not involve the element of fraud or other evil intent. The following list assumes that the statutes involved do not require the showing of an intent to defraud, or evil intent:
-
-(i) (U) Black market violations;
-
-(ii) (U) Breach of the peace;
-
-(iii) (U) Carrying a concealed weapon;
-
-(iv) (U) Desertion from the Armed Forces;
-
-(v) (U) Disorderly conduct;
-
-(vi) (U) Drunk or reckless driving (however, aggravated drunk driving may be a CIMT); (see 9 FAM 302.2-7(B)(3) below for guidance on alcohol-related arrests)
-
-(vii) (U) Drunkenness;
-
-(viii) (U) Escape from prison;
-
-(ix) (U) Failure to report for military induction;
-
-(x) (U) False statements (not amounting to perjury or involving fraud);
-
-(xi) (U) Firearms violations;
-
-(xii) (U) Gambling violations;
-
-(xiii) (U) Liquor violations;
-
-(xiv) (U) Loan sharking;
-
-(xv) (U) Lottery violations;
-
-(xvi) (U) Possessing burglary tools (without intent to commit burglary);
-
-(xvii) (U) Smuggling and customs violations (where intent to commit fraud is absent);
-
-(xviii) (U) Tax evasion (without intent to defraud); and
-
-(xix) (U) Vagrancy.
-
-(3) (U) Crimes Committed Against Person, Family Relationship, And Sexual Morality:
-
-(a) (U) Moral Turpitude: Crimes committed against the person, family relationship, and sexual morality, which are normally considered crimes involving moral turpitude include:
-
-(i) (U) Abandonment of a minor child (if willful and resulting in the destitution of the child);
-
-(ii) (U) Assault (this crime is broken down into several categories, which involve moral turpitude):
-
-· (U) Assault with intent to kill;
-
-· (U) Assault with intent to commit rape;
-
-· (U) Assault with intent to commit robbery;
-
-· (U) Assault with intent to commit serious bodily harm; and
-
-· (U) Assault with a dangerous or deadly weapon (some weapons may be found to be lethal as a matter of law, while others may or may not be found to be such, depending upon all the circumstances in the case. Such circumstances may include, but are not limited to, the size of the weapon, the manner of its use, and the nature and extent of injuries inflicted.);
-
-(iii) (U) Bigamy;
-
-(iv) (U) Contributing to the delinquency of a minor;
-
-(v) (U) Gross indecency;
-
-(vi) (U) Incest (if the result of an improper sexual relationship);
-
-(vii) (U) Kidnapping;
-
-(viii) (U) Lewdness;
-
-(ix) (U) Voluntary Manslaughter:
-
-(x) (U) Involuntary Manslaughter, where the statute requires proof of recklessness generally will involve moral turpitude. A conviction for the statutory offense of vehicular homicide or other involuntary manslaughter that only requires a showing of negligence will not involve moral turpitude even if it appears the defendant in fact acted recklessly.
-
-(xi) (U) Mayhem;
-
-(xii) (U) Murder;
-
-(xiii) (U) Pandering;
-
-(xiv) (U) Possession of child pornography;
-
-(xv) (U) Prostitution; and
-
-(xvi) (U) Rape, including statutory rape.
-
-(b) (U) No Moral Turpitude: Crimes committed against the person, family relationship, or sexual morality which are not normally found to be crimes involving moral turpitude include:
-
-(i) (U) Simple Assault (i.e., any assault, which does not require an evil intent or depraved motive, although it may involve the use of a weapon, which is neither dangerous nor deadly);
-
-(ii) (U) Creating or maintaining a nuisance (where knowledge that premises were used for prostitution is not necessary);
-
-(iii) (U) Incest (when a result of a marital status prohibited by law);
-
-(iv) (U) Involuntary manslaughter (when only negligence is required for conviction);
-
-(v) (U) Libel;
-
-(vi) (U) Mailing an obscene letter;
-
-(vii) (U) Mann Act violations (where coercion is not present);
-
-(viii) (U) Riot; and
-
-(ix) (U) Suicide (attempted).
-
-(c) (U) As addressed in 9 FAM 302.3-2(B)(1) above, even if an applicant was convicted of or admitted to a CIMT, even a very serious crime, an INA 212(a)(2)(A)(i)(I) ineligibility may not always result, depending on a variety of factors including whether one of the "exceptions" apply. However, in cases where INA 212(a)(2)(A)(i)(I) does not apply, this does not automatically shield the arrest or conviction from other potential ineligibilities, such as INA 212(a)(1)(A) or even INA 212(a)(A)(i)(II).
-
-(4) (U) Intentional Distribution of Controlled Substances: The Board of Immigration Appeals has determined that in general, a conviction for the intentional distribution of a controlled substance or a conviction for drug trafficking is a crime involving moral turpitude. The mere possession or use of a controlled substance is not generally sufficient for INA 212(a)(2)(A)(i)(I) ("2A1") however it may result in an INA 212(a)(2)(A)(i)(II) ("2A2") ineligibility and/or an INA 212(a)(2)(C)(i) ineligibility. A typical drug statute that would constitute a crime involving moral turpitude is “possession with intent to distribute.” A conviction or legally valid admission is required for INA 212(a)(2)(A)(i)(I) ineligibility. Applicants may be found ineligible under both INA 212(a)(2)(A)(i)(I) and INA 212(a)(2)(A)(i)(II) and perhaps even under INA 212(a)(2)(C)(1) (which requires only that the “reason to believe” standard be met and does not require a conviction or even an arrest.) You should consider whether the applicant should be referred to the panel physician for an assessment of a possible ineligibility under INA 212(a)(1)(A)(iii) ("1A3") for a physical or mental disorder with behavior that may pose or has posed a threat to others' safety or property including substance-related disorders or INA 212(a)(1)(A)(iv) ("1A4") for drug abuse or addiction.
-
-d. (U) Attempts, Aiding and Abetting, Accessories, and Conspiracy:
-
-(1) (U) The following types of crimes are also crimes involving moral turpitude:
-
-(a) (U) An attempt to commit a crime involving moral turpitude;
-
-(b) (U) Aiding and abetting in the commission of a crime involving moral turpitude;
-
-(c) (U) Being an accessory (before or after the fact) in the commission of a crime involving moral turpitude; or
-
-(d) (U) Taking part in a conspiracy (or attempting to take part in a conspiracy) to commit a crime involving moral turpitude.
-
-(2) (U) Conversely, where an applicant has been convicted of, or admits having committed the essential elements of, a criminal attempt, or a criminal act of aiding and abetting, accessory before or after the fact, or conspiracy, and the underlying crime is not deemed to involve moral turpitude, then INA 212(a)(2)(A)(i)(I) would not be applicable.
-
-#### 9 FAM 302.3-2(B)(3) (U) Cases in which Conviction Exists
-
-(CT:VISA-2052; 08-22-2024)
-
-a. (U) Defining Conviction: INA 101(a)(48) defines “conviction” as either:
-
-(1) (U) A formal judgment of guilt entered by a court; or
-
-(2) (U) If adjudication has been withheld:
-
-(a) (U) A finding of guilty by a judge or jury, a plea of guilty or nolo contendere by the applicant, or an admission from the applicant of sufficient facts to warrant a finding of guilt; and
-
-(b) (U) The imposition of some form of punishment, penalty, or restraint of liberty by a judge. If you have questions as to what constitutes some form of penalty or restraint of liberty in a certain case, you may contact your usual L/CA liaison for clarification.
-
-b. (U) Whether a Conviction Exists Is a Factual Finding for the Consular Officer: Whether a conviction exists is a factual matter for you to decide, independent of any official record that appears in a database. An indication that an applicant has been convicted of a crime may appear in:
-
-(1) (U) replies to questions, including as part of a visa application;
-
-(2) (U) reports of investigations and other government activities;
-
-(3) (U) police records or other documents that the applicant may be required to submit; or
-
-(4) (U) any other information which may be developed concerning the applicant.
-
-c. (U) Evidence of Conviction: Official police and/or court records generally establish the existence of a conviction. However, some convictions that would trigger a finding of INA 212(a)(2)(A)(i)(I) and (II) are no longer a matter of record due to the passage of time, generous expungement provisions under local law, or other reasons. In cases where an expungement or pardon may have removed the record of conviction from official records, or where the accuracy of records is otherwise suspect, you may require any evidence relevant to the applicant’s history which may be necessary to determine the facts and assess the applicant’s eligibility under of INA 212(a)(2)(A)(i)(I) and (II) as well as other ineligibilities, including those not requiring a conviction. You may require that the applicant provide any or all the following documents: a copy of the statute of conviction, a copy of the relevant sentencing guidelines, court records, police records, a translation into English if these documents are in a language other than English, and any other records you determine are relevant. If you have questions about whether a conviction exists for purposes of INA 212(a)(2)(A)(i)(I) or (II), you may send an AO request to L/CA. First gather documentation necessary to assess eligibility, specifically the text of the law that the applicant was convicted under and the accompanying sentencing guidelines (with English translation if they are in a language other than English) before submitting the AO request.
-
-d. (U) Expunging Conviction Under U.S. Law:
-
-(1) (U) Before the passage of INA 101(a)(48) a full expungement of a conviction under U.S. law had been held to be equivalent in effect to a pardon granted under INA 237(a)(2)(A)(v) and served to eliminate the effect of the conviction for most immigration purposes. After the passage of INA 101(a)(48), the Board of Immigration Appeals in Matter of Roldan, 22 I & N. Dec. 512, determined that, effective April 1,1997 judicial expungements based on rehabilitative or ameliorative statutes (laws that allowed for expungement of a sentence by a court based on a showing that the defendant had been rehabilitated or was otherwise worthy of relief) would no longer be recognized as effective for eliminating the conviction for immigration purposes.
-
-(2) (U) The Ninth Circuit Court of Appeals, however, disagreed with this holding, and in a series of cases determined that state judicial expungements will be considered effective for eliminating the conviction for immigration purposes if the applicant would have been eligible for relief under the Federal First Offender Act or similar statute (see 9 FAM 302.4-2(B)(3)). The Ninth Circuit later overturned these decisions in the case Nunez-Reyes v. Holder, 646 F.3d 684 (July 14, 2011), and now follows the holding in Matter of Roldan. However, this decision did not have retroactive effect, so some state judicial expungements in cases where the conviction occurred before July 14, 2011, may still be effective for immigration purposes in the Ninth Circuit only. Because of the complexity of this issue, and because in most cases the holding in Roldan will stand, if a visa applicant makes an affirmative claim for state judicial expungement relief, this must be submitted as an AO to L/CA.
-
-e. (U) Expunging Conviction Under U.S. Federal Law: The Comprehensive Crime Control Act of 1984, effective October 12, 1984, repealed the Federal First Offender provisions cited as 21 U.S.C. 844(b)(1) and the Federal Youth Corrections Act provisions cited as 18 U.S.C. 5021. Both procedures expunged convictions for all purposes. You should honor certificates verifying expungement under either of these sections. 18 U.S.C. 3607 has replaced these procedures. An expungement under this section likewise negates a conviction for purposes of INA 212(a)(2)(A)(i)(I).
-
-f. (U) Convictions Relating to Pre-Trial Actions:
-
-(1) (U) An applicant has not been convicted of a crime if they are merely:
-
-(a) (U) Under investigation;
-
-(b) (U) Been arrested or detained;
-
-(c) (U) Been charged with a crime; or
-
-(d) (U) Under indictment.
-
-(2) (U) However, such facts may indicate that some other basis of ineligibility may exist (e.g., INA 212(a)(2)(C)(i), INA 212(a)(1)(A)(iii), etc.). At your discretion, you may refuse any applicant under INA 221(g) which involves an applicant who has been charged with, but not convicted of, a crime to await the outcome of the proceedings (if the outcome is reasonably imminent) or to permit local authorities in appropriate cases to take steps to prevent the departure of the applicant from their jurisdiction. Where applicable, in the case of an NIV applicant charged with a crime, you should also consider how the pending charge may affect the applicant’s intention to return to their place of residence, for purposes of INA 214(b).
-
-g. (U) Convictions Relating to Actions During Trial:
-
-(1) (U) “Nolo Contendere” Plea: Any court action following a plea of no contest or “nolo contendere” constitutes a conviction. For this reason, it is important that the information as to how an applicant pled in court (guilty, not guilty, nolo contendere, etc.) be established. You may ask applicants to provide this information as part of the other documentation that is normally requested in these cases. See 9 FAM 302.3-2(B)(3) paragraph c.
-
-(2) (U) Conviction in Absentia: A conviction in absentia does not constitute a conviction unless the accused had a meaningful opportunity to participate in the judicial proceedings. Any participation in judicial proceedings by the accused may mean that the conviction was not one made in absentia. For example, in certain cases where a conviction in absentia has been appealed by the person convicted, they will have legally “appeared” to appeal. In such cases if the conviction is reaffirmed, then it is no longer a conviction in absentia. Similarly, representation by an attorney of the accused in a trial proceeding may preclude a finding that the trial was conducted in absentia. Submit all cases where the facts suggest that a conviction may have been made in absentia by AO to L/CA.
-
-(3) (U) Conviction by Court-Martial: A conviction by court-martial is a conviction for purposes of visa eligibility.
-
-(4) (U) Judicial Recommendation Against Deportation (JRAD):
-
-(a) (U) Section 505 of the Immigration Act of 1990, Public Law 101-649, eliminated judicial recommendation against deportation (JARD) for convictions which occurred on or after November 29, 1990, the date of enactment of Public Law 101-649. The DHS, and the Department will recognize JRADs granted before that date. Those JRADs issued on or after November 29, 1990, will not be recognized.
-
-(b) (U) JRADs granted before November 29, 1990, have “the effect of immunizing the applicant” from the application of INA 212(a)(2)(A)(i)(I) regarding the conviction for which the JRAD was issued. It has no effect, however, on INA 212(a)(2)(A)(i)(II) "2A2" ineligibility since INA 241(a)(2)(B) specifically exempted convictions for violations of drug laws from eligibility for a JRAD. Also, JRADs only affect convictions within the U.S. judicial system; JRADs do not apply to convictions in foreign courts.
-
-(5) (U) Conviction While a U.S. Citizen:
-
-(U) Submit all cases involving the conviction of an applicant while they were a citizen of the United States to L/CA for an AO. See 9 FAM 302.3-2(C).
-
-h. (U) Pardons Relating to Convictions:
-
-(1) (U) U.S. Pardons: A visa applicant is not ineligible for a visa under INA 212(a)(2)(A)(i)(I) or INA 212(a)(2)(B) if they have a “full and unconditional pardon” granted by the President of the United States (22 CFR 40.21(a)(5) or 22 CFR 40.22(c)). A legislative pardon or a pardon by a Governor of a State of the United States, or any other pardon, amnesty, expungement of penal record will not remove any ineligibility for a visa under INA 212(a)(2)(A)(i)(I) or INA 212(a)(2)(B).
-
-(2) (U) Foreign Pardons: Foreign pardons are not effective for immigration purposes. As noted in 22 CFR 40.21(a)(5) and 22 CFR 40.22(c), a "pardon, amnesty, expungement of penal record or any other act of clemency granted by a foreign state shall not serve to remove a ground of ineligibility" under INA 212(a)(2)(A)(i)(I) or INA 212(a)(2)(B).
-
-(3) (U) AO Required: In any case where the applicant has a Presidential pardon that removes an ineligibility for a visa under INA 212(a)(2)(A)(i)(I) and/or INA 212(a)(2)(B), submit an AO to L/CA.
-
-i. (U) Suspended Sentence, Probation, etc., Relating to Convictions: An applicant who has been convicted and whose sentence has been suspended or reduced, mitigated, or commuted; or who has been convicted and has been granted probation or parole or has otherwise been relieved in whole or in part of the penalty imposed, nevertheless, has been convicted for purposes of INA 212(a)(2)(A), even if the applicant's record has now been expunged (see 9 FAM 302.3-2(B)(3) paragraph c above).
-
-j. (U) Appeals Pertaining to Convictions: A visa applicant has been “convicted” of an offense once the conviction is entered in the trial court. It does not matter whether the applicant has filed a direct appeal of the conviction to a higher court, or the appeal period has expired. But a conviction no longer exists if the judgment of conviction has been vacated by the trial court on the merits or overturned on appeal to a higher court. If an applicant presents evidence that the conviction was vacated on the merits, or overturned on appeal, ensure that all convictions that would result in an ineligibility have been reversed. A conviction vacated on the merits or overturned on appeal is different than completing probation or other requirements of the original sentencing; it means that the court is reversing the original decision, due to an error as a matter of law that was the fault of the court. If you are uncertain whether all relevant charges were reversed on appeal, you may submit the case to L/CA for an AO.
-
-k. (U) Vacating A Conviction or Modifying a Sentence:
-
-(1) (U) To determine whether a judicial modification of a conviction or sentence, such as a vacatur or a reduction in the original sentence, is effective for immigration purposes, determine whether the court modified or vacated the original conviction or sentence for substantive reasons (e.g., a legal or serious procedural defect) or for some other purpose, such as avoiding negative consequences of U.S. immigration laws. See Matter of Thomas and Matter of Thompson, 27 I. & N. Dec. 674 (A.G. 2019) (interim decision) and Matter of Pickering, 23 I. & N. Dec. 621 (BIA 2001). A conviction vacated due to ineffective assistance of counsel based on failure of an applicant's attorney to advise of the immigration consequences of pleading guilty to criminal charges should be treated as a substantive reason that would invalidate the conviction for immigration purposes if the conviction became final after March 31, 2010. See Padilla v. Kentucky, 130 S. Ct. 1473 (2010) and Chaidez v. U.S., 133 S. Ct. 1103 (2013).
-
-(2) (U) The vacating of a conviction on a writ of coram nobis eradicates the conviction for INA 212(a)(2)(A)(i)(I). See Matter of Sirhan, 13 I. & N. Dec. 592 (BIA 1970). A writ of coram nobis is an order by a court of appeal back down to the lower court which rendered the original judgment requiring that lower court to consider certain facts not on the trial record which might have resulted in a different judgment if those facts had been known at the time of the original trial.
-
-l. (U) Absence of Conviction in Nolle Prosequi Cases: The grant of a new trial by a judge following a conviction, together with a dismissal of cause "nolle prosequi" (a decision not to proceed with a case), eradicates the conviction for INA 212(a)(2)(A) and (B) purposes.
-
-#### 9 FAM 302.3-2(B)(4) (U) Admitting to Crimes Involving Moral Turpitude
-
-(CT:VISA-2009; 06-11-2024)
-
-a. (U) Applicant Admission to Crime Involving Moral Turpitude: A finding of INA 212(a)(2)(A)(i) ineligibility requires either a conviction or an "admission." It is often difficult to obtain a legally valid "admission" for purposes of INA 212(a)(2)(A)(i). In eliciting admissions from visa applicants for purposes of applying INA 212(a)(2)(A), follow the rules of procedure which have been imposed by judicial and Board of Immigration Appeals decisions:
-
-(1) (U) The crime, which the applicant has admitted, must appear to constitute moral turpitude based on the statute. It is not necessary for the applicant to admit that the crime involves moral turpitude.
-
-(2) (U) Before the actual questioning, give the applicant an adequate definition of the crime, including all the essential elements. Explain the definition to the applicant in terms they understand, making certain the explanation conforms carefully to the law of the jurisdiction where the offense is alleged to have been committed.
-
-(3) (U) Give the applicant a full explanation of the purpose of the questioning. The applicant must then be placed under oath and the proceedings be recorded verbatim.
-
-(4) (U) The applicant must then admit all the factual elements which constituted the crime. See Matter of P--, 1 I. & N. Dec. 33 (BIA 1941).
-
-(5) (U) The applicant’s admission of the crime must be explicit, unequivocal, and unqualified. See Howes v. Tozer, 3 F.2d 849 (1st Cir. 1925).
-
-b. (U) Admissions Relating to Acquittals or Dismissals: In most cases, an admission by an applicant is deemed ineffective with respect to a crime for which the applicant has been tried and acquitted, or, for which, charges have been dismissed by a court. However, whether a valid admission occurred is a separate legal question from whether a conviction exists. If you encounter a case in which the applicant appears to have made a legally sufficient admission (satisfying all the requirements described in paragraph a above), but was acquitted or the charges were dismissed, you should seek an AO from your usual liaison in L/CA.
-
-c. (U) Failing to Prosecute Charges Concerning Offense: The failure of the authorities to prosecute an applicant who has been arrested will not prevent a finding of ineligibility based upon an admission by the applicant.
-
-d. (U) Guilty Plea Without Conviction: A plea of guilty that is withdrawn or overturned because the plea was not voluntary will not constitute a legally valid admission for purposes of applying INA 212(a)(2)(A).
-
-e. (U) Official Confession Constituting Admission: An official confession made in a prior hearing or to a police officer may constitute a legally valid admission if the statement meets the standards of these notes.
-
-f. (U) Cases Involving Retraction Admission: Once an admission has been made, attempts to retract it do not necessarily remove the basis of ineligibility. However, evaluate the truthfulness of such an admission. If you find that the admission was true despite the applicant’s retraction, a finding of ineligibility is warranted. Conversely, if you believe the retraction, the applicant’s previous admission to a crime will not result in an INA 212(a)(2)(A) ineligibility finding.
-
-g. (U) Coercing to Obtain Admission Prohibited: Do not use to threats or promises to extract an admission from an applicant. Action that tends to induce an applicant to make an admission may constitute entrapment, and any admission or confession obtained by such methods may have no legal force or effect.
-
-h. (U) Admitting All Essential Elements:
-
-(1) (U) In each case, keep in mind the essential elements of the offense. For example, the essential elements of the crime of perjury (which is an offense involving moral turpitude) as defined in 18 U.S.C. 1621 are:
-
-(a) (U) The taking of an oath;
-
-(b) (U) Duly administered by a competent authority;
-
-(c) (U) In a case in which an oath is required by law;
-
-(d) (U) A false statement;
-
-(e) (U) Knowingly or willfully made; and
-
-(f) (U) Regarding a material matter.
-
-(2) (U) To legally constitute the admission of the commission of the crime of perjury in the example given above, an applicant must fully, completely, and unequivocally admit elements (a), (d), and (e). Elements (b), (c), and (f) are primarily questions of law which the applicant is not required to admit but which you must find to exist to constitute the crime of perjury.
-
-(3) (U) For this reason, when taking an admission from an applicant for having committed a crime which results in an INA 212(a)(2)(A) ineligibility finding, it is useful to have a copy of the statute in question to refer to, so that you can see whether all the requisite elements have been addressed in the admission.
-
-i. (U) Quality of Admission: In any case where an admission is considered independent of any other evidence, develop that admission to a point where there is no reasonable doubt that the applicant committed the crime in question. See 9 FAM 302.3-2(B)(4) paragraph a.
-
-#### 9 FAM 302.3-2(B)(5) (U) Determining Whether a Statute Is a Crime Involving Moral Turpitude
-
-(CT:VISA-2009; 06-11-2024)
-
-a. (U) Provisions of Law Defining an Offense: Where the record clearly shows the conviction to be predicated on one specific provision of law, whose terms embrace only acts that are offenses involving moral turpitude, that supports a conclusion that the conviction was for a crime that involves moral turpitude. The statutory definition of the offense will determine whether the conviction involves moral turpitude. Each separate provision of law defining an offense must be read in conjunction with such other provisions of law as are pertinent to its interpretation.
-
-b. (U) Divisible Statutes Under U.S. And Foreign Law:
-
-(1) (U) If the provision of law on which a conviction is predicated has multiple sections, only some of which involve moral turpitude, evaluate the nature of the act to determine if the conviction was predicated on the section of the statute involving moral turpitude. If the divisible statute in question is part of the law of one of the U.S. states, you may only examine the charge, plea, verdict, and sentence in assessing the presence of moral turpitude in the certain act for which the conviction was obtained.
-
-(2) (U) If the statute in question is a foreign law, you may assess the presence of moral turpitude in the act for which conviction has been obtained by reference to any part of the record or from admissions of the applicant. The applicant must provide you with copies of any relevant laws that will allow you to make this determination. See 9 FAM 302.3-2(C), below.
-
-#### 9 FAM 302.3-2(B)(6) (U) The Sentencing Exception
-
-(CT:VISA-2009; 06-11-2024)
-
-a. (U) Provisions of INA 212(a)(2)(A)(ii)(II): A conviction or admission to the commission of a crime of moral turpitude will not serve as the basis of ineligibility under INA 212(a)(2)(A)(i)(I) if the sentencing exception (also known as the petty offense exception) applies. The sentencing exception applies if the following conditions have been met:
-
-(1) (U) The applicant has been convicted of or has admitted to the commission of only one crime involving moral turpitude; and
-
-(2) (U) The maximum penalty possible for the crime of which the applicant was convicted (or which the applicant admits having committed, see 9 FAM 302.3-2(B)(4) above) did not exceed imprisonment for one year; and
-
-(3) (U) If the applicant was convicted of such crime, the applicant was not sentenced to a term of imprisonment more than six months.
-
-b. (U) Applying the Sentencing Exception: The language that the applicant was not sentenced to a term of imprisonment more than six months refers to how long the applicant was originally sentenced for, regardless of the extent to which the sentence was ultimately executed. The “term of imprisonment” that you need to analyze constitutes the specific sentence meted out by the court before the imposition of any suspension. For example, if a court imposes a sentence of nine months of imprisonment but suspends all nine months and imposes two years of probation, the applicant cannot benefit from the sentencing exception because the nine months term of imprisonment exceeds the statutory six months maximum. Because you will need to analyze what sentence was originally handed down by the court, you may require that the applicant provide you with a copy of the sentencing provisions that accompany the statute under which they were convicted, as well as the court records which show what the original sentence was. See 9 FAM 302.3-2(C) below.
-
-c. (U) Applicability of Law, Foreign or Domestic, Relevant to Crime: In assessing the applicability of this provision to an applicant who has admitted the commission of acts constituting a crime of moral turpitude (rather than being convicted), it is necessary only to look to the law, foreign or domestic, of the jurisdiction where the acts were committed. It is not necessary to refer to federal or other U.S. standards to distinguish between felonies and misdemeanors.
-
-d. (U) Early Release, Parole: An applicant whose imposed sentence exceeds imprisonment for six months cannot receive consideration under the sentencing exception even though the applicant was released early on parole or for good behavior. See 9 FAM 302.3-2(B)(6) paragraph b above.
-
-e. (U) Applying the Sentencing Exception: Since the sentencing exception at INA 212(a)(2)(A)(ii)(II) is to be applied retrospectively as well as prospectively, applicants previously found to be ineligible under INA 212(a)(2)(A)(i)(I) might no longer be ineligible. All visa applications, therefore, must be assessed under INA 212(a)(2)(A)(ii)(II) as amended, without regard to any finding(s) of ineligibility before June 1, 1991.
-
-f. (U) Distinguishing Between Single Offense and Single Conviction: The INA language requires that the sentencing exception is applicable only if the applicant has committed only one crime involving moral turpitude. Determine, as a matter of fact, whether even though there is only a single conviction, the applicant may have committed more than one crime involving moral turpitude.
-
-(1) (U) Multiple Counts: An applicant convicted on two counts involving moral turpitude in one indictment is ineligible for the sentencing exception even though only one conviction exists, and the two offenses constituted a single scheme of criminal misconduct.
-
-(2) (U) Relevant Facts: In Matter of S-R-, 7 I. & N. Dec. 495 (BIA 1957) and Matter of De M-., 9 I. & N. Dec. 218 (BIA 1961), it was held that when an applicant’s conviction has been expunged under a state expungement proceeding, you may use the conviction as evidence that the applicant committed more than one crime of moral turpitude and is therefore ineligible for relief under the sentencing exception.
-
-#### 9 FAM 302.3-2(B)(7) (U) The Minor Exception
-
-(CT:VISA-2009; 06-11-2024)
-
-a. (U) Provisions of INA 212(a)(2)(A)(ii)(I): A conviction or admission of a crime involving moral turpitude will not serve as the basis of ineligibility under INA 212(a)(2)(A)(i)(I), if the following conditions have been met:
-
-(1) (U) The crime was committed when the applicant was under 18 years of age; and
-
-(2) (U) The crime was committed (and the applicant released from any confinement to a prison or correctional institution imposed for the crime) more than five years before the date of application for a visa or other documentation and the date of application for admission to the United States.
-
-b. (U) More Than One Crime: If an applicant has been convicted of more than one crime involving moral turpitude, the minor exception does not apply. Additionally, in some instances the court records might show that an applicant was convicted guilty of conduct constituting more than one crime involving moral turpitude, although only one conviction resulted and the conviction itself encompasses multiple crimes (e.g., a conspiracy involving multiple robberies resulting in a single conviction for “conspiracy”). In such a case, the applicant is ineligible for the minor exception and remains ineligible under INA 212(a)(2)(A)(i)(I), but only if the conviction itself encompasses multiple crimes where the elements of each crime were met. By contrast, some court records may reflect that the applicant was charged with multiple individual CIMTs, but convicted of only one, in which case the minor exception would still apply. If you have an applicant who might be eligible for the minor exception but for the fact that it appears that the conviction itself encompasses multiple crimes involving moral turpitude, contact the L/CA portfolio holder for your post.
-
-c. (U) Conviction When Applicant Was Over 18: It does not matter if the conviction occurred when the applicant was over the age of 18 if the relevant crime was committed when the applicant was under the age of 18.
-
-d. (U) Confirm Existence of a Conviction: Before applying the minor exception for a crime involving moral turpitude, you should first consider whether the offense was not a crime, but in fact a "juvenile delinquency." See 9 FAM 302.3-2(B)(8) below.
-
-#### 9 FAM 302.3-2(B)(8) (U) Juvenile Delinquency
-
-(CT:VISA-1797; 07-12-2023)
-
-a. (U) Definition: The Federal Juvenile Delinquency Act (FJDA) defines a juvenile as a “person who has not attained his 18th birthday” and defines juvenile delinquency as “the violation of a law of the United States committed by a person before their 18th birthday which might have been considered a crime if committed by an adult.”
-
-b. (U) While the FJDA may sound like the minor exception explained at 9 FAM 302.3-2(B)(7) above it provides a distinct legal criterion that you must consider in determining whether a conviction of a crime exists for immigration purposes. In short, the FJDA requires that certain offenses committed by minors will be treated as a "juvenile delinquency" rather than a crime. As such, someone convicted for an offense of juvenile delinquency has not been convicted of a crime involving moral turpitude.
-
-c. (U) Using U.S. Standards: A foreign conviction based on conduct which would constitute a juvenile delinquency under U.S. law, however it was treated by the foreign court, is not a conviction for a “crime” under INA 212(a)(2)(A)(i) and, accordingly, may not serve as the basis for a finding of ineligibility under INA 212(a)(2)(A)(i)(I).
-
-d. (U) Controlling Legislation: The standards embodied in the Federal Juvenile Delinquency Act (FJDA), as amended, govern whether an offense is a juvenile delinquency or a crime by U.S. standards. The FJDA, set forth in 18 U.S.C. 5031, was amended by the Juvenile Justice and Delinquency Prevention Act of 1974 (Public Law 93-415) and the Comprehensive Crime Control Act of 1984 (Public Law 98-473).
-
-e. (U) Two Classes of Juvenile Delinquents: The Federal Juvenile Delinquency Act (FJDA) differentiates between two classes of juvenile delinquents. Therefore, each must be analyzed differently under INA 212(a)(2)(A)(i)(I).
-
-(1) (U) Under Age 15: Juveniles who were under the age of 15 at the time of commission of acts constituting a juvenile delinquency, have not been convicted of a crime. Therefore, no applicant may be found ineligible under INA 212(a)(2)(A)(i)(I) for any juvenile delinquency committed before the applicant’s 15th birthday.
-
-(2) (U) Between Ages 15 and 18: Juveniles between the ages of 15 and 18 at the time of commission of an offense have not committed a crime for purposes of INA 212(a)(2)(A)(i)(I) unless they were tried and convicted as an adult for a felony involving violence. A felony is defined in 18 U.S.C. 3559(a) or 18 U.S.C. 3156(a) as an offense punishable by death or imprisonment for a term exceeding one year. A crime of violence, as defined in 18 U.S.C. 16, is an offense that has as an element the use, attempted use, or threatened use of physical force against the person or property of another. If you believe that an offense perpetrated by a juvenile does not constitute a juvenile delinquency, you should submit an AO to L/CA.
-
-f. (U) Juveniles Demonstrating Patterns of Criminal Behavior: Any case in which an applicant’s misconduct as a juvenile over time has demonstrated a pattern of criminal behavior must be referred to the panel physician for a possible finding of ineligibility under INA 212(a)(1).
-
-#### 9 FAM 302.3-2(B)(9) (U) Political Offenses
-
-(CT:VISA-2009; 06-11-2024)
-
-a. (U) 22 CFR 40.21(a) states that the term political offenses includes “offenses that resulted in convictions obviously based on fabricated charges or predicated upon repressive measures against racial, religious, or political minorities.” This regulation incorporates language from the legislative history of the 1952 Act, and therefore reflects to some extent the original Congressional intent in adopting the political offense exemption. Based on this regulation, most political offense exemptions will involve cases where you determined that the applicant was not guilty of the charges but was wrongly prosecuted because of political repression against racial, religious, or political minorities.
-
-b. (U) The imposition of a cruel or unusual punishment, or of a punishment which is clearly disproportionate to the offense, can also be relevant to this consideration when there is evidence that the applicant was innocent of the charges. Absent evidence of political motivation for a wrongful prosecution, you cannot look behind a conviction to determine whether the applicant was guilty of the offense for purposes of determining INA 212(a)(2)(A)(i)(I) ineligibility, although evidence of a wrongful conviction can be relevant to waiver considerations. The mere fact that an applicant is or was a member of a racial, religious, or political minority is not sufficient to warrant a conclusion that the crime for which the applicant was convicted was purely a political offense.
-
-c. (U) In the extradition context, the crimes of espionage, treason and sedition are usually considered “pure” political offenses. Convictions for these crimes will generally be eligible for the political offense exemption.
-
-d. (U) Submit an AO where there is any indication that the offense for which the applicant was convicted was of a political nature, or prosecution and therefore was politically motivated.
-
-e. (U) Many offenses that are political in nature do not involve moral turpitude. If the offense does not involve moral turpitude or the provisions of INA 212(a)(2)(B) (multiple criminal convictions), the applicant is not ineligible, and it is not necessary to determine whether the offense is political in nature. Moreover, the Board of Immigration Appeals has determined that convictions for crimes that are not crimes in the United States will not be recognized for U.S. immigration purposes. Therefore, many offenses with political implications such as illegal political campaigning or labor organizing will not result in immigration consequences because they do not constitute crimes in the United States.
-
-#### 9 FAM 302.3-2(B)(10) (U) Convicted War Criminals
-
-(CT:VISA-558; 04-02-2018)
-
-(U) See 9 FAM 302.7-8(B)(4) and 9 FAM 302.7-4(B)(1) for cases of persons convicted of war crimes.
-
-#### 9 FAM 302.3-2(C) (U) Advisory Opinions
-
-(CT:VISA-1350; 08-27-2021)
-
-a. (U) In General: When an AO is required and the case involves a possible INA 212(a)(2)(A)(i) ineligibility due to a conviction, before submitting an AO, you should request that the applicant provide you records of:
-
-(1) (U) The charges forming the basis of the conviction;
-
-(2) (U) The text of the provisions of law in full on which such charges were predicated (including the sentencing provisions);
-
-(3) (U) The judgment of the court including how the applicant pled (guilty, nolo contendere, etc.);
-
-(4) (U) In cases of expungements, a copy of the procedural law setting forth the effect of the expungement; and
-
-(5) (U) Whenever applicable, your determination as to the value of the goods involved in the crime if such information is not part of the record of conviction.
-
-b. (U) Submitting Translations of Documents: The applicant must also submit translations into English of items listed at 9 FAM 302.3-2(C) or any other items you request as necessary to determine the existence of an ineligibility.
-
-#### 9 FAM 302.3-2(D) (U) Waivers
-
-#### 9 FAM 302.3-2(D)(1) (U) Waivers for Immigrants
-
-(CT:VISA-2009; 06-11-2024)
-
-a. (U) Principal Applicant: An IV applicant who is ineligible under INA 212(a)(2)(A)(i)(I) is legally eligible to apply for a waiver of ineligibility under INA 212(h) if it is established to the satisfaction of the Secretary of Homeland Security (DHS) that:
-
-(1) (U) The activities for which the applicant is ineligible occurred more than 15 years before the date of the applicant’s application for a visa for admission, or adjustment of status; the applicant’s admission to the United States would not be contrary to the national welfare, safety, or security, and the applicant has been rehabilitated; or
-
-(2) (U) In certain cases involving close relatives (see 9 FAM 302.3-2(D)(1) paragraph b below); or
-
-(3) (U) If the applicant is a Violence Against Women’s Act (VAWA) self-petitioner.
-
-(4) (U) No Waiver Available: No waiver is available if the applicant has been convicted of (or has admitted committing acts that constitute) murder, criminal acts involving torture, or conspiracy to commit either murder or criminal acts involving torture.
-
-(5) (U) Additional Information: For additional information see 9 FAM 305.2-3(C) above.
-
-b. (U) Certain Relatives of U.S. Citizens Or LPRs: An IV applicant who is the spouse, parent, son, or daughter of a U.S. citizen or an applicant admitted for permanent residence in the United States legally may apply for a waiver under INA 212(h) if:
-
-(1) (U) It is established of the Secretary of Homeland Security‘s (DHS) satisfaction that the applicant’s denial of admission would result in extreme hardship to the U.S. citizen or LPR spouse, parent, son, or daughter; and
-
-(2) (U) The Secretary of Homeland Security (DHS) has consented to the applicant’s applying or reapplying for a visa for admission or adjustment of status to the United States.
-
-c. (U) Evidence Of Eligibility To Apply For A Waiver: When the court records or statutes leave doubt concerning an applicant’s eligibility for a waiver, ensure that you have obtained complete records and copies of all relevant portions of the statute under which the conviction was obtained are assembled, as well as any available commentary by authorities, prior judicial holdings and the like, along with translations into English, and scan these documents into the CCD. See 9 FAM 302.3-2(D)(1), paragraph d below for waiver procedures. Because DHS has exclusive authority for approving waivers, any question concerning waiver eligibility or waiver procedures/processing should be directed to DHS for resolution.
-
-d. (U) Procedures:
-
-(1) (U) Applicants Submit Waiver Requests Directly to DHS: IV waiver applications are submitted directly to DHS by the applicant visa applicant without any recommendation or other action from you or the Department. Applicants file their Form I-601 directly with USCIS per the Form I-601 instructions. To ensure that the original finding of ineligibility is fully in accord with both law and regulations, carefully review cases of applicants who have been found ineligible under INA 212(a)(2)(A)(i)(I), (B), (D), or (E).
-
-(2) (U) Form I-601, Application for Waiver of Grounds of Inadmissibility: Interview the applicant and the applicant’s spouse or other qualifying relatives, if appropriate, and make every effort to identify all grounds of ineligibility when the visa is refused. Clearly describe the reasoning behind a refusal in the case notes. If the applicant's ineligibilities can be waived, or if the applicant asks about the potential for a waiver, (even if you do not believe that the applicant will be able to obtain a waiver), you should inform the applicant about the waiver application Form I-601 and inform the applicant that the waiver is publicly available online. You should advise the applicant to contact DHS with any questions about waivers.
-
-(3) (U) Executing Form I-601: You should not assist applicants with completing Form I-601. Applicants should file their Form I-601 with USCIS according to the USCIS instructions. Instruct the applicant to direct all IV waiver inquiries to USCIS.
-
-(4) (U) If a waiver is granted by USCIS, VO will post that information in a monthly update in SharePoint at: Ineligibility Waiver Report. Check this site for updated waiver information at least once a month. When waiver information is available for a case:
-
-(a) (U) Record the waiver decision in the case notes indicating the date of USCIS’s decision as reflected on the website, the grounds of ineligibility waived and the month/year of the file that contained the waiver information; and
-
-(b) (U) Make a notation regarding the waiver on the Online IV Application Report for the applicant's Form DS-260, Online Application for Immigrant Visa and Alien Registration using the “Add Remarks” button at the top of the report.
-
-(c) (U) Consular sections will not receive a physical copy of the approved I-601. There is no need to scan a record of approval into the case. CBP officers may verify the I-601 through DHS systems as necessary as part of the inspections process.
-
-(5) (U) Validity of Waivers: DHS regulations at 8 CFR 212.7(a)(4) provide that a waiver granted under INA 212(h) must apply only to those grounds of ineligibility and to those crimes, events, or incidents specified in the applicant's application for a waiver. Once granted, the waiver will be valid indefinitely, even if the recipient of the waiver later abandons or otherwise loses LPR status. Therefore, a visa may be issued to an applicant who was previously granted such a waiver, since the ineligibility was permanently waived. However, in the case where a waiver is granted to a conditional LPR, and that LPR's status is eventually terminated, the waiver will automatically also terminate when the conditional resident status terminates.
-
-(6) (U) Authority for Issuing Waivers is Discretionary: The authority exercised by DHS under INA 212(h) is discretionary. In cases where an eligible applicant insists upon preceding an ineligible relative to the United States, ask the applicant to sign a statement that they have been informed that an exercise of DHS’s discretionary authority cannot be guaranteed. See 9 FAM 504.9-5. Do not suggest the separation of a family to place the ineligible applicant in a position to apply for a waiver of the grounds of ineligibility.
-
-#### 9 FAM 302.3-2(D)(2) (U) Waivers for Nonimmigrants
-
-(CT:VISA-2009; 06-11-2024)
-
-(U) For a finding of 212(a)(2)(A)(i)(I) ineligibility, INA 212(d)(3)(A) waivers are legally available. As with any INA 212(a)(d)(3)(A) waiver, DHS cannot approve the waiver request unless it is accompanied by a favorable recommendation from either you or the Secretary of State. You should consider the following factors, among others, when deciding whether to recommend a waiver:
-
-(1) (U) The recency and seriousness of the activity or condition causing the applicant's ineligibility;
-
-(2) (U) The reasons for the proposed travel to the United States;
-
-(3) (U) The positive or negative effect, if any, of the planned travel on U.S. public interests;
-
-(4) (U) If you do not wish to recommend a waiver and the applicant or their representative wishes to pursue the case further, follow the instruction for submitting a waiver request for review consistent with 9 FAM 305.4-3(E)(2), When to Submit Applications to the Department for Review.
-
-#### 9 FAM 302.3-2(E) Unavailable
-
-#### 9 FAM 302.3-2(E)(1) Unavailable
-
-(CT:VISA-2009; 06-11-2024)
-
-Unavailable
-
-#### 9 FAM 302.3-2(E)(2) Unavailable
-
-(CT:VISA-558; 04-02-2018)
-
-Unavailable
-
-#### 9 FAM 302.3-3 (U) Crimes Involving Controlled Substance Violations - INA 212(a)(2)(A)(i)(II)
-
-#### 9 FAM 302.3-3(A) (U) Grounds
-
-(CT:VISA-1350; 08-27-2021)
-
-(U) INA 212(a)(2)(A)(i)(II) renders ineligible any applicant with a conviction for a (or who has provided a legally valid admission to) violation of, or conspiracy to violate, any law of a state, the United States, or a foreign country relating to a controlled substance, as defined in section 102 of the Controlled Substances Act (21 U.S.C. 802). Whether a controlled substance is legal under a state or foreign law is not relevant to its illegality under U.S. federal law.
-
-#### 9 FAM 302.3-3(B) (U) Application
-
-(CT:VISA-1350; 08-27-2021)
-
-(U) For guidance on how to apply INA 212(a)(2)(A)(i)(II) see 9 FAM 302.4-2.
-
-#### 9 FAM 302.3-4 (U) Multiple Criminal Convictions - INA 212(a)(2)(B)
-
-#### 9 FAM 302.3-4(A) (U) Grounds
-
-(CT:VISA-1797; 07-12-2023)
-
-(U) INA 212(a)(2)(B) provides that any applicant convicted of two or more offenses (other than purely political offenses), regardless of whether the conviction was in a single trial, or the offenses arose from a single scheme of misconduct and regardless of whether the offenses involved moral turpitude, for which the aggregate sentences to confinement were five years or more is ineligible.
-
-#### 9 FAM 302.3-4(B) (U) Application
-
-#### 9 FAM 302.3-4(B)(1) (U) Cases Involving an Applicant Convicted of Both a Crime Involving Moral Turpitude and a Crime That Does Not Involve Moral Turpitude.
-
-(CT:VISA-1580; 07-12-2022)
-
-(U) A case may arise in which the court records indicate that an applicant was previously convicted both of one or more crime(s) involving moral turpitude and one or more crime(s) that did not involve moral turpitude. For example, if an applicant was sentenced to imprisonment for four years for committing rape, a crime involving moral turpitude, and sentenced to imprisonment for one year for public drunkenness, a crime not involving moral turpitude, then, that applicant would be ineligible under both INA 212(a)(2)(A)(i) and (2)(B).
-
-#### 9 FAM 302.3-4(B)(2) (U) Effects of Suspended Sentence, Foreign Pardon, or Amnesty Decree
-
-(CT:VISA-2009; 06-11-2024)
-
-a. (U) A sentence to confinement, the execution of which has been suspended by a court of competent jurisdiction, is still a sentence that has been “actually imposed” within the meaning of INA 212(a)(2)(B) (Matter of Castro, 19 I&N 692 (BIA 1988)). Hence, if an applicant has been convicted of committing two or more offenses for which the aggregate sentences to confinement were five years or more, but the court suspended the execution of the sentence in whole or in part to reduce the actual term of confinement to less than 5 years, the applicant would still be ineligible under INA 212(a)(2)(B).
-
-b. (U) If a court of competent jurisdiction suspends the imposition of sentence, (i.e., chooses some other form of punishment, such as probation or community service), any period of confinement proscribed by law for the crime in question for which the applicant was convicted is not within the meaning of INA 212(a)(2)(B) since it was never “actually imposed.”
-
-c. (U) A further distinction must be made between a sentence suspended by the court and, on the other hand, a pardon or general amnesty. An applicant who has been convicted of two or more offenses for which the aggregate sentences to confinement were five years or more, but which are later extinguished by reason of the granting of an unconditional foreign pardon or amnesty decree of any kind, whether granted at the conclusion of the original trial, in appellate proceedings, or in any other type of proceedings, would still be ineligible under INA 212(a)(2)(B). The fact that the applicant received a pardon or decree which meant that they did not have to serve all their sentence to confinement would not alter the fact that the original sentence should be used in determining the aggregate sentences to confinement which were imposed.
-
-#### 9 FAM 302.3-4(B)(3) (U) Effect of One Conviction for Two or More Offenses
-
-(CT:VISA-1350; 08-27-2021)
-
-(U) It is not necessary to establish that an applicant has been convicted on two separate and distinct occasions to be ineligible under INA 212(a)(2)(B). To illustrate this by using an example, let us imagine that there was a case where a record of conviction showed that an applicant was convicted on four separate and distinct counts of the U.S. Internal Revenue laws (1934 Edition): Section 1162 (Registry of Stills); Section 1170 (Premises Prohibited for Distilling); Section 1184 (Distilling Without Posting Bond); and Section 1185 (Distilling Mash). In this hypothetical fact pattern, let us further say that a sentence to imprisonment of two years was imposed on each of the four counts listed in the indictment, for a total of eight years. Although there was only one conviction, and although the offenses were predicated on a single scheme of misconduct, the fact that there was a series of four criminal acts would mean that the applicant would be ineligible under INA 212(a)(2)(B).
-
-#### 9 FAM 302.3-4(B)(4) (U) Political Offenses
-
-(CT:VISA-1350; 08-27-2021)
-
-(U) In connection with the term “purely political offenses” as used in INA 212(a)(2)(B), see 9 FAM 302.3-2(B)(9) above. Requests for AOs should be submitted in accordance with 9 FAM 302.3-2(C) above.
-
-#### 9 FAM 302.3-4(B)(5) (U) Two Classes of Juvenile Delinquents
-
-(CT:VISA-1350; 08-27-2021)
-
-(U) The law differentiates between two classes of juvenile delinquents: those under the age of fifteen at the time of commission of the act(s) underlying their delinquency, and those between the ages of fifteen and eighteen at the time of commission of the underlying offense(s).
-
-(1) (U) A juvenile whose offense was committed before the applicant’s fifteenth birthday is not ineligible under INA 212(a)(2)(B) for that offense, regardless of the nature of the offense, the type of court which heard the case, or whether the applicant was treated as a juvenile or as an adult.
-
-(2) (U) A juvenile whose offense was committed between the ages of fifteen and eighteen will be ineligible under INA 212(a)(2)(B) if:
-
-(a) (U) The applicant was tried and convicted as an adult; and
-
-(b) (U) The applicant was convicted of a violent felony as defined in sections 18 U.S.C. 3559(a), 18 U.S.C. 3156(a), and of 18 U.S.C. 16 (Title 18 of the United State Code Section 16). See 9 FAM 302.3-2(B)(8).
-
-(3) (U) Juvenile delinquency is not a crime and may not serve as the basis for a finding of INA 212(a)(2)(B) ineligibility. See 9 FAM 302.3-2(B)(8) above.
-
-#### 9 FAM 302.3-4(C) (U) Advisory Opinions
-
-(CT:VISA-1150; 09-14-2020)
-
-(U) An AO is not required for a potential INA 212(a)(2)(B) ineligibility; however, if you have a question about the interpretation or application of law or regulation, you may request an AO from L/CA.
-
-#### 9 FAM 302.3-4(D) (U) Waivers
-
-#### 9 FAM 302.3-4(D)(1) (U) Waivers for Immigrants
-
-(CT:VISA-2009; 06-11-2024)
-
-a. (U) An IV applicant who is found to be ineligible under INA 212(a)(2)(B) and is the spouse, parent, son, or daughter of a U.S. citizen or of an LPR applicant may apply for a waiver of ineligibility with DHS. See also 9 FAM 305.2-3(C) for detailed waiver information and procedures. If there are any inquiries about IV waivers, the visa applicant should be directed to contact DHS directly.
-
-b. (U) No Waiver Available: No waiver is available if the applicant has been convicted of (or has admitted committing acts that constitute) murder, criminal acts involving torture, or conspiracy to commit either murder or criminal acts involving torture.
-
-#### 9 FAM 302.3-4(D)(2) (U) Waivers for Nonimmigrants
-
-(CT:VISA-2009; 06-11-2024)
-
-(U) An INA 212(d)(3)(A) waiver is available for an NIV applicant who is found to be ineligible under INA 212(a)(2)(B) if you or the Secretary of State chooses to recommend that waiver. You should consider the following factors, among others, when deciding whether to recommend a waiver:
-
-(1) (U) The recency and seriousness of the activity or condition causing the applicant's ineligibility;
-
-(2) (U) The reasons for the proposed travel to the United States;
-
-(3) (U) The positive or negative effect, if any, of the planned travel on U.S. public interests.
-
-(4) (U) If you do not wish to recommend a waiver and the applicant or their representative wishes to pursue the case further then follow the instruction for submitting a waiver request for review consistent with 9 FAM 305.4-3(E)(2), When to Submit Applications to the Department for Review.
-
-#### 9 FAM 302.3-4(E) Unavailable
-
-#### 9 FAM 302.3-4(E)(1) Unavailable
-
-(CT:VISA-2009; 06-11-2024)
-
-Unavailable
-
-#### 9 FAM 302.3-4(E)(2) Unavailable
-
-(CT:VISA-558; 04-02-2018)
-
-Unavailable
-
-#### 9 FAM 302.3-5 (U) Controlled Substance Trafficking - INA 212(a)(2)(C)
-
-#### 9 FAM 302.3-5(A) (U) Grounds
-
-(CT:VISA-1350; 08-27-2021)
-
-(U) INA 212(a)(2)(C) renders ineligible any applicant whom you know or have reason to believe is or has been an illicit trafficker in any controlled substances, or who assisted, conspired, or colluded with others in the illicit trafficking in any controlled substance or chemical, or any endeavored to do so. This ineligibility also applies to the spouse, son, and daughter of the trafficker if they obtained any financial or other benefit from the illicit activity within the past five years and knew or should have known that the benefit was derived from illicit activity.
-
-#### 9 FAM 302.3-5(B) (U) Application
-
-(CT:VISA-558; 04-02-2018)
-
-(U) For guidance on how to apply INA 212(a)(2)(C), see 9 FAM 302.4-3.
-
-#### 9 FAM 302.3-6 (U) Prostitution and Commercialized Vice - INA 212(a)(2)(D)
-
-#### 9 FAM 302.3-6(A) (U) Grounds
-
-(CT:VISA-1150; 09-14-2020)
-
-(U) INA 212(a)(2)(D) provides three separate sections for a visa ineligibility for prostitution and commercialized vice. Each of the three sections is explained in more detail below.
-
-#### 9 FAM 302.3-6(A)(1) (U) Prostitution - INA 212(a)(2)(D)(i)
-
-(CT:VISA-1350; 08-27-2021)
-
-(U) INA 212(a)(2)(D)(i) renders ineligible any applicant who “is coming to the United States to engage in prostitution or has engaged in prostitution within 10 years of the date of application for a visa, admission, or adjustment of status."
-
-#### 9 FAM 302.3-6(A)(2) (U) Procuring Prostitution - INA 212(a)(2)(D)(ii)
-
-(CT:VISA-1350; 08-27-2021)
-
-(U) INA 212(a)(2)(D)(ii) renders ineligible any applicant who “directly or indirectly procures or attempts to procure, or (within 10 years of the date of application for visa, admission, or adjustment of status procured or attempted to procure or to import, prostitutes or persons for the purpose of prostitution, or receives or (within such 10-year period) received, in whole or in part, the proceeds of prostitution.”
-
-#### 9 FAM 302.3-6(A)(3) (U) Commercialized Vice - INA 212(a)(2)(D)(iii)
-
-(CT:VISA-1350; 08-27-2021)
-
-(U) INA 212(a)(2)(D)(iii) renders ineligible any applicant who “is coming to the United States to engage in any other unlawful commercialized vice, even if not related to prostitution.”
-
-#### 9 FAM 302.3-6(B) (U) Application
-
-#### 9 FAM 302.3-6(B)(1) (U) Definition of Prostitution
-
-(CT:VISA-1350; 08-27-2021)
-
-(U) “Prostitution” means engaging in promiscuous sexual intercourse for hire. A conviction is not necessary for a finding that an applicant engaged in prostitution. However, a finding that someone has “engaged” in prostitution must be based on a regular pattern of “prostitution” for financial gain – not casual or isolated acts. An individual can be found ineligible under INA 212(a)(2)(D)(i) for engaging in prostitution even in a jurisdiction where prostitution is not illegal so long as it involves a regular pattern of prostitution for financial gain. INA 212(a)(2)(D)(i) does not apply to a “john” or someone who hired a prostitute. However, in cases where a conviction exists, you should consider whether INA 212(a)(2)(A)(i) may apply.
-
-#### 9 FAM 302.3-6(B)(2) (U) Conviction Under Statute Defining Prostitution
-
-(CT:VISA-1350; 08-27-2021)
-
-(U) A conviction under a statute which precisely defines prostitution will not render an applicant ineligible under INA 212(a)(2)(D) unless the record of conviction shows, or it is otherwise reasonably established that the applicant had engaged in prostitution. On the other hand, such a conviction may trigger a finding of ineligibility under INA 212(a)(2)(A)(i)(I) (because prostitution is a crime involving moral turpitude).
-
-#### 9 FAM 302.3-6(B)(3) (U) Convictions Under a Broad Statute Encompassing Several Crimes
-
-(CT:VISA-1350; 08-27-2021)
-
-(U) A person might be convicted under a statute so broad in content as to encompass within it, for example, the crimes of vagrancy, disorderly conduct, and loitering to commit prostitution. Such a conviction may not make the applicant ineligible under INA 212(a)(2)(A)(i)(I) because of the divisibility of the statute. However, the facts contained in the record might prompt you to question the applicant along lines that would allow you to determine whether the applicant is ineligible under INA 212(a)(2)(D).
-
-#### 9 FAM 302.3-6(B)(4) (U) Definition of the term “Procure” Prostitution
-
-(CT:VISA-558; 04-02-2018)
-
-(U) INA 212(a)(2)(D)(ii) does not apply to a single act of soliciting prostitution. The Board of Immigration Appeals has noted that Congress, in INA 21(a)(2)(D)(ii), chose to use the term “procure” prostitution; not “solicit” prostitution. A person who “procures” prostitution is defined as a person “who receives money to obtain a prostitute for another person.”
-
-#### 9 FAM 302.3-6(B)(5) (U) Definition of Unlawful Commercialized Vice
-
-(CT:VISA-558; 04-02-2018)
-
-(U) Commercialized vice applies to activity connected to a “moral failing,” which the Board of Immigration Appeals has said can be prostitution, gambling, and addiction to narcotics. It does not apply to “loan sharking,” and other forms of commercial extortion.
-
-#### 9 FAM 302.3-6(B)(6) (U) 10 Year Statute of Limitation on Prostitution but Not Commercialized Vice
-
-(CT:VISA-1797; 07-12-2023)
-
-(U) If the visa applicant has not engaged in prostitution; or has not attempted to procure (or has not procured persons for) prostitution; or has not received proceeds from prostitution within ten years preceding the date of application for a visa, then INA 212(a)(2)(D) does not apply. INA 212(a)(2)(D)(iii) does not, however, extend the ten-year statute of limitations to applicants who have engaged in other unlawful commercialized vice whether that activity was related to prostitution.
-
-#### 9 FAM 302.3-6(C) (U) Advisory Opinions
-
-(CT:VISA-1150; 09-14-2020)
-
-(U) An AO is not required for a potential INA 212(a)(2)(D) ineligibility; however, if you have a question about the interpretation or application of law or regulation, you may request an AO from L/CA.
-
-#### 9 FAM 302.3-6(D) (U) Waivers
-
-#### 9 FAM 302.3-6(D)(1) (U) Waivers for Immigrants
-
-(CT:VISA-1580; 07-12-2022)
-
-(U) An applicant who is ineligible under INA 212(a)(2)(D) and is the spouse, parent, son, or daughter of a U.S. citizen or of a permanent resident applicant may apply for a waiver of ineligibility with DHS. See 9 FAM 302.3-2(D)(1) above for detailed waiver information and procedures. If there are any inquiries about IV waivers, the visa applicant should be directed to contact DHS directly. See 9 FAM 302.3-2(C) above for detailed waiver information and procedures.
-
-#### 9 FAM 302.3-6(D)(2) (U) Waivers for Nonimmigrants
-
-(CT:VISA-2009; 06-11-2024)
-
-a. (U) An INA 212(d)(3)(A) waiver is available for an applicant who is ineligible under INA 212(a)(2)(D) if you or the Secretary of State chooses to recommend one. You should consider the following factors, among others, when deciding whether to recommend a waiver:
-
-(1) (U) The recency and seriousness of the activity or condition causing the applicant's ineligibility;
-
-(2) (U) The reasons for the proposed travel to the United States;
-
-(3) (U) The positive or negative effect, if any, of the planned travel on U.S. public interests.
-
-b. (U) If you do not wish to recommend a waiver and the applicant or their representative wishes to pursue the case further, follow the instruction for submitting a waiver request for review consistent with 9 FAM 305.4-3(E)(2), When to Submit Applications to the Department for Review.
-
-#### 9 FAM 302.3-6(E) Unavailable
-
-#### 9 FAM 302.3-6(E)(1) Unavailable
-
-(CT:VISA-2009; 06-11-2024)
-
-a. Unavailable b. Unavailable
-
-#### 9 FAM 302.3-6(E)(2) Unavailable
-
-(CT:VISA-1150; 09-14-2020)
-
-a. Unavailable b. Unavailable
-
-#### 9 FAM 302.3-7 (U) Criminal Activity Where Immunity Asserted - INA 212(a)(2)(E)
-
-#### 9 FAM 302.3-7(A) (U) Grounds
-
-(CT:VISA-1350; 08-27-2021)
-
-(U) An applicant is ineligible under INA 212(a)(2)(E) who has committed in the United States at any time a serious criminal offense (as defined in INA 101(h)), for whom immunity from criminal jurisdiction was exercised with respect to that offense, who as a consequence of the offense and exercise of immunity has departed from the United States, and who has not later submitted fully to the jurisdiction of the court in the United States having jurisdiction with respect to that offense.
-
-#### 9 FAM 302.3-7(B) (U) Application
-
-(CT:VISA-2009; 06-11-2024)
-
-a. (U) Determining Ineligibility: An applicant is ineligible under INA 212(a)(2)(E) if:
-
-(1) (U) The applicant has committed a serious criminal offense (as defined in INA 101(h)) at any time in the United States;
-
-(2) (U) The foreign mission or international organization exercised immunity from criminal jurisdiction on behalf of the applicant and with respect to that offense;
-
-(3) (U) The applicant has departed from the United States because of the offense and exercise of immunity; and
-
-(4) (U) The applicant has not later submitted fully to the jurisdiction of the court in the United States having jurisdiction with respect to that offense.
-
-b. (U) You may not issue a visa to an individual who is found ineligible under INA 212(a)(2)(E). Applicants subject to INA 212(a)(2)(E) ineligibility may apply for a waiver of the ineligibility as authorized in INA 212(h). For the procedure regarding a waiver for an IV applicant, see 9 FAM 302.3-2(D)(1). See also 9 FAM 302.3-7(D) below regarding waivers of ineligibility under INA 212(a)(2)(E) in general.
-
-#### 9 FAM 302.3-7(C) (U) Advisory Opinions
-
-(CT:VISA-2009; 06-11-2024)
-
-a. (U) An AO is not required for a potential INA 212(a)(2)(E) ineligibility, except as described below; however, if an applicant is subject to a P2E hit entered by the Department, you should reach out to your usual point of contact in L/CA. If you have a question about the interpretation or application of law or regulation you may request an AO from L/CA.
-
-b. (U) Before issuing an A, C-2, C-3, G or NATO visa to an applicant who would otherwise be ineligible under INA 212(a)(2)(E) if such applicant were applying for a visa other than an A-1, A-2, C-2, C-3, G-1, G-2, G-3, G-4, or NATO-1 through NATO-6 NIV, submit an AO request to L/CA.
-
-#### 9 FAM 302.3-7(D) (U) Waivers
-
-#### 9 FAM 302.3-7(D)(1) (U) Waivers for Immigrants
-
-(CT:VISA-1797; 07-12-2023)
-
-a. (U) General: An INA 212(h) waiver is available for an IV applicant ineligible under INA 212(a)(2)(E) if the activities for which the applicant is ineligible occurred more than 15 years before the date of the applicant’s application, the applicant’s admission to the United States would not be contrary to the national welfare, safety, or security, and the applicant has been rehabilitated; for applicants with a close family relationship (spouse, parent, son, or daughter) to a U.S. citizen or LPR, if, in the opinion of DHS, refusing the waiver would result in extreme hardship to the U.S. citizen or LPR; or the applicant is a VAWA self-petitioner. If the applicant has any questions about filing a waiver for an IV, they should be directed to contact DHS directly.
-
-b. (U) Limitation: No waiver is available if the applicant has committed murder or criminal acts involving torture, or conspiracy to commit either murder or criminal acts involving torture.
-
-#### 9 FAM 302.3-7(D)(2) (U) Waivers for Nonimmigrants
-
-(CT:VISA-2009; 06-11-2024)
-
-a. (U) An INA 212(d)(3)(A) waiver is available for an NIV applicant who is ineligible under INA 212(a)(2)(E). You should consider the following factors, among others, when deciding whether to recommend a waiver:
-
-(1) (U) The recency and seriousness of the activity or condition causing the applicant's ineligibility;
-
-(2) (U) The reasons for the proposed travel to the United States;
-
-(3) (U) The positive or negative effect, if any, of the planned travel on U.S. public interests.
-
-b. (U) If you do not wish to recommend a waiver and the applicant or their representative wishes to pursue the case further, follow the instruction for submitting a waiver request for review consistent with 9 FAM 305.4-3(E)(2), When to Submit Applications to the Department for Review.
-
-#### 9 FAM 302.3-7(E) Unavailable
-
-#### 9 FAM 302.3-7(E)(1) Unavailable
-
-(CT:VISA-2009; 06-11-2024)
-
-Unavailable
-
-#### 9 FAM 302.3-7(E)(2) Unavailable
-
-(CT:VISA-239; 10-28-2016)
-
-Unavailable
-
-#### 9 FAM 302.3-8 (U) Human Traffickers - INA 212(a)(2)(H)
-
-#### 9 FAM 302.3-8(A) (U) Grounds
-
-(CT:VISA-1797; 07-12-2023)
-
-(U) Under INA 212(a)(2)(H), an applicant is ineligible if they:
-
-(1) (U) Commit or conspire to commit a human trafficking offense either inside or outside of the United States; or
-
-(2) (U) Knowingly aided, abetted, assisted, conspired, or colluded with such a trafficker in severe forms of trafficking in persons (see 9 FAM 302.3-8(B)(1) below); or
-
-(3) (U) Is the spouse, son, or daughter of an applicant who has engaged in one of the above activities and has:
-
-(a) (U) Received a financial or other benefit from the principal applicant's illicit activity within the five years before the visa application date; and
-
-(b) (U) Knew or reasonably should have known that the source of the benefit was illicit human trafficking activity.
-
-#### 9 FAM 302.3-8(B) (U) Application
-
-#### 9 FAM 302.3-8(B)(1) (U) Defining Severe Forms of Trafficking in Persons
-
-(CT:VISA-1350; 08-27-2021)
-
-a. (U) An individual is ineligible for having knowingly aided, abetted, assisted, conspired, or colluded with a trafficker, only if the trafficker engaged in a "severe form of trafficking in persons," which is defined in 22 U.S.C. 7102(9) as follows:
-
-(1) (U) "Sex trafficking in which a commercial sex act is induced by force, fraud, or coercion, or in which the person induced to perform such act has not attained 18 years of age;" or
-
-(2) (U) "The recruitment, harboring, transportation, provision, or obtaining of a person for labor or services, through the use of force, fraud, or coercion for the purpose of subjection to involuntary servitude, peonage, debt bondage, or slavery."
-
-b. (U) "Sex trafficking" is defined at 22 U.S.C. 7102(10) as "the recruitment, harboring, transportation, provision, or obtaining of a person to commit a commercial sex act."
-
-#### 9 FAM 302.3-8(B)(2) (U) Spouse, Son, or Daughter Benefiting from Trafficking in Persons
-
-(CT:VISA-2009; 06-11-2024)
-
-a. (U) Ineligibility under INA 212(a)(2)(H)(ii) does not require that the primary applicant have applied for a visa or have been formally refused under INA 212(a)(2)(H)(i). It only requires an assessment that if the applicant spouse or parent were to apply for a visa, they would be found ineligible under INA 212(a)(2)(H)(i).
-
-b. (U) INA 212(a)(2)(H)(ii) only applies to spouses who are currently spouses of applicants who were found to be ineligible or would be found to be ineligible under INA 212(a)(2)(H)(i). It does not include those whose marriage has ended due to divorce or the death of the ineligible applicant.
-
-c. (U) INA 212(a)(2)(H)(ii) does not apply to a son or daughter who was a child as defined by the INA (unmarried and under 21) when they received the benefit. A son or daughter remains the son or daughter of an applicant found ineligible under INA 212(a)(2)(H)(i) even after the death of the ineligible applicant parent.
-
-#### 9 FAM 302.3-8(B)(3) (U) A, C-2, C-3, G, and NATO Visa Applicants
-
-(CT:VISA-352; 04-24-2017)
-
-(U) Applicants for A-1, A-2, C-2, C-3, G-1, G-2, G-3, G-4, NATO-1 through NATO-4 and NATO-6 visas are not subject to this ground of ineligibility.
-
-#### 9 FAM 302.3-8(B)(4) Unavailable
-
-(CT:VISA-2009; 06-11-2024)
-
-Unavailable
-
-#### 9 FAM 302.3-8(C) (U) Advisory Opinion
-
-(CT:VISA-2009; 06-11-2024)
-
-a. (U) AO Required: If you suspect that an applicant is ineligible for a visa under this ground, request an AO from L/CA.
-
-b. Unavailable
-
-(1) Unavailable
-
-(2) Unavailable
-
-(3) Unavailable
-
-(4) Unavailable
-
-#### 9 FAM 302.3-8(D) (U) Waivers
-
-#### 9 FAM 302.3-8(D)(1) (U) Waivers for Immigrants
-
-(CT:VISA-2009; 06-11-2024)
-
-(U) There is no waiver available for an immigrant found ineligible under INA 212(a)(2)(H).
-
-#### 9 FAM 302.3-8(D)(2) (U) Waivers for Nonimmigrants
-
-(CT:VISA-2009; 06-11-2024)
-
-a. (U) An INA 212(d)(3)(A) waiver is available for nonimmigrants found ineligible under INA 212(a)(2)(H) if you or the Secretary of State chooses to recommend one. You should consider the following factors, among others, when deciding whether to recommend a waiver:
-
-(1) (U) The recency and seriousness of the activity or condition causing the applicant's ineligibility;
-
-(2) (U) The reasons for the proposed travel to the United States;
-
-(3) (U) The positive or negative effect, if any, of the planned travel on U.S. public interests.
-
-b. (U) If you do not wish to recommend a waiver and the applicant or their representative wishes to pursue the case further then follow the instruction for submitting a waiver request for review consistent with 9 FAM 305.4-3(C)(2), When to Submit Applications to the Department for Review.
-
-#### 9 FAM 302.3-8(E) Unavailable
-
-#### 9 FAM 302.3-8(E)(1) Unavailable
-
-(CT:VISA-2009; 06-11-2024)
-
-Unavailable
-
-#### 9 FAM 302.3-8(E)(2) Unavailable
-
-(CT:VISA-239; 10-28-2016)
-
-Unavailable
-
-#### 9 FAM 302.3-9 (U) MONEY LAUNDERING - INA 212(a)(2)(I)
-
-#### 9 FAM 302.3-9(A) (U) Grounds
-
-(CT:VISA-1350; 08-27-2021)
-
-(U) INA 212(a)(2)(I) provides that an applicant is ineligible for a visa if there is reason to believe the applicant has engaged, is engaging, or seeks to enter the United States to engage in, money laundering, as described in 18 U.S.C. 1956 or 18 U.S.C. 1957. It also provides that any applicant who you know is, or has been, a knowing aider, abettor, assistor, conspirator, or colluder with money launderers is ineligible.
-
-#### 9 FAM 302.3-9(B) (U) Application
-
-#### 9 FAM 302.3-9(B)(1) (U) In General
-
-(CT:VISA-2009; 06-11-2024)
-
-a. (U) Articulate specific facts, relevant to the elements of the crime of money laundering, as defined in 18 U.S.C. 1956 or 18 U.S.C. 1957, to apply this ineligibility. These facts must provide a basis for “reason to believe,” as described in 9 FAM 302.4-3(B)(3), that the applicant has engaged, is engaged, or seeks to enter the United States to engage in money laundering or for knowing that the applicant is or has been a knowing aider, abettor, assistor, conspirator, or colluder with money launderers.
-
-b. (U) The federal money laundering statutes are complex, but they include four basic components. To apply INA 212(a)(2)(I), your findings should include facts demonstrating:
-
-(1) (U) that the applicant engaged in a transaction or transfer of money or property;
-
-(2) (U) that the money or property involved in the transaction was derived from a "specified unlawful activity," which is broadly defined in 18 U.S.C. 1956(c)(7);
-
-(3) (U) that the applicant knew the money or property was derived from some form of unlawful activity; and
-
-(4) (U) that the transaction was intended to promote a specified unlawful activity, to conceal the fact that the money or property was criminally derived, or to evade taxes or reporting requirements under state or federal law.
-
-c. (U) The Department may require additional factual findings, but the above elements are the general hallmarks of money laundering under 18 U.S.C. 1956 and 1957. As noted in 9 FAM 302.3-9(B)(2) paragraph b below, you should contact your L/CA portfolio holder to discuss whether your case may meet the requirements of INA 212(a)(2)(I).
-
-#### 9 FAM 302.3-9(B)(2) (U) Advisory Opinions
-
-(CT:VISA-2009; 06-11-2024)
-
-a. (U) AO Mandatory:
-
-(1) (U) The two Federal money laundering statutes (18 U.S.C. 1956 or 18 U.S.C. 1957) on which ineligibility under INA 212(a)(2)(I) is based, are complex and incorporate, by reference, many other criminal statutes. Submit all cases involving potential INA 212(a)(2)(I) ineligibilities to L/CA, for an AO.
-
-(2) (U) The AO requirement is applicable when an applicant applies for a visa so long as you have reason to believe the applicant has engaged, is engaged in, or seeks to engage in, money laundering activity; or knows that the applicant is or has been a knowing aider, abettor, assistor, conspirator, or colluder with money launderers.
-
-b. Unavailable
-
-#### 9 FAM 302.3-9(C) (U) Waivers
-
-#### 9 FAM 302.3-9(C)(1) (U) Waivers for Immigrants
-
-(CT:VISA-2009; 06-11-2024)
-
-(U) There is no waiver available for an immigrant found ineligible under INA 212(a)(2)(I).
-
-#### 9 FAM 302.3-9(C)(2) (U) Waivers for Nonimmigrants
-
-(CT:VISA-2009; 06-11-2024)
-
-a. An INA 212(d)(3)(A) waiver is available for nonimmigrants found ineligible under INA 212(a)(2)(I). You should consider the following factors, among others, when deciding whether to recommend a waiver:
-
-(1) (U) The recency and seriousness of the activity or condition causing the applicant's ineligibility;
-
-(2) (U) The reasons for the proposed travel to the United States;
-
-(3) (U) The positive or negative effect, if any, of the planned travel on U.S. public interests.
-
-b. (U) If you do not wish to recommend a waiver and the applicant or their representative wishes to pursue the case further, follow the instruction for submitting a waiver request for review consistent with 9 FAM 305.4-3(E)(2), When to Submit Applications to the Department for Review.
-
-#### 9 FAM 302.3-9(D) Unavailable
-
-#### 9 FAM 302.3-9(D)(1) Unavailable
-
-(CT:VISA-2009; 06-11-2024)
-
-Unavailable
-
-#### 9 FAM 302.3-9(D)(2) Unavailable
-
-(CT:VISA-465; 11-08-2017)
-
-Unavailable
-
----
-
-## 302.4 INELIGIBILITY BASED ON CONTROLLED SUBSTANCE VIOLATIONS - INA 212(A)(2)(A)(I)(II) AND INA 212(A)(2)(C) [REDACTED]
-
-*Source: https://fam.state.gov/FAM/09FAM/09FAM030204.html*
-
-#### 9 FAM 302.4
-
-(U) Ineligibility based on Controlled Substance Violations - INA 212(a)(2)(A)(i)(II) and INA 212(a)(2)(C)
-
-(CT:VISA-2010; 06-11-2024) (Office of Origin: CA/VO)
-
-#### 9 FAM 302.4-1 (U) Statutory and REgulatory Authority
-
-#### 9 FAM 302.4-1(A) (U) Immigration and Nationality Act
-
-(CT:VISA-206; 09-30-2016)
-
-(U) INA 101(a)(48) (8 U.S.C. 1101(a)(48)); INA 212(a)(2)(A) (8 U.S.C. 1182(a)(2)(A)); INA 212(a)(2)(C) (8 U.S.C. 1182(a)(2)(C)); INA 212(d)(3)(A) (8 U.S.C. 182(d)(3)(A)); INA 212(h) (8 U.S.C. 1182(h)).
-
-#### 9 FAM 302.4-1(B) (U) Code of Federal of Regulations
-
-(CT:VISA-206; 09-30-2016)
-
-(U) 21 CFR 1308.11; 21 CFR 1308.12; 21 CFR 1308.13; 21 CFR 1308.14; 21 CFR 1308.14; 21 CFR 1308.15; 22 CFR 40.21.
-
-#### 9 FAM 302.4-1(C) (U) United States Code
-
-(CT:VISA-206; 09-30-2016)
-
-(U) 21 U.S.C. 802.
-
-#### 9 FAM 302.4-1(D) (U) Public Laws
-
-(CT:VISA-206; 09-30-2016)
-
-(U) Comprehensive Crime Control Act of 1984 (Public Law 98-473); Anti-Drug Abuse Act of 1986 (Public Law 99-570).
-
-#### 9 FAM 302.4-2 (U) Crimes Involving Controlled Substance Violations - INA 212(a)(2)(A)(i)(II)
-
-#### 9 FAM 302.4-2(A) (U) Grounds
-
-(CT:VISA-1582; 07-14-2022)
-
-(U) INA 212(a)(2)(A)(i)(II) renders ineligible any applicant with past convictions for (or who admits having committed, or who admits committing acts constituting), a violation of, or conspiracy or attempt to violate, any law or regulation of a state, the United States, or a foreign country relating to a controlled substance, as defined in section 102 of the Controlled Substances Act (21 U.S.C. 802). Whether a controlled substance is legal under a state law is not relevant to its illegality under federal law.
-
-#### 9 FAM 302.4-2(B) (U) Application
-
-#### 9 FAM 302.4-2(B)(1) (U) “Controlled Substance” List and its Effect on INA 212(a)(2)(A)(i)(II)
-
-(CT:VISA-2010; 06-11-2024)
-
-(U) The Drug Enforcement, Education and Control Act (DEECA) of 1986, also known as the Anti-Drug Abuse Act of 1986, was signed into law on October 27, 1986. DEECA broadened the scope of INA 212(a)(2)(A)(i) to encompass a conviction for any violation relating to a controlled substance as defined in section 102 of that Act rather than certain violations relating to drugs or narcotics specifically enumerated in the predecessor section to INA 212(a)(2)(A)(i)(II) or specifically listed in the statute. For example, LSD, amphetamines, barbiturates, Seconal and Phencyclidine (PCP or “Angel Dust”), which are included in the list of controlled substances, are now incorporated into INA 212(a)(2)(A)(i)(II), whereas, previously, they had not been. Moreover, the distinction between “use” and “possession” has been eliminated by the Anti-Drug Abuse Act. Furthermore, removing the phrase “guilty knowledge” from the earlier version of INA 212(a)(2)(A)(i)(II) eliminates the “Lennon” distinction. See 9 FAM 302.4-2(B)(3) below. In addition, the law applies to both foreign and domestic drug convictions. For a list of controlled substances see 21 CFR 1308.11 through 1308.15.
-
-#### 9 FAM 302.4-2(B)(2) (U) Controlled Substance Includes Marijuana
-
-(CT:VISA-1795; 07-12-2023)
-
-(U) A controlled substance (as defined in section 102 of the Controlled Substances Act (21 U.S.C. 802)), applies to marijuana as well as other controlled substances, which are defined in section 102 of the Controlled Substances Act and in 21 CFR 1308. For this guidance, the term “marijuana” includes any of the various parts or products of the plant Cannabis Sativa L., such as bhang, ganga, charras, dagga, hashish, and cannabis resin. Hemp is not a controlled substance so long as its delta-9 tetrahydrocannabinol concentration is not more than 0.3 percent on a dry weight basis.
-
-#### 9 FAM 302.4-2(B)(3) (U) Defining Conviction
-
-(CT:VISA-2010; 06-11-2024)
-
-a. (U) In General: A finding of ineligibility under INA 212(a)(2)(A)(i)(II) may be based on a conviction of a violation of, or an attempt to or conspiracy to violate, any law or regulation of a State, the United States, or a foreign country relating to a controlled substance. It may also be based on a legally valid admission as defined in 9 FAM 302.3-2(B)(4), also see 9 FAM 302.4-2(B)(4) below.
-
-b. (U) Determining Existence of Conviction and Evidence:
-
-(1) (U) General Definition: For a definition of the term conviction for purposes of INA 212(a)(2)(A)(i)(II) see 9 FAM 302.3-2(B)(3).
-
-(2) (U) Juvenile Delinquency: The Federal provisions relating to juvenile delinquency discussed in 9 FAM 302.3-2(B)(8) also apply to convictions for simple possession of controlled substances.
-
-(3) (U) Federal First Offense Judicial Actions and State Equivalents:
-
-(a) (U) The Comprehensive Crime Control Act of 1984, effective October 12, 1984, repealed the Federal First Offender provisions cited as 21 U.S.C. 844(b)(1). Before the repeal it had been held that judicial treatment under this section did not result in a “conviction” for immigration purposes. See Matter of Seda, 17 I. & N. Dec. 550 (BIA 1988); Matter of Werk, 6 I. & N. Dec. 234 (BIA 1977). In cases involving simple possession of a controlled substance, 21 U.S.C. 844(b)(1) permitted the court to withhold a “judgment of guilt” following a “finding of guilt” (thus drawing a distinction between “a judgment” and a “finding of guilt” by a guilty plea or trial). Therefore, a withholding of a judgment of guilt by a court under the Federal First Offender provisions did not meet the standard required for establishing that an offender had been "convicted".
-
-(b) (U) For cases prosecuted in 1984 or earlier, if prosecuted under 21 U.S.C. 844(b)(1) before its repeal of the Federal First Offender Provisions, they would retain the favorable treatment of this procedure and, likewise, retain the benefit for visa purposes.
-
-(c) (U) Applying State Equivalents to 21 U.S.C. 844(b)(1):
-
-(i) (U) In general, a state expungement or other relief for controlled substance convictions will not be effective for immigration purposes. An applicant "convicted" under a state statute for a drug-related offense, however, may not be subject to INA 212(a)(2)(A)(i)(II) if it can be established that they would have been eligible for Federal First Offender treatment had the prosecution occurred under Federal law.
-
-(ii) (U) Relief can be extended to applicants prosecuted under state law who meet the following criteria:
-
-· (U) The applicant is a first offender, i.e., they have not previously been convicted of violating any federal or state law relating to controlled substances;
-
-· (U) The applicant has pled to or been found guilty of the offense of simple possession of a controlled substance;
-
-· (U) The applicant has not previously been accorded first offender treatment under any law; and
-
-· (U) The court has entered an order pursuant to a state rehabilitative statute under which the applicant's criminal proceedings have been deferred pending successful completion of probation or the proceedings have been or will be dismissed after probation.
-
-(d) Unavailable
-
-(e) Unavailable
-
-(4) (U) Judicial Recommendation Against Deportation (JARD): See 9 FAM 302.3-2(B)(3).
-
-(5) (U) Action After Conviction:
-
-(a) (U) Expungements: In general, expungements (domestic or foreign expungements) of convictions for purposes of INA 212(a)(2)(A)(i)(II) do not remove the existence of a conviction with respect to a finding of ineligibility under that section. The one exception to this generalization is noted below:
-
-(i) (U) Before the passage of 101(a)(48) a full expungement of a conviction under U.S. law had been held to be equivalent in effect to a pardon granted under INA 237(a)(2)(A)(v) and served to eliminate the effect of the conviction for most immigration purposes. Considering the passage of 101(a)(48), the Board of Immigration Appeals in Matter of Roldan, 22 I & N. Dec. 512 (BIA 1999), determined that judicial expungements based on rehabilitative or ameliorative statutes (laws that allowed for expungement of a sentence by a court based on a showing that the defendant had been rehabilitated or was otherwise worthy of relief) would no longer be recognized as effective for eliminating the conviction for immigration purposes.
-
-(ii) (U) The Ninth Circuit Court of Appeals, however, disagreed with this holding, and in a series of cases determined that state judicial expungements are effective for eliminating the conviction if the applicant would have been eligible for relief under the Federal First Offender Act or similar statute (see 9 FAM 302.4-2(B)(3) paragraph b(3) above). Because of the complexity of this issue, cases that involve claims for state judicial expungement relief must be submitted as an AO to L/CA.
-
-(b) (U) Pardons: No pardon of any kind, executive or legislative, foreign or domestic, has any effect with respect to ineligibility under INA 212(a)(2)(A)(i)(II).
-
-(c) (U) Suspending Sentence, Probation, or Commutation: A conviction exists under INA 212(a)(2)(A)(i)(II) even if the sentence has been suspended, reduced, mitigated, or commuted, or the applicant has been granted probation or parole or has otherwise been relieved in whole or in part of the penalty imposed. Post-conviction modifications to a person's criminal record, unless they are based on an underlying defect in the original legal proceedings, do not affect the definition of "conviction" under the INA.
-
-(d) (U) Appeals: A visa applicant has been “convicted” of a criminal offense when the conviction is entered by a judge. It does not matter whether the applicant has filed a direct appeal of the conviction to a higher court, nor whether the appeal period has expired, you must refuse the visa. A conviction no longer exists, however, if the judgment of conviction has been overturned on appeal to a higher court. If an applicant presents evidence that the conviction was overturned on appeal, review the document to ensure that all convictions that would result in ineligibility have been overturned. If you are uncertain whether all relevant charges were overturned on appeal, submit the case to your advisor in L/CA for an AO. A prior visa refusal based on a conviction does not require denial of a later visa application, if the applicant establishes that the conviction has been overturned on appeal. However, if the first finding of inadmissibility was entered by DHS, you should refer to the guidance found at 9 FAM 303.3-5(E).
-
-(e) (U) Vacating Conviction: Various jurisdictions use different terms and procedures for the act of vacating (i.e., annulling or repealing) their own prior judgments. These are not appellate actions but actions of the original court. In determining whether a vacated conviction is still effective for immigration purposes, you should follow the guidance set forth in 9 FAM 302.3-2(B)(3) paragraph k ("Vacating a Conviction"). However, a determination of ineligibility under INA 212(a)(2)(C) might still be appropriate even if an applicant's drug convictions does not make an applicant ineligible under INA 212(a)(2)(A)(i)(II).
-
-c. (U) Intent Relating to Ineligibility Resulting from Conviction:
-
-(1) (U) Before its amendment under the DEECA of 1986, the former 212(a)(23) provided for a finding of ineligibility resulting from a conviction for the “illicit” possession of certain substances; the term “illicit” was then interpreted to mean “guilty knowledge”. Thus before 1986, for an applicant to be found ineligible as the result of a conviction for the “possession” of drugs, the statute under which the applicant was convicted had to have contained a requirement that the applicant knew the drugs were in their possession.
-
-(2) (U) The current version of INA 212(a)(2)(A)(i)(II) contains no word equivalent to “illicit”. Therefore, a conviction for possession or any other activity “relating to” a controlled substance will render an applicant ineligible regardless of whether the statute under which the applicant was convicted contains an element of guilty knowledge as a requirement for conviction and regardless of whether it is alleged that the applicant did not knowingly participate in the activity.
-
-#### 9 FAM 302.4-2(B)(4) (U) Admissions
-
-(CT:VISA-1444; 12-29-2021)
-
-(U) An applicant may be found ineligible if they admit to committing the essential elements of a drug violation in lieu of a conviction under INA 212(a)(2)(A)(i)(II) (see 9 FAM 302.3-2(B)(4) for the standards that must be followed in obtaining a legally valid admission in lieu of conviction).
-
-#### 9 FAM 302.4-2(B)(5) (U) Juvenile Drug Convictions
-
-(CT:VISA-2010; 06-11-2024)
-
-a. (U) Applicants Under Age 18: An applicant who is convicted of or who admits to having committed or who admits committing acts which constitute the essential elements of a minor drug offense(s) relating to simple possession or use of controlled substances, i.e., offenses other than those involving trafficking, importing/exporting, or manufacturing (18 U.S.C. 802(15)), shall not be considered ineligible for any visa under INA 212(a)(2)(A)(ii) based solely upon any such conviction or admission if the acts which are the subject of the conviction or admission occurred while the applicant was under the age of eighteen. Specifically excluded from such treatment, however, are convictions or admissions relating to drug trafficking, importing/exporting, and manufacturing. It is worth noting that this does not apply to findings of ineligibility under INA 212(a)(2)(C)(i).
-
-b. (U) Minors Involved in Trafficking, Importing/Exporting or Manufacturing of Controlled Substances: If you have reason to believe that, despite having been convicted of or having admitted to only a minor drug offense, the applicant was directly involved in or aided or abetted trafficking, importing/exporting, or manufacturing of a controlled substance, you may still find the applicant ineligible under INA 212(a)(2)(C). Likewise, after medical examination, the applicant could be found ineligible under INA 212(a)(1) for substance abuse. See 9 FAM 302.2-2(B). Address all relevant grounds of ineligibility that may apply to any visa application.
-
-#### 9 FAM 302.4-2(B)(6) Unavailable
-
-(CT:VISA-2010; 06-11-2024)
-
-a. Unavailable
-
-b. Unavailable
-
-#### 9 FAM 302.4-2(C) (U) Advisory Opinion
-
-(CT:VISA-2010; 06-11-2024)
-
-(U) If an AO is required or needed and the case involves a criminal conviction, ensure that you gather all the necessary information, consistent with the guidance in 9 FAM 302.3-2(C), before submitting an AO request.
-
-#### 9 FAM 302.4-2(D) (U) Waiver
-
-#### 9 FAM 302.4-2(D)(1) (U) Waivers for Immigrants
-
-(CT:VISA-2010; 06-11-2024)
-
-a. (U) Principal Applicant and Simple Possession of Marijuana: An IV applicant who is ineligible under INA 212(a)(2)(A)(i)(II) due to a single offense of simple possession of 30 grams or less of marijuana is eligible to apply for a waiver of ineligibility under INA 212(h) if it is established to the satisfaction of the Attorney General that:
-
-(1) (U) The activities for which the applicant is ineligible occurred more than 15 years before the date of the applicant’s application for visa;
-
-(2) (U) The applicant’s admission to the United States would not be contrary to the national welfare, safety, or security; and
-
-(3) (U) The applicant has been rehabilitated.
-
-b. (U) Certain Relatives of U.S. Citizens or LPRs: An IV applicant who is the spouse, parent, son, or daughter of a U.S. citizen or an LPR may apply for a waiver under INA 212(h) if:
-
-(1) (U) The principal applicant was found ineligible under INA 212(a)(2)(A)(i)(II) as it relates to a single offense of simple possession of 30 grams or less of marijuana;
-
-(2) (U) It is established to the Attorney General’s satisfaction that the exclusion of the applicant would result in extreme hardship to the U.S. citizen or lawfully resident spouse, parent, son, or daughter; and
-
-(3) (U) The Attorney General has consented to the applicant’s applying or reapplying for a visa to the United States.
-
-c. (U) Evidence of Eligibility to Apply for a Waiver: When the court records or statutes leave doubt concerning an applicant’s eligibility for a waiver, obtain the complete records and copies of all portions of the statute relevant to the conviction, as well as any available commentary by authorities or prior judicial holdings, and scan them into the case.
-
-d. (U) Procedures: See 9 FAM 302.3-2(D)(1) paragraph d.
-
-#### 9 FAM 302.4-2(D)(2) (U) Waivers for Nonimmigrants
-
-(CT:VISA-1582; 07-14-2022)
-
-(U) An INA 212(d)(3)(A) waiver is available for NIV applicants found ineligible under INA 212(a)(2)(A)(i)(II). You should consider the following factors, among others, when deciding whether to recommend a waiver:
-
-(1) (U) The recency and seriousness of the activity or condition causing the applicant's ineligibility;
-
-(2) (U) The reasons for the proposed travel to the United States;
-
-(3) (U) The positive or negative effect, if any, of the planned travel on U.S. public interests.
-
-#### 9 FAM 302.4-2(E) Unavailable
-
-#### 9 FAM 302.4-2(E)(1) Unavailable
-
-(CT:VISA-2010; 06-11-2024)
-
-Unavailable
-
-#### 9 FAM 302.4-2(E)(2) Unavailable
-
-(CT:VISA-206; 09-30-2016)
-
-Unavailable
-
-#### 9 FAM 302.4-3 (U) Controlled Substance Trafficking - INA 212(a)(2)(C)
-
-#### 9 FAM 302.4-3(A) (U) Grounds
-
-(CT:VISA-1582; 07-14-2022)
-
-(U) INA 212(a)(2)(C) renders ineligible:
-
-(1) (U) Any applicant who you or DHS knows or has reason to believe is or has been an illicit trafficker in any controlled substance or in any listed chemicals as defined in section 102 of the Controlled Substances Act (21 U.S.C. 802), or is or has been a knowing aider, abettor, assister, conspirator, or colluder with others, in the illicit trafficking in any controlled or listed substance or chemicals or endeavored to do so. Such a person is ineligible under INA 212(a)(2)(C)(i); or
-
-(2) (U) Any applicant who you have reason to believe is the spouse, son, or daughter of an applicant ineligible under clause (i), and has, within the previous 5 years, obtained any financial or other benefit from the illicit activity of that applicant, and knew or reasonably should have known that the financial or other benefit was the product of such illicit activity. Such a person is ineligible under INA 212(a)(2)(C)(ii).
-
-#### 9 FAM 302.4-3(B) (U) Application
-
-#### 9 FAM 302.4-3(B)(1) (U) Examples of Trafficking
-
-(CT:VISA-2010; 06-11-2024)
-
-a. (U) The first clause of INA 212(a)(2)(C) applies in a broad range of cases, including a single purchase of drugs with the intent to resell them, but without the resale having occurred. It has also been held that an applicant is a trafficker even though the applicant receives no personal gain or profit from the transaction if the applicant acts knowingly and consciously as a conduit between supplier and customer. The Attorney General has held that a “single act of conscious participation as an 'illicit trafficker' is within the meaning of INA 212(a)(2)(C).
-
-b. (U) Unlike INA 212(a)(2)(D), the language in the first clause of INA 212(a)(2)(C) does not mention of “engaging” in any proscribed activities. Therefore, the term “illicit trafficker” does not require that one has been “engaged” continuously in illicit trafficking. Rather, it denotes a person whose involvement with narcotic drugs includes trafficking, whether primary or incidental; past or present. The standard of proof for INA 212(a)(2)(C) is “reason to believe”. The "reason to believe" standard is substantially lower than what would be required for a conviction in a court of law. For example, you may find that there is sufficient reason to believe that an applicant is a narcotics trafficker even though criminal charges have been dismissed, or even if an applicant has never been arrested. See 9 FAM 302.4-3(B)(3) below.
-
-c. (U) If an applicant has been convicted of a narcotics-related crime, it is possible that they may be ineligible under three or more separate ineligibilities: INA 212(a)(2)(A)(i)(I), INA 212(a)(2)(A)(i)(II), and/or INA 212(a)(2)(C)(i). All related INA 212(a) ineligibilities should be assessed and entered separately, if applicable. You may refer the applicant to the panel physician if an INA 212(a)(1)(A) ineligibility is suspected.
-
-#### 9 FAM 302.4-3(B)(2) (U) Assistor, Abettor, Conspirator or Colluder
-
-(CT:VISA-2010; 06-11-2024)
-
-a. (U) In General: Applicants who are or have been involved in activities supporting the trafficking in controlled substances are also ineligible. These activities include, but are not limited to:
-
-(1) (U) Knowingly laundering money for traffickers either directly or by claiming ownership or direction of, or operating for traffickers a front business financed at least in part by drug proceeds;
-
-(2) (U) Knowingly facilitating trafficking by providing airstrips for the movement of drugs or secure premises for drug transactions; or
-
-(3) (U) Knowingly accepting the proceeds of trafficking in return for direct assistance in trafficking activities, especially acceptance of such proceeds by public officials such as police, customs inspectors, immigration officials or judges.
-
-b. (U) Foreign Policy Implication or Public Interest Cases: Other than cases with significant foreign policy implication or significant public interest, findings of ineligibility in the cases listed above do not require an AO from the Department before refusing the visa under that ground of ineligibility. However, in those cases where a foreign policy implication or public interest, submit a request for an AO to L/CA. For information on submitting an AO see 9 FAM 302.4-3(C) below.
-
-#### 9 FAM 302.4-3(B)(3) (U) “Reason to Believe”
-
-(CT:VISA-2010; 06-11-2024)
-
-a. (U) Under INA 212(a)(2)(C), if you have “reason to believe” that the applicant is or has been engaged in trafficking or has assisted another in trafficking as described in 9 FAM 302.4-3(B)(2) above, the standard of proof is met and you should make a finding of ineligibility.
-
-b. (U) “Reason to believe” might be established by a conviction, an admission, a long record of arrests with an unexplained failure to prosecute by the local government, or several reliable and corroborative reports. The essence of the standard is that you must have more than a mere suspicion; there must exist a probability, supported by evidence, that the applicant is or has been engaged in trafficking. You are required to assess independently any evidence relating to a finding of ineligibility.
-
-c. Unavailable
-
-#### 9 FAM 302.4-3(B)(4) (U) Spouse, Son, or Daughter Benefiting from Trafficking
-
-(CT:VISA-2010; 06-11-2024)
-
-a. (U) INA 212(a)(2)(C)(ii) states that the spouse, son, or daughter of a person who is ineligible under INA 212(a)(2)(C)(i) is also ineligible if they, within the past five years, obtained any financial or other benefit due to their spouse's (or parent's) narcotics trafficking and knew or reasonably should have known that the benefit was obtained due to illicit activity.
-
-b. (U) Ineligibility under INA 212(a)(2)(C)(ii) does not require that the primary applicant must have applied for a visa or have been formally refused under INA 212(a)(2)(C)(i). It requires an assessment that if the applicant spouse or parent were to apply for a visa, they would be found ineligible under INA 212(a)(2)(C)(i).
-
-c. (U) A son or daughter remains the son or daughter of an applicant found ineligible under INA 212(a)(2)(C)(ii) even after the death of the ineligible applicant parent and even after the son or daughter turns 21. However, as described above, the financial or other benefit must have been obtained with the last five years.
-
-d. (U) INA 212(a)(2)(C)(ii) only applies to spouses who are currently married to applicants found ineligible under INA 212(a)(2)(C)(i). It does not include those whose marriage has ended due to divorce or the death of the ineligible applicant. If you determine that a divorce has been obtained to avoid ineligibility under INA 212(a)(2)(C), and the divorce is less than five years old, submit a request for an AO to your L/CA liaison.
-
-#### 9 FAM 302.4-3(C) (U) Advisory Opinion
-
-(CT:VISA-2010; 06-11-2024)
-
-a. (U) Required: When a case has foreign policy concerns or has a potential public interest, it must be submitted for an AO. See 9 FAM 302.4-3(B)(2) paragraph b above for more information.
-
-b. Unavailable
-
-c. Unavailable
-
-d. Unavailable
-
-e. Unavailable
-
-#### 9 FAM 302.4-3(D) (U) Waiver
-
-#### 9 FAM 302.4-3(D)(1) (U) Waivers for Immigrants
-
-(CT:VISA-1582; 07-14-2022)
-
-(U) There is no IV waiver under INA 212(h), or any other ground in the INA, for persons ineligible under 212(a)(2)(C).
-
-#### 9 FAM 302.4-3(D)(2) (U) Waivers for Nonimmigrants
-
-(CT:VISA-1795; 07-12-2023)
-
-(U) An INA 212(d)(3)(A) waiver is available for NIV applicants found ineligible under INA 212(a)(2)(C) if you or the Secretary of State chooses to recommend one. You should consider the following factors, among others, when deciding whether to recommend a waiver:
-
-(1) (U) The recency and seriousness of the activity or condition causing the applicant's ineligibility;
-
-(2) (U) The reasons for the proposed travel to the United States;
-
-(3) (U) The positive or negative effect, if any, of the planned travel on U.S. public interests.
-
-#### 9 FAM 302.4-3(E) Unavailable
-
-#### 9 FAM 302.4-3(E)(1) Unavailable
-
-(CT:VISA-884; 07-02-2019)
-
-a. Unavailable b. Unavailable
-
-#### 9 FAM 302.4-3(E)(2) Unavailable
-
-(CT:VISA-884; 07-02-2019)
-
-a. Unavailable b. Unavailable
-
----
-
-## 302.5 UNAVAILABLE [REDACTED]
+## 302.5 INELIGIBILITY BASED ON NATIONAL SECURITY GROUNDS - INA 212(A)(3)(A) AND INA 212(A)(3)(D) [REDACTED]
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM030205.html*
 
 #### 9 FAM 302.5
 
-UNAVAILABLE
+Ineligibility based on National Security Grounds - INA 212(a)(3)(A) and INA 212(a)(3)(D)
 
-(CT:VISA-2159; 06-10-2025) (Office of Origin: CA/VO)
+[REDACTED]
+
+(CT:VISA-2197; 08-04-2026) (Office of Origin: CA/VO)
 
 #### 9 FAM 302.5-1 (U) Statutory and regulatory Authority
 
@@ -4101,7 +1471,7 @@ UNAVAILABLE
 
 (U) Immigration Act of 1990, Public Law 101-649.
 
-#### 9 FAM 302.5-2 UNAVAILABLE
+#### 9 FAM 302.5-2 Unavailable.
 
 (CT:VISA-2159; 06-10-2025)
 
@@ -4111,23 +1481,23 @@ UNAVAILABLE
 
 (U) INA 212(a)(3)(A)(i)(I) of the Immigration and Nationality Act (INA) renders ineligible any applicant who the consular or immigration officer knows or has reason to believe seeks to enter the United States to engage solely, principally, or incidentally in any activity which violates any United States law relating to espionage or sabotage.
 
-#### 9 FAM 302.5-2(B) UNAVAILABLE
+#### 9 FAM 302.5-2(B) UNAVAILABLE.
 
-(CT:VISA-2012; 06-13-2024)
+(CT:VISA-2159; 06-10-2025)
 
-#### 9 FAM 302.5-2(C) UNAVAILABLE
+#### 9 FAM 302.5-2(C) UNAVAILABLE.
 
-#### 9 FAM 302.5-2(C)(1) UNAVAILABLE
+#### 9 FAM 302.5-2(C)(1) UNAVAILABLE.
 
 (CT:VISA-1282; 05-14-2021)
 
-#### 9 FAM 302.5-2(C)(2) UNAVAILABLE
+#### 9 FAM 302.5-2(C)(2) UNAVAILABLE.
 
-(CT:VISA-xxxx; xx-xx-2025)
+(CT:VISA-2159; 06-10-2025)
 
-#### 9 FAM 302.5-2(C)(3) UNAVAILABLE
+#### 9 FAM 302.5-2(C)(3) UNAVAILABLE.
 
-(CT:VISA-798; 05-16-2019)
+(CT:VISA-2159; 06-10-2025)
 
 #### 9 FAM 302.5-2(D) (U) Waiver
 
@@ -4143,19 +1513,19 @@ UNAVAILABLE
 
 (U) No waiver is available for nonimmigrants found ineligible under INA 212(a)(3)(A)(i)(I) but the ineligibility applies only to current circumstances. Thus, in some cases, the ineligibility may be overcome.
 
-#### 9 FAM 302.5-2(E) UNAVAILABLE
+#### 9 FAM 302.5-2(E) UNAVAILABLE.
 
-#### 9 FAM 302.5-2(E)(1) UNAVAILABLE
-
-(CT:VISA-539; 03-26-2018)
-
-#### 9 FAM 302.5-2(E)(2) UNAVAILABLE
+#### 9 FAM 302.5-2(E)(1) UNAVAILABLE.
 
 (CT:VISA-539; 03-26-2018)
 
-#### 9 FAM 302.5-3 UNAVAILABLE
+#### 9 FAM 302.5-2(E)(2) UNAVAILABLE.
 
-(CT:VISA-xxxx; xx-xx-2025)
+(CT:VISA-539; 03-26-2018)
+
+#### 9 FAM 302.5-3 UNAVAILABLE.
+
+(CT:VISA-2159; 06-10-2025)
 
 #### 9 FAM 302.5-3(A) (U) Grounds
 
@@ -4163,9 +1533,11 @@ UNAVAILABLE
 
 (U) INA 212(a)(3)(A)(i)(II) renders ineligible any applicant who you know or have reason to believe seeks to enter the United States to engage solely, principally, or incidentally in any activity which violates or evades any law prohibiting the export from the United States of goods, technology, or sensitive information.
 
-#### 9 FAM 302.5-3(B) UNAVAILABLE
+#### 9 FAM 302.5-3(B) UNAVAILABLE.
 
-#### 9 FAM 302.5-3(B)(1) UNAVAILABLE
+(CT:VISA-2159; 06-10-2025)
+
+#### 9 FAM 302.5-3(B)(1) UNAVAILABLE.
 
 (CT:VISA-2159; 06-10-2025)
 
@@ -4175,11 +1547,19 @@ UNAVAILABLE
 
 (2) UNAVAILABLE.
 
-#### 9 FAM 302.5-3(B)(2) UNAVAILABLE
+#### 9 FAM 302.5-3(B)(2) UNAVAILABLE.
 
-(CT:VISA-2049; 08-15-2024)
+(CT:VISA-2197; 08-04-2026)
 
-#### 9 FAM 302.5-3(C) UNAVAILABLE
+#### 9 FAM 302.5-3(C) UNAVAILABLE.
+
+#### 9 FAM 302.5-3(C)(1) UNAVAILABLE.
+
+(CT:VISA-1282; 05-14-2021)
+
+#### 9 FAM 302.5-3(C)(2) UNAVAILABLE.
+
+(CT:VISA-2012; 06-13-2024)
 
 #### 9 FAM 302.5-3(D) (U) Waivers
 
@@ -4195,13 +1575,13 @@ UNAVAILABLE
 
 (U) No waiver is available for nonimmigrants found ineligible under INA 212(a)(3)(A)(i)(II). However, the ineligibility applies only to current circumstances and may be overcome.
 
-#### 9 FAM 302.5-3(E) UNAVAILABLE
+#### 9 FAM 302.5-3(E) UNAVAILABLE.
 
-#### 9 FAM 302.5-3(E)(1) UNAVAILABLE
+#### 9 FAM 302.5-3(E)(1) UNAVAILABLE.
 
 (CT:VISA-539; 03-26-2018)
 
-#### 9 FAM 302.5-3(E)(2) UNAVAILABLE
+#### 9 FAM 302.5-3(E)(2) UNAVAILABLE.
 
 (CT:VISA-539; 03-26-2018)
 
@@ -4209,19 +1589,21 @@ UNAVAILABLE
 
 #### 9 FAM 302.5-4(A) (U) Grounds
 
-(CT:VISA-2128; 02-20-2025)
+(CT:VISA-2197; 08-04-2026)
 
-(U) INA 212(a)(3)(A)(ii) makes a visa applicant ineligible if you know or have reason to believe that the applicant is traveling to the United States solely, principally, or incidentally to engage in "any other unlawful activity." Common situations may include travel to a state where the applicant’s marriage to a first cousin or a minor violates that state’s criminal law (see 9 FAM 302.5-4(B)(3)), or travel to engage in business activities related to the marijuana industry that violate federal criminal law (see 9 FAM 302.5-4(B)(4)). An applicant also may be found ineligible under this section if they are an active member of an identified criminal organization described in 9 FAM 302.5-4(B)(2).
+(U) INA 212(a)(3)(A)(ii) ("3A2") makes a visa applicant ineligible if you know or have reason to believe that the applicant is traveling to the United States solely, principally, or incidentally to engage in "any other unlawful activity." Common situations may include travel to a state where the applicant’s marriage to a first cousin or a minor violates that state’s criminal law (see 9 FAM 302.5-4(B)(3)), or travel to engage in business activities related to the marijuana industry that violate federal criminal law (see 9 FAM 302.5-4(B)(4)). An applicant also may be found ineligible under this section based on his or her active membership in an identified criminal organization described in 9 FAM 302.5-4(B)(2). An applicant who is a member of a criminal organization not described in 9 FAM 302.5-4(B)(2) still may be found inadmissible under this section if you have reason to believe that he or she seeks to engage in unlawful activity in the United States for that organization or otherwise. See 9 FAM 302.5-4(B)(2)(k).
 
-#### 9 FAM 302.5-4(B) UNAVAILABLE
+#### 9 FAM 302.5-4 (U) Application
 
-#### 9 FAM 302.5-4(B)(1) UNAVAILABLE
+(CT:VISA-2197; 08-04-2026)
 
-(CT:VISA-1583; 07-15-2022)
+#### 9 FAM 302.5-4(B)(1) UNAVAILABLE.
 
-#### 9 FAM 302.5-4(B)(2) UNAVAILABLE
+(CT:VISA-2197; 08-04-2026)
 
-(CT:VISA-2159; 06-10-2025)
+#### 9 FAM 302.5-4(B)(2) UNAVAILABLE.
+
+(CT:VISA-2197; 08-04-2026)
 
 a. (U) An INA 212(a)(3)(A)(ii) visa ineligibility may arise if you find facts supporting a reason to believe that the applicant is an active member of one of the following criminal organizations:
 
@@ -4241,25 +1623,27 @@ a. (U) An INA 212(a)(3)(A)(ii) visa ineligibility may arise if you find facts su
 
 (8) (U) Tren de Aragua;
 
-(9) (U) Comando Vermelho (CV); and
+(9) (U) Comando Vermelho (CV);
 
-(10) (U) Cártel de Sinaloa (Sinaloa).
+(10) (U) Cártel de Sinaloa (Sinaloa); and
+
+(11) (U) Jamaican Clansman Gang (CMG).
 
 b. (U) If you find there is reason to believe an applicant is an active member of one of these criminal organizations, you must deny the visa application under INA 221(g) and submit a request for an AO through the IVO or NIV system as appropriate to L/CA, except in the limited cases described below in 9 FAM 302.5-4(C). See also paragraph (f) through (i) below regarding determining membership.
 
-c. (U) Background on Criminal Organizations and 3A2 Ineligibility: As written, INA 212(a)(3)(A)(ii) is applicable to an individual entry, although the basis for applying INA 212(a)(3)(A)(ii) to active members of criminal organizations makes it a de facto permanent ground of ineligibility, unless the applicant demonstrates, to your satisfaction and with clear and compelling evidence, that they are no longer an active member of the organization. Organized crime membership became a ground of ineligibility in 1965, when then Attorney General Katzenbach concurred with a recommendation by Secretary of State Rusk that an applicant's membership in the Mafia was a sufficient basis on which to find the applicant ineligible under then INA 212(a)(27). In 1992, the Department obtained concurrence from the INS to treat Triad membership as a ground of ineligibility pursuant to INA 212(a)(3)(A)(ii). In 1995, this was extended with INS concurrence to organized crime groups operating in the former Union of Soviet Socialist Republics. By agreement with DHS in 2005, the ineligibility was extended to active members of organized Salvadoran street gangs in North America, including, but not limited to, the Mara Salvatrucha 13 (MS-13) and 18th Street gangs. By agreement with DHS in 2011, the ineligibility was extended to active members of the organized crime group known as the Yakuza, and the organized biker gangs Hells Angels, Outlaws, Bandidos, and Mongols. In 2019, the Department and DHS agreed to extend the ineligibility to active members of the transnational criminal organization known as Primeiro Comando da Capital (First Capital Command). In 2025, the ineligibility was extended to active members of the transnational criminal organizations Tren de Aragua (TdA), Comando Vermelho (CV), and Cártel de Sinaloa (Sinaloa).
+c. (U) Background on Criminal Organizations and 3A2 Ineligibility: As written, INA 212(a)(3)(A)(ii) is applicable to an individual entry, although the basis for applying INA 212(a)(3)(A)(ii) to active members of criminal organizations makes it a de facto permanent ground of ineligibility, unless the applicant demonstrates, to your satisfaction and with clear and compelling evidence, that he or she is are no longer an active member of the organization. Organized crime membership became a ground of ineligibility in 1965, when then Attorney General Katzenbach concurred with a recommendation by Secretary of State Rusk that an applicant's membership in the Mafia was a sufficient basis on which to find the applicant ineligible under then INA 212(a)(27). In 1992, the Department obtained concurrence from the INS to treat Triad membership as a ground of ineligibility pursuant to INA 212(a)(3)(A)(ii). In 1995, this was extended with INS concurrence to organized crime groups operating in the former Union of Soviet Socialist Republics. By agreement with DHS in 2005, the ineligibility was extended to active members of organized Salvadoran street gangs in North America, including, but not limited to, the Mara Salvatrucha 13 (MS-13) and 18th Street gangs. By agreement with DHS in 2011, the ineligibility was extended to active members of the organized crime group known as the Yakuza, and the organized biker gangs Hells Angels, Outlaws, Bandidos, and Mongols. In 2019, the Department and DHS agreed to extend the ineligibility to active members of the transnational criminal organization known as Primeiro Comando da Capital (First Capital Command). In 2025, the ineligibility was extended to active members of the transnational criminal organizations Tren de Aragua (TdA), Comando Vermelho (CV), and Cártel de Sinaloa (Sinaloa). In 2026, the ineligibility was extended to active members of the transnational criminal organization Jamaican Clansman Gang (CMG).
 
-d. (U) The basis for these determinations was that these groups operate as permanent organized criminal societies. Active membership in these groups indicates continuous involvement in criminal activities and, therefore, could reasonably support a conclusion that any travel by such an applicant to the United States likely will involve criminal activity, whether as a principal or incidental purpose for such travel. Therefore, while the ineligibility, as a matter of law, is related to the applicant’s intent for each specific trip, there is a reasonable basis for treating this as a blanket ineligibility applicable to every application for entry to the United States.
+d. (U) The basis for these determinations was that criminal groups having certain organizational and membership characteristics operate as permanent organized criminal societies. Active membership in any of these groups indicates continuous involvement in criminal activities and, therefore, could reasonably support a conclusion that any travel by such an applicant to the United States likely will involve criminal activity, whether as a principal or incidental purpose for such travel. Therefore, while the ineligibility, as a matter of law, is related to the applicant’s intent for each specific trip, there is a reasonable basis for treating this as a blanket ineligibility applicable to every application for entry to the United States.
 
 e. (U) 3A2 Does Not Apply If There Is No Reason to Believe the Applicant Will Engage in Unlawful Activity on Trip:
 
 (1) (U) There are some rare occasions where a finding that an applicant is a member of an identified criminal organization will not result in a finding of 3A2 ineligibility for that applicant with respect to a specific application for a specific purpose of travel. For example, if the applicant is traveling as part of an official government delegation on official business to the United Nations, a visa could be issued if there is no reason to believe the applicant intends to engage, even incidentally, in violations of United States law during that one specific trip. Similarly, the 3A2 ineligibility may not apply if the applicant was coming to cooperate with U.S. authorities in a U.S. government investigation. In such cases, you may find that the applicant does not intend to commit criminal acts in the United States.
 
-(2) (U) Also, 3A2 should not be applied to an applicant previously found to be a member of an identified organized crime group if you determine, based on clear and compelling evidence, that the applicant has ceased to be associated in any way with any criminal organization (such as might be the case with applicants who have testified against, or otherwise cooperated with investigations of, other members of a criminal organization with which the applicant had been affiliated). In any such cases, you should make clear case notes setting forth your basis for finding that the applicant was a member of such a group and describing the clear and compelling evidence that they are no longer associated with the group or otherwise involved in ongoing criminal activities.
+(2) (U) Also, 3A2 should not be applied to an applicant previously found to be a member of an identified organized crime group if you determine, based on clear and compelling evidence, that the applicant has ceased to be associated in any way with any criminal organization (such as might be the case with applicants who have testified against, or otherwise cooperated with investigations of, other members of a criminal organization with which the applicant had been affiliated). In any such cases, you should make clear case notes setting forth your basis for finding that the applicant was a member of such a group and describing the clear and compelling evidence that he or she is no longer associated with the group or otherwise involved in ongoing criminal activities.
 
 f. (U) You must request an AO via NIV or IVO if you intend to issue a visa to an active or former member of an identified criminal organization under paragraph (d) above.
 
-g. (U) Determining Membership in an Identified Criminal Organization: Ineligibility determinations must be made on a case-by-case basis, based on the totality of the circumstances. You are required to make clear findings in the case notes, setting forth in detail all the facts supporting a reason to believe that the applicant is a member of a criminal organization described in 9 FAM 302.5-4(B)(2) paragraph a, and you must identify the organization of which they are a member.
+g. (U) Determining Membership in an Identified Criminal Organization: Ineligibility determinations must be made on a case-by-case basis, based on the totality of the circumstances. You are required to make clear findings in the case notes, setting forth in detail all the facts supporting a reason to believe that the applicant is a member of a criminal organization described in 9 FAM 302.5-4(B)(2) paragraph a, and you must identify the organization of which he or she is a member.
 
 h. UNAVAILABLE.
 
@@ -4283,21 +1667,25 @@ i. (U) Factors for Consideration: In evaluating the totality of the circumstance
 
 (9) (U) Information regarding the applicant’s criminal record, especially when that information indicates participation in crimes commonly committed by the organization’s members, or arrests occurring with other members of the organization; and
 
-(10) (U) The applicant’s demeanor and credibility in answering questions on matters relevant to possible associations with identified criminal organizations, including any efforts by the applicant to evade questioning on such matters, to conceal evidence of their criminal associations or activities, or to misrepresent relevant facts.
+(10) (U) The applicant’s demeanor and credibility in answering questions on matters relevant to possible associations with identified criminal organizations, including any efforts by the applicant to evade questioning on such matters, to conceal evidence of criminal associations or activities, or to misrepresent relevant facts.
 
-j. UNAVAILABLE
+j. UNAVAILABLE.
+
+k. UNAVAILABLE.
+
+l. UNAVAILABLE.
 
 #### 9 FAM 302.5-4(B)(3) (U) Applicants Whose Marriage Violates State Law
 
 (CT:VISA-2012; 06-13-2024)
 
-(U) An applicant may be ineligible under INA 212(a)(3)(A)(ii) if they are accompanying (or following-to-join) a spouse to a state where the marriage violates state criminal law. For example, while state laws vary widely, sexual activity between an adult and a minor generally constitutes a criminal offense, and in some states marriage between the parties does not constitute a legal defense (i.e., there is no spousal exception in some states, while other states provide an exception for sexual activity between spouses). Similarly, marriages between certain family members may violate some states’ criminal incest laws. Additionally, if an applicant intends to marry another individual in the United States in a state where such marriage would be legal but will then reside in another state where such marriage may violate that state’s laws, the applicant may be ineligible under INA 212(a)(3)(A)(ii). If you find that an applicant’s marriage will violate the criminal law of the state(s) of intended residence or visit, an AO is not required to find the applicant ineligible 3A2. If you question whether a marriage violates a state law, you may submit an AO to L/CA informally via email or formally via NIV or IVO as appropriate. See 9 FAM 302.5-4(C) paragraph c below regarding AO exceptions.
+(U) An applicant may be ineligible under INA 212(a)(3)(A)(ii) if he or she is accompanying (or following-to-join) a spouse to a state where the marriage violates state criminal law. For example, while state laws vary widely, sexual activity between an adult and a minor generally constitutes a criminal offense, and in some states marriage between the parties does not constitute a legal defense (i.e., there is no spousal exception in some states, while other states provide an exception for sexual activity between spouses). Similarly, marriages between certain family members may violate some states’ criminal incest laws. Additionally, if an applicant intends to marry another individual in the United States in a state where such marriage would be legal but will then reside in another state where such marriage may violate that state’s laws, the applicant may be ineligible under INA 212(a)(3)(A)(ii). If you find that an applicant’s marriage will violate the criminal law of the state(s) of intended residence or visit, an AO is not required to find the applicant ineligible 3A2. If you question whether a marriage violates a state law, you may submit an AO to L/CA informally via email or formally via NIV or IVO as appropriate. See 9 FAM 302.5-4(C) paragraph c below regarding AO exceptions.
 
 #### 9 FAM 302.5-4(B)(4) (U) Applicants Who Seek to Participate in Activities Involving Marijuana That Are Prohibited under Federal Criminal Law
 
-(CT:VISA-1583; 07-15-2022)
+(CT:VISA-2197; 08-04-2026)
 
-(U) An applicant may be ineligible under INA 212(a)(3)(A)(ii) if they seek to participate in activities related to marijuana or the marijuana industry. Marijuana is a controlled substance under U.S. federal law, and it is unlawful to possess, manufacture, distribute, or possess with the intent to distribute a controlled substance. See 9 FAM 302.4-2(B)(2). Federal law also makes it a crime to conspire with others to engage in those acts, or to aid or abet those acts. Applicants who intend to come to the United States to participate in activities involving marijuana or the marijuana industry in violation of federal criminal law are ineligible pursuant to INA 212(a)(3)(A)(ii), regardless of whether those activities are legal or decriminalized under the law of the state where they will take place. If you find that an applicant intends to engage in such marijuana-related activities in the United States, an AO is not required to find the applicant ineligible 3A2. You should be aware that while marijuana is a controlled substance under federal law, hemp (a form of cannabis with a very low concentration of tetrahydrocannabinol (THC)) was removed from the federal list of controlled substances in 2018. The U.S. Department of Agriculture now regulates the production of hemp in the United States and allows the transfer of hemp-derived products across state lines, and it also places no restrictions on the sale, transport, or possession of hemp-derived products, so long as those items are produced in a manner consistent with the law. If you have any questions whether certain proposed activities violate U.S. federal law, you may submit an AO to L/CA informally via email or formally via NIV or IVO as appropriate. See 9 FAM 302.5-4(C) paragraph c below regarding AO exceptions.
+(U) An applicant may be ineligible under INA 212(a)(3)(A)(ii) if he or she seeks to participate in activities related to marijuana or the marijuana industry. Marijuana is a controlled substance under U.S. federal law, and it is unlawful to possess, manufacture, distribute, or possess with the intent to distribute a controlled substance. See 9 FAM 302.4-2(B)(2). Federal law also makes it a crime to conspire with others to engage in those acts, or to aid or abet those acts. Applicants who intend to come to the United States to participate in activities involving marijuana or the marijuana industry in violation of federal criminal law are ineligible pursuant to INA 212(a)(3)(A)(ii), regardless of whether those activities are legal or decriminalized under the law of the state where they will take place. If you find that an applicant intends to engage in such marijuana-related activities in the United States, an AO is not required to find the applicant ineligible 3A2. You should be aware that while marijuana is a controlled substance under federal law, hemp (a form of cannabis with a very low concentration of tetrahydrocannabinol (THC)) was removed from the federal list of controlled substances in 2018. The U.S. Department of Agriculture now regulates the production of hemp in the United States and allows the transfer of hemp-derived products across state lines, and it also places no restrictions on the sale, transport, or possession of hemp-derived products, so long as those items are produced in a manner consistent with the law. If you have any questions whether certain proposed activities violate U.S. federal law, you may submit an AO to L/CA informally via email or formally via NIV or IVO as appropriate. See 9 FAM 302.5-4(C) paragraph c below regarding AO exceptions.
 
 #### 9 FAM 302.5-4(B)(5) (U) Representatives of Taiwan
 
@@ -4317,13 +1705,13 @@ j. UNAVAILABLE
 
 (6) (U) Regional humanitarian disasters.
 
-#### 9 FAM 302.5-4(C) UNAVAILABLE
+#### 9 FAM 302.5-4(C) UNAVAILABLE.
 
-(CT:VISA-2159; 06-10-2025)
+(CT:VISA-2197; 08-04-2026)
 
 a. (U) For INA 212(a)(3)(A)(ii) cases involving applicants who are active members of an identified criminal organization, request an AO from L/CA through NIV or IVO, as appropriate unless the case meets one of the exceptions set forth in paragraph (d) below.
 
-b. UNAVAILABLE
+b. UNAVAILABLE.
 
 c. (U) An AO is not required for an INA 212(a)(3)(A)(ii) finding of ineligibility based on a marriage that violates a state’s criminal law (see 9 FAM 302.5-4(B)(3) above) or if you find the applicant will engage in criminal activities by participating in federally prohibited conduct relating to marijuana or the marijuana industry (see 9 FAM 302.5-4(B)(4) above).
 
@@ -4333,27 +1721,27 @@ d. UNAVAILABLE.
 
 #### 9 FAM 302.5-4(D)(1) (U) Waivers for Immigrants
 
-(CT:VISA-2012; 06-13-2024)
+(CT:VISA-2197; 08-04-2026)
 
-(U) No waiver is available for an immigrant found ineligible under INA 212(a)(3)(A)(ii). For an immigrant previously found ineligible under INA 212(a)(3)(A)(ii), determine if the applicant will engage, even incidentally, in other unlawful activity if permitted to enter the United States as an immigrant. For example, an applicant who intended to reside with their spouse in one state but was found ineligible for a visa because the marriage violated that state’s criminal law, may be able to establish to your satisfaction that they will reside in a different state where the marriage does not violate that state’s law. In this example, the applicant would no longer be ineligible under 3A2.
+(U) No waiver is available for an immigrant found ineligible under INA 212(a)(3)(A)(ii). For an immigrant previously found ineligible under INA 212(a)(3)(A)(ii), determine if the applicant will engage, even incidentally, in other unlawful activity if permitted to enter the United States as an immigrant. For example, an applicant who intended to reside with his or her spouse in one state but was found ineligible for a visa because the marriage violated that state’s criminal law, may be able to establish to your satisfaction that he or she will reside in a different state where the marriage does not violate that state’s law. In this example, the applicant would no longer be ineligible under 3A2.
 
 #### 9 FAM 302.5-4(D)(2) (U) Waivers for Nonimmigrants
 
-(CT:VISA-1499; 03-03-2022)
+(CT:VISA-2197; 08-04-2026)
 
-(U) No waiver is available for nonimmigrants found ineligible under INA 212(a)(3)(A)(ii). In rare cases, an applicant who was previously found ineligible under INA 212(a)(3)(A)(ii) may be found eligible if they demonstrate to your satisfaction or through clear and compelling evidence that they do not intend to engage, even incidentally, in criminal activity for this specific trip, or they are no longer associated with an identified criminal organization. See 9 FAM 302.5-4(B)(2) paragraph d and e above.
+(U) No waiver is available for nonimmigrants found ineligible under INA 212(a)(3)(A)(ii). In rare cases, an applicant who was previously found ineligible under INA 212(a)(3)(A)(ii) may be found eligible if he or she demonstrates to your satisfaction or through clear and compelling evidence that he or she does not intend to engage, even incidentally, in criminal activity for this specific trip, or he or she is no longer associated with an identified criminal organization. See 9 FAM 302.5-4(B)(2) paragraph d and e above.
 
-#### 9 FAM 302.5-4(E) UNAVAILABLE
+#### 9 FAM 302.5-4(E) UNAVAILABLE.
 
-#### 9 FAM 302.5-4(E)(1) UNAVAILABLE
+#### 9 FAM 302.5-4(E)(1) UNAVAILABLE.
 
 (CT:VISA-2012; 06-13-2024)
 
-#### 9 FAM 302.5-4(E)(2) UNAVAILABLE
+#### 9 FAM 302.5-4(E)(2) UNAVAILABLE.
 
-(CT:VISA-2124; 02-05-2025)
+(CT:VISA-2197; 08-04-2026)
 
-#### 9 FAM 302.5-5 UNAVAILABLE
+#### 9 FAM 302.5-5 UNAVAILABLE.
 
 (CT:VISA-2159; 06-10-2025)
 
@@ -4363,7 +1751,7 @@ d. UNAVAILABLE.
 
 (U) INA 212(a)(3)(A)(iii) renders ineligible any applicant who you know or have reason to believe seeks to enter the United States to engage solely, principally, or incidentally in any activity, a purpose of which is the opposition to, or the control or overthrow of, the Government of the United States by force, violence, or other unlawful means.
 
-#### 9 FAM 302.5-5(B) UNAVAILABLE
+#### 9 FAM 302.5-5(B) UNAVAILABLE.
 
 (CT:VISA-2159; 06-10-2025)
 
@@ -4371,15 +1759,15 @@ a. (U) INA 212(a)(3)(A)(iii) makes a visa applicant ineligible if the applicant 
 
 b. (U) The Department does not construe this section to cover the legitimate exercise of free speech, normal diplomatic activity, or activities related to a recognized judicial or legal process, but rather to include sedition, treason, terrorism, and overt or covert military operations against the Government of the United States.
 
-c. UNAVAILABLE
+c. UNAVAILABLE.
 
-#### 9 FAM 302.5-5(C) UNAVAILABLE
+#### 9 FAM 302.5-5(C) UNAVAILABLE.
 
-#### 9 FAM 302.5-5(C)(1) UNAVAILABLE
+#### 9 FAM 302.5-5(C)(1) UNAVAILABLE.
 
 (CT:VISA-1282; 05-14-2021)
 
-#### 9 FAM 302.5-5(C)(2) UNAVAILABLE
+#### 9 FAM 302.5-5(C)(2) UNAVAILABLE.
 
 (CT:VISA-2159; 06-10-2025)
 
@@ -4397,9 +1785,17 @@ c. UNAVAILABLE
 
 (U) No waiver is available for nonimmigrants found ineligible under INA 212(a)(3)(A)(iii) but the ineligibility applies only to current circumstances and thus may be overcome.
 
-#### 9 FAM 302.5-5(E) UNAVAILABLE
+#### 9 FAM 302.5-5(E) UNAVAILABLE.
 
-#### 9 FAM 302.5-6 UNAVAILABLE
+#### 9 FAM 302.5-5(E)(1) UNAVAILABLE.
+
+(CT:VISA-2012; 06-13-2024)
+
+#### 9 FAM 302.5-5(E)(2) UNAVAILABLE.
+
+(CT:VISA-539; 03-26-2018)
+
+#### 9 FAM 302.5-6 UNAVAILABLE.
 
 (CT:VISA-2159; 06-10-2025)
 
@@ -4445,9 +1841,9 @@ c. UNAVAILABLE
 
 (3) (U) If you determine that the membership or affiliation continued to a point within the two-year or five-year period, you should then determine whether the association is or was non-voluntary (see 9 FAM 302.5-6(B)(6) and 9 FAM 302.5-6(B)(7) below), or whether the applicant is eligible to seek an individual waiver under INA 212(a)(3)(D)(iv) (see 9 FAM 302.5-6(D)(1) below).
 
-#### 9 FAM 302.5-6(B)(4) UNAVAILABLE
+#### 9 FAM 302.5-6(B)(4) UNAVAILABLE.
 
-(CT:VISA-2159; 06-10-2025)
+(CT:VISA-2197; 08-04-2026)
 
 a. (U) In General: An IV applicant who is or has been a member of, or affiliated with, the Communist or any other totalitarian party (or subdivision or affiliate thereof), domestic or foreign, is ineligible under INA 212(a)(3)(D) unless qualifying for one of the exceptions described in 9 FAM 302.5-6(B)(5) below. Nonimmigrants are not subject to the provisions of INA 212(a)(3)(D).
 
@@ -4455,39 +1851,39 @@ b. (U) Proscribed Organizations: The term “proscribed organization” means an
 
 c. (U) Application to Non-Communist Totalitarian Parties: INA 101(a)(37) defines a totalitarian party as, "an organization which advocates the establishment in the United States of a totalitarian dictatorship or totalitarianism. The terms "totalitarian dictatorship" and "totalitarianism" mean and refer to systems of government not representative in fact, characterized by (A) the existence of a single political partly, organized on a dictatorial basis, with so close an identity between such party and its policies and the governmental policies of the country in which it exists, that the party and the government constitute and indistinguishable unit, and (B) the forcible suppression of opposition to such party." As indicated in 22 CFR 40.34(f), a former or present voluntary member of, or an applicant who was, or is voluntarily affiliated with a noncommunist party, organization, or group, or any section, subsidiary, branch, affiliate, or subdivision thereof, during the period in which the totalitarian party did not or does not advocate the establishment of totalitarian dictatorship in the United States, is not ineligible under INA 212(a)(3)(D) to receive a visa.
 
-d. UNAVAILABLE:
+d. UNAVAILABLE.:
 
-(1) UNAVAILABLE
+(1) UNAVAILABLE.
 
 (2) (U) Individual and Religious Liberty: A totalitarian party may be identified by its advocating of a regime that is “total” in scope. Totalitarian parties are generally defined by the subordination of individuals to the state and strict controls of all aspects of life by coercive measures, disfavoring individual or religious liberty. Unlike constitutionalism in the United States—which prohibits government from establishing religion or prohibiting its free exercise, or abridging the freedoms of speech, press, assembly, and petition—totalitarian parties may be identified by their conceding no such restraints to individuals or civic institutions, practicing “the forcible suppression of opposition to such party” and desire that “the party and the government constitute an indistinguishable unit.” INA 101(a)(37);
 
-(3) UNAVAILABLE
+(3) UNAVAILABLE.
 
 (4) (U) Popular Elections: “Not representative in fact” includes parties that do not allow party or government elections by a popular electorate. INA 101(a)(37). This may be identified by lack of elections or widespread reporting of election fraud or vote rigging.
 
-d. UNAVAILABLE:
+d. UNAVAILABLE.
 
-(1) UNAVAILABLE
+(1) UNAVAILABLE.
 
-(2) UNAVAILABLE
+(2) UNAVAILABLE.
 
-(3) UNAVAILABLE
+(3) UNAVAILABLE.
 
 (a) (U) The visa application;
 
 (b) (U) The applicant’s statements;
 
-(c) UNAVAILABLE;
+(c) UNAVAILABLE.
 
 (d) (U) A check of post files, CLASS or INC, or any other available outside information; and
 
 (e) (U) In third-country cases, you may consult with the appropriate consular section in the country in which the applicant holds or held party membership before making an INA 212(a)(3)(D) determination and you should ordinarily defer to the opinion of the consular officer at that post.
 
-(4) (U) Applicants Required to Divulge Memberships: In completing the DS-260, applicants must provide information on whether they are members or affiliates of a Communist or totalitarian party, and explain their membership or affiliation.
+(4) (U) Applicants Required to Divulge Memberships: In completing the DS-260, an applicant must provide information on whether he or she is a member or affiliate of a Communist or totalitarian party, and explain his or her membership or affiliation.
 
 (5) (U) If an applicant fails to respond to any questions on the form, you should obtain the missing information during the interview. Failure to provide information about membership in or affiliation with a Communist or totalitarian party to the consular officer could be a basis for finding the applicant ineligible under INA 212(a)(6)(C) for material misrepresentation. See 9 FAM 302.9-4 for application of that ineligibility ground.
 
-e. UNAVAILABLE:
+e. UNAVAILABLE.
 
 (1) (U) In General: The term affiliate as used in INA 212(a)(3)(D) and defined in 22 CFR 40.34(a) is an organization related to, or identified with, a proscribed party or association, including any section, subsidiary, branch, or subdivision thereof, in such close association as to evidence an adherence to or furtherance of the purposes and objectives of such association or party, or to indicate a working alliance to bring to fruition the purposes and objectives of such association or party. Parties that are “socialist” in name or political philosophy, or otherwise advocate communist political philosophy such as the collectivization of private property and the means of production, are an “affiliate” of a communist party under INA 212(a)(3)(D)(i) and 22 CFR 40.34(a). These parties are “related to, or identified with” a communist party “in such close association as to evidence an adherence to or a furtherance of the purposes and objectives of such association or party" because the history, philosophical foundation and development, and ultimate political objective—collectivization—is the same. Examples of such affiliates include, but are not limited to, the Socialist Unity Party of Germany, the Workers’ Party of Korea, the Korean Social Democratic Party, and the United Socialist Party of Venezuela.
 
@@ -4497,9 +1893,9 @@ e. UNAVAILABLE:
 
 (4) (U) Affiliation Does Not Require Positive Action: Advocacy for, solidarity with, or endorsement of the ideologies of the Communist or other totalitarian party constitutes affiliation with such an organization.
 
-f. UNAVAILABLE:
+f. UNAVAILABLE.
 
-(1) (U) Employment in a Communist or Totalitarian Government: As stated in 22 CFR 40.34(c), voluntary service in a political capacity constitutes affiliation with the political party or organization in power at the time of such service. Employment in a position with political or executive-level responsibilities in the government or other government-controlled organizations of a communist or communist-controlled country therefore constitutes grounds for a finding of ineligibility under INA 212(a)(3)(D). This presupposition of ineligibility, however, may be rebutted by the presentation of credible evidence that would bring the case within the exceptions discussed in 9 FAM 302.5-6(B)(5) through 9 FAM 302.5-6(B)(7) below. For applicants who are or have been employed in a position in the government or other government-controlled organization, of a communist or communist-controlled country, or totalitarian or totalitarian-controlled country, you should assess the nature of responsibilities in their position, and even if not of a political nature, assess whether their mere employment is indicative of affiliation or membership with the party as, in such countries, the party and the government constitute an indistinguishable unit.
+(1) (U) Employment in a Communist or Totalitarian Government: As stated in 22 CFR 40.34(c), voluntary service in a political capacity constitutes affiliation with the political party or organization in power at the time of such service. Employment in a position with political or executive-level responsibilities in the government or other government-controlled organizations of a communist or communist-controlled country therefore constitutes grounds for a finding of ineligibility under INA 212(a)(3)(D). This presupposition of ineligibility, however, may be rebutted by the presentation of credible evidence that would bring the case within the exceptions discussed in 9 FAM 302.5-6(B)(5) through 9 FAM 302.5-6(B)(7) below. For applicants who are or have been employed in a position in the government or other government-controlled organization, of a communist or communist-controlled country, or totalitarian or totalitarian-controlled country, you should assess the nature of responsibilities in their positions, and even if not of a political nature, assess whether mere employment is indicative of affiliation or membership with the party as, in such countries, the party and the government constitute an indistinguishable unit.
 
 (2) UNAVAILABLE.
 
@@ -4517,13 +1913,13 @@ i. (U) Applicants Previously Presumed Ineligible: In the past, nonimmigrant appl
 
 j. (U) Meaningfulness of Membership or Affiliation: In general, membership in the communist or totalitarian party is intentional and a member or affiliate of a communist or totalitarian party is aware of the party's political nature. Especially in communist and communist-controlled and totalitarian and totalitarian-controlled countries, party members are meaningfully "joining an organization known as the Communist Party which operates as a district and active political organization" (Rowoldt v. Perfetto, 355 U.S. 115, 120 (1957) (quoting Galvan v. Press, 347 U.S. 522, 529 (1954)) and are "sensible of the Party's nature as a political organization" (Gastelum-Quinones v. Kennedy, 374 U.S. 469, 467-77 (1963)). If you encounter a case wherein you doubt whether an applicant was meaningfully joining a proscribed party, send an inquiry to VO for further guidance.
 
-#### 9 FAM 302.5-6(B)(5) UNAVAILABLE
+#### 9 FAM 302.5-6(B)(5) UNAVAILABLE.
 
-(CT:VISA-2159; 06-10-2025)
+(CT:VISA-2197; 08-04-2026)
 
 a. (U) In General:
 
-(1) (U) INA 212(a)(3)(D)(iii) relieves an applicant of visa ineligibility if their membership or affiliation terminated at least:
+(1) (U) INA 212(a)(3)(D)(iii) relieves an applicant of visa ineligibility if his or her membership or affiliation terminated at least:
 
 (a) (U) Two years before the date of application for a visa or for admission; or
 
@@ -4579,9 +1975,9 @@ e. (U) Membership for Obtaining Essentials of Living:
 
 (U) When an IV applicant has been found to benefit from the relief provided by INA 212(a)(3)(D)(ii) or INA 212(a)(3)(D)(iii) this must be noted in the IVO record and in the remarks box for the Security and Background section of the Form DS-260, Online Application for Immigrant Visa and Alien Registration CCD Application Web Report.
 
-#### 9 FAM 302.5-6(C) UNAVAILABLE
+#### 9 FAM 302.5-6(C) UNAVAILABLE.
 
-#### 9 FAM 302.5-6(C)(1) UNAVAILABLE
+#### 9 FAM 302.5-6(C)(1) UNAVAILABLE.
 
 (CT:VISA-2126; 02-13-2025)
 
@@ -4591,7 +1987,7 @@ e. (U) Membership for Obtaining Essentials of Living:
 
 (U) When an applicant is applying in a country other than in which the claimed non-meaningful or non-voluntary association occurred, you may consult with, and obtain a clearance from, the appropriate post before visa issuance and note the clearance in the IVO case notes. See Reciprocity Schedule.
 
-#### 9 FAM 302.5-6(C)(3) UNAVAILABLE
+#### 9 FAM 302.5-6(C)(3) UNAVAILABLE.
 
 (CT:VISA-2159; 06-10-2025)
 
@@ -4599,13 +1995,13 @@ e. (U) Membership for Obtaining Essentials of Living:
 
 #### 9 FAM 302.5-6(D)(1) (U) Waivers for Immigrants
 
-(CT:VISA-2126; 02-13-2025)
+(CT:VISA-2197; 08-04-2026)
 
-a. (U) In General: An IV applicant who is ineligible for a visa under INA 212(a)(3)(D) may seek a waiver of inadmissibility from DHS under INA 212(a)(3)(D)(iv) if they are the parent, spouse, son, daughter, or sibling of a U.S. citizen, or the spouse, son, or daughter of an LPR for humanitarian purposes to assure family unity, or when it is otherwise in the public interest. A waiver of ineligibility may not be granted to an applicant who is a threat to the security of the United States.
+a. (U) In General: An IV applicant who is ineligible for a visa under INA 212(a)(3)(D) may seek a waiver of inadmissibility from DHS under INA 212(a)(3)(D)(iv) if he or she is the parent, spouse, son, daughter, or sibling of a U.S. citizen, or the spouse, son, or daughter of an LPR for humanitarian purposes to assure family unity, or when it is otherwise in the public interest. A waiver of ineligibility may not be granted to an applicant who is a threat to the security of the United States.
 
 b. (U) Procedures:
 
-(1) (U) Waiver Applications Submitted Directly to DHS: Instruct ineligible applicants to file their Form I-601, Application for Waiver of Ground of Ineligibility, with USCIS per the USCIS Form I-601 instructions. If the applicant also requires Form I-212, Application for Permission to Reapply for Admission into the United States After Deportation or Removal, they must submit it simultaneously with the Form I-601. Approved I-601 waivers on behalf of applicants who obtain LPR status on a conditional basis under INA 216 automatically terminate concurrently with the termination of such status, and separate notification of termination of the waiver is not required when the applicant is notified of the termination of residence under INA 216.
+(1) (U) Waiver Applications Submitted Directly to DHS: Instruct ineligible applicants to file Form I-601, Application for Waiver of Ground of Ineligibility, with USCIS per the USCIS Form I-601 instructions. If the applicant also requires Form I-212, Application for Permission to Reapply for Admission into the United States After Deportation or Removal, he or she must submit it simultaneously with the Form I-601. Approved I-601 waivers on behalf of applicants who obtain LPR status on a conditional basis under INA 216 automatically terminate concurrently with the termination of such status, and separate notification of termination of the waiver is not required when the applicant is notified of the termination of residence under INA 216.
 
 (2) (U) Your Responsibility: Interview the applicant to establish that the finding of ineligibility is fully in accord with law and regulations and that any necessary qualifying relationship exists. Your case notes should clearly and thoroughly document the findings that support each element of the ineligibility so USCIS will have available the information required to adjudicate Form I-601.
 
@@ -4621,11 +2017,19 @@ b. (U) Procedures:
 
 (U) INA 212(a)(3)(D) does not apply to NIV applicants.
 
-#### 9 FAM 302.5-6(E) UNAVAILABLE
+#### 9 FAM 302.5-6(E) UNAVAILABLE.
+
+#### 9 FAM 302.5-6(E)(1) UNAVAILABLE.
+
+(CT:VISA-2126; 02-13-2025)
+
+#### 9 FAM 302.5-6(E)(2) UNAVAILABLE.
+
+(CT:VISA-539; 03-26-2018)
 
 ---
 
-## 302.6 INELIGIBILITIES BASED ON TERRORISM-RELATED GROUNDS - INA 212(A)(3)(B), INA 212(A)(3)(F) AND 8 U.S.C. 1735 [REDACTED]
+## 302.6 (U) INELIGIBILITIES BASED ON TERRORISM-RELATED GROUNDS - INA 212(A)(3)(B), INA 212(A)(3)(F) AND 8 U.S.C. 1735
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM030206.html*
 
@@ -5729,7 +3133,7 @@ Unavailable
 
 ---
 
-## 302.7 INELIGIBILITY BASED ON HUMAN RIGHTS VIOLATIONS - INA 212(A)(2)(G), INA 212(A)(3)(E), INA 212(A)(3)(G), AND PP 8697 [REDACTED]
+## 302.7 (U) INELIGIBILITY BASED ON HUMAN RIGHTS VIOLATIONS - INA 212(A)(2)(G), INA 212(A)(3)(E), INA 212(A)(3)(G), AND PP 8697
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM030207.html*
 
@@ -7565,7 +4969,7 @@ Unavailable
 
 ---
 
-## 302.8 PUBLIC CHARGE - INA 212(A)(4) [REDACTED]
+## 302.8 (U) PUBLIC CHARGE - INA 212(A)(4)
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM030208.html*
 
@@ -7987,7 +5391,7 @@ Unavailable
 
 ---
 
-## 302.9 INELIGIBILITY BASED ON ILLEGAL ENTRY, MISREPRESENTATION AND OTHER IMMIGRATION VIOLATIONS - INA 212(A)(6) [REDACTED]
+## 302.9 (U) INELIGIBILITY BASED ON ILLEGAL ENTRY, MISREPRESENTATION AND OTHER IMMIGRATION VIOLATIONS - INA 212(A)(6)
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM030209.html*
 
@@ -8885,7 +6289,7 @@ Unavailable
 
 ---
 
-## 302.10 INELIGIBILITY BASED ON CITIZENSHIP RESTRICTIONS - INA 212(A)(8) [REDACTED]
+## 302.10 (U) INELIGIBILITY BASED ON CITIZENSHIP RESTRICTIONS - INA 212(A)(8)
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM030210.html*
 
@@ -9107,7 +6511,7 @@ Unavailable
 
 ---
 
-## 302.11 INELIGIBILITY BASED ON PREVIOUS REMOVAL AND UNLAWFUL PRESENCE IN THE UNITED STATES - INA 212(A)(9) [REDACTED]
+## 302.11 (U) INELIGIBILITY BASED ON PREVIOUS REMOVAL AND UNLAWFUL PRESENCE IN THE UNITED STATES - INA 212(A)(9)
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM030211.html*
 
@@ -9513,7 +6917,7 @@ Unavailable
 
 ---
 
-## 302.12 INELIGIBILITY BASED ON OTHER ACTIVITIES - INA 212(A)(10) [REDACTED]
+## 302.12 (U) INELIGIBILITY BASED ON OTHER ACTIVITIES - INA 212(A)(10)
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM030212.html*
 
@@ -9949,7 +7353,7 @@ Unavailable
 
 ---
 
-## 302.13 MISCELLANEOUS INELIGIBILITIES - INA 208(D), INA 212(E), 22 U.S.C. 6091 AND 22 U.S.C. 6713 [REDACTED]
+## 302.13 (U) MISCELLANEOUS INELIGIBILITIES - INA 208(D), INA 212(E), 22 U.S.C. 6091 AND 22 U.S.C. 6713
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM030213.html*
 
@@ -10331,7 +7735,7 @@ b. (U) The effect of the waiver is to ensure that an immigrant employee of a for
 
 ---
 
-## 302.14 INELIGIBILITY BASED ON SANCTIONED ACTIVITIES - INA 212(A)(3)(C), INA 212(F), 7031(C), AND GLOBAL MAGNITSKY [REDACTED]
+## 302.14 (U) INELIGIBILITY BASED ON SANCTIONED ACTIVITIES - INA 212(A)(3)(C), INA 212(F), 7031(C), AND GLOBAL MAGNITSKY
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM030214.html*
 

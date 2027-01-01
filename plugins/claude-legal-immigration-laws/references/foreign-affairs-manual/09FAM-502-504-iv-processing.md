@@ -2,8 +2,8 @@
 
 - Citation: Foreign Affairs Manual (FAM), U.S. Department of State
 - Volume index: https://fam.state.gov/Volumes/Details/09FAM
-- Sections mirrored: 20
-- Pulled: 2026-05-28
+- Sections mirrored: 15
+- Pulled: 2027-01-01
 
 > Verbatim text reduced from fam.state.gov Word-exported HTML (windows-1252). The FAM is agency guidance, not binding law.
 
@@ -13,1601 +13,7 @@ Immigrant visa categories (family-based, employment-based, diversity) and the Na
 
 ---
 
-## 502.1 IV CLASSIFICATIONS OVERVIEW
-
-*Source: https://fam.state.gov/FAM/09FAM/09FAM050201.html*
-
-#### 9 FAM 502 Immigrant visa classifications
-
-#### 9 FAM 502.1
-
-IV Classifications Overview
-
-(CT:VISA-2164; 07-16-2025) (Office of Origin: CA/VO)
-
-#### 9 fam 502.1-1 iv categories, beneficiaries
-
-#### 9 FAM 502.1-1(A) Related Statutory and Regulatory Authorities
-
-#### 9 FAM 502.1-1(A)(1) Immigration and Nationality Act
-
-(CT:VISA-1; 11-18-2015)
-
-INA 101(a)(27)(C) (8 U.S.C. 1101(a)(27)(C)); INA 101(b)(1)(E) (8 U.S.C. 1101(b)(1)(E)); INA 203(a)-(d) (8 U.S.C. 1153(a)-(d)); INA 203(g) (8 U.S.C. 1153(g)).
-
-#### 9 FAM 502.1-1(A)(2) Code of Federal Regulations
-
-(CT:VISA-1; 11-18-2015)
-
-22 CFR 40.1(a)(1); 22 CFR 42.11.
-
-#### 9 FAM 502.1-1(A)(3) Public Law
-
-(CT:VISA-1; 11-18-2015)
-
-Child Status Protection Act, Public Law 107-208.
-
-#### 9 FAM 502.1-1(B) IV Categories, Beneficiaries - Overview
-
-(CT:VISA-1653; 11-23-2022)
-
-To be eligible to apply for an IV, a foreign citizen must be sponsored by a U.S. citizen relative, U.S. LPR, or a prospective employer, with a few exceptions. The sponsor begins the immigration process by filing a petition on the foreign citizen beneficiary’s behalf with USCIS. There are several categories of IVs, including family-based, employment-based, special IVs that cover special types of workers or special circumstances, the yearly Diversity Visa program, and others. See a list of IV classifications and corresponding symbols in 9 FAM 502.1-3 below.
-
-#### 9 FAM 502.1-1(C) Principal and Derivative Beneficiaries
-
-#### 9 FAM 502.1-1(C)(1) Principal Applicants/Beneficiaries
-
-(CT:VISA-1314; 07-08-2021)
-
-A principal applicant, or beneficiary, is the applicant on whose behalf a petition can be filed directly.
-
-#### 9 FAM 502.1-1(C)(2) Derivative Applicants/Beneficiaries
-
-(CT:VISA-2163; 07-03-2025)
-
-a. Derivatives – Overview: A spouse or child acquired before the principal applicant’s admission to the United States or adjustment of status to LPR, or a child born of a marriage which existed before the principal applicant’s admission to the United States as an immigrant or adjustment of status, who is accompanying or following to join the principal, should be accorded derivative status under INA 203(d).
-
-b. Accompanying and Following-to-Join Derivatives:
-
-(1) Accompanying:
-
-(a) The term "accompanying" or "accompanied by" means not only an applicant in the physical company of a principal applicant but also an applicant who is issued an IV within 6 months of:
-
-(i) The date of issuance of a visa to the principal applicant;
-
-(ii) The date of adjustment of status in the United States of the principal; or
-
-(iii) The date on which the principal applicant personally appears and registers before a consular officer abroad to confer alternate foreign state chargeability or immigrant status upon a spouse or child.
-
-(b) An “accompanying” relative may not precede the principal applicant to the United States.
-
-(2) Following-to-Join:
-
-(a) Basis for Following-to-Join: The term “following to join,” as used in INA 101(a)(27)(C) and INA 203(d), permits an applicant to obtain an NIV or IV and the priority date of the principal applicant if the applicant following to join has the required relationship with the principal applicant. There is no statutory period during which the following-to-join applicant must apply for a visa and seek admission into the United States. However, if the principal has died or lost status, or the relationship between the principal and derivative has been terminated, there is no longer a basis to following to join. As an example, a person would no longer qualify as a child following to join upon reaching the age of 21 years (unless they qualify for the benefits of the Child Status Protection Act, see 9 FAM 502.1-1(D) below) or by entering a marriage. There is no requirement that the following-to-join applicant must take up residence with the principal applicant to qualify for the visa. The term “following to join” also applies to a spouse or child following to join a principal applicant who has adjusted status in the United States.
-
-(b) Spouse or Child Acquired Before Admission/Adjustment of Principal Applicant: A spouse or child acquired before a principal applicant’s admission to the United States or adjustment of status to an LPR is entitled to derivative status and the priority date of the principal applicant, regardless of how much time may pass between the issuance of a visa to or the admission/adjustment of the principal applicant and the issuance of a visa to the spouse or child of such applicant and regardless of whether the spouse or child had been named in the IV application of the principal applicant. A child born after the issuance of an IV to a parent but before the parent has been admitted/adjusted may be able to accompany the parent without a visa (see 9 FAM 201.2-3).
-
-(c) Child Born After Admission/Adjustment of Principal Applicant: A child born of a marriage which existed before the principal applicant was admitted to the United States or adjusted status to LPR is entitled to the principal applicant’s priority date because they were acquired before the principal applicant’s admission/adjustment.
-
-(d) Spouse or Child Acquired After Admission/Adjustment of Principal Applicant: A spouse or child acquired through a marriage which occurs after the admission/adjustment of the principal applicant under INA 101(a)(27)(C) or INA 203(a) through INA 203(c) is not derivatively entitled to the status accorded by those provisions.
-
-(e) Adopted Child: A child who qualified as a “child” under the provisions of INA 101(b)(1)(E) after the principal applicant’s admission/adjustment but was adopted and was a member of the principal applicant’s household before the adoptive parent’s admission/adjustment, is considered to have been acquired before the principal applicant’s admission/adjustment.
-
-(f) Effect of Principal’s Naturalization on Derivative Status: A “following-to-join” derivative must immigrate to the United States before any naturalization as a U.S. citizen. If the applicant fails to immigrate before any naturalization the citizen must file an immediate relative petition for the family members.
-
-c. Determining Derivative Status: The principal applicant has the primary responsibility for establishing their LPR status. Paragraphs 1 and 2 below address use of consular section records and other documentation to determine the principal applicant’s status, and paragraph 3 focuses on evidence of adjustment. See 9 FAM 202.2-6 for additional information on verification of LPR status, and 9 FAM 202.2-7 for additional information on LPR documentation.
-
-(1) When Consular Section Records Exist:
-
-(a) When a consular section issues the principal applicant a visa, it should maintain complete records regarding the principal applicant's issuance, classification, chargeability, and priority date to facilitate the processing of following-to-join beneficiaries. You must follow proper procedures in the automated IV processing system to ensure that following-to-join case records are maintained accurately. Do not create new cases for following-to-join applicants if the principal was issued a visa by your consular section.
-
-(b) In cases where the principal applicant has been issued a visa at post, establish a file for the following-to-join applicants which should include the following:
-
-(i) Copy of the original petition;
-
-(ii) Copy of the principal applicant’s IV application;
-
-(iii) Copies of civil documents for each derivative beneficiary; and
-
-(iv) Memorandum confirming biodata for derivative beneficiaries and tentative travel plans.
-
-(c) In cases where the principal applicant plans to precede the family to the United States, you may wish to arrange an informal examination of the other members when the principal applies. This will allow you to ascertain whether any of the family members has a possible mental, physical, or other ground of ineligibility which may prohibit the issuance of a visa and prevent or delay them in joining the principal. See 9 FAM 504.9-5.
-
-(2) When Consular Section Record Does Not Exist:
-
-(a) If no record exists, make every effort to verify the principal applicant's visa category, chargeability, priority date, and admission into the United States based on available documentation such as:
-
-(i) The Principal's Form I-551, Permanent Resident Card: Apart from a complete file at post, the principal applicant's Form I-551, Permanent Resident Card, is the best evidence of LPR status. The Form I-551 indicates the visa category and date of entry into the United States but an LPR does not receive a Form I-551 immediately. The demand on DHS card printing facilities to produce an increasing variety and number of cards has significantly increased the waiting period for the Permanent Resident Cards. The wait for a card can be up to a year, and, in some cases, even longer. Do not require the Form I-551 as a prerequisite for all following-to-join cases. See 9 FAM 202.2-7(A) for additional information on LPRs with Permanent Resident cards (I-551s);
-
-(ii) The I-895, I-181, I-824 Forms: The I-895, Attestation of Alien and Memorandum of Creation of Record of Lawful Permanent Residence; and the I-181, Memorandum of Creation of Record of Lawful Permanent Residence; or Form I-824, Application for Action on an Approved Application or Petition (requested by the principal applicant) may document the principal applicant’s status;
-
-(iii) Person Centric Query Service (PCQS): You can look up the Principal Applicant's record in PCQS if other documentation is not available. PCQS includes all information available on a Form I-551; or
-
-(iv) Principal Applicant's ADIT Stamp Showing Entry as an Immigrant: When an immigrant enters the United States, DHS endorses their passport with an ADIT stamp. The ADIT stamp shows the date of entry into the United States, visa category, and employment authorization. This is the only evidence that the LPR will carry until the Form I-551, Permanent Resident Card, is received. ADIT stamps have, however, proven to be highly susceptible to fraud and thus should be cautiously accepted as primary evidence of following-to-join status. The information can be verified by PCQS. However, an ADIT stamp can be very useful secondary evidence, indicating that the individual may have a claim to derivative status and/or as a source of necessary data that may be missing from a file. See 9 FAM 202.2-7(B) for additional information on LPRs with valid ADIT stamps.
-
-(3) When Principal Adjusts:
-
-(a) In cases where the principal who adjusted status in the United States presents Form I-551, Permanent Resident Card, with the visa application of a relative entitled to derivative classification and priority date (see 9 FAM 503.3-2(D)), create a case record for the derivative applicants. At a minimum, this record should include:
-
-(i) Name, date of birth, and place of birth of the visa applicant;
-
-(ii) Name of the permanent resident and relationship to the applicant;
-
-(iii) Date LPR status verified; and
-
-(iv) LPR’s registration number, date of admission for permanent residence, and visa classification.
-
-(b) When the principal in a preference status who acquires permanent resident status by adjustment under INA 245 indicates that they have family who will following to join, DHS usually sends the I-895, Attestation of Alien and Memorandum of Creation of Record of Lawful Permanent Residence, to the consular office when the principal adjusts status. If, however, the I-895 has not been received, you may verify the status of the principal in PCQS.
-
-d. Processing Derivative IV Cases:
-
-(1) Processing a derivative IV case is the same as processing the principal applicant's case after you have established the following-to-join family member's relationship to the principal applicant and entitlement to derivative status.
-
-(2) Check the names of derivative beneficiaries in CLASS. The fingerprints of applicants 14 years of age or older must be scanned. See 9 FAM 303.5 for more information on biometrics.
-
-e. Fraud and Following-to-Join Cases: Since visa processing in following-to-join cases is based primarily on documents presented by the applicant, a potential for fraud exists. Internal controls, document checks, and record verification are all means of guarding against fraud. Establish clear, consistent procedures for handling following-to-join cases based on the level of fraud which exists in the country and the security of local civil documents. Where the consular section has issued a visa to the principal applicant, retain as much pertinent information as possible on derivative beneficiaries who may apply later. In cases where you receive DHS notification of the principal’s adjustment, confirmation of derivative beneficiaries’ identities and claimed relationship is essential.
-
-#### 9 FAM 502.1-1(D) Child Status Protection Act
-
-#### 9 FAM 502.1-1(D)(1) The Child Status Protection Act (CSPA) – Background
-
-(CT:VISA-2099; 11-06-2024)
-
-a. The Child Status Protection Act (CSPA) permits an applicant for certain immigration benefits to retain classification as a child under the INA (i.e., under 21 and unmarried) even if they have reached the age of 21.
-
-b. You must examine the following factors:
-
-(1) Applicability. The CSPA applies only to certain visa classes and applicants (see 9 FAM 502.1-1(D)(2) and 9 FAM 502.1-1(D)(3)).
-
-(2) Age of the applicant. The applicant must be under 21 years old at the time of petition filing. The calculation of age for CSPA purposes depends on the visa class (see 9 FAM 502.1-1(D)(4)).
-
-(3) Marital status. The CSPA does not change the requirement that a child must be unmarried (see 9 FAM 502.1-1(D)(5)).
-
-(4) Petition conversion. Conversions of the petition among visa classifications can affect visa availability and CSPA calculations. Take particular care when the petitioner of a family second preference case naturalizes (see 9 FAM 502.1-1(D)(6)).
-
-(5) Sought to acquire. For some visa classes, the applicant must seek to acquire lawful permanent resident (LPR) status within one year of visa availability (see 9 FAM 502.1-1(D)(7)).
-
-#### 9 FAM 502.1-1(D)(2) The Child Status Protection Act (CSPA) – Your Role
-
-(CT:VISA-3004; 11-27-2024)
-
-a. In immigrant visa applications made before you overseas, you are responsible for determining whether an applicant is a child under the CSPA. As part of pre-processing, staff at the National Visa Center (NVC) make preliminary CSPA determinations and visa classifications; however, you are responsible for making the final CSPA determination and identifying the correct visa classification when adjudicating visa applications.
-
-b. Do not provide an applicant with an informal determination regarding CSPA before the applicant has "made a visa application,” including paying the application fee, making a personal appearance, submitting a completed Form DS-260, taking the oath, and biometrically signing the application. See 9 FAM 504.1-3 for more information.
-
-c. An affected applicant who is over 21 years old will be locked in IVO unless they are marked with the CSPA or Patriot flags using the “Age Out” button on the secondary toolbar in the Case/Applicant window. You must temporarily check the “CSPA” option for such applicants, regardless of your assessment of their eligibility under the CSPA, so that they can execute a visa application and appear in person (see 9 FAM 504.1-3). Once the application has been executed, you must issue or refuse it. See 9 FAM 504.1-3. If you determine that an applicant is ineligible for a visa because they are not a child under the CSPA, refuse the visa application under INA 221(g) and then change the “Age Out” setting to “No” to indicate the applicant does not qualify under the CSPA . If you have questions regarding the applicability of the CSPA, request an advisory opinion from L/CA after refusing the application under INA 221(g). See 9 FAM 502.1-1(D)(10).
-
-#### 9 FAM 502.1-1(D)(3) Applicability of the CSPA
-
-(CT:VISA-2163; 07-03-2025)
-
-a. The CSPA was enacted into law on August 6, 2002. It applies to applicants whose IV petitions were approved after enactment and to applicants with petitions approved before enactment who had not yet applied for permanent residence (either an IV application or an application for adjustment of status). It applies to IV applications expressly specified in the statute, including immediate relatives, principal and derivative applicants in family and employment-based visa classifications, derivative applicants in diversity visa cases, and derivative applicants in asylee and refugee cases.
-
-b. For immediate relatives (IR), Violence Against Women Act (VAWA) self-petitioners (IB), derivatives of widow(er)s (IW2), and asylee and refugee following-to-join cases (V92/V93), if the applicant was under the age of 21 on the date of the petition filing, the applicant’s age is frozen as of the date of the petition filing. There is no requirement for IR, IB, IW, or V92/V93 cases to seek to acquire LPR status within one year of visa availability. Thus, any IR, IB, or IW applicants who are under 21 on the date of the petition filing are children under the CSPA if they are unmarried. For IW cases created by the conversion of an I-130 petition to an I-360 petition, the filing date is the day the petition converted, not the filing date of the I-130 petition. See 9 FAM 203.5-4(A) paragraph e(4) for specific guidance on V92/V93.
-
-c. For preference cases, including family preference under the VAWA (B22, B23, B25), employment-based preference, including SIVs, and DV's, the applicant’s CSPA age is calculated on the date that the visa became available (see 9 FAM 502.1-1(D)(4) paragraph a). If the CSPA age is under 21 and the applicant seeks to acquire LPR status within one year of visa availability (see 9 FAM 502.1-1(D)(7)), the applicant is a child under the CSPA if they are unmarried.
-
-Immigrant Category
-
-CSPA Age Determination
-
-Does Sought to Acquire Requirement Apply?
-
-Immediate Relatives (including VAWA IB2)
-
-Age frozen on Form I-130/I-360 filing date (see 9 FAM 502.1-1(D)(4) paragraph a(1)).
-
-No
-
-Derivatives of Widow(er)s (IW2)
-
-Age frozen on Form I-360 filing date or date Form I-130 converted to Form I-360 (see 9 FAM 502.1-1(D)(4) paragraph 1).
-
-No
-
-Family-Sponsored Preference Principals and Derivatives (including VAWA B22, B23, and B25)
-
-Calculated.
-
-True age on date of visa availability minus days petition pending (see 9 FAM 502.1-1(D)(4) paragraph a(2)).
-
-For petitions filed as family preference, examine petition conversions carefully (see 9 FAM 502.1-1(D)(6)).
-
-Yes
-
-Employment-Based Preference Derivatives (including SIV)
-
-Calculated.
-
-True age on date of visa availability minus days petition pending (priority date may be different from petition filing date in employment-based cases) (see 9 FAM 502.1-1(D)(4)).
-
-Yes
-
-Diversity Immigrant Visa Derivatives (DV3)
-
-Calculated.
-
-True age on date of visa availability minus days between the lottery entry start date and the notification date of entrants having been selected from the applicant’s true age (see 9 FAM 502.1-1(D)(4) paragraph a(4)).
-
-Yes
-
-Following-to-join Asylees (V92)
-
-Frozen on the date the principal asylee parent’s Form I-589 is filed. See 9 FAM 203.5-4(A) paragraph e(4).
-
-No
-
-Following-to-join Refugees (V93)
-
-Frozen on the date the principal refugee parent’s Form I-590 is filed (the date of the parent’s interview with USCIS). See 9 FAM 203.6-8 paragraph d(1).
-
-No
-
-#### 9 FAM 502.1-1(D)(4) Inapplicability of the CSPA
-
-(CT:VISA-3004; 11-27-2024)
-
-a. The CSPA does not apply to NIVs (e.g., K, U, SU-3, etc.). Additionally, beneficiaries of petitions and their derivatives under the following programs are not specifically provided for in the CSPA:
-
-(1) Nicaraguan Adjustment and Central American Relief Act (NACARA), see 9 FAM 502.6-2);
-
-(2) Haitian Refugee Immigrant Fairness Act (HRIFA);
-
-(3) Family Unity (see 9 FAM 302.9-7(D)(1));
-
-(4) Cuban Adjustment Act;
-
-(5) Chinese Student Protection Act; and
-
-(6) Special Immigrant Juvenile (SIJ) classification, see 9 FAM 502.5-7). SIJ classified noncitizens are independently protected from aging out by Section 235(d)(6) of the William Wilberforce Trafficking Victims Protection Reauthorization Act of 2008, Pub. L. 110-457, 122 Stat. 5044, 5080 (December 23, 2008)).
-
-(7) You may send an AO to L/CA if you are unsure whether CSPA applies to a particular visa classification.
-
-b. Notwithstanding the visa classifications for which the CSPA does apply (see 9 FAM 502.1-1(D)(2)), the CSPA does not apply to any applicant:
-
-(1) who before August 6, 2002, had a final decision on an IV application or an application for adjustment of status based on a petition in which the applicant claimed to be a child; and
-
-(2) who aged out (i.e., reached the age of 21) before August 6, 2002.
-
-#### 9 FAM 502.1-1(D)(5) Calculation of CSPA Age
-
-(CT:VISA-2163; 07-03-2025)
-
-a. Calculation by Visa Class:
-
-(1) Immediate Relatives (IR), including VAWA Self-Petitioner Child of U.S. Citizen (IB2) and Derivative Child of VAWA Self-Petitioner Spouse (IB3) Cases: If the beneficiary is under the age of 21 on the date of the petition filing, the beneficiary's CSPA age is frozen as of the date of the petition filing. Mathematically the beneficiary cannot age out. The beneficiary will qualify as a child so long as the beneficiary remains unmarried. There is no requirement in IR or IB cases to seek to acquire LPR status within one year.
-
-(2) Derivatives of Widow(er)s (IW2) Cases: If the beneficiary is under the age of 21 on the date of the petitioner’s death, the child's CSPA age is frozen as of the date of the petitioner’s death. Mathematically, the beneficiary cannot age out. The beneficiary will qualify as a child so long as the beneficiary remains unmarried. There is no requirement to seek to acquire LPR status within one year.
-
-(3) Family and Employment Preference Cases: The “CSPA age” is determined on the date that the visa became available (i.e., the date on which the priority date became current in the Final Action Dates chart in the Visa Bulletin or the date on which the petition was approved, whichever came later). For cases in which an LPR petitioner filed a second preference petition for a child (F2A, visa symbol F22 or FX2) and then naturalized after filing the petition, see the guidance below at 9 FAM 502.1-1(D)(6). The CSPA age is the result of subtracting the number of days that the petition was pending with USCIS (from date of receipt to date of approval, including any period of administrative review such as motions and appeals to USCIS) from the true age of the applicant on the date that the visa became available. Administrative review does not include time spent evaluating consular returns. While the priority date often is the same as the petition filing date, that is not always the case. For example, in third-preference employment cases that require a permanent labor certification, the priority date is the date the labor certification was filed. Using the priority date as a proxy for the petition filing date will result in an incorrect CSPA calculation. Therefore, in all cases, only the petition filing and petition approval dates should be used to calculate the amount of time to be deducted from the applicant’s age. Time waiting for a labor certification to be approved or for a priority date to become current (i.e., a visa to become available) is not included. See paragraph 4 and 5 below for certain U.S. government employees.
-
-CSPA Age Calculation for Preference Categories (excluding cases originally F2A where petitioner naturalized)
-
-Step 1
-
-Step 2
-
-(4) Diversity Visa (DV) Cases: The period during which the “petition is pending” is necessarily different than cases involving a petition filed with USCIS. The time that a DV petition is pending is calculated by using the first day on which DV program entries can be submitted for the program year in which the principal applicant qualified (i.e., the petition filing date) and the date on which notifications that entrants had been selected become available (i.e., petition approval date). Consular officers can access this information from the annual DV ALDAC or from the DV program instructions published on travel.state.gov. (While the specific dates will change for every program year, the start of the entry period is usually in October, and the entrants are notified that their entry was selected around May of the following year.) The time that a DV petition is pending should be subtracted from the derivative applicant’s age on “the date the visa becomes available” to the principal applicant. The date a visa becomes available for a DV case is the first day on which the principal applicant’s rank selection number is current for visa processing as indicated in the DV chart in the Visa Bulletin.
-
-CSPA Age Calculation for Diversity Visas
-
-Step 1
-
-Step 2
-
-(5) Certain U.S. Government Special Immigrant Visa (SE-SIV) Cases: For these employees (other than SQ and SI special immigrants from Iraq and Afghanistan), the CSPA age is the result of subtracting the number of days that the petition was pending with post, if any, from the true age of the applicant on the date that the visa became available. The time a petition is pending is the period between the applicant's filing of a properly completed Form DS-1884 and the consular officer's signature at the top of Form DS-1884, which signifies approval of the Form. The derivative child applicant must seek to acquire LPR status (e.g., file the DS-260) within a year of visa availability to lock in their CSPA age. If the category retrogresses before visa issuance, the applicant may still submit the DS-260 within one year of the original visa availability but should not pursue any other steps toward the visa application until the case is again current. See 9 FAM 502.1-1(D)(7). The date a visa becomes available for an SIV case is determined as follows:
-
-(a) If the fourth preference employment-based category is "current" (indicated with a “C” in the Visa Bulletin and meaning that numbers are authorized for issuance to all qualified applicants), the visa will be available to the applicant once the consular officer approves the Form DS-1884. In these cases, any children determined in accordance with the CSPA to be under 21 when the DS-1884 is approved will lock in that age for CSPA purposes so long as they seek to acquire LPR status within a year of visa availability and remain unmarried.
-
-(b) If the fourth preference employment-based category is oversubscribed, the applicant’s visa will become available when their priority date is earlier than the final action date in the Visa Bulletin (as would be the case for any other preference visa category or when the DS-1884 is approved, whichever comes later.
-
-(6) Afghan and Iraqi Special Immigrant Visa (SQ-SIV) Cases: A CSPA calculation should be undertaken for the derivatives of Afghan and Iraqi SQ principal applicants in cases in which the principal applicant is not deceased. The "petition" used for the CSPA calculation differs between those applicants who filed a Form I-360 with USCIS following COM approval and those applicants whose Form DS-157 filed with an application for COM approval serves as the petition. A CSPA calculation should not be undertaken for the surviving children of deceased Afghan or Iraqi principal applicants regardless of which form, or forms were previously filed. The surviving child of a deceased principal applicant may remain qualified for an SIV as a principal applicant based on the Afghan Allies Protection Act of 2009, Section 602 of Division F, Title VI, of the Omnibus Appropriations Act, 2009, (Public Law 111-8), as amended, and the Refugee Crisis in Iraq Act of 2007 (RCIA), Section 1244 of subtitle C of title XII of Public Law 110-181, as amended. For guidance on such cases, see 9 FAM 502.5-12(C) paragraph a(5). However, a CSPA calculation should be undertaken to determine the eligibility of the child of a surviving child or the child of a surviving spouse who is not the child of the deceased principal applicant. The CPSA calculation is based on the petition filed by the surviving spouse or surviving child, if any. The "petition" used for the CSPA calculation will depend on whether the surviving spouse or child filed their own I-360 with USCIS or filed only a DS-157 with the Chief of Mission per the guidance provided in (a) and (b) below.
-
-(a) SQ SIV Applicants who filed a Form I-360 with USCIS. For the derivatives of Afghan or Iraqi SQ SIV applicants who filed a Form I-360 with USCIS, the CSPA age is the result of subtracting the number of days that the petition (i.e., the Form I-360 filed with USCIS) was pending with USCIS (from date of receipt to date of approval, including any period of administrative review such as motions and appeals to USCIS) from the true age of the derivative on the date that the visa became available, except in the case of an Afghan SQ SIV applicant who withdraws their Form I-360 as explained in paragraph (c) below. Before filing a Form I-360 with USCIS, an SQ SIV applicant must first receive COM approval. Time spent waiting for COM approval is not included in the CSPA calculation for applicants who filed a Form I-360 with USCIS because the Form I-360 is considered the "petition" for CSPA purposes, except as explained in paragraph (c) below. The date the petition was filed is indicated on the Form I-797 receipt notice for the Form I-360. You can also find the petition filing date by looking for the priority date listed in IVIS Beneficiary or PIVOT. The derivative child applicant must seek to acquire LPR status (e.g., file the DS-260) within a year of visa availability to lock in their CSPA age. As visas for SQ SIV applicants are not subject to the numerical limitations in INA 201(d), 202(a), or 203(b)(4), visas are currently available upon petition approval. Derivatives of SQ SIV applicants who are under 21 when the petition is filed will have a CSPA age under 21. If they seek to acquire LPR status in a timely manner and are unmarried, they qualify as children for immigrant visa purposes under the CSPA.
-
-(b) Afghan SQ SIV Applicants who did not file a Form I-360 with USCIS but filed a Form DS-157 with the Chief of Mission (COM) approval application. For the derivatives of Afghan SQ SIV applicants who did not file a Form I-360 with USCIS but filed a Form DS-157, the Form DS-157 serves as the petition. The CSPA age is the result of subtracting the number of days that the petition was pending from the date of the initial email to the NVC to date of approval (or conditional approval, if the petition was conditionally approved), including any period of administrative review such as a COM denial appeal, from the true age of the applicant on the date that the visa became available. This process does not apply to Iraqi SQ SIV applicants who would have only been able to file a Form 1-360 petition. For Afghan SIV applicants who did not file a Form I-360 with USCIS, the date the petition was filed is the date of the initial email to the National Visa Center (NVC) at AfghanSIVApplication@state.gov, commencing the SQ SIV application process. The date of the initial email to the NVC is recorded in the CCD, SQ-SIV application under the "Received Date" field Alternatively, the date is also recorded in IVIS as the priority date. The derivative child applicant must seek to acquire LPR status (e.g., file the DS-260) within a year of visa availability to lock in their CSPA age. As visas for SQ SIV applicants are not subject to the numerical limitations in INA 201(d), 202(a), or 203(b)(4), visas are currently available upon petition approval. Thus, derivatives of SQ SIV applicants who are under 21 when the petition is filed will have a CSPA age under 21. If they seek to acquire LPR status in a timely manner and are unmarried, they are children under the CSPA.
-
-(c) Afghan SQ SIV Applicants who withdraw a Form I-360 prior to admission to the United States: Pursuant to 8 CFR § 103.2(b)(6), “An applicant or petitioner may withdraw a benefit request at any time until a decision is issued by USCIS or, in the case of an approved petition, until the person is admitted or granted adjustment or change of status, based on the petition. However, a withdrawal may not be retracted.” You can verify the withdrawal through USCIS representatives at post or through NVC. Additional procedures for petition withdrawal are found at 9 FAM 504.2-2(E) paragraph d(1) and at travel.state.gov. If an Afghan SQ SIV applicant withdraws their Form I-360 and they had previously filed a Form DS-157 with their COM approval application, the Form DS-157 serves as the petition and the CSPA age is calculated as outlined in paragraph (b) above. This process does not apply to Iraqi SQ SIV applicants because they would have only been able to use the Form I-360 process.
-
-(7) Afghan and Iraqi SI SIV Applicants who filed a Form I-360 with USCIS. For the derivatives of these employees, the CSPA age is the result of subtracting the number of days that the petition (Form I-360) was pending with USCIS (from date of filing to date of approval, including any period of administrative review such as motions and appeals to USCIS) from the true age of the applicant on the date that the visa became available. Administrative review does not include time spent evaluating consular returns. The date the petition was filed is indicated on the Form I-797 receipt for the Form I-360, which is received from USCIS. The derivative child applicant must seek to acquire LPR status (e.g., file the DS-260) within a year of visa availability to lock in their CSPA age.
-
-b. Visa Availability: To determine when a visa becomes available (or current) in a case where the petition was approved, you need to refer to the Final Action Dates chart in the monthly Visa Bulletin by the applicant's priority date, preference category, and country of chargeability. If a category is oversubscribed, then the visa becomes available on the first day of the month in which the applicant's priority date is earlier than the cut-off date listed in the applicant’s preference category and country of chargeability in the Final Action Dates chart. If a category is not oversubscribed (indicated by “C” in the Final Action Dates chart in the Visa Bulletin), then a visa becomes available on the same date when the petition is approved. In addition to looking in the monthly Visa Bulletin, officers may access the Comprehensive Lists of Final Action Dates on the Visa Bulletin main page to view historical Final Action Dates. The comprehensive lists are helpful when determining when an applicant had a full year of visa availability to meet the “seek to acquire” requirement. See 9 FAM 502.1-1(D)(6) and 9 FAM 502.1-1(D)(7). If an applicant benefits from both the 45-day provision of the USA PATRIOT Act and the age-out protection in the CSPA, apply both statutes to the advantage of the beneficiary. See 9 FAM 502.1-1(D)(9) below.
-
-#### 9 FAM 502.1-1(D)(6) Impact of Marriage or Divorce on CSPA
-
-(CT:VISA-3004; 11-27-2024)
-
-While the CSPA may prevent the applicant's age from changing, the applicant must still meet the other criteria for "child" status --i.e., being unmarried. If the applicant marries, the applicant will lose "child" status (even though the applicant's age, for immigration purposes, may be under 21 because of the CSPA). A divorce that occurs after the child’s 21st birthday and after the visa becomes available will not restore “child” status because the applicant was married when a visa was available. However, if the applicant divorces before the visa becomes available to the applicant as either the principal applicant or the derivative applicant, then the divorce may restore the applicant to “child” status if the applicant’s CSPA age is under 21.
-
-#### 9 FAM 502.1-1(D)(7) Conversion of Petition Status
-
-(CT:VISA-2164; 07-16-2025)
-
-Whether an applicant is a child under the CSPA may vary depending on the changed circumstances affecting visa petitions, as noted in some of the examples below. This is true for both immediate relative and preference beneficiaries. Petition conversions in general are addressed in 9 FAM 502.2-3(D).
-
-(1) Visa Classification Under an IR Category Depends on Age on the Filing Date: For IR, IW, and IB cases, if the beneficiary is under the age of 21 on the date of the petition filing (or conversion to I-360 for IW), then the beneficiary will qualify as a child if the beneficiary remains unmarried. There is no requirement to seek to acquire LPR status within one year of visa availability for IR, IW, and IB cases.
-
-(2) Visa Classification Under a Preference Category:
-
-(a) For petitions filed for a beneficiary as the child of an LPR (F2A, visa symbol F22 or FX2) where the petitioner naturalized, petition conversion is determined by considering the beneficiary’s age at the time of naturalization. If the F2A beneficiary’s true age was under 21 on the date the petitioner naturalized, then the visa category would automatically convert to the immediate relative category as the child of a U.S. citizen (IR2). As above, the beneficiary will qualify as a child in the IR2 classification so long as the beneficiary remains unmarried. There is no "seek to acquire" requirement for the IR2 classification. If the F2A beneficiary’s true age was over 21 on the date the petitioner naturalized, then the petition will automatically convert to the first family preference category (F1) or the third family preference category (F3) if the beneficiary marries after the naturalization of the petitioner. In such instances, the beneficiary will retain the priority date. Because of two appellate court decisions (Tovar v. Sessions, 882 F.3d 895 (9th Cir. 2018) and Cuthill v. Blinken, 990 F.3d 272 (2d Cir. 2021)), however, there is an exception for cases in which the petitioner resided in a jurisdiction in the Second or Ninth Circuit at the time of naturalization or at the time of IV processing.
-
-(i) This exception applies for a second preference petition filed for a child of an LPR (F2A, visa symbol F22 or FX2) where (a) the petitioner naturalizes after filing the petition, (b) the beneficiary’s true age is over 21 at the time of naturalization, and (c) the petitioner resides at the time of naturalization or at the time of IV processing within the jurisdiction of the Second Circuit or Ninth Circuit – Alaska, Arizona, California, Connecticut, Hawaii, Idaho, Montana, Nevada, New York, Oregon, Vermont, Washington, Guam, or the Northern Mariana Islands. If an F2A visa had been available before the petitioner naturalized and if the applicant had locked in their CSPA age when the F2A visa became available by timely seeking to acquire, then the CSPA age was already “locked in” and the petition would convert to IR2 on that basis. Otherwise, you will calculate the CSPA age by using the date of the petitioner's naturalization as the date a visa became available, and then use the CSPA age to determine to which category the petition will convert. First, the CSPA age is calculated by subtracting the number of days that the petition was pending with USCIS (from date of receipt to date of approval) from the true age of the applicant on the date that the petitioner naturalized. Second, use the date of the petitioner's naturalization as the date of visa availability for purposes of determining whether the applicant sought to acquire LPR status within one year of the date of visa availability (i.e., the date of naturalization). For example, if the applicant’s CSPA-adjusted age is under 21 at the time of the petitioner’s naturalization and the applicant already sought to acquire LPR status either before naturalization or within 12 months of the petitioner naturalizing, then the petition will automatically convert to the IR2 category and will stay in the IR2 category unless the beneficiary marries. If the applicant’s CSPA-adjusted age is under 21 at the time of the petitioner’s naturalization and the applicant has not yet sought to acquire LPR status but there is still time for the applicant to seek to acquire LPR status within one year of visa availability (i.e., the date of naturalization), then the petition will automatically convert to the IR2 category if the applicant timely seeks to acquire LPR status. If, however, the applicant fails to seek to acquire LPR status within one year of the visa availability, the petition will convert back to a family preference category (F1 or F3).
-
-(ii) To determine whether to apply the guidance above, request proof of naturalization if it has not already been provided. In addition, determine whether the petitioner resided in a Second or Ninth Circuit jurisdiction at the time of naturalization or at the time of IV processing by reviewing the petitioner's address as listed in the case documents, including the petition, DS-260 application, and current tax returns. If there is a discrepancy in the address in the documents, ask for the petitioner's current address. If the petitioner is currently residing overseas, you may inquire where the petitioner resided at the time of naturalization. You should usually accept a petitioner or beneficiary's statement as to the petitioner's residence at the time of naturalization or at the time of IV processing.
-
-(iii) If you have any questions regarding the petitioner’s claim of residence and/or any questions about whether the above exception applies, you may submit an AO request to L/CA.
-
-(b) Beneficiaries of family second preference petitions filed as F2B that were automatically converted to family first preference (F1) upon the petitioning parent’s naturalization may exercise the right to “opt out” of the automatic conversion. Automatic conversion from the second preference category to first preference could disadvantage a beneficiary if a visa is available in the second preference category (F2B) but not for the first preference (F1). The right to "opt-out" also applies if the petition was originally filed in the F2A category but has converted to F2B. Finally, the right to "opt-out" also applies if the petition was originally filed in the F2A category and could potentially benefit from the CSPA and remain in the F2A category until the naturalization of the petitioner, but the beneficiary’s true age was 21 or older on the date of naturalization. In such situations, an applicant 21 or older whose case is in the F2A category based on the applicant's CSPA age, may also be treated as an F2B before the naturalization of the petitioner based on the applicant’s true age and, therefore, exercise the right to “opt out” of the conversion to F1 to become F2B. A beneficiary may “opt out” while their case is at the National Visa Center or after it is at post.
-
-(c) Currently, only USCIS can approve “opt-out” requests. To request an opt-out on behalf of an applicant, send an email, which only includes the receipt number and individual’s name in the subject line, to the following automated inbox: opt-out@uscis.dhs.gov. You do not need to submit any supporting documents for the email opt-out request. You will then receive an automated response approving the request. Only consular officers or personnel at the National Visa Center may send the email, which should be from their official state.gov email address.
-
-#### 9 FAM 502.1-1(D)(8) Sought to Acquire LPR Status Provision
-
-(CT:VISA-2163; 07-03-2025)
-
-a. In family and employment preference, DV and SIV cases, the applicant must seek to acquire LPR status within one year of a visa becoming available to benefit from CSPA age-reduction calculation, absent extraordinary circumstances (see paragraph c below). Action taken to seek to acquire before a visa even becomes available satisfies the seek to acquire requirement. Pay careful attention to cases that have retrogressed or converted from the original visa class at any point (even if they have reverted to the original class), as a visa may have become available multiple times during the life of the petition. The seek to acquire requirement does not apply in IR, IW, or IB cases. An applicant may satisfy the seek to acquire requirement by any of the following:
-
-(1) Filing an application for an IV (Form DS-260) by the applicant: The filing of a Form DS-260 by a principal applicant does not satisfy the seek to acquire requirement for a derivative applicant. The applicant may have submitted multiple DS-260s; you can view the earlier submissions by reviewing the "previous submissions" section at the bottom of the CEAC DS-260 form in CCD.
-
-(2) Filing an Application for Action on an Approved Application or Petition (Form I-824): The filing of the Form I-824 by a principal applicant in the United States who is applying or has applied to adjust status will satisfy the seek to acquire requirement for a following-to-join derivative.
-
-(3) Filing an Application to Adjust Status (Form I-485) by the applicant: The filing of a Form I-485 by a principal applicant in the United States does not satisfy the sought to acquire requirement for a derivative applicant. However, the filing of a Form I-485 by the applicant whose age is to be adjusted will satisfy the sought to acquire requirement, even if the application was later denied or abandoned, prompting the need to apply for a visa, or if the applicant opted to apply for an IV with the Department of State rather than apply to adjust status with USCIS.
-
-(4) Filing an Affidavit of Support under INA 213A (Form I-864) if the applicant is listed on the Affidavit of Support: The date of filing, which may differ from the signature date, is visible in PiVOT. If there were multiple I-864s filed with NVC, with only the latest appearing in eDP, ask the applicant to submit a copy of any I-864 filed with NVC that listed the applicant.
-
-(5) Payment of the Form I-864 fee to NVC only if the applicant is listed on the Affidavit of Support filed with the NVC at any time. In other words, a Form I-864 fee paid within one year of a visa becoming available satisfies the seek to acquire requirement if the applicant is listed on the Affidavit of Support filed with the NVC regardless of when the Affidavit of Support was filed with the NVC.
-
-(6) Payment of the DS-260 fee (including rejected fee payments): If there are any questions about whether a fee was paid while a case was at NVC, particularly in cases that went into termination, email NVCPost@state.gov.
-
-(7) Any other actions that the consular officer believes may satisfy the seek to acquire requirement (must request an AO from L/CA).
-
-b. INA 203(h) requires that an applicant seek to acquire LPR status within one year, not that the applicant acquire such status within one year. For example, if the applicant files a Form DS-260 but has their IV refused but the ground of refusal can be overcome, or if the applicant is the beneficiary of a Form I-824 that is rejected for a procedural reason, the act of filing the Form DS-260 or Form I-824 may still satisfy the statute.
-
-c. Applicants who fail to fulfill the sought to acquire requirement within 1 year of visa availability may still be able to benefit from CSPA if they can establish that their failure to meet the requirement was the result of "extraordinary circumstances." The applicant must demonstrate that:
-
-· The circumstances were not created by the applicant through their own action or inaction;
-
-· The circumstances directly affected the applicant’s failure to seek to acquire within the 1-year period; and
-
-· The delay was reasonable under the circumstances.
-
-d. Request an AO from L/CA to confirm a finding that extraordinary circumstances exist.
-
-#### 9 FAM 502.1-1(D)(9) Retrogression of Application Final Action Dates
-
-(CT:VISA-3004; 11-27-2024)
-
-a. An applicant must have one full year of visa availability to seek to acquire LPR status. If a visa becomes unavailable within the one-year period and the applicant does not seek to acquire within that limited time frame, then the applicant has another full year to seek to acquire once a visa becomes available again, if the applicant is still unmarried and the CSPA age is under 21 at that time. The applicant’s age is calculated based on the date that the visa becomes available again. A visa may become unavailable because it retrogresses (moves backward in time) in the Final Action Dates chart in the Visa Bulletin or because visa numbers become unavailable in a particular category (indicated by “U” in the Final Action Dates chart). A visa may also become unavailable if a petition converts to a category with a longer wait time (e.g., F1 converts to F3) or if the petition is revoked (e.g., automatic revocation because of death of petitioner).
-
-b. If a visa availability date retrogresses or otherwise become unavailable before the visa had been available for one full year, any actions taken within one year of the visa becoming available the first time that satisfy the sought to acquire requirement (see 9 FAM 502.1-1(D)(6)) will be sufficient to lock in the applicant’s CSPA age as of the first day the visa became available during this period, if the applicant is still unmarried and the CSPA age is under 21 at that time.
-
-c. For example: If a visa became available on June 1, 2015, the visa availability date retrogressed on July 1, 2015, and the applicant sought to acquire a visa on August 1, 2015, by paying their DS-260 fees, the applicant's CSPA age would be locked in as of June 1, 2015, based on seeking to acquire within one year of visa availability. The next time the visa becomes available, you would calculate the CSPA age as of June 1, 2015.
-
-#### 9 FAM 502.1-1(D)(10) Applicants Qualifying Under Section 424 of the USA PATRIOT ACT or the CSPA
-
-(CT:VISA-3004; 11-27-2024)
-
-a. In all cases in which an applicant qualifies under section 424 of the USA PATRIOT Act for visa validity for 45 days beyond the applicant’s 21st birthday, the visa should be issued for the additional 45 days. The USA PATRIOT Act applies to petitions filed on or before September 11, 2001, for which the applicant aged out after September 11, 2001.
-
-b. Override the age 21 final action date (cutoff date) in the IV software to apply the extra days. Some cases will qualify under the 45 days of the USA PATRIOT Act and the CSPA. In those cases, the 45 days of the USA PATRIOT Act should be included in calculation of the applicant’s age under the CSPA (see 9 FAM 502.1-1(D)(4) above). The IV system does not permit setting both the CSPA and PATRIOT indicator simultaneously. If both apply, set the CSPA indicator and explain in case notes your calculation, including that the applicant benefits from both acts.
-
-c. Any consular section that is not able to process either a USA PATRIOT Act case or a CSPA case to conclusion using the IV system should request assistance from the CA Support Desk or by e-mail at CAServiceDesk@state.gov.
-
-#### 9 FAM 502.1-1(D)(11) Consular Processing in CSPA Cases – Advisory Opinions
-
-(CT:VISA-3004; 11-27-2024)
-
-a. The Department recognizes the complexity of the CSPA.
-
-b. If you have any questions about the applicability of the CSPA you may submit an AO to L/CA. Any such requests should include the following information:
-
-(1) The case number;
-
-(2) The applicant's name and date of birth;
-
-(3) Whether the petitioner naturalized and, if so, the date of naturalization;
-
-(4) The applicant's marital status and, if ever married, the dates of marriage and dates of divorces;
-
-(5) The priority date of the petition;
-
-(6) The date the petition was filed;
-
-(7) The date the petition was approved; and
-
-(8) Date and particulars regarding the applicant's efforts to seek to acquire or the extraordinary circumstances that prevented the applicant from timely seeking to acquire (see 9 FAM 502.1-1(D)(7) paragraph c).
-
-#### 9 FAM 502.1-2 Eligibility for IV Classification
-
-#### 9 FAM 502.1-2(A) Related Statutory and Regulatory Authorities
-
-#### 9 FAM 502.1-2(A)(1) Immigration and Nationality Act
-
-(CT:VISA-1; 11-18-2015)
-
-INA 201(b) (8 U.S.C. 1151(b)); INA 203(a) (8 U.S.C. 1153(a)); INA 203(g) (8 U.S.C. 1153(g)); INA 204 (8 U.S.C. 1154).
-
-#### 9 FAM 502.1-2(A)(2) Code of Federal Regulations
-
-(CT:VISA-1; 11-18-2015)
-
-8 CFR 103.2; 8 CFR 204.2(h); 8 CFR 204.5.
-
-#### 9 FAM 502.1-2(A)(3) Public Law
-
-(CT:VISA-1529; 04-12-2022)
-
-Violent Crime Control and Law Enforcement Act of 1994, Public Law 103-322, sec. 40701 (also known as the Violence Against Women Act of 1994 (VAWA)); Victims of Trafficking and Violence Protection Act of 2000 (VAWA 2000), Public Law 106-386; Violence Against Women and Department of Justice Reauthorization Act of 2005 (VAWA 2005), Public Law 109-162; Violence Against Women Reauthorization Act of 2013 (VAWA 2013), Public Law 113-4; USA PATRIOT ACT, Public Law 107-56, sec. 421(b)(1)(B)(i); Department of Homeland Appropriations Act, 2010, Public Law 111-83, sec. 568(c).
-
-#### 9 FAM 502.1-2(B) General IV Classification Guidelines
-
-(CT:VISA-1855; 10-23-2023)
-
-An applicant is entitled to immigrant classification if:
-
-(1) The applicant is the beneficiary of an approved petition according immediate relative or preference status;
-
-(2) Has satisfied you that they are entitled to special immigrant status under INA(101)(a)(27) (A) or (B);
-
-(3) Is entitled to status as a Vietnam Amerasian under section 584(b)(1) of section 101(e) of Public Law 100–202 as amended by Public Law 101–167 and Public Law 101–513; or
-
-(4) Is entitled to status as a diversity immigrant under INA 203(c). See all IV classifications below.
-
-#### 9 FAM 502.1-2(C) Petitions and IV Classifications
-
-(CT:VISA-2099; 11-06-2024)
-
-a. Petitions and Entitlement to IV Status: Do not issue an IV without receipt from DHS of an approved immigrant petition. The approval of a petition under INA 204 is establishes prima facie entitlement to status. The validity of the relationship between the petitioner and the applicant beneficiary, familial or employer and/or employee, is presumed to exist. However, the approved petition does not relieve the applicant of the burden of establishing visa eligibility. Confirm that the facts claimed in the petition are true during the visa interview. Remember that USCIS interacts solely with the petitioner; the interview is the first point during the petition-based visa process where a USG representative can interact with the beneficiary of the petition. Additionally, you benefit from cultural and local knowledge that adjudicators at USCIS do not possess, making it easier to spot misrepresentation in qualifications. See 9 FAM 504.2 for additional information on IV petitions.
-
-b. Petition Validity and Termination of Relationship:
-
-(1) Family-Based IV Classifications: Unless an application is terminated pursuant to INA 203(g) (see 9 FAM 504.13) or revoked pursuant to 8 CFR 205.1, the approval of a petition to classify an applicant as an immediate relative under INA 201(b) or a preference applicant under INA 203(a)(1), (2), (3), or (4) must remain valid for the duration of the relationship to the petitioner, and of the petitioner’s status, as established in the petition. A petition filed by a battered or abused spouse or child under INA 204(a)(1)(A)(iii)(I) or INA 204(a)(1)(B)(iii), however, may not be revoked solely due to termination of the relationship.
-
-(2) Employment-Based IV Classifications: Unless an application is terminated pursuant to INA 203(g) (see 9 FAM 504.13-2(A)(2) and 9 FAM 504.13-4(A)) or is revoked under 8 CFR 205.1, the approval of an employment preference petition based on an approved labor certification is valid indefinitely until the applicant immigrates or adjusts status.
-
-(3) See 9 FAM 502.1-2(D) below for information on the effects of changes to family, employment, and petitioner circumstances on IV classifications and petitions.
-
-c. Filing IV Petitions to Demonstrate IV Status:
-
-(1) In most cases, it is the prospective immigrant’s family member or future employer who will file the appropriate petition to start the IV case. However, there are a few groups of individuals who can self-petition:
-
-(a) E1 Applicants of extraordinary ability (see 9 FAM 502.4-2);
-
-(b) E2 Applicants of exceptional ability (see 9 FAM 502.4-3);
-
-(c) C5, T5 Investors (see 9 FAM 502.4-5);
-
-(d) DV applicants (self-submitted entry functions like a petition – see 9 FAM 502.6);
-
-(e) Widow/Widower of U.S. citizen (see 9 FAM 502.1-2(C) paragraph c(2) below);
-
-(f) Battered and/or Abused Spouse, Intended Spouse, or Former Spouse; or Child of a U.S. Citizen or Legal Permanent Resident; or Battered and/or Abused Parent of a U.S. Citizen who is 21 years of age or older (see 9 FAM 502.1-2(C) paragraph c(3) below); and
-
-(g) Spouse, child or adult son or daughter of an LPR killed in the September 11 attacks (see 9 FAM 502.1-1(D)(8) above and 9 FAM 502.1-2(D) paragraph a(3) below).
-
-(2) Widow/Widower of U.S. Citizen:
-
-(a) The spouse of a deceased U.S. citizen may file a Form I-360, Petition for Amerasian, Widow(er), or Special Immigrant, for classification as an immediate relative under INA 201(b) if the spouse:
-
-(i) Was the U.S. citizen’s legal spouse;
-
-(ii) Was not legally separated when the spouse died;
-
-(iii) Has not remarried; and
-
-(iv) Either files a petition under INA 204(a)(1)(A)(ii) within two years of the spouse’s death; or
-
-(v) Is the beneficiary of a Form I-130, Petition for Applicant Relative, filed on the widow(er)’s behalf by the U.S. citizen spouse before their death. Such petitions will automatically convert to a Form I-360, Petition for Amerasian, Widow(er), or Special Immigrant, so long as, on the date of the U.S. citizen spouse’s death, the beneficiary qualified as an immediate relative under the INA.
-
-(b) Widow(er)s married less than two years may also self-petition. The child of a qualifying widow or widower is also entitled to status as a derivative if accompanying or following to join the principal beneficiary. See 9 FAM 502.2-2(B) paragraphs d(3) and e for more on IV classification for widow(er)s and their derivative children.
-
-(3) Battered and/or Abused Spouse, Intended Spouse, or Former Spouse; or Child of U.S. Citizen or LPR: Section 40701 of the Violent Crime Control Act (Public Law 103-322), also known as the Violence Against Women Act of 1994 (VAWA), signed into law on September 13, 1994, amended INA 204 to allow certain spouses and children of U.S. citizens and permanent resident applicants to self-petition for immediate relative (IR) and family second preference classification. The Victims of Trafficking and Violence Protection Act of 2000 removed the requirement that self-petitioners be married to the abuser at the time of filing and created a definition of “intended spouse.” The Violence Against Women and Department of Justice Reauthorization Act of 2005 created self-petitioning provisions for abused parents of U.S. citizens 21 years of age or older. See paragraph (b) below.
-
-(a) Requirements for Battered/Abused Self-Petitioner: The applicant spouse, intended spouse, or former spouse; or child who has been battered by, or subjected to extreme cruelty committed by, a U.S. citizen or permanent resident relative; or the parent of a U.S. citizen son or daughter 21 years of age or older may file a petition for IR or family second preference classification if the:
-
-(i) Applicant is residing, or has resided in the past with the abusive U.S. citizen or LPR;
-
-(ii) Applicant is of good moral character;
-
-(iii) Applicant is eligible for immigrant classification as an immediate relative or under a family-based preference category;
-
-(iv) Marriage was entered into in good faith (for self-petitioning spouses only); and
-
-(v) Applicant was subjected to battery, or extreme cruelty perpetrated by the U.S. citizen or LPR during the qualifying relationship (self-petitioning spouses may also be eligible based on the battery or extreme cruelty inflicted on their child).
-
-(b) Filing VAWA Self-Petitions: A self-petition cannot be filed or accepted at a U.S. embassy or consulate abroad. A self-petition also cannot be filed at a DHS Service office abroad; it must be filed at the DHS Vermont Service Center. The Vermont Service Center has been designated to handle all petitions filed by self-petitioning battered applicants. The Form I-360, Petition for Amerasian, Widow(er), or Special Immigrant, should be mailed to:
-
-USCIS Vermont Service Center
-
-38 River Road
-
-Essex Junction 05479-0001
-
-ATTN: Family Service Product Line (VAWA)
-
-(c) Priority Date of Self-Petition: The priority date of a self-petition is the date on which the petition is properly filed, if it is properly signed and executed, the required fee is attached, and it otherwise complies with 8 CFR 103.2. If the applicant is the beneficiary of an earlier-filed family-based visa petition by the abuser to accord the self-petitioner immigrant classification, the earlier priority date may be assigned.
-
-(d) Effect on Other Approved Petitions: The approval of a self-petition has no effect on a relative petition. An applicant may be both the beneficiary of a self-petition and the beneficiary of a relative visa petition filed by the abuser. Qualified persons may seek IVs based on either petition, whichever is most advantageous.
-
-(e) Spousal Self-Petitions Based on Abuse of Child: A spouse may file a self-petition based on abuse committed against the spouse’s child born in wedlock, a stepchild, a legitimate child, a child born out of wedlock, or an adopted child.
-
-#### 9 FAM 502.1-2(D) Changes to IV Classifications, Petitions
-
-(CT:VISA-2099; 11-06-2024)
-
-a. Changes in Family or Relationship Status: See 9 FAM 502.2-3(D) for additional information on automatic conversion of family preference petitions and 9 FAM 502.2 for additional information on family-based IV classifications.
-
-(1) Petitioner’s Naturalization (Family Second Preference Petition):
-
-(a) In the event of the petitioner's naturalization after approval of a family second petition but before visa issuance, in accordance with DHS regulations (8 CFR 204.2(i)(3)), the petition is automatically converted as of the date of the petitioner’s naturalization to accord immediate relative (IR) status under INA 201(b) for the spouse (automatically converted from F21 to IR1) or child (automatically converted from F22 to IR2), or first preference status under INA 203(a)(1) for an unmarried son or daughter (automatically converted from F24 to F11).
-
-(b) Proof of naturalization must be submitted to you when you adjudicate the visa application, and you must include it in the issued visa. The petition need not be returned to USCIS for re-approval. If notification of the naturalization has been received from USCIS in the form of a letter, attach it to the petition.
-
-(c) Automatic conversion of a petition is not authorized for an applicant who is a derivative beneficiary (F23 or FX3) of a petition filed by an LPR who then becomes a U.S. citizen. The principal beneficiary must file (and obtain USCIS approval of) a Form I-130, Petition for Alien Relative (family second preference) upon the principal’s admission to the United States before the derivative applicant may be granted a visa.
-
-(2) Petitioner’s Death (Widow(er)):
-
-(a) USCIS regulations allow for the automatic conversion of a Form I-130, to a Form I-360, Petition for Amerasian, Widow(er), or Special Immigrant upon the petitioner’s death in the case of an immediate relative spouse (now widow(er)) of a U.S. citizen. No further action is required on the part of USCIS to automatically convert the petition, nor does any revocation and reinstatement need to be performed. See 8 CFR 204.2(i)(1)(iv).
-
-(b) Widow(er)s married less than two years may also self-petition and are included in the auto conversion regulation. Children of the widow(er) are also included on the widow(er)’s Form I-130/Form I-360 converted petition without the need for a separate I-360 or I-130 petition (see the 2010 FY DHS Appropriations Act, Public Law No 111-83, Section 568(c)). See 9 FAM 502.1-2(C) above for additional information on self-petitioning for widow(er)s, and 9 FAM 502.2-2(B) paragraph e. for more on the widow(er) classification.
-
-(3) Petitioner Killed in September 11, 2001 Terrorist Attack: Under section 421(b)(1)(B)(i) of the USA PATRIOT Act, a petition approved for the spouse or child, son, or daughter of a beneficiary killed in the September 11, 2001 terrorist attacks must remain valid indefinitely and continues as if the petitioner had not died. The beneficiary may retain their priority date. See 9 FAM 502.1-1(D)(8) above for additional information on September 11-related provisions.
-
-(4) Battered/Abused Petition Conversion:
-
-(a) A self-petition on behalf of a battered or abused child will be automatically converted and the priority date will be preserved in the following instances:
-
-(i) The approved self-petition for IR classification for a child of a U.S. citizen must be automatically converted to a first or third preference petition when the self-petitioner either reaches 21 years of age or marries; and
-
-(ii) The approved self-petition for second preference status for a child of an LPR must be automatically converted to a petition for classification as the unmarried son or daughter of a LPR when the unmarried self-petitioner reaches 21 years of age.
-
-(b) There is, however, no automatic upgrade of the second preference petition to IR classification if the abuser becomes a U.S. citizen, although the abused child can file a new self-petition for IR classification. Renunciation of citizenship or abandonment of LPR status by the abuser will not affect the validity of an approved petition. See 9 FAM 502.1-2(C) above for additional information on filing VAWA self-petitions.
-
-b. Changes in Employment Status: See also 9 FAM 502.4 for additional information on employment based IV classifications.
-
-(1) Change in Job Location: Except for a Schedule A labor certification, which is valid anywhere in the United States, a labor certification is valid only for the area within normal commuting distance of the site of the original offer of employment. (Any location within a Metropolitan Statistical Area is deemed to be within normal commuting distance.) If there is a change in job location, return the petition to the DHS jurisdiction office for action, and the petitioner must file a new petition with the DHS Service Center having jurisdiction over the intended place of employment.
-
-(2) Change of Employer: If the beneficiary of an approved petition changes employers, send the petition to the DHS jurisdictional office. DHS will reaffirm the validity of a previously approved petition only when there is a successorship in interest (i.e., when the business is merged, acquired, or purchased by another business). In addition, the new employer must offer the same wages and working conditions, offer the beneficiary the same job as stated on the original labor certification, and must continue to operate the same type of business as the original employer.
-
-(3) Company Name Change: On occasion, a petitioning business may change its name between the date a petition is approved and the date of the beneficiary's visa issuance. In such instances, DHS does not need to review the petition or issue any further documentation if the only change is the change in the name of the company. If you are satisfied that the evidence presented makes clear that only the company name has changed, as opposed to a change of ownership or company location, DHS need not be consulted. The visa must be annotated; e.g., "ABC, Inc. formerly XYZ, Inc."
-
-c. Conversion of Older Family-Based IV Petitions Based on Legislative Changes:
-
-(1) Family-Sponsored Petitions Approved Before 1965 Amendments: Form I-130 petitions approved in accordance with the Immigration and Nationality Act of 1952 before the 1965 amendments were automatically converted to the new preference or immediate relative status in 1965.
-
-(2) Family-Sponsored Petitions Approved before October 1, 1991: Family-sponsored petitions approved under the Immigration and Nationality Act before October 1, 1991, automatically convert to the corresponding new family preference category.
-
-(3) See 9 FAM 502.2, Family-Based IV Classification for general information.
-
-d. Abandonment of LPR Status: There is no legal restriction preventing an LPR from obtaining another IV in a different preference status to confer derivative status on a spouse or child. There is also no requirement that the resident abandon their LPR status.
-
-#### 9 FAM 502.1-3 IV Classification Symbols
-
-(CT:VISA-1907; 02-09-2024)
-
-a. A visa issued to an IV applicant within one of the classes described below must bear an appropriate visa symbol to show the classification of the applicant. The symbol must be inserted in the space provided on the visa. The following visa symbols must be used:
-
-SYMBOL
-
-CLASS
-
-SECTION OF LAW
-
-Immediate Relatives
-
-IR1
-
-Spouse of U.S. Citizen
-
-INA 201(b)
-
-IR2
-
-Child of U.S. Citizen
-
-INA 201(b)
-
-IR3
-
-Orphan Adopted Abroad by U.S. Citizen
-
-INA 201(b) & INA 101(b)(1)(F)
-
-IH3
-
-Child from Hague Convention Country Adopted Abroad by U.S. Citizen
-
-INA 201(b) & INA 101(b)(1)(G)
-
-IR4
-
-Orphan to be Adopted in U.S. by U.S. Citizen
-
-INA 201(b) & INA 101(b)(1)(F)
-
-IH4
-
-Child from Hague Convention Country to be Adopted in U.S. by U.S. Citizen
-
-INA 201(b) & INA 101(b)(1)(G)
-
-IR5
-
-Parent of U.S. Citizen at Least 21 Years of Age
-
-INA 201(b)
-
-CR1
-
-Spouse of U.S. Citizen (Conditional Status)
-
-INA 201(b) & INA 216
-
-CR2
-
-Child of U.S. Citizen (Conditional Status)
-
-INA 201(b) & INA 216
-
-IW1
-
-Certain Spouses of Deceased U.S. Citizens
-
-INA 201(b)
-
-IW2
-
-Child of IW1
-
-INA 201(b)
-
-IBI
-
-Self-petition Spouse of U.S. Citizen
-
-INA 204(a)(1)(A)(iii)
-
-IB2
-
-Self-petition Child of U.S. Citizen
-
-INA 204(a)(1)(A)(iv)
-
-IB3
-
-Child of IB1
-
-INA 204(a)(1)(A)(iii)
-
-IB5
-
-Self-petition Parent of U.S. Citizen
-
-INA 204(a)(1)(A)(vii)
-
-VI5
-
-Parent of U.S. Citizen Who Acquired Permanent Resident Status under the Virgin Islands Nonimmigrant Alien Adjustment Act
-
-INA 201(b) & Section 2 of the Virgin Islands Nonimmigrant Alien Adjustment Act (Pub. L. 97-271)
-
-Vietnam Amerasian Immigrants
-
-AM1
-
-Vietnam Amerasian Principal
-
-Section 584(b)(1)(A) of the Foreign Operations, Export Financing, and Related Programs Appropriations Act, 1988 (as contained in section 101(e) of Pub. L. 100-102) as amended.
-
-AM2
-
-Spouse or Child of AM1
-
-Section 584(b)(1)(A) and 584(b)(1)(B) of the Foreign Operations, Export Financing, and Related Programs Appropriations Act, 1988 (as contained in section 101(e) of Pub. L. 100-102) as amended.
-
-AM3
-
-Natural Mother of AM1 (and Spouse or Child of Such Mother) or Person Who has Acted in Effect as the Mother, Father, or Next-of-Kin of AM1 (and Spouse or Child of Such Person)
-
-Section 584(b)(1)(A) and 584(b)(1)(C) of the Foreign Operations, Export Financing, and Related Programs Appropriations Act, 1988 (as contained in section 101(e) of Pub. L. 100-102) as amended.
-
-Special Immigrants
-
-SB1
-
-Returning Resident
-
-INA 101(a)(27)(A)
-
-SC1
-
-Person Who Lost U.S. Citizenship by Marriage
-
-INA 101(a)(27)(B) & INA 324(a).
-
-SC2
-
-Person Who Lost U.S. Citizenship by Serving in Foreign Armed Forces
-
-INA 101(a)(27)(B) & INA 327.
-
-SI1
-
-Certain Persons Employed by the U.S. Government in Iraq or Afghanistan as Translators or Interpreters
-
-Section 1059 of Pub. L. 109-163, as amended.
-
-SI2
-
-Spouse of SI1
-
-Section 1059 of Pub. L. 109-163, as amended.
-
-SI3
-
-Child of SI1
-
-Section 1059 of Pub. L.109–163, as amended.
-
-SM1
-
-Person Recruited Outside the United States Who Has Served or is Enlisted to Serve in the U.S. Armed Forces for 12 Years
-
-INA 101(a)(27)(K).
-
-SM2
-
-Spouse of SM1
-
-INA 101(a)(27)(K).
-
-SM3
-
-Child of SM1
-
-INA 101(a)(27)(K).
-
-SQ1
-
-Certain Iraqis or Afghans Employed by or on Behalf of the U.S. Government
-
-Section 602(b), Division F, Title VI, Omnibus Appropriations Act of 2009, Pub. L. 111–8, as amended and Section 1244 of Pub. L. 110–181, as amended.
-
-SQ2
-
-Spouse of SQ1
-
-Section 602(b), Division F, Title VI, Omnibus Appropriations Act of 2009, Pub. L. 111–8, as amended and Section 1244 of Pub. L. 110–181, as amended.
-
-SQ3
-
-Child of SQ1
-
-Section 602(b), Division F, Title VI, Omnibus Appropriations Act of 2009, Pub. L. 111–8, as amended and Section 1244 of Pub. L. 110–181, as amended.
-
-SU2
-
-Spouse of U1
-
-INA 245(m)(3) & INA 101(a)(15)(U)(ii).
-
-SU3
-
-Child of U1
-
-INA 245(m)(3) & INA 101(a)(15)(U)(ii).
-
-SU5
-
-Parent of U1
-
-INA 245(m)(3) & INA 101(a)(15)(U)(ii).
-
-Family-Sponsored Preferences
-
-Family 1st Preference
-
-F11
-
-Unmarried Son or Daughter of U.S. Citizen
-
-INA 203(a)(1).
-
-F12
-
-Child of F11
-
-INA 203(b) & INA 203(a)(1).
-
-B11
-
-Self-petition Unmarried Son or Daughter of U.S. Citizen
-
-INA 204(a)(1)(A)(iv) & INA 203(a)(1).
-
-B12
-
-Child of B11
-
-INA 203(d), INA 204(a)(1)(A)(iv), & INA 203(a)(i).
-
-Family 2nd Preference (Subject to Per-Country Limitations)
-
-F21
-
-Spouse of Lawful Permanent Resident
-
-INA 203(a)(2)(A).
-
-F22
-
-Child of Lawful Permanent Resident
-
-INA 203(a)(2)(A).
-
-F23
-
-Child of F21 or F22
-
-INA 203(d) & INA 203(a)(2)(A).
-
-F24
-
-Unmarried Son or Daughter of Lawful Permanent Resident
-
-INA 203(a)(2)(B).
-
-F25
-
-Child of F24
-
-INA 203(d) & INA 203(a)(2)(B).
-
-C21
-
-Spouse of Lawful Permanent Resident (Conditional)
-
-INA 203(a)(2)(A) & INA 216.
-
-C22
-
-Child of Lawful Permanent Resident (Conditional)
-
-INA 203(a)(2)(A) & INA 216.
-
-C23
-
-Child of C21 or C22 (Conditional)
-
-INA 203(a)(2)(A), INA 203(d) & INA 216.
-
-C24
-
-Unmarried Son or Daughter of Lawful Permanent Resident (Conditional)
-
-INA 203(a)(2)(B) & INA 216.
-
-C25
-
-Child of C24 (Conditional)
-
-INA 203(a)(2)(B), INA 203(d), & INA 216.
-
-B21
-
-Self-petition Spouse of Lawful Permanent Resident
-
-INA 204(a)(1)(B)(ii).
-
-B22
-
-Self-petition Child of Lawful Permanent Resident
-
-INA 204(a)(1)(B)(iii).
-
-B23
-
-Child of B21 or B22
-
-INA 203(d) & INA 204(a)(1)(B)(ii).
-
-B24
-
-Self-petition Unmarried Son or Daughter of Lawful Permanent Resident
-
-INA 204(a)(1)(B)(iii).
-
-B25
-
-Child of B24
-
-INA 203(d) & INA 204(a)(1)(B)(iii).
-
-Family 2nd Preference (Exempt from Per-Country Limitations)
-
-FX1
-
-Spouse of Lawful Permanent Resident
-
-INA 202(a)(4)(A) & INA 203(a)(2)(A).
-
-FX2
-
-Child of Lawful Permanent Resident
-
-INA 202(a)(4)(A) & INA 203(a)(2)(A).
-
-FX3
-
-Child of FX1 or FX2
-
-INA 202(a)(4)(A), INA 203(a)(2)(A), & INA 203(d).
-
-CX1
-
-Spouse of Lawful Permanent Resident (Conditional)
-
-INA 202(a)(4)(A), INA 203(a)(2)(A), & INA 216.
-
-CX2
-
-Child of Lawful Permanent Resident (Conditional)
-
-INA 202(a)(4), INA 203(a)(2)(A), & INA 216.
-
-CX3
-
-Child of CX1 or CX2 (Conditional)
-
-INA 202(a)(4)(A), INA 203(a)(2)(A), INA 203(d), & INA 216.
-
-BX1
-
-Self-petition Spouse of Lawful Permanent Resident
-
-INA 204(a)(1)(B)(ii).
-
-BX2
-
-Self-petition Child of Lawful Permanent Resident
-
-INA 204(a)(1)(B)(iii).
-
-BX3
-
-Child of BX1 or BX2
-
-INA 203(d) & INA 204(a)(1)(B)(ii).
-
-Family 3rd Preference
-
-F31
-
-Married Son or Daughter of U.S. Citizen
-
-INA 203(a)(3).
-
-F32
-
-Spouse of F31
-
-INA 203(d) & INA 203(a)(3).
-
-F33
-
-Child of F31
-
-INA 203(d) & INA 203(a)(3).
-
-C31
-
-Married Son or Daughter of U.S. Citizen (Conditional)
-
-INA 203(a)(3) & INA 216.
-
-C32
-
-Spouse of C31 (Conditional)
-
-INA 203(d), INA 203(a)(3), & INA 216.
-
-C33
-
-Child of C31 (Conditional)
-
-INA 203(d), INA 203(a)(3), & INA 216.
-
-B31
-
-Self-petition Married Son or Daughter of U.S. Citizen
-
-INA 204(a)(1)(A)(iv) & INA 203(a)(3).
-
-B32
-
-Spouse of B31
-
-INA 203(d), INA 204(a)(1)(A)(iv) & INA 203(a)(3).
-
-B33
-
-Child of B31
-
-INA 203(d), INA 204(a)(1)(A)(iv), & INA 203(a)(3).
-
-Family 4th Preference
-
-F41
-
-Brother or Sister of U.S. Citizen at Least 21 Years of Age
-
-INA 203(a)(4).
-
-F42
-
-Spouse of F41
-
-INA 203(a)(4) & INA 203(d).
-
-F43
-
-Child of F41
-
-INA 203(a)(4) & INA 203(d).
-
-Employment-Based Preferences
-
-Employment 1st Preference (Priority Workers)
-
-E11
-
-Person with Extraordinary Ability
-
-INA 203(b)(1)(A).
-
-E12
-
-Outstanding Professor or Researcher
-
-INA 203(b)(1)(B).
-
-E13
-
-Multinational Executive or Manager
-
-INA 203(b)(1)(C).
-
-E14
-
-Spouse of E11, E12, or E13
-
-INA 203(d), INA 203(b)(1)(A), INA 203(b)(1)(B), & INA 203(b)(1)(C).
-
-E15
-
-Child of E11, E12, or E13
-
-INA 203(d), INA 203(b)(1)(A), INA 203(b)(1)(B), & INA 203(b)(1)(C).
-
-Employment 2nd Preference (Professionals Holding Advanced Degrees or Persons of Exceptional Ability)
-
-E21
-
-Professional Holding Advanced Degree or Person of Exceptional Ability
-
-INA 203(b)(2).
-
-E22
-
-Spouse of E21
-
-INA 203(b)(2) & INA 203(d).
-
-E23
-
-Child of E21
-
-INA 203(b)(2) & INA 203(d).
-
-Employment 3rd Preference (Skilled Workers, Professionals, or Other Workers)
-
-E31
-
-Skilled Worker
-
-INA 203(b)(3)(A)(i).
-
-E32
-
-Professional Holding Baccalaureate Degree
-
-INA 203(b)(3)(A)(ii).
-
-E34
-
-Spouse of E31 or E32
-
-INA 203(b)(3)(A)(i), INA 203(b)(3)(A)(ii), INA 203(d).
-
-E35
-
-Child of E31 or E32
-
-INA 203(b)(3)(A)(i), & INA 203(B)(3)(A)(ii), INA 203(d).
-
-EW3
-
-Other Worker (Subgroup Numerical Limit)
-
-INA 203(b)(3)(A)(iii).
-
-EW4
-
-Spouse of EW3
-
-INA 203(b)(3)(A)(iii) & INA 203(d).
-
-EW5
-
-Child of EW3
-
-INA 203(b)(3)(A)(iii) & INA 203(d).
-
-Employment 4th Preference (Certain Special Immigrants)
-
-BC1
-
-Broadcaster in the U.S. Employed by the International Broadcasting Bureau of the Broadcasting Board of Governors or a Grantee of Such Organization
-
-INA 101(a)(27)(M) & INA 203(b)(4).
-
-BC2
-
-Accompanying Spouse of BC1
-
-INA 101(a)(27)(M) & INA 203(b)(4).
-
-BC3
-
-Accompanying Child of BC1
-
-INA 101(a)(27)(M) & INA 203(b)(4).
-
-SD1
-
-Minister of Religion
-
-INA 101(a)(27)(C)(ii)(I) & INA 203(b)(4).
-
-SD2
-
-Spouse of SD1
-
-INA 101(a)(27)(C)(ii)(I) & INA 203(b)(4).
-
-SD3
-
-Child of SD1
-
-INA 101(a)(27)(C)(ii)(I) & INA 203(b)(4).
-
-SE1
-
-Certain Employee or Former Employee of the U.S. Government Abroad
-
-INA 101(a)(27)(D) & INA 203(b)(4).
-
-SE2
-
-Spouse of SE1
-
-INA 101(a)(27)(D) & INA 203(b)(4).
-
-SE3
-
-Child of SE1
-
-INA 101(a)(27)(D) & INA 203(b)(4).
-
-SF1
-
-Former Employee of the Panama Canal Company or Canal Zone Government
-
-INA 101(a)(27)(E) & INA 203(b)(4).
-
-SF2
-
-Spouse or Child of SF1
-
-INA 101(a)(27)(E) & INA 203(b)(4).
-
-SG1
-
-Former Employee of the U.S. Government in the Panama Canal Zone (Panamanian National)
-
-INA 101(a)(27)(F) & INA 203(b)(4).
-
-SG2
-
-Spouse or Child of SG1
-
-INA 101(a)(27)(F) & INA 203(b)(4).
-
-SH1
-
-Former Employee of the Panama Canal Company or Canal Zone Government (Five Years of Service)
-
-INA 101(a)(27)(G) & INA 203(b)(4).
-
-SH2
-
-Spouse or Child of SH1
-
-INA 101(a)(27)(G) & INA 203(b)(4).
-
-SJ1
-
-Foreign Medical Graduate (Adjustment Only)
-
-INA 101(a)(27)(H).
-
-SJ2
-
-Spouse or Child of SJ1
-
-INA 101(a)(27)(H) & INA 203(b)(4).
-
-SK1
-
-Retired International Organization Employee
-
-INA 101(a)(27)(I)(iii) & INA 203(b)(4).
-
-SK2
-
-Spouse of SK1
-
-INA 101(a)(27)(I)(iv) & INA 203(b)(4).
-
-SK3
-
-Unmarried Son or Daughter of SK1
-
-INA 101(a)(27)(I)(i) & INA 203(b)(4).
-
-SK4
-
-Surviving Spouse of a Deceased International Organization Employee
-
-INA 101(a)(27)(I)(ii) & INA 203(b)(4).
-
-SL1
-
-Juvenile Court Dependent (Adjustment Only)
-
-INA 101(a)(27)(J) & INA 203(b)(4).
-
-SN1
-
-Retired NATO6 Civilian Employee
-
-INA 101(a)(27)(L) & INA 203(b)(4).
-
-SN2
-
-Spouse of SN1
-
-INA 101(a)(27)(L) & INA 203(b)(4).
-
-SN3
-
-Unmarried Son or Daughter of SN1
-
-INA 101(a)(27)(L) & INA 203(b)(4).
-
-SN4
-
-Surviving Spouse of Deceased NATO6 Civilian Employee
-
-INA 101(a)(27)(L) & INA 203(b)(4).
-
-SP
-
-Beneficiary of a Petition or Labor Certification Application Filed Prior to September 11, 2001, if the Petition or Application was Rendered Void Due to Terrorist Acts of September 11, 2001, or the Spouse, Child of such Beneficiary, or the Grandparent of a Child Orphaned by a Terrorist Act of September 11, 2001
-
-Section 421 of Public Law
-
-107-56.
-
-SR1
-
-Religious Worker
-
-INA 101(a)(27)(C)(ii)(II) & (III), as amended & INA 203(b)(4).
-
-SR2
-
-Spouse of SR1
-
-INA 101(a)(27)(C)(ii)(II) & (III), as amended & INA 203(b)(4).
-
-SR3
-
-Child of SR1
-
-INA 101(a)(27)(C)(ii)(II) & (III), as amended & INA 203(b)(4).
-
-SS1
-
-Surviving Spouse or Child of an Employee of the United States Government Abroad
-
-INA 101(a)(27)(D)(ii)
-
-Employment 5th Preference (Employment Creation Conditional Status) (Petitions Filed Before March 15, 2022)
-
-C51
-
-Employment Creation, Outside Targeted Area
-
-INA 203(b)(5)(A).
-
-C52
-
-Spouse of C51
-
-INA 203(b)(5)(A) & INA 203(d).
-
-C53
-
-Child of C51
-
-INA 203(b)(5)(A) & INA 203(d).
-
-T51
-
-Employment Creation in Targeted Rural/High Unemployment Area
-
-INA 203(b)(5)(B).
-
-T52
-
-Spouse of T51
-
-INA 203(b)(5)(B) & INA 203(d).
-
-T53
-
-Child of T51
-
-INA 203(b)(5)(B) & INA 203(d).
-
-R51
-
-Regional Center Program, Not in Targeted Area
-
-INA 203(b)(5) & Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as amended.
-
-R52
-
-Spouse of R51
-
-INA 203(b)(5), INA 203(d), & Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as amended.
-
-R53
-
-Child of R51
-
-INA 203(b)(5), INA 203(d), & Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as amended.
-
-I51
-
-Regional Center Program, Target Area
-
-INA 203(b)(5) & Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as amended.
-
-I52
-
-Spouse of I51
-
-INA 203(b)(5), INA 203(d), & Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as amended.
-
-I53
-
-Child of I51
-
-INA 203(b)(5), INA 203(d), & Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as amended.
-
-Employment 5th Preference (Employment Creation Conditional Status) (Petitions Filed On or After March 15, 2022)
-
-NU1
-
-Investor in Non-Regional Center, Unreserved
-
-INA 203(b)(5) & Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Public Law 102–395), as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-NU2
-
-Spouse of NU1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Public Law 102–395), as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-NU3
-
-Child of NU1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102–395), as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-RU1
-
-Investor in Regional Center, Unreserved
-
-INA 203(b)(5), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-RU2
-
-Spouse of RU1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-RU3
-
-Child of RU1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-NR1
-
-Investor in Non-Regional Center, Set Aside - Rural
-
-INA 203(b)(5), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-NR2
-
-Spouse of NR1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-NR3
-
-Child of NR1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-NH1
-
-Investor in Non-Regional Center, Set Aside – High Unemployment
-
-INA 203(b)(5), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-NH2
-
-Spouse of NH1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-NH3
-
-Child of NH1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-RR1
-
-Investor in Regional Center, Set Aside - Rural
-
-INA 203(b)(5), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-RR2
-
-Spouse of RR1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-RR3
-
-Child of RR1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-RH1
-
-Investor in Regional Center, Set Aside – High Unemployment
-
-INA 203(b)(5), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-RH2
-
-Spouse of RH1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-RH3
-
-Child of RH1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-RI1
-
-Investor in Regional Center, Set Aside - Infrastructure
-
-INA 203(b)(5), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-RI2
-
-Spouse of RI1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395),as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-RI3
-
-Child of RI1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-Other Categories
-
-Diversity Immigrants
-
-DV1
-
-Diversity Immigrant
-
-INA 203(c).
-
-DV2
-
-Spouse of DV1
-
-INA 203(c) & 203(d).
-
-DV3
-
-Child of DV1
-
-INA 203(c) & 203(d).
-
-[Source: 22 CFR 42.11 (74 FR 61521, Nov. 25, 2009, as amended at 79 FR 32482, June 5, 2014, as amended further at 88 FR 45068, July 14, 2023]
-
-b. Government Employee Immigrant Visas under Sec. 5104 of the 2024 NDAA (Public Law 118-31, previously known as the "GRATEFUL Act"):
-
-On December 22, 2023, the National Defense Authorization Act for Fiscal Year 2024 (Public Law 118-31) was signed into law. A visa issued to an IV applicant pursuant to Section 5104 of the Act for whom a visa is not otherwise immediately available under INA 203(b)(4), should bear the appropriate visa classification symbol, in accordance with the following:
-
-SYMBOL
-
-CLASS
-
-SECTION OF LAW
-
-GS1
-
-Surviving Spouse or Child of Employee of the U.S. Government Abroad
-
-INA 101(a)(27)(D)(ii), Sec. 5104 of the National Defense Authorization Act for Fiscal Year 2024 (Pub. L. 118-31), & Sec. 203(d) of the Nicaraguan Adjustment and Central American Relief Act, 1997 (Pub. L. 105-100) as amended.
-
-GV1
-
-Certain Employee/Former Employee of the U.S. Government Abroad
-
-INA 101(a)(27)(D)(i), INA 203(b)(4), Sec. 5104 of the National Defense Authorization Act for Fiscal Year 2024 (Pub. L. 118-31), & Sec. 203(d) of the Nicaraguan Adjustment and Central American Relief Act, 1997 (Pub. L. 105-100) as amended.
-
-GV2
-
-Spouse of GV1
-
-INA 101(a)(27)(D)(i), INA 203(b)(4), Sec. 5104 of the National Defense Authorization Act for Fiscal Year 2024 (Pub. L. 118-31), & Sec. 203(d) of the Nicaraguan Adjustment and Central American Relief Act, 1997 (Pub. L. 105-100) as amended.
-
-GV3
-
-Child of GV1
-
-INA 101(a)(27)(D)(i), INA 203(b)(4), Sec. 5104 of the National Defense Authorization Act for Fiscal Year 2024 (Pub. L. 118-31), & Sec. 203(d) of the Nicaraguan Adjustment and Central American Relief Act, 1997 (Pub. L. 105-100) as amended.
-
-c. IV Classification Summary Chart: The IV Classification Summary Chart provides a reference summary of IV classifications, legal and statutory authorities, and FAM section for each classification.
-
----
-
-## 502.2 FAMILY-BASED IV CLASSIFICATIONS [REDACTED]
+## 502.2 (U) FAMILY-BASED IV CLASSIFICATIONS
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM050202.html*
 
@@ -2319,7 +725,7 @@ d. (U) As with other IV cases, those requiring further evidence should be refuse
 
 ---
 
-## 502.3 UNAVAILABLE [REDACTED]
+## 502.3 UNAVAILABLE
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM050203.html*
 
@@ -4211,635 +2617,7 @@ c. (U) Surviving Parent:
 
 ---
 
-## 502.4 EMPLOYMENT-BASED IV CLASSIFICATIONS
-
-*Source: https://fam.state.gov/FAM/09FAM/09FAM050204.html*
-
-#### 9 FAM 502.4
-
-EMPLOYMENT-BASED IV CLASSIFICATIONS
-
-(CT:VISA-1858; 10-31-2023) (Office of Origin: CA/VO)
-
-#### 9 FAM 502.4-1 Employment-based iv classifications Overview
-
-(CT:VISA-1829; 09-12-2023)
-
-a. Every fiscal year, at least 140,000 employment-based immigrant visas are made available to qualified applicants under the provisions of U.S. immigration law. Employment-based IVs are divided into five preference categories. Certain spouses and children may accompany or follow-to-join employment-based immigrants. See 9 FAM 502.5 for Fourth Preference IV Classification.
-
-b. 22 CFR 42.11 identifies the following classification symbols for employment-based IVs in accordance with the INA:
-
-Employment 1st Preference (Priority Workers)
-
-E11
-
-Person with Extraordinary Ability
-
-INA 203(b)(1)(A).
-
-E12
-
-Outstanding Professor or Researcher
-
-INA 203(b)(1)(B).
-
-E13
-
-Multinational Executive or Manager
-
-INA 203(b)(1)(C).
-
-E14
-
-Spouse of E11, E12, or E13
-
-INA 203(d), INA 203(b)(1)(A), INA 203(b)(1)(B), & INA 203(b)(1)(C).
-
-E15
-
-Child of E11, E12, or E13
-
-INA 203(d), INA 203(b)(1)(A), INA 203(b)(1)(B), & INA 203(b)(1)(C).
-
-Employment 2nd Preference (Professionals Holding Advanced Degrees or Persons of Exceptional Ability)
-
-E21
-
-Professional Holding Advanced Degree or Person of Exceptional Ability
-
-INA 203(b)(2).
-
-E22
-
-Spouse of E21
-
-INA 203(b)(2) & INA 203(d).
-
-E23
-
-Child of E21
-
-INA 203(b)(2) & INA 203(d).
-
-Employment 3rd Preference (Skilled Workers, Professionals, or Other Workers)
-
-E31
-
-Skilled Worker
-
-INA 203(b)(3)(A)(i).
-
-E32
-
-Professional Holding Baccalaureate Degree
-
-INA 203(b)(3)(A)(ii).
-
-E34
-
-Spouse of E31 or E32
-
-INA 203(b)(3)(A)(i), INA 203(b)(3)(A)(ii), & INA 203(d).
-
-E35
-
-Child of E31 or E32
-
-INA 203(b)(3)(A)(i), INA 203(B)(3)(A)(ii), & INA 203(d).
-
-EW3
-
-Other Worker (Subgroup Numerical Limit)
-
-INA 203(b)(3)(A)(iii).
-
-EW4
-
-Spouse of EW3
-
-INA 203(b)(3)(A)(iii) & INA 203(d).
-
-EW5
-
-Child of EW3
-
-INA 203(b)(3)(A)(iii) & INA 203(d).
-
-Employment 5th Preference (Employment Creation Conditional Status) (Petitions Filed Before March 15, 2022)
-
-C51
-
-Employment Creation, Outside Targeted Area
-
-INA 203(b)(5)(A).
-
-C52
-
-Spouse of C51
-
-INA 203(b)(5)(A) & INA 203(d).
-
-C53
-
-Child of C51
-
-INA 203(b)(5)(A) & INA 203(d).
-
-T51
-
-Employment Creation in Targeted Rural/High Unemployment Area
-
-INA 203(b)(5)(B).
-
-T52
-
-Spouse of T51
-
-INA 203(b)(5)(B) & INA 203(d).
-
-T53
-
-Child of T51
-
-INA 203(b)(5)(B) & INA 203(d).
-
-R51
-
-Regional Center Program, Not in Targeted Area
-
-INA 203(b)(5) & Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as amended.
-
-R52
-
-Spouse of R51
-
-INA 203(b)(5), INA 203(d), & Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as amended.
-
-R53
-
-Child of R51
-
-INA 203(b)(5), INA 203(d), & Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as amended.
-
-I51
-
-Regional Center Program, Target Area
-
-INA 203(b)(5) & Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as amended.
-
-I52
-
-Spouse of I51
-
-INA 203(b)(5), INA 203(d), & Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as amended.
-
-I53
-
-Child of I51
-
-INA 203(b)(5), INA 203(d), & Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as amended.
-
-Employment 5th Preference (Employment Creation Conditional Status) (Petitions Filed On or After March 15, 2022)
-
-NU1
-
-Investor in Non-Regional Center, Unreserved
-
-INA 203(b)(5), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-NU2
-
-Spouse of NU1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-NU3
-
-Child of NU1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-RU1
-
-Investor in Regional Center, Unreserved
-
-INA 203(b)(5), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395), as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-RU2
-
-Spouse of RU1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395),as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-RU3
-
-Child of RU1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395),as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-NR1
-
-Investor in Non-Regional Center, Set Aside - Rural
-
-INA 203(b)(5), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395),as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-NR2
-
-Spouse of NR1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395),as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-NR3
-
-Child of NR1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395),as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-NH1
-
-Investor in Non-Regional Center, Set Aside – High Unemployment
-
-INA 203(b)(5), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395),as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-NH2
-
-Spouse of NH1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395),as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-NH3
-
-Child of NH1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395),as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-RR1
-
-Investor in Regional Center, Set Aside - Rural
-
-INA 203(b)(5), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395),as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-RR2
-
-Spouse of RR1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395),as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-RR3
-
-Child of RR1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395),as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-RH1
-
-Investor in Regional Center, Set Aside – High Unemployment
-
-INA 203(b)(5), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395),as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-RH2
-
-Spouse of RH1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395),as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-RH3
-
-Child of RH1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395),as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-RI1
-
-Investor in Regional Center, Set Aside - Infrastructure
-
-INA 203(b)(5), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395),as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-RI2
-
-Spouse of RI1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395),as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-RI3
-
-Child of RI1
-
-INA 203(b)(5), INA 203(d), Sec. 610 of the Departments of Commerce, Justice, and State, the Judiciary and Related Agencies Appropriations Act, 1993 (Pub. L. 102-395),as drafted, & Division BB of the Consolidated Appropriations Act, 2022 (Pub. L. 117-103).
-
-#### 9 fam 502.4-2 employment first preference (Priority worker) IV Classification
-
-#### 9 FAM 502.4-2(A) Related Statutory and Regulatory Authority
-
-#### 9 FAM 502.4-2(A)(1) Immigration and Nationality Act
-
-(CT:VISA-1; 11-18-2015)
-
-INA 101(a)(44) (8 U.S.C. 1101(a)(44)); INA 203(b) (8 U.S.C. 1153(b)).
-
-#### 9 FAM 502.4-2(A)(2) Code of Federal Regulations
-
-(CT:VISA-1; 11-18-2015)
-
-8 CFR 204.5(h)(2)-(3); 22 CFR 42.32(a).
-
-#### 9 FAM 502.4-2(A)(3) Public Law
-
-(CT:VISA-1; 11-18-2015)
-
-Visa Waiver Permanent Program Act, Public Law 106-396, Sec. 302.
-
-#### 9 FAM 502.4-2(B) Priority Workers – Introduction (Employment First Preference IV Classification)
-
-(CT:VISA-1858; 10-31-2023)
-
-a. Defining Priority Workers: The statute designates the following individuals as “priority workers” who may be entitled to status as employment-based first preference applicants:
-
-(1) Individuals with extraordinary ability (see 9 FAM 502.4-2(C) below);
-
-(2) Outstanding professors and researchers (see 9 FAM 502.4-2(D) below); and
-
-(3) Certain multinational executives and managers (see 9 FAM 502.4-2(E) below).
-
-b. Petitions for Priority Workers:
-
-(1) DHS must approve petitions in all the above categories.
-
-(2) Individuals of extraordinary ability may file petitions with DHS on their own behalf. Employer-sponsored immigrants must be beneficiaries of approved petitions filed by the employer.
-
-(3) An approved petition is prima facie evidence that the applicant qualifies for priority worker status. Your review of the applicant's qualifications in one of the categories above should focus on confirming the truthfulness of the information contained in the petition and identifying potential fraud, not on re-adjudicating the petition. For additional guidance on when to return a petition to DHS for potential revocation, contact your country desk officer in VO/F.
-
-c. Spouse and Children of Priority Workers: The spouse or the child of a marriage which existed when the principal was admitted into the United States or adjusted status to LPR is entitled to derivative status and may accompany or follow to join the principal applicant. A spouse or child acquired after the principal's admission or adjustment of status to that of LPR is not entitled to derivative status. Further information regarding following-to-join eligibility of derivative spouse and children is available at 9 FAM 502.1-1(C)(2).
-
-#### 9 FAM 502.4-2(C) Individuals with Extraordinary Ability (Employment First Preference IV Classification)
-
-(CT:VISA-1858; 10-31-2023)
-
-a. Defining “Extraordinary Ability”:
-
-(1) To be considered as an individual with extraordinary ability, the individual must have sustained national or international acclaim. Their accomplishments in the field of science, art, education, business, or athletics must be recognized in the form of extensive documentation. The applicant must be seeking to enter the United States to continue work in the field, and the entry of such an individual must substantially benefit prospectively the United States.
-
-(2) 8 CFR 204.5(h)(2) defines “extraordinary ability” as follows: “Extraordinary ability means a level of expertise indicating that the individual is one of that small percentage who have risen to the top of the field of endeavor.”
-
-b. Evidence of Extraordinary Ability: DHS regulations (8 CFR 204.5(h)(3)) list the documentary evidence to submit with the petition. USCIS conducts an analysis to evaluate the evidence submitted with the petition to demonstrate eligibility for classification as a person with extraordinary ability.
-
-c. Labor Certification/Job Offer: Although no offer of employment (including a labor certification) is required, the individual must include with the petition convincing evidence that they are coming to continue work in the area of expertise. Evidence may include letter(s) from prospective employer(s), evidence of prearranged commitments, such as contracts, or a statement from the beneficiary detailing plans for continuing work in the United States.
-
-#### 9 FAM 502.4-2(D) Outstanding Professors and Researchers (Employment First Preference IV Classification)
-
-(CT:VISA-1756; 04-13-2023)
-
-a. Defining “Outstanding Professors and Researchers”: An individual may qualify as a priority worker outstanding professor or researcher if they:
-
-(1) Are recognized internationally as outstanding in a specific academic area;
-
-(2) Have at least three years of experience in teaching or research in the academic area; and
-
-(3) Have the required offer of employment (see 9 FAM 502.4-2(D) paragraph c below).
-
-b. Evidence of Outstanding Achievement: The Department of Homeland Security regulations (8 CFR 204.5(i)(3)) indicate the evidence required in submitting a petition for classification as an outstanding professor or researcher. Such evidence must include evidence of international recognition as outstanding in the specific academic area. USCIS conducts an analysis to evaluate the evidence submitted with the petition to demonstrate eligibility for this classification.
-
-c. Labor Certification/Job Offer (Outstanding Professors and Researchers): Individuals coming to the United States as outstanding researchers or professors do not require labor certification. However, such applicants must have a letter from a(n):
-
-(1) U.S. university or institution of higher learning offering them a tenured or tenure-track teaching or research position in the academic field; or
-
-(2) Department, division, or institute of a private or non-profit employer offering them a comparable research position in the academic field. The department must demonstrate that it employs at least three persons full time in research positions, and that it has achieved documented accomplishments in the academic field.
-
-#### 9 FAM 502.4-2(E) Certain Multinational Executives and Managers (Employment First Preference IV Classification)
-
-(CT:VISA-1858; 10-31-2023)
-
-a. Defining “Multinational Executives and Managers”: An individual may qualify as a priority worker multinational executive or manager if, during the three-year period preceding the application for classification and admission into the United States:
-
-(1) They have been employed for at least one year by a firm or corporation or other legal entity or an affiliate or subsidiary thereof; or
-
-(2) They have been an employee of INTELSAT or any successor or separated entity of INTELSAT and has maintained nonimmigrant status as a G-4 for at least one year; and
-
-(3) They seek to enter the United States to continue to render services to the same employer or to a subsidiary or affiliate thereof in a capacity that is managerial or executive.
-
-b. Defining Other Terms Related to Multinational Executives and Managers:
-
-(1) Defining “Executive Capacity”: The term “executive capacity” as defined in INA 101(a)(44)(B) of the Immigration and Nationality Act means an assignment within an organization in which the employee primarily:
-
-(a) Directs the management of the organization or a major component or function of the organization;
-
-(b) Establishes the goals and policies of the organization, component, or function;
-
-(c) Exercises wide latitude in discretionary decision-making; and
-
-(d) Receives only general supervision or direction from higher level executives, the board of directors, or stockholders of the organization.
-
-(2) Defining “Managerial Capacity”:
-
-(a) “Managerial capacity” as defined in INA 101(a)(44)(A) means an assignment within an organization in which the employee primarily:
-
-(i) Manages the organization, or a department, subdivision, function, or component of the organization;
-
-(ii) Supervises and controls the work of other supervisory, professional, or managerial employees, or manages an essential function within the organization, or a department or subdivision of the organization;
-
-(iii) If another employee or other employees are directly supervised, has the authority to hire and fire or recommend those as well as other personnel actions (such as promotion and leave authorization) or, if no other employee is directly supervised, functions at a senior level within the organization hierarchy or with respect to the function managed; and
-
-(iv) Exercises discretion over the day-to-day operations of the activity or function for which the employee has authority.
-
-(b) A first-line supervisor is not acting in a managerial capacity merely by virtue of supervisory responsibilities unless the employees supervised are professional.
-
-c. Labor Certification/Job Offer (Multinational Executives and Managers): No labor certification is required for applicants in this classification. However, the prospective U.S. employer must furnish a job offer in the form of a statement which indicates that the applicant will be employed in the United States in a managerial or executive capacity. The letter must clearly describe the duties to be performed.
-
-#### 9 FAM 502.4-3 Employment Second Preference IV Classification
-
-#### 9 FAM 502.4-3(A) Related Statutory and Regulatory Authorities
-
-#### 9 FAM 502.4-3(A)(1) Immigration and Nationality Act
-
-(CT:VISA-1; 11-18-2015)
-
-INA 203(b) (8 U.S.C. 1153(b)); INA 203(d) (8 U.S.C. 1152(d)).
-
-#### 9 FAM 502.4-3(A)(2) Code of Federal Regulations
-
-(CT:VISA-1; 11-18-2015)
-
-22 CFR 42.32(b).
-
-#### 9 FAM 502.4-3(A)(3) Public Law
-
-(CT:VISA-1; 11-18-2015)
-
-Nursing Relief Act, Public Law 106-95, sec. 5.
-
-#### 9 FAM 502.4-3(B) Professionals Holding Advanced Degrees (Employment Second Preference IV Classification)
-
-(CT:VISA-1756; 04-13-2023)
-
-Qualification for Classification: An individual may qualify as an employment-based second preference immigrant if they are a member of the professions holding an advanced degree or the equivalent. They must be the beneficiary of a petition approved by the Department of Homeland Security. See 9 FAM 502.4-3(D) below.
-
-#### 9 FAM 502.4-3(C) Exceptional Ability (Employment Second Preference IV Classification)
-
-(CT:VISA-1858; 10-31-2023)
-
-a. Defining Exceptional Ability:
-
-(1) An individual may qualify as an employment-based second preference immigrant if they have exceptional ability in the sciences, arts, or business, which will substantially benefit prospectively the national economy, cultural, or educational interests, or welfare of the United States. The beneficiary’s services in the sciences, arts, or business must be sought by an employer in the United States.
-
-(2) "Exceptional ability" has been defined as something more than what is usual, ordinary, or common, and requires some rare or unusual talent, or unique or extraordinary ability in a calling which, of itself, requires that talent or skill. Individuals must have attained a status in their field wherein contemporaries recognize exceptional ability.
-
-b. Evidence of Exceptional Ability: The possession of a degree, diploma, certificate, or similar award from a college, university, school, or other institution of learning or a license to practice, or certification for a profession or occupation, is not, by itself, sufficient evidence of such exceptional ability. USCIS conducts an analysis to evaluate the evidence submitted with the petition to demonstrate eligibility for this classification.
-
-#### 9 FAM 502.4-3(D) Petitions (Employment Second Preference IV Classification)
-
-(CT:VISA-1756; 04-13-2023)
-
-a. E2 Petitions - Who May File: Any U.S. employer may file a petition for classification of an individual under INA 203(b)(2) as a member of the professions holding an advanced degree or an individual of exceptional ability in the sciences, arts, or business. If an individual is seeking an exemption from the job offer requirement under INA 203(b)(2)(B)(i), then they may file the petition as a self-petitioner.
-
-b. E2 Petitions - Where to File: Petitions must be filed with the appropriate DHS service center in accordance with USCIS instructions for the Form I-140, Immigrant Petition for Alien Worker.
-
-c. E2 Petitions – Disposition of Petition: If the beneficiary is outside of the United States, or in the United States but will apply abroad, DHS will forward the approved petition to the National Visa Center.
-
-d. Significance of Approved Petition: The individual must be the beneficiary of a petition approved by the Department of Homeland Security. An approved petition is prima facie evidence that the applicant qualifies for E2 status. Your review of the applicant's qualifications should focus on confirming the truthfulness of the information contained in the petition and identifying potential fraud, not on re-adjudicating the petition.
-
-#### 9 FAM 502.4-3(E) Labor Certification/Job Offer (Employment Second Preference IV Classification)
-
-(CT:VISA-1566; 06-22-2022)
-
-a. Your Responsibility in Labor Certification Cases: If the applicant is applying for a visa based on a labor certification, you must determine that the applicant has the professional or occupational qualifications on which certification is based.
-
-b. National Interest Waivers of Labor Certification/Job Offer:
-
-(1) Although a labor certification is generally required for the second preference category, USCIS may waive the labor certification requirement if it determines that such waiver is in the national interest. A waiver is in the national interest if the petitioner can establish, based on Matter of In Re: New York State Department of Transportation, 22 I&N Dec. 215 (Comm. 1998) that:
-
-(a) The beneficiary must seek employment in an area that has substantial intrinsic merit;
-
-(b) The waiver request is not based solely on local labor shortage, but rather the proposed benefit to be provided will be national in scope; and
-
-(c) It must be demonstrated that the national interest would be adversely affected if the employer is required to proceed with the labor certification process.
-
-(2) Certain Physicians: Section 5 of Public Law 106-95, the Nursing Relief Act, establishes special rules for national interest waivers filed by or on behalf of physicians who are willing to work in an area of the United States designated by the Secretary of Health and Human Services (HHS) as having a shortage of health care professionals or at facilities operated by the Department of Veterans Affairs (VA). While it is unlikely that an applicant applying abroad will have completed the necessary licensing and certification requirements, a physician living abroad who has met the necessary requirements may seek a national interest waiver of the job offer requirement. The legislation directs the Secretary of the Department of Homeland Security to grant a national interest waiver of the job offer requirement to any physician who:
-
-(a) Agrees to work full time in a clinical practice for the period fixed by the statute (generally five years; three if the petition was filed before November 1, 1998);
-
-(b) Will provide service in HHS Medically Underserved Areas, Primary Medical Health Professional Shortage Areas, or Mental Health Professional Shortage Areas; or a VA facility; and
-
-(c) Provides a determination from HHS, VA, or another federal agency having knowledge of the physician's qualifications that the physician's work is in the public interest.
-
-#### 9 FAM 502.4-3(F) Spouse and Children (Employment Second Preference IV Classification)
-
-(CT:VISA-1858; 10-31-2023)
-
-The spouse or the child of a marriage which existed when the principal applicant was admitted into the United States is entitled to derivative status and may accompany or follow to join the principal applicant. A spouse or child acquired after the principal applicant's admission is not entitled to derivative status. Further information regarding following-to-join eligibility of derivative spouse and children is available at 9 FAM 502.1-1(C)(2).
-
-#### 9 FAM 502.4-4 Employment Third Preference IV Classification
-
-#### 9 FAM 502.4-4(A) Related Statutory and Regulatory Authority
-
-#### 9 FAM 502.4-4(A)(1) Immigration and Nationality Act
-
-(CT:VISA-1; 11-18-2015)
-
-INA 101(a)(32) (8 U.S.C. 1101(a)(32)); INA 203(b)(3) (8 U.S.C. 1153(b)(3)); INA 203(d) (8 U.S.C. 1153(d)); INA 212(a)(5)(A) (8 U.S.C. 1182(a)(5)(A)).
-
-#### 9 FAM 502.4-4(A)(2) Code of Federal Regulations
-
-(CT:VISA-1; 11-18-2015)
-
-22 CFR 42.32(c); 8 CFR 204.5(l)(2).
-
-#### 9 FAM 502.4-4(A)(3) Public Law
-
-(CT:VISA-1; 11-18-2015)
-
-District of Columbia Appropriations, Fiscal Year 1998, Public Law 105-100, sec. 203(e)(1).
-
-#### 9 FAM 502.4-4(B) Employment Third Preference IV Classifications
-
-(CT:VISA-1858; 10-31-2023)
-
-a. Defining “Skilled Worker”: DHS regulations 8 CFR 204.5(l)(2) define a “skilled worker” as one who, at the time of petitioning, can perform skilled labor (requiring at least two years training or experience) not of a temporary or seasonal nature, and for which qualified workers are not available in the United States. Relevant post-secondary education may be considered training for this provision. See INA 203(b)(3)(A)(i).
-
-b. Defining “Profession”: INA 101(a)(32) defines “profession” as including, “but not limited to, architects, engineers, lawyers, physicians, surgeons, and teachers in elementary or secondary schools, colleges, academies, or seminaries.” DHS has also held that an occupation may generally be considered a “profession” within the meaning of INA 101(a)(32) if the attainment of a baccalaureate degree is usually the minimum requirement for entry into that occupation.
-
-c. Defining “Other Worker”: DHS regulations define “other worker” to mean a qualified individual capable, at the time of petitioning, of performing unskilled labor, requiring less than two years training, not of a temporary or seasonal nature, and for which there are no qualified workers available in the United States.
-
-#### 9 FAM 502.4-4(C) Employment Third Preference Labor Certifications, Petitions
-
-(CT:VISA-1858; 10-31-2023)
-
-a. Your Responsibility in Labor Certification Cases: You must not issue an IV to any third preference employment-based IV applicant until you receive an approved petition accompanied by a labor certification granted by the Department of Labor (see the Foreign Labor Certification Web Site), or evidence that the applicant’s occupation is on the Department of Labor’s Schedule A (see 20 CFR 656.15). Before issuance, you must determine that the applicant has the professional or occupational qualifications on which certification is based. For information on the validity and limitations of labor certifications, see 9 FAM 302.1-5(B)(4).
-
-b. Significance of Approved Preference Petition: A certification under INA 212(a)(5)(A) is included in the approval of the preference petition. The Department of Homeland Security is responsible for determining the eligibility of an applicant for preference immigrant status. You should not readjudicate the petition, but rather should review the petition to determine whether:
-
-(1) The supporting evidence is consistent with the approval;
-
-(2) There was any misrepresentation of a material fact; and
-
-(3) The applicant meets the requirements of the employment offered.
-
-c. It is permissible for the applicant to pay a recruiter or other third party to secure a job with a U.S. employer, if the applicant does not pay fees for the labor certification when the applicant and petitioner are represented by the same attorney.
-
-#### 9 FAM 502.4-4(D) Spouse and Children of Employment Third Preference Cases
-
-(CT:VISA-1858; 10-31-2023)
-
-The spouse, or child of a marriage which existed when the principal applicant was admitted into the United States as an LPR, or adjusted status to LPR, is entitled to derivative status and may accompany or follow to join the principal applicant. A spouse or child acquired after the principal applicant’s admission as an LPR, or adjustment of status to LPR, is not entitled to derivative status. Further information regarding following-to-join eligibility of derivative spouse and children is available at 9 FAM 502.1-1(C)(2).
-
-#### 9 fam 502.4-5 employment fifth preference IV classification (Investors, employment creation)
-
-#### 9 FAM 502.4-5(A) Related Statutory and Regulatory Authorities
-
-#### 9 FAM 502.4-5(A)(1) Immigration and Nationality Act
-
-(CT:VISA-1756; 04-13-2023)
-
-INA 203(b)(5) (8 U.S.C. 1153(b)(5)); INA 212(a)(5)(A) (8 U.S.C. 1182(a)(5)(A)).
-
-#### 9 FAM 502.4-5(A)(2) Code of Federal Regulations
-
-(CT:VISA-1113; 07-20-2020)
-
-8 CFR 204.6; 22 CFR 42.32(e).
-
-#### 9 FAM 502.4-5(A)(3) Public Law
-
-(CT:VISA-1756; 04-13-2023)
-
-Public Law 102-395, sec. 610; Public Law 108-156; Public Law 111-6; Public Law 111-8; Public Law 111-68; Public Law 111-83, sec. 548; Public Law 112-176, sec. 1; Public Law 114-53; Public Law 114-113; Public Law 114-223; Public Law 115-31; Public Law 115-56; Public Law 115-141; Public Law 116-59; Public Law 116-69; Public Law 117-103.
-
-#### 9 FAM 502.4-5(B) Entitlement to Employment Fifth Preference Status (Investors, Employment Creation)
-
-(CT:VISA-1858; 10-31-2023)
-
-a. Investor, Employment Creation Status: An applicant may qualify as an employment creation immigrant and may be entitled to employment–based fifth preference status if the:
-
-(1) Applicant seeks to enter the United States to engage in a new commercial enterprise;
-
-(2) Applicant has invested Capital in a new commercial enterprise after November 29, 1990;
-
-(3) Capital invested is at least $1,000,000 (or $500,000 for investments in a targeted employment area) for petitions filed before March 15, 2022; and at least $1,050,000 (or $800,000 for investments in targeted employment areas and infrastructure projects);
-
-(4) The Capital is expected to remain invested for not less than two years;
-
-(5) Enterprise benefits the U.S. economy and creates full–time employment for not fewer than 10 U.S. citizens or noncitizens authorized to be employed in the United States (excluding the investor and the investor’s spouse, or children);
-
-(6) For petitions filed on or after March 15, 2022 until September 30, 2026, if the applicant has or intends to pool the investment Capital with one or more qualified immigrants, the Capital must be invested in a new commercial enterprise affiliated with a regional center that been designated by the Secretary of Homeland Security based on a proposal for the promotion of economic growth, including prospective job creation and increased domestic capital investment that has filed application for approval of the investment project or enterprise under 8 U.S.C. 1153 (b)(5)(F);
-
-(7) For petitions filed before March 15, 2022, an applicant who seeks to rely on indirect job creation as explained in the USCIS Policy Manual must invest Capital in a new commercial enterprise affiliated with a regional center that been designated by the Secretary of Homeland Security based on a proposal for the promotion of economic growth, including prospective job creation and increased domestic capital investment.
-
-b. For more background, eligibility requirements, effective dates and definitions of terms related to employment fifth preference status, refer to the USCIS Policy Manual, Volume 6, Part G - Investors.
-
-c. Spouse and Children: The spouse, or child of a marriage which existed when principal applicant was admitted into the United States or adjusted status to LPR, is entitled to derivative status and may accompany or follow to join the principal applicant. A spouse or child acquired after the principal applicant’s admission is not entitled to derivative status. Further information regarding following-to-join eligibility of derivative spouse and children is available at 9 FAM 502.1-1(C)(2).
-
-#### 9 FAM 502.4-5(C) IV Processing for Employment Fifth Preference Cases (Investors, Employment Creation)
-
-(CT:VISA-1858; 10-31-2023)
-
-a. Labor Certification, Petition Requirements: Investors are not subject to the labor certification requirements of INA 212(a)(5)(A). The applicant must, however, be the beneficiary of an approved employment–based fifth preference petition filed with the DHS.
-
-b. EB-5 petitioners (in stand-alone investments or regional centers) must show engagement in the new commercial enterprise (NCE) which can be shown through either day-to-day managerial control or through policy formulation. For NCEs structured as limited partnerships, which generally do not permit managerial control by limited partners, USCIS regulations have long stated that an individual is sufficiently engaged in management if the individual is a limited partner, and the limited partnership agreement provides the investor with certain rights, powers, and duties normally granted to limited partners under the Uniform Limited Partnership Act. The regulations do not explicitly address limited liability companies (LLCs), which have grown significantly in popularity since the original EB-5 regulations were promulgated. Nevertheless, because LLCs can be flexibly structured to provide a similar ownership and governance structure as a limited partnership and the regulations permit policy formulation to satisfy the engagement requirement, a member of an NCE structured as an LLC may be considered sufficiently engaged in policy formulation in a manner similar to a limited partner for NCEs structured as limited partnerships (i.e., through their engagement in policy formulation by virtue of the rights, powers, and duties normally granted to them under the applicable statute governing the formation of their entity).
-
-c. Conditional Resident Status: Noncitizen investors and derivative family members will be admitted to the United States in conditional immigrant status for two years. After two years, the investor and their family must petition for the removal of conditions within a 90-day period before the second anniversary of the granting of conditional permanent residence. DHS will then determine whether the enterprise was established, the Capital investment was sustained, and the requisite jobs were created. If so, the noncitizen will be granted permanent residence.
-
----
-
-## 502.5 SPECIAL IMMIGRANTS [REDACTED]
+## 502.5 (U) SPECIAL IMMIGRANTS
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM050205.html*
 
@@ -4847,7 +2625,7 @@ c. Conditional Resident Status: Noncitizen investors and derivative family membe
 
 (U) Special Immigrants
 
-(CT:VISA-2021; 01-16-2025) (Office of Origin: CA/VO)
+(CT:VISA-2121; 01-16-2025) (Office of Origin: CA/VO)
 
 #### 9 fam 502.5-1 (U) Fourth Preference Immigrant Classification - Special Immigrants - Overview
 
@@ -4859,7 +2637,7 @@ c. Conditional Resident Status: Noncitizen investors and derivative family membe
 
 #### 9 FAM 502.5-2(A) (U) Statutory and Regulatory Authorities
 
-(CT:VISA-3014; 12-19-2024)
+(CT:VISA-2114; 12-19-2024)
 
 #### 9 FAM 502.5-2(A)(1) (U) Immigration and Nationality Act
 
@@ -5037,7 +2815,7 @@ b. (U) Defining “Spouse” and “Child”: See 9 FAM 102.8, Family-Based Rela
 
 #### 9 FAM 502.5-3(A) (U) Statutory and Regulatory Authorities
 
-(CT:VISA-3014; 12-19-2024)
+(CT:VISA-2114; 12-19-2024)
 
 #### 9 FAM 502.5-3(A)(1) (U) Immigration and Nationality Act
 
@@ -5065,7 +2843,7 @@ b. (U) Defining “Spouse” and “Child”: See 9 FAM 102.8, Family-Based Rela
 
 #### 9 FAM 502.5-3(B) (U) Classification Codes- Certain U.S. Government Employees and Surviving Spouses and Children
 
-(CT:VISA-3014; 12-19-2024)
+(CT:VISA-2114; 12-19-2024)
 
 a. (U) 22 CFR 42.11 identifies the following classification symbols for former employees of the U.S. government abroad:
 
@@ -5157,7 +2935,7 @@ INA 101(a)(27)(D)(i), INA 203(b)(4), Sec. 5104 of the National Defense Authoriza
 
 #### 9 FAM 502.5-3(C) (U) Certain U.S. Government Employees
 
-(CT:VISA-3014; 12-19-2024)
+(CT:VISA-2114; 12-19-2024)
 
 #### 9 FAM 502.5-3(C)(1) (U) Determining U.S. Government Service Abroad
 
@@ -5213,7 +2991,7 @@ c. (U) Spouses and Children (U.S. Government Employee Special Immigrant):
 
 #### 9 FAM 502.5-3(C)(2) Unavailable
 
-(CT:VISA-2021; 01-16-2025)
+(CT:VISA-2121; 01-16-2025)
 
 a. (U) Two-Step Acquisition of U.S. Government Employee Special Immigrant Status
 
@@ -5383,11 +3161,11 @@ d. (U) Pre-Screening Panels (U.S. Government Employee Special Immigrant)
 
 #### 9 FAM 502.5-3(D) (U) Surviving Spouses and Children
 
-(CT:VISA-3014; 12-19-2024)
+(CT:VISA-2114; 12-19-2024)
 
 #### 9 FAM 502.5-3(D)(1) (U) Criteria for Status
 
-(CT:VISA-3014; 12-19-2024)
+(CT:VISA-2114; 12-19-2024)
 
 a. (U) In General: Section 403 of the Emergency Security Supplemental Appropriations Act (ESSAA)(Pub. L. 117-31), which took effect on June 30, 2021, and applies retroactively, amended INA 101(a)(27)(D) to provide that the surviving spouse or child of a deceased employee of the U.S. government abroad may qualify for special immigrant status provided that the U.S. government employee performed faithful service for a total of not less than 15 years or was killed in the line of duty. Pursuant to INA 204(a)(1)(G)(ii), individuals claiming status as a special immigrant under INA 101(a)(27)(D) may file a petition only after notification that such status has been recommended and approved by the Secretary (acting through the Visa Office). Qualifying individuals meeting these criteria may therefore seek a recommendation for status and, if approved, self-petition for special immigrant status as the surviving spouse or child of a U.S. government employee abroad who has served faithfully for 15 or more years, or was killed in the line or duty, including those employees whose deaths pre-dated June 30, 2021.
 
@@ -5537,7 +3315,7 @@ e. Unavailable.
 
 #### 9 FAM 502.5-3(F) Unavailable
 
-(CT:VISA-3014; 12-19-2024)
+(CT:VISA-2114; 12-19-2024)
 
 a. Unavailable.
 
@@ -5549,7 +3327,7 @@ c. Unavailable.
 
 #### 9 FAM 502.5-4(A) (U) Statutory and Regulatory Authorities
 
-(CT:VISA-3014; 12-19-2024)
+(CT:VISA-2114; 12-19-2024)
 
 #### 9 FAM 502.5-4(A)(1) (U) Immigration and Nationality Act
 
@@ -5643,7 +3421,7 @@ d. (U) Posts Outside Panama to Obtain Opinion of Department and Embassy Before A
 
 #### 9 FAM 502.5-5(A) (U) Statutory and Regulatory Authorities
 
-(CT:VISA-3014; 12-19-2024)
+(CT:VISA-2114; 12-19-2024)
 
 #### 9 FAM 502.5-5(A)(1) (U) Immigration and Nationality Act
 
@@ -5701,7 +3479,7 @@ c. (U) Accompanying Spouse and Children: The definition of “accompanying” in
 
 #### 9 FAM 502.5-6(A) (U) Statutory and Regulatory Authorities
 
-(CT:VISA-3014; 12-19-2024)
+(CT:VISA-2114; 12-19-2024)
 
 #### 9 FAM 502.5-6(A)(1) (U) Immigration and Nationality Act
 
@@ -5833,7 +3611,7 @@ b. (U) Processing Cases for Special Immigrant Status for Employee of Certain Int
 
 #### 9 FAM 502.5-7(A) (U) Statutory and Regulatory Authorities
 
-(CT:VISA-3014; 12-19-2024)
+(CT:VISA-2114; 12-19-2024)
 
 #### 9 FAM 502.5-7(A)(1) (U) Immigration and Nationality Act
 
@@ -5961,7 +3739,7 @@ b. (U) Processing Cases Related to Special Immigrant Status as Member of U.S. Ar
 
 #### 9 FAM 502.5-9(A) (U) Statutory and Regulatory Authorities
 
-(CT:VISA-3014; 12-19-2024)
+(CT:VISA-2114; 12-19-2024)
 
 #### 9 FAM 502.5-9(A)(1) (U) Immigration and Nationality Act
 
@@ -6077,7 +3855,7 @@ b. (U) Qualifying under INA 101(a)(27)(M):
 
 #### 9 FAM 502.5-10(A) (U) Statutory and Regulatory Authorities
 
-(CT:VISA-3014; 12-19-2024)
+(CT:VISA-2114; 12-19-2024)
 
 #### 9 FAM 502.5-10(A)(1) (U) Immigration and Nationality Act
 
@@ -6165,7 +3943,7 @@ Section 421 of Public Law 107-56.
 
 #### 9 FAM 502.5-11(A) (U) Statutory and Regulatory Authorities
 
-(CT:VISA-3014; 12-19-2024)
+(CT:VISA-2114; 12-19-2024)
 
 #### 9 FAM 502.5-11(A)(1) (U) Immigration and Nationality Act
 
@@ -6269,7 +4047,7 @@ b. (U) Processing Special Immigrant Translator Cases:
 
 #### 9 FAM 502.5-12(A) (U) Statutory and Regulatory Authorities
 
-(CT:VISA-3014; 12-19-2024)
+(CT:VISA-2114; 12-19-2024)
 
 #### 9 FAM 502.5-12(A)(1) (U) Immigration and Nationality Act
 
@@ -6501,7 +4279,7 @@ b. (U) IV Processing for Special Immigrant Iraqi and Afghan Nationals Employed b
 
 ---
 
-## 502.6 DIVERSITY IMMIGRANT VISAS [REDACTED]
+## 502.6 (U) DIVERSITY IMMIGRANT VISAS
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM050206.html*
 
@@ -6855,7 +4633,7 @@ i. (U) Transfer and Reassignment of DV Cases:
 
 ---
 
-## 502.7 OTHER IV AND QUASI-IV CLASSIFICATIONS [REDACTED]
+## 502.7 (U) OTHER IV AND QUASI-IV CLASSIFICATIONS
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM050207.html*
 
@@ -6863,7 +4641,7 @@ i. (U) Transfer and Reassignment of DV Cases:
 
 (U) Other IV and Quasi-IV Classifications
 
-(CT:VISA-2143; 03-26-2025) (Office of Origin: CA/VO)
+(CT:VISA-2172; 08-01-2025) (Office of Origin: CA/VO)
 
 #### 9 FAM 502.7-1 (U) Other IV and Quasi-IV Classifications – overview
 
@@ -7121,7 +4899,7 @@ b. (U) Consular Adjudication of Returning Resident (SB) Status:
 
 #### 9 FAM 502.7-3(B) (U) Overview of K Visa Classifications
 
-(CT:VISA-2059; 08-30-2024)
+(CT:VISA-2172; 08-01-2025)
 
 a. (U) The fiancé(e) K-1 NIV is for the foreign citizen fiancé(e) of a U.S. citizen. The K-1 visa permits the foreign citizen fiancé(e) to travel to the United States and marry their U.S. citizen sponsor within 90 days of arrival. Eligible children of K-1 visa applicants receive K-2 visas.
 
@@ -7141,7 +4919,7 @@ c. (U) Classification under INA 101(a)(15)(K):
 
 (a) (U) This provision is for the children of either a K-1 or a K-3. An accompanying or following-to-join child (as defined in INA 101(b)(1)) of a K-1 is entitled to K-2 derivative status. The child of a K-3 who is accompanying or following-to-join a K-3 principal applicant is entitled to K-4 derivative status.
 
-(b) (U) Time Limit for Child of K-1 Fiancé(e): USCIS and the Department have agreed that the child of a K-1 principal may be accorded K-2 status if following to join the principal in the United States even after the principal has married the U.S. citizen fiancé́(e) and acquired LPR status. However, the final action date for issuance of a K-2 visa is one year from the date of the issuance of the K-1 visa to the principal. To calculate the one-year period, the date of printing is the date of issuance. After one year, the U.S. citizen petitioner or the prior K-1 visa holder, now LPR, must file an immediate relative or second preference petition for the K-1's child. Except for paragraph (d) below, no additional exceptions are possible.
+(b) (U) Time Limit for Child of K-1 Fiancé(e): USCIS and the Department have agreed that the child of a K-1 principal may be accorded K-2 status if following to join the principal in the United States even after the principal has married the U.S. citizen fiancé́(e) and acquired LPR status. However, the final action date for issuance of a K-2 visa is one year from the date of the issuance of the K-1 visa to the principal. To calculate the one-year period, the date of printing is the date of issuance. After one year, the U.S. citizen petitioner or the prior K-1 visa holder, now LPR, must file an immediate relative or second preference petition for the K-1's child.
 
 (c) (U) Time Limit for Child of K-3: USCIS and the Department have agreed that the child of a K-3 principal may be accorded K-4 status if following to join the principal in the United States even after the principal has acquired LPR status. However, the final action date for issuance of a K-4 visa is one year from the date of the issuance of the K-3 visa to the principal. To calculate the one-year period, the date of printing is the date of issuance. After one year the U.S. citizen petitioner or the prior K-3 visa holder, now LPR, must file an immediate relative or second preference petition for the K-3's child. No extensions are possible, regardless of circumstances.
 
@@ -7339,7 +5117,7 @@ e. (U) INA 212(d)(3)(A) Waiver for K-1 Fiancé(e) Who Would Qualify for Waiver I
 
 #### 9 FAM 502.7-3(C)(7) (U) K Visa Issuance, Travel
 
-(CT:VISA-2134; 02-26-2025)
+(CT:VISA-2143; 03-26-2025)
 
 a. (U) K Visa Validity: The validity of K-1 and K-2 visas should match the medical exam. K- 3 and K-4 visas should be valid for multiple entries and for 24 months, unless constrained by security clearance requirement or waivers, which are valid for a year or less. Unmarried applicants entering the United States as a K-4 should be admitted for 24 months or until the individual’s 21st birthday, whichever is shorter (see 8 CFR 214.2(k)(8) and 8 CFR 214.2(k)(11)(v)).
 
@@ -7353,13 +5131,13 @@ PETR.: DOE, JOHN
 
 PET. NO.: EAC0123456789
 
-(b) (b) (U) Same-sex Relationships: You may encounter applicants and petitioners who are in same-sex relationships. In certain circumstances, these applicants may be endangered because the government of the receiving state criminalizes same-sex relationships or may face mistreatment or discrimination.
+(b) (U) Same-sex Relationships: You may encounter applicants and petitioners who are in same-sex relationships. In certain circumstances, these applicants may be endangered because the government of the receiving state criminalizes same-sex relationships or may face mistreatment or discrimination.
 
-(i) Unavailable.
+(i) UNAVAILABLE.
 
-(ii) Unavailable.
+(ii) UNAVAILABLE.
 
-(iii) Unavailable.
+(iii) UNAVAILABLE.
 
 (2) (U) Medical Cases:
 
@@ -7687,7 +5465,7 @@ f. (U) Adoption Cases:
 
 (3) (U) Furthermore, in cases where the results of the medical examination show an affliction or disability, the report must indicate that all pertinent details relating to the affliction or disability have been provided to the adoptive parents and that they have elected to pursue the processing of the visa application to completion.
 
-g. Unavailable.
+g. UNAVAILABLE.
 
 #### 9 FAM 502.7-5(D) (U) Processing Beneficiaries of Private Legislation
 
@@ -7707,7 +5485,7 @@ c. (U) Inform CA/P, via email, that the visa has been issued and clearly indicat
 
 ---
 
-## 504.1 IMMIGRANT VISA PROCESS OVERVIEW [REDACTED]
+## 504.1 (U) IMMIGRANT VISA PROCESS OVERVIEW
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM050401.html*
 
@@ -7907,7 +5685,7 @@ b. (U) Applicants Whose Cases are Subject to Termination Under 203(g): INA 203(g
 
 ---
 
-## 504.2 IMMIGRANT VISA PETITIONS [REDACTED]
+## 504.2 (U) IMMIGRANT VISA PETITIONS
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM050402.html*
 
@@ -7915,7 +5693,7 @@ b. (U) Applicants Whose Cases are Subject to Termination Under 203(g): INA 203(g
 
 (U) Immigrant Visa Petitions
 
-(CT:VISA-2084; 09-27-2024) (Office of Origin: CA/VO)
+(CT:VISA-3013; 12-13-2024) (Office of Origin: CA/VO)
 
 #### 9 fam 504.2-1 (U) Statutory and Regulatory Authorities
 
@@ -7941,9 +5719,9 @@ b. (U) Applicants Whose Cases are Subject to Termination Under 203(g): INA 203(g
 
 #### 9 FAM 504.2-2(A) (U) Notice of Petition Approval
 
-(CT:VISA-1863; 11-15-2023)
+(CT:VISA-3013; 12-13-2024)
 
-a. (U) Except for petitions accepted and approved at a consular section overseas (see 9 FAM 504.2-4 below on Petitions Filed at Consular Offices Abroad), you must not issue an IV without receipt from DHS of an approved IV petition or approved electronic petition data:
+a. (U) Except for petitions accepted and approved at a consular section overseas (see 9 FAM 504.2-4 below on Petitions Filed at Consular Offices Abroad), do not issue an IV without receipt from DHS of an approved IV petition or approved electronic petition data:
 
 (1) (U) Form I-130, Petition for Alien Relative;
 
@@ -8043,7 +5821,7 @@ h. (U) No petition is required for the following individuals:
 
 #### 9 FAM 504.2-2(D)(3) (U) Supporting Documents and Fees
 
-(CT:VISA-1863; 11-15-2023)
+(CT:VISA-3013; 12-13-2024)
 
 a. (U) The supporting documents and fees required by DHS in connection with the filing of a petition are given under the instructions portion of each petition. See 8 CFR 103.7 for a listing of DHS fees and see www.uscis.gov for additional information on supporting documents and fees. Also see 9 FAM 502.3-3(C)(2) for discussion of documents required for Form I-600, Petition to Classify Orphan as an Immediate Relative. Also see 9 FAM 502.3-4(D)(4) for a discussion of documents required for Form I-800 Petition to Classify Convention Adoptee as an Immediate Relative.
 
@@ -8051,13 +5829,13 @@ b. (U) Photocopies of Supporting Documents:
 
 (1) (U) DHS regulations require legible, true copies of original documents, including copies of naturalization certificates and Permanent Resident Cards which are acceptable if filing petitions with DHS adjudicators. A copy of a certified copy from a state bureau of vital statistics which is certified by a notary public is NOT acceptable unless accompanied by the copy containing the state seal.
 
-(2) (U) DHS has determined, however, that the authority delegated to consular officers to approve petitions will include only those cases in which the originals of the required supporting documents are submitted. All documentation submitted in support of visa petitions approved by consular officers must be original, except the Form I-864. See 9 FAM 302.8-2(B)(1). If the petitioner submits copies of required supporting documents and is unwilling to submit the originals, you must find the petition not clearly approvable and forward the petition to DHS through NVC.
+(2) (U) DHS has determined, however, that the authority delegated to consular officers to approve petitions will include only those cases in which the originals of the required supporting documents are submitted. All documentation submitted in support of visa petitions approved by consular officers must be original, except the Form I-864. See 9 FAM 302.8-2(B)(1). If the petitioner submits copies of required supporting documents and is unwilling to submit the originals, find the petition not clearly approvable and forward the petition to DHS through NVC.
 
 #### 9 FAM 504.2-2(E) (U) Role of the National Visa Center (NVC)
 
-(CT:VISA-1863; 11-15-2023)
+(CT:VISA-3013; 12-13-2024)
 
-a. (U) NVC receives all IV petitions (both in paper and electronic form) that were approved by USCIS, and the principal applicant will apply overseas at a consular section.
+a. (U) NVC receives all IV petitions (both in paper and electronic form) approved by USCIS and the principal applicant will apply overseas at a consular section.
 
 b. (U) NVC takes the following steps upon receiving a petition (see 9 FAM 504.4-2(A)):
 
@@ -8133,29 +5911,29 @@ c. (U) Petition Form I-800, Petition to Classify Convention Adoptee as an Immedi
 
 #### 9 FAM 504.2-3(B) (U) Disposition of Petitions Filed with Department of Homeland Security (DHS)
 
-(CT:VISA-1863; 11-15-2023)
+(CT:VISA-3013; 12-13-2024)
 
 a. (U) DHS will endeavor to send physical approved petitions to NVC via first-class mail or express delivery. DHS will include a computer-generated manifest, arranged in ascending numerical order of DHS receipt numbers, in each box of petitions shipped. White bar-code labels will be placed on the right-hand corner of the petitions. No staples will be affixed through the labels. Data from petitions that are filed and approved electronically will be ingested directly into PIVOT from USCIS systems. There will not be an accompanying physical petition or image of the petition transferred in these cases since it is no longer marked or altered by USCIS adjudicators. Where required or requested, DHS will communicate directly with the consular section or DHS office abroad, information on immigrant petitions for orphans and approval of Forms I-600, Petition to Classify Orphan as an Immediate Relative, advance processing applications for orphans. When the petition indicates that the beneficiary intends to adjust status, but no IV number is immediately available, DHS will retain the petition until such time as a number becomes available.
 
 b. (U) Acknowledging Receipt of Noncurrent Petition for Physical (IVIS) Cases:
 
-(1) (U) When NVC receives an approved physical petition other than Forms I-130 in a category for which IV numbers are unavailable, NVC must send the Notice of Registration as Intending Immigrant (formerly Packet 3a), to the applicant confirming receipt of the petition and explaining further processing steps, as appropriate.
+(1) (U) When NVC receives an approved physical petition other than Forms I-130 in a category for which IV numbers are unavailable, NVC will send the Notice of Registration as Intending Immigrant (formerly Packet 3a), to the applicant confirming receipt of the petition and explaining further processing steps, as appropriate.
 
 (2) (U) Under the centralized IV process, consular sections will not receive petitions from NVC that do not have a visa available.
 
-(3) (U) In the case of any applicant in an oversubscribed category, NVC must check the petition to determine whether the applicant may benefit from the foreign state chargeability of the spouse under INA 202(b). NVC checks the petition to see if there is an option of using the derivative spouse's FSC, but the case will remain noncurrent in the absence of information on the spouse's place of birth, unless the petitioner contacts NVC to inform NVC of the beneficiary's derivative spouse's FSC.
+(3) (U) In the case of any applicant in an oversubscribed category, NVC will check the petition to determine whether the applicant may benefit from the foreign state chargeability of the spouse under INA 202(b). NVC checks the petition to see if there is an option of using the derivative spouse's FSC, but the case will remain noncurrent in the absence of information on the spouse's place of birth, unless the petitioner contacts NVC to inform NVC of the beneficiary's derivative spouse's FSC.
 
-c. (U) Acknowledging Receipt for Noncurrent Petition for Electronic IV (PIVOT) Cases: When NVC receives an approved I-130 petition or petition data, for which IV numbers are unavailable, NVC must send the PIVOT NVC Welcome Letter to all parties on the case confirming receipt of the petition and instructing them to log into their CEAC account to obtain further processing steps, as appropriate.
+c. (U) Acknowledging Receipt for Noncurrent Petition for Electronic IV (PIVOT) Cases: When NVC receives an approved I-130 petition or petition data, for which IV numbers are unavailable, NVC will send the PIVOT NVC Welcome Letter to all parties on the case confirming receipt of the petition and instructing them to log into their CEAC account to obtain further processing steps, as appropriate.
 
 #### 9 FAM 504.2-3(C) (U) Petitions Where Department of Homeland Security (DHS) Memorandum is Attached
 
-(CT:VISA-1403; 10-29-2021)
+(CT:VISA-3013; 12-13-2024)
 
 a. (U) In rare instances, you may receive a petition from DHS accompanied by a memorandum containing information which may relate to the beneficiary's entitlement to status or visa eligibility. In those instances, where the information relates to a minor question of fact which you are able to resolve in the beneficiary's favor, endorse the memorandum with a brief statement indicating why the visa was issued. Place the memorandum and petition in an envelope and attach it to the sealed envelope for the visa.
 
 b. (U) If the beneficiary is clearly not entitled to status, return the petition to the DHS adjudicating office in accordance with the instructions in 9 FAM 504.2-8(B)(1) below.
 
-c. (U) If the information contained in the DHS memorandum raises questions regarding the beneficiary's eligibility or contains classified information, or if a statement regarding the countervailing evidence would require a security or administrative classification, you must submit the case to L/CA for an AO. The AO must provide:
+c. (U) If the information contained in the DHS memorandum raises questions regarding the beneficiary's eligibility or contains classified information, or if a statement regarding the countervailing evidence would require a security or administrative classification, submit the case to L/CA for an AO. The AO must provide:
 
 (1) (U) A copy of the information furnished by DHS;
 
@@ -8171,11 +5949,11 @@ c. (U) If the information contained in the DHS memorandum raises questions regar
 
 #### 9 FAM 504.2-4 (U) Petitions Filed at Consular Offices Abroad
 
-(CT:VISA-1863; 11-15-2023)
+(CT:VISA-3013; 12-13-2024)
 
 a. (U) In General: Consular officers abroad are authorized to adjudicate certain "clearly approvable" petitions. If a consular officer approves such a petition at a post that does not issue IVs, the consular section must forward the petition to the IV processing post with jurisdiction over the country.
 
-b. (U) You may only approve petitions that are clearly approvable. You must send the petition and supporting documents, along with a memorandum explaining why the petition is not clearly approvable, to NVC if the case is not "clearly approvable" for the following reasons:
+b. (U) You may only approve petitions that are clearly approvable. Send the petition and supporting documents, along with a memorandum explaining why the petition is not clearly approvable, to NVC if the case is not "clearly approvable" for the following reasons:
 
 (1) (U) Primary evidence submitted does not satisfy you that the petitioner is a U.S. citizen or that the relationship to the beneficiary claimed in the petition exists; or
 
@@ -8183,7 +5961,7 @@ b. (U) You may only approve petitions that are clearly approvable. You must send
 
 (3) (U) USCIS has advised you that the Adam Walsh Act check raises questions which need further review.
 
-(4) (U) The memorandum should be on Department of State letterhead and should include the following:
+(4) (U) The memorandum should be on Department letterhead and should include the following:
 
 Note to Mail Room: The fee for this petition was accepted by the U.S. Department of State. The petition needs to be keyed as ‘fee receipted elsewhere’ and routed for normal adjudicative action.
 
@@ -8217,7 +5995,7 @@ b. (U) Although domestic USCIS officers will provisionally approve Form I-800s, 
 
 #### 9 FAM 504.2-4(B)(1) (U) I-600 Petitions and Certain I-130 and I-360 Petitions
 
-(CT:VISA-2084; 09-27-2024)
+(CT:VISA-3013; 12-13-2024)
 
 a. (U) Physical Presence and Residence Requirements:
 
@@ -8235,7 +6013,7 @@ a. (U) Physical Presence and Residence Requirements:
 
 (A) (U) Form I-130: A petitioner filing a Form I-130 at a consular office abroad is not required to be a resident of the consular district, but residence is a factor for acceptance under both the exceptional circumstances and blanket filing authorizations. A petitioner may not file overseas for the express purposes of trying to circumvent the processing times associated with domestic filings;
 
-(B) (U) Form I-360: A widow(er) of a U.S. citizen self-petitioning under Form I-360 must be a resident of the consular district. You must require appropriate evidence that the widow(er) has permission to reside in the consular district; and
+(B) (U) Form I-360: A widow(er) of a U.S. citizen self-petitioning under Form I-360 must be a resident of the consular district. Require appropriate evidence that the widow(er) has permission to reside in the consular district; and
 
 (C) (U) Form I-600: A petitioner filing a Form I-600 at a consular office abroad is not required to be a resident of the consular district but must have been, or will be, physically present at some point during the adoption or IV process (up until visa issuance) within the jurisdiction of the U.S. embassy or consulate designated to act on the petition. See 9 FAM 502.3-3(C)(3).
 
@@ -8263,7 +6041,7 @@ b. (U) Adjudicating Exceptional Circumstances Form I-130 Cases:
 
 (4) (U) Exceptional Circumstances: The following are examples of the types of exceptional circumstances where consular officers may opt to accept Form I-130 immediate relative petitions:
 
-(a) (U) U.S. Military emergencies: A U.S. service member, who is abroad but who does not fall under the blanket authorization for U.S. service members stationed abroad on military bases, becomes aware of a new deployment or transfer with little notice. This exception generally applies in cases where the U.S. service member is provided with exceptionally less notice than would normally be expected.
+(a) (U) U.S. Military emergencies: A U.S. service member, who is abroad but who does not fall under the blanket authorization for U.S. service members stationed abroad on military bases, becomes aware of a new deployment or transfer with little notice. This exception usually applies in cases where the U.S. service member is provided with exceptionally less notice than would normally be expected.
 
 (b) (U) Medical emergencies: A petitioner or beneficiary is facing an urgent medical emergency that requires immediate travel.
 
@@ -8281,9 +6059,9 @@ b. (U) Adjudicating Exceptional Circumstances Form I-130 Cases:
 
 c. (U) Temporary blanket authorizations for large-scale disrupting event: In an event such as a natural disaster or prolonged or severe civil strife, USCIS may give blanket authorization to consular officers to accept and adjudicate clearly approvable Form I-130 immediate relative petitions from petitioners directly affected by such events. These temporary blanket authorizations do not require, but rather, allow you to use your discretion to accept a Form I-130. Under this temporary blanket authorization, you may accept a Form I-130 filing by a petitioner who does not reside within post's jurisdiction, bearing in mind that the intent of the authorization is to assist those directly affected by the disruptive event, not to speed up the process for those petitioners who are not directly affected.
 
-d. (U) Adjudicating Form I-130 Immediate Relative Cases for U.S. Citizen Government Employees and Military Service Members Assigned or Stationed Overseas: Consular officers can accept and adjudicate a clearly approvable Form I-130, Petition for Alien Relative, filed by a U.S. citizen who is a U.S. government or military employee assigned to a U.S. mission abroad under Chief of Mission authority or at an office of the American Institute in Taiwan, or a military service member stationed abroad, for any immediate relative. Exceptional circumstances are not required, and you do not need to seek permission from USCIS to accept a Form I-130 filed under these circumstances. Before acceptance, you must confirm that the petitioner has not previously filed a Form I-130 on behalf of the beneficiary with USCIS domestically or electronically. On acceptance, you must notify USCIS of the filing according to the instructions in 9 FAM 504.2(B)(1) and provide information for items (a) through (c) with a statement that Form I-130 “was accepted pursuant to a blanket authorization for [description].” Upon acceptance of the petition, you should prioritize the processing of the IV application to completion. This blanket authorization does not apply to service members assigned to international organizations or to service members on temporary duty orders. This blanket authorization also does not apply to U.S. government employees overseas who are Personal Service Contractors, U.S. Direct Hire employees on temporary duty or official visits, Eligible Family Members, those under non-executive branch agencies, or any of the exceptions or exclusions to Chief of Mission Authority as defined in 2 FAH-2 H-112.
+d. (U) Adjudicating Form I-130 Immediate Relative Cases for U.S. Citizen Government Employees and Military Service Members Assigned or Stationed Overseas: Consular officers can accept and adjudicate a clearly approvable Form I-130, Petition for Alien Relative, filed by a U.S. citizen who is a U.S. government or military employee assigned to a U.S. mission abroad under Chief of Mission authority or at an office of the American Institute in Taiwan, or a military service member stationed abroad, for any immediate relative. Exceptional circumstances are not required, and you do not need to seek permission from USCIS to accept a Form I-130 filed under these circumstances. Before acceptance, confirm that the petitioner has not previously filed a Form I-130 on behalf of the beneficiary with USCIS domestically or electronically. On acceptance, notify USCIS of the filing according to the instructions in 9 FAM 504.2(B)(1) paragraph b(2) above and provide information for items (a) through (c) with a statement that Form I-130 “was accepted pursuant to a blanket authorization for [description].” Upon acceptance of the petition, you should prioritize the processing of the IV application to completion. This blanket authorization does not apply to service members assigned to international organizations or to service members on temporary duty orders. This blanket authorization also does not apply to U.S. government employees overseas who are Personal Service Contractors, U.S. Direct Hire employees on temporary duty or official visits, Eligible Family Members, those under non-executive branch agencies, or any of the exceptions or exclusions to Chief of Mission Authority as defined in 2 FAH-2 H-112.
 
-e. (U) Not Clearly Approvable: Consular officers may approve only petitions that are clearly approvable. If you conclude that the petition is not "clearly approvable," you do not have the authority to deny the petition. You must use the following language to inform the petitioner that the petition is not clearly approvable:
+e. (U) Not Clearly Approvable: Consular officers may approve only petitions that are clearly approvable. If you conclude that the petition is not "clearly approvable," you do not have the authority to deny the petition. Use the following language to inform the petitioner that the petition is not clearly approvable:
 
 NOTICE OF NCA FORM I-130 Petition
 
@@ -8307,7 +6085,7 @@ Consular Officer
 
 U.S. Embassy/Consulate [insert name]
 
-(U) Then forward the petition, with all supporting documents and a memorandum explaining why the petition is not clearly approvable, to NVC. The memorandum should be on Department of State letterhead and should include the following:
+(U) Then forward the petition, with all supporting documents and a memorandum explaining why the petition is not clearly approvable, to NVC. The memorandum should be on Department letterhead and should include the following:
 
 Note to Mail Room: The fee for this petition was accepted by the U.S. Department of State. The petition needs to be keyed as ‘fee receipted elsewhere’ and routed for normal adjudicative action.
 
@@ -8353,9 +6131,9 @@ b. (U) Marriage of Persons Under the Age of 18:
 
 #### 9 FAM 504.2-5(C)(1) (U) Effect of Marriage Fraud Amendments Act of 1986, Public Law 99-639
 
-(CT:VISA-1863; 11-15-2023)
+(CT:VISA-3013; 12-13-2024)
 
-a. (U) The Marriage Fraud Amendments Act of 1986 prohibits DHS approval of petitions in certain instances where the spouse of a noncitizen obtained immigrant status based on a marriage which took place while administrative or judicial proceedings were pending. See 9 FAM 504.2-5(C)(2) below. If the petition is approved by DHS in error, you must return the petition to the DHS adjudicating office. If such a petition is presented to you for approval, you must find the petition not clearly approvable and forward the petition to DHS.
+a. (U) The Marriage Fraud Amendments Act of 1986 prohibits DHS approval of petitions in certain instances where the spouse of a noncitizen obtained immigrant status based on a marriage which took place while administrative or judicial proceedings were pending. See 9 FAM 504.2-5(C)(2) below. If the petition is approved by DHS in error, return the petition to the DHS adjudicating office. If such a petition is presented to you for approval, find the petition not clearly approvable and forward the petition to DHS.
 
 b. (U) The Immigration Act of 1990, however, provides for an exemption if the petitioner provides clear and convincing evidence that:
 
@@ -8367,7 +6145,7 @@ b. (U) The Immigration Act of 1990, however, provides for an exemption if the pe
 
 #### 9 FAM 504.2-5(C)(2) (U) Restrictions on Certain Petitioners
 
-(CT:VISA-1863; 11-15-2023)
+(CT:VISA-3013; 12-13-2024)
 
 a. (U) Certain Second Preference Petitions Filed by Petitioners Who Attained LPR Status based on Previous Marriage:
 
@@ -8381,7 +6159,7 @@ a. (U) Certain Second Preference Petitions Filed by Petitioners Who Attained LPR
 
 (2) (U) Petitions Filed at Consular Offices Abroad: Such a petition is “not clearly approvable” and should be sent, along with the supporting documents and a memorandum explaining why it is not clearly approvable, through NVC to the designated USCIS service center or office in the U.S.;
 
-(3) (U) Petitions Filed with DHS: If you receive a DHS-approved petition and determine that the marriage was entered into to evade the immigration laws, you must return the petition to NVC, which will forward to DHS for review and possible revocation. See 9 FAM 504.2-8(B)(1) below.
+(3) (U) Petitions Filed with DHS: If you receive a DHS-approved petition and determine that the marriage was entered into to evade the immigration laws, return the petition to NVC, which will forward to DHS for review and possible revocation. See 9 FAM 504.2-8(B)(1) below.
 
 b. (U) Petitions Based on Marriage Occurring While Alien is in Exclusion or Deportation Proceedings or Related Judicial Proceedings:
 
@@ -8397,7 +6175,7 @@ b. (U) Petitions Based on Marriage Occurring While Alien is in Exclusion or Depo
 
 (b) (U) An exception to the above may be made if there is clear and convincing evidence that the marriage was entered into in good faith (INA 245(e)).
 
-c. (U) A petition which appears to fall within the category described in paragraph a(2) above is not clearly approvable and you must send the petition and the supporting documents to DHS for reaffirmation or revocation.
+c. (U) A petition which appears to fall within the category described in paragraph a(2) above is not clearly approvable and send the petition and the supporting documents to DHS for reaffirmation or revocation.
 
 d. (U) Individuals Attempting or Conspiring to Enter into Marriage to Evade Immigration Laws:
 
@@ -8405,17 +6183,17 @@ d. (U) Individuals Attempting or Conspiring to Enter into Marriage to Evade Immi
 
 (2) (U) Petitions Filed at Consular Offices Abroad: If you are presented with such a petition for approval, the petition is “not clearly approvable” and should be sent, along with the supporting documents and a memorandum explaining why it is not clearly approval, through NVC to the designated USCIS service center or office in the U.S.
 
-(3) (U) Petitions Filed with DHS: If you receive a DHS-approved petition and determine that the marriage was entered into to evade the immigration laws, you must return the petition to NVC, which will forward to DHS for review and possible revocation. See 9 FAM 504.2-8(B)(1) below.
+(3) (U) Petitions Filed with DHS: If you receive a DHS-approved petition and determine that the marriage was entered into to evade the immigration laws, return the petition to NVC, which will forward to DHS for review and possible revocation. See 9 FAM 504.2-8(B)(1) below.
 
 #### 9 FAM 504.2-6 (U) Consular Procedures for Accepting IV Petitions
 
 #### 9 FAM 504.2-6(A) (U) Overview
 
-(CT:VISA-1863; 11-15-2023)
+(CT:VISA-3013; 12-13-2024)
 
-a. (U) You may accept jurisdiction for processing certain IV petitions if the petitioner and beneficiary meet the physical presence and residency requirements (or emergent, humanitarian, or national interest requirements discussed in 9 FAM 504.2-4(B)(1) above. The beneficiary need not be a resident of the consular district. You may exercise such authority only regarding the approval of the petitions, not to its denial. You must ensure that the petition meets the appropriate requirements listed in 9 FAM 504.2-4(B) above before approving the petition.
+a. (U) You may accept jurisdiction for processing certain IV petitions if the petitioner and beneficiary meet the physical presence and residency requirements (or emergent, humanitarian, or national interest requirements discussed in 9 FAM 504.2-4(B)(1) above. The beneficiary need not be a resident of the consular district. You may exercise such authority only regarding the approval of the petitions, not to its denial. Ensure that the petition meets the appropriate requirements listed in 9 FAM 504.2-4(B) above before approving the petition.
 
-b. (U) If you determine that a petition is not clearly approvable, you must use the following language set forth at 9 FAM 504.2-4(B)(1) paragraph d to inform the petitioner. You must forward a petition which is not clearly approvable together with all supporting documents and a memorandum explaining why the petition is not clearly approvable to NVC. The memorandum should be on Department of State letterhead and should include the following:
+b. (U) If you determine that a petition is not clearly approvable, use the following language set forth at 9 FAM 504.2-4(B)(1) paragraph d to inform the petitioner. Forward a petition which is not clearly approvable together with all supporting documents and a memorandum explaining why the petition is not clearly approvable to NVC. The memorandum should be on Department letterhead and should include the following:
 
 Note to Mail Room: The fee for this petition was accepted by the U.S. Department of State. The petition needs to be keyed as ‘fee receipted elsewhere’ and routed for normal adjudicative action.
 
@@ -8439,9 +6217,9 @@ c. (U) You may not approve a Form I-130, Petition for Alien Relative, until afte
 
 #### 9 FAM 504.2-6(C) (U) Consular Officer Action Shown on Petition Form
 
-(CT:VISA-1863; 11-15-2023)
+(CT:VISA-3013; 12-13-2024)
 
-a. (U) You must indicate approval of a visa petition by completing the appropriate spaces in the block captioned "FOR USCIS OFFICE ONLY." Complete the following spaces:
+a. (U) Indicate approval of a visa petition by completing the appropriate spaces in the block captioned "FOR USCIS OFFICE ONLY." Complete the following spaces:
 
 (1) (U) Petition filing date;
 
@@ -8459,7 +6237,7 @@ a. (U) You must indicate approval of a visa petition by completing the appropria
 
 (d) (U) Date of approval.
 
-b. (U) You must charge the prescribed fee for filing Form I-130, Form I-360, or Form I-600. When the fee is collected, a notation of "$XX fee received" must be entered in the fee stamp box. See 8 CFR 103.7 and the USCIS website.
+b. (U) Charge the prescribed fee for filing Form I-130, Form I-360, or Form I-600. When the fee is collected, make a notation of "$XX fee received" in the fee stamp box. See 8 CFR 103.7 and the USCIS website.
 
 #### 9 FAM 504.2-6(D) (U) Adam Walsh Check of the Petitioner
 
@@ -8473,7 +6251,7 @@ c. (U) When you accept a petition overseas you should first adjudicate the relat
 
 #### 9 FAM 504.2-6(D)(1) (U) Convictions Information and the Adam Walsh Act
 
-(CT:VISA-1863; 11-15-2023)
+(CT:VISA-3013; 12-13-2024)
 
 a. (U) Section 402 of the Adam Walsh Child Protection and Safety Act of 2006 (“Adam Walsh Act”), amended INA 204(a)(1) and 101(a)(15)(K), rendering ineligible to file a petition for immigrant status under INA 203(a) or nonimmigrant K status, any petitioner who has been convicted of a “specific offense against a minor,” defined in section 111 of the Adam Walsh Act as an offense involving any of the following:
 
@@ -8499,21 +6277,21 @@ b. (U) Section 402 further provides that the bar against filing a petition becau
 
 c. (U) USCIS Approved Petitions:
 
-(1) (U) Because of the Adam Walsh Act, if you know or have reason to believe, at any time before visa issuance, that a petitioner who files an approved petition has been convicted of an offense against a minor listed in paragraph a above and that USCIS has not considered the conviction for purposes of determining the petitioner’s eligibility to file, you must send the approved petition to USCIS for a determination of its validity. In the case of a petition that was approved at post following the necessary USCIS criminal history record search, you must consider the petition not “clearly approvable,” and forward it, with all supporting documents and a memorandum explaining why the petition is not clearly approvable, to NVC, which will then forward it to the appropriate USCIS office. The basis for the return would be that information indicating that the petitioner was ineligible to file apparently was not known when the petition was approved. You would not disclose the conviction information to the visa applicant in cases in which the petition was returned because of the Adam Walsh Act.
+(1) (U) Because of the Adam Walsh Act, if you know or have reason to believe, at any time before visa issuance, that a petitioner who files an approved petition has been convicted of an offense against a minor listed in paragraph a above and that USCIS has not considered the conviction for purposes of determining the petitioner’s eligibility to file, send the approved petition to USCIS for a determination of its validity. In the case of a petition that was approved at post following the necessary USCIS criminal history record search, consider the petition not “clearly approvable,” and forward it, with all supporting documents and a memorandum explaining why the petition is not clearly approvable, to NVC, which will then forward it to the appropriate USCIS office. The basis for the return would be that information indicating that the petitioner was ineligible to file apparently was not known when the petition was approved. You would not disclose the conviction information to the visa applicant in cases in which the petition was returned because of the Adam Walsh Act.
 
-(2) (U) The Adam Walsh Act’s ban against the filing of a petition for family-based immigrant and K NIV status by an individual who has been convicted of a specified offense against a minor does not apply if the Secretary of Homeland Security exercises their sole and unreviewable discretionary authority and determines that the individual poses no risk to a beneficiary. You may encounter cases in which the criminal history information reported to the consular section by USCIS relates to a conviction for a crime that is one of the specified offenses against a minor listed in paragraph a of this section. If the petition reflects that there has been a no-risk determination by the Secretary of Homeland Security and you intend to approve the visa application, you should not forward the petition to USCIS based on the conviction in that instance, but instead consider it to have been properly filed under the Adam Walsh Act, while nonetheless informing the visa applicant of the conviction during the interview if compelling circumstances affecting the health and safety of a beneficiary (see 9 FAM 504.9-8), exists.
+(2) (U) The Adam Walsh Act’s ban against the filing of a petition for family-based immigrant and K NIV status by an individual who has been convicted of a specified offense against a minor does not apply if the Secretary of Homeland Security exercises their sole and unreviewable discretionary authority and determines that the individual poses no risk to a beneficiary. You may encounter cases in which the criminal history information reported to the consular section by USCIS relates to a conviction for a crime that is one of the specified offenses against a minor listed in paragraph a of this section. If the petition reflects that there has been a no-risk determination by the Secretary of Homeland Security and you intend to approve the visa application, you should not forward the petition to USCIS based on the conviction in that instance, but instead consider it to have been properly filed under the Adam Walsh Act, while nonetheless informing the visa applicant of the conviction during the interview if compelling circumstances affecting the health and safety of a beneficiary (see 9 FAM 504.9-7), exists.
 
 #### 9 FAM 504.2-6(D)(2) (U) Adam Walsh Clearance Request Petition Approval Procedures
 
-(CT:VISA-1863; 11-15-2023)
+(CT:VISA-3013; 12-13-2024)
 
-(U) After accepting a properly filed petition with the fee, you must review the petition to verify the relationship between the petitioner and the beneficiary. If the relationship appears valid, you must send the petitioner's biodata to the NVC to be forwarded to USCIS for a check under provisions of the Adam Walsh Act before approving the petition.
+(U) After accepting a properly filed petition with the fee, review the petition to verify the relationship between the petitioner and the beneficiary. If the relationship appears valid, send the petitioner's biodata to the NVC to be forwarded to USCIS for a check under provisions of the Adam Walsh Act before approving the petition.
 
 (1) (U) Provisional IV Case Should be Opened in IVO: A provisional IV case must be opened in IVO when the petition has been filed and the fee paid. This is done so that a unique case number can be generated. The case should remain in provisional status until NVC has returned the results of the Adam Walsh Act check from USCIS.
 
 (2) (U) Petitioner's Biodata Transmitted to NVC:
 
-(a) (U) Until the process can be done electronically through the IVO system, you must e-mail the biodata of the petitioner in an Excel spreadsheet to NVC to forward to USCIS for the Adam Walsh Act check. Each petitioner's last, first, and middle name must be listed on a single row, and any aliases or versions of the name must be listed in separate rows on the spreadsheet. All entries must be in capital letters. The petitioner's name and the aliases will share the same unique identifier that is the post case number. The following columns must be used in this order:
+(a) (U) Until the process can be done electronically through the IVO system, e-mail the biodata of the petitioner in an Excel spreadsheet to NVC to forward to USCIS for the Adam Walsh Act check. List each petitioner's last, first, and middle name on a single row, and list any aliases or versions of the name in separate rows on the spreadsheet. All entries must be in capital letters. The petitioner's name and the aliases will share the same unique identifier that is the post case number. The following columns must be used in this order:
 
 (i) (U) Post 13 character case number
 
@@ -8525,9 +6303,9 @@ c. (U) USCIS Approved Petitions:
 
 (v) (U) Date of birth (MM/DD/YR)
 
-(U) DO NOT deviate from this format. Do not include any other information or columns. DO NOT include social security number, country of birth, beneficiaries' names, or background information. Do not use prefixes like Rev. or Dr. and suffixes like Jr. or Sr. Do not use apostrophes, accent marks, or other special characters including characters in foreign alphabets. Spaces may be used in last, first, and middle names. Hyphenated names should be entered first with the hyphen and then on another row as an alias with a space, replacing the hyphen. Names with apostrophes should be entered first without the apostrophe and no space, then as an alias with a space replacing the apostrophe.
+(b) (U) DO NOT deviate from this format. Do not include any other information or columns. DO NOT include social security number, country of birth, beneficiaries' names, or background information. Do not use prefixes like Rev. or Dr. and suffixes like Jr. or Sr. Do not use apostrophes, accent marks, or other special characters including characters in foreign alphabets. Spaces may be used in last, first, and middle names. Hyphenated names should be entered first with the hyphen and then on another row as an alias with a space, replacing the hyphen. Names with apostrophes should be entered first without the apostrophe and no space, then as an alias with a space replacing the apostrophe.
 
-(b) (U) The spreadsheet must match the sample form below, although the columns may be adjusted in size to contain the complete last, first, and middle names. No names should be truncated in the spreadsheet. If the petitioner does not have a first or middle name, those columns should be left blank. Do not use notes like FNU or NMN.
+(c) (U) The spreadsheet must match the sample form below, although the columns may be adjusted in size to contain the complete last, first, and middle names. No names should be truncated in the spreadsheet. If the petitioner does not have a first or middle name, those columns should be left blank. Do not use notes like FNU or NMN.
 
 Post Number
 
@@ -8609,7 +6387,7 @@ ANA
 
 02/04/1976
 
-(c) (U) The spreadsheet must be e-mailed as an attachment to NVCAWA@state.gov. The subject of the e-mail should be in the following format: XYZAWA02-27-07A for the first list of the day and any subsequent lists of petitioners' biodata should be XYZAWA02-27-07B, etc.
+(d) (U) E-mail the spreadsheet as an attachment to NVCAWA@state.gov. The subject of the e-mail should be in the following format: XYZAWA02-27-07A for the first list of the day and any subsequent lists of petitioners' biodata should be XYZAWA02-27-07B, etc.
 
 (3) (U) Post Processing of Adam Walsh Act Namecheck Status:
 
@@ -8689,7 +6467,7 @@ d. (U) If a petitioner born out of wedlock submits a petition on behalf of their
 
 #### 9 FAM 504.2-7(A)(4) (U) Petition on Behalf of an Orphan
 
-(CT:VISA-1004; 01-31-2020)
+(CT:VISA-3013; 12-13-2024)
 
 a. (U) You are authorized to approve orphan petitions when the DHS district director at a stateside office has made a favorable determination concerning an advance processing application. This will be reflected by receipt of the approved Form I-600-A, Application for Advance Processing of Orphan Petition, which NVC will upload to IVO via eDP. The occasion will arise when the prospective petitioner (or married petitioner and spouse) has traveled abroad to:
 
@@ -8699,7 +6477,7 @@ a. (U) You are authorized to approve orphan petitions when the DHS district dire
 
 (3) (U) Locate and adopt a child.
 
-b. (U) Your adjudication of the petition must include all aspects of eligibility for classification as an orphan under INA 101(b)(1)(F)), other than the ability of the prospective parent(s) to furnish proper care for the beneficiary orphan. See 9 FAM 502.3-3(C)(3). You must forward for adjudication by the USCIS any petition which is not clearly approvable. See 9 FAM 602.2-2(A).
+b. (U) Your adjudication of the petition must include all aspects of eligibility for classification as an orphan under INA 101(b)(1)(F)), other than the ability of the prospective parent(s) to furnish proper care for the beneficiary orphan. See 9 FAM 502.3-3(C)(3). Forward for adjudication by the USCIS any petition which is not clearly approvable. See 9 FAM 602.2-2(A).
 
 #### 9 FAM 504.2-7(A)(5) (U) Petition on Behalf of a Convention Adoptee as an Immediate Relative
 
@@ -8735,9 +6513,9 @@ c. (U) Petitions being returned to NVC for processing should be sent following t
 
 #### 9 FAM 504.2-8(A)(1) (U) Termination of Action
 
-(CT:VISA-1863; 11-15-2023)
+(CT:VISA-3013; 12-13-2024)
 
-a. (U) You Must Terminate Action on a Visa Petition:
+a. (U) Terminate Action on a Visa Petition:
 
 (1) (U) Upon receipt of notification from USCIS that the petition has been revoked under 8 CFR 205.2;
 
@@ -8747,13 +6525,13 @@ a. (U) You Must Terminate Action on a Visa Petition:
 
 b. (U) When a Registration is Terminated Under INA 203(g), Consular Sections Must Do the Following:
 
-(1) (U) Send the applicant Final Notice of Cancellation of Registration, under Section 203(g). See 9 FAM 504.13; and
+(1) (U) Send the applicant Final Notice of Cancellation of Registration, under INA 203(g). See 9 FAM 504.13; and
 
 (2) (U) Destroy the petition (see 9 FAM 504.13-4(A)).
 
 #### 9 FAM 504.2-8(A)(2) (U) When to Suspend Action and Return Petitions
 
-(CT:VISA-1863; 11-15-2023)
+(CT:VISA-3013; 12-13-2024)
 
 (U) You will suspend action and return the petition to USCIS (see 9 FAM 504.2-8(B)(1) below through NVC if:
 
@@ -8771,7 +6549,7 @@ b. (U) When a Registration is Terminated Under INA 203(g), Consular Sections Mus
 
 (b) (U) Documentary evidence that money changed hands under circumstances such that a reasonable person would conclude the marriage was a paid arrangement for immigration purposes; or
 
-(c) (U) Extensive factual evidence developed by the consular officer that would convince a reasonable person that the marriage was a sham marriage entered into to evade immigration laws.
+(c) (U) Extensive evidence developed by the consular officer that would convince a reasonable person that the marriage was a sham marriage entered into to evade immigration laws.
 
 #### 9 FAM 504.2-8(B) (U) Returning Petitions
 
@@ -8791,7 +6569,7 @@ d. (U) It is mandatory to scan all revocation requests into the Consular Consoli
 
 #### 9 FAM 504.2-8(B)(2) (U) Returning Petitions for Possible Revocation
 
-(CT:VISA-1863; 11-15-2023)
+(CT:VISA-3013; 12-13-2024)
 
 a. (U) If USCIS requests the return of a petition, or if you know or have reason to believe, that the beneficiary of an approved petition is not entitled to the accorded status, you will return the petition to USCIS through NVC. See 9 FAM 601.13-3(D). No petition revocation requests should be sent directly to USCIS in the United States. All cases that are IV, and K, V, asylee and refugee petitions being returned for revocation should be sent to NVC for processing.
 
@@ -8803,7 +6581,7 @@ b. (U) When returning petitions for revocation, include as much information as p
 
 c. (U) If returning a petition for revocation based on a local custom/law or religious doctrine, always include documentation of the custom/law/doctrine together with an English translation. For example, if you are returning a petition because a religious text that states a woman must wait a certain period after divorcing to remarry, include a copy of the relevant passage for the USCIS adjudicator to review. In most cases, USCIS will not have the ability to look up local customs/laws or religious doctrines, so it is important to provide as much information as possible.
 
-d. (U) When you determine that a petition should be returned with a request for revocation, the procedures set out in the revocation guide available on the CA/FPP website should be followed. Additional assistance in writing revocation memoranda can be found on the "Fraud Prevention Resources" page of the Consular Affairs Intranet site which has sample revocation letters for a variety of petition types.
+d. (U) When you determine that a petition should be returned with a request for revocation, the procedures set out in the revocation guide available on the CA/FPP website should be followed. Additional assistance in writing revocation memoranda can be found on the "Fraud Prevention Resources" page of the CA Intranet site which has sample revocation letters for a variety of petition types.
 
 #### 9 FAM 504.2-8(B)(3) (U) Investigation Requests
 
@@ -8815,11 +6593,11 @@ b. (U) It is essential in preparing this type of case to specify exactly what as
 
 #### 9 FAM 504.2-8(B)(4) (U) Disclosing Information From Visa Files to U.S. Citizenship and Immigration Services (USCIS) in Petition Revocation Cases
 
-(CT:VISA-1863; 11-15-2023)
+(CT:VISA-3013; 12-13-2024)
 
 a. (U) Because petitioners have a right to know why their petitions are denied, or approval is being revoked, all information provided to USCIS in revocation proceedings which is not classified is subject to release by USCIS. In this regard, information coming from sources which the post feels should be held confidential and not released to the petitioner should be presented to USCIS in a form which protects the identity of the source. All classified information should be clearly identified as classified and not releasable to prevent accidental release by USCIS.
 
-b. (U) As the final statutory responsibility for evaluating the factual evidence and drawing legal conclusions rests with USCIS, you must present the factual record developed pertaining to the provability of the petition and avoid unnecessary evaluative or conclusive comments and the inclusion of information not directly relevant to the issue. You should also refrain from including derogatory characterizations and emotionally charged or imprecise phrases in reports to USCIS. These remarks have little evidentiary value and may prove embarrassing when they end up in the hands of the petitioner. For release of information directly by you to the petitioner (see 9 FAM 603.2).
+b. (U) As the final statutory responsibility for evaluating the evidence and drawing legal conclusions rests with USCIS, you must present the record developed pertaining to the provability of the petition and avoid unnecessary evaluative or conclusive comments and the inclusion of information not directly relevant to the issue. You should also refrain from including derogatory characterizations and emotionally charged or imprecise phrases in reports to USCIS. These remarks have little evidentiary value and may prove embarrassing when they end up in the hands of the petitioner. For release of information directly by you to the petitioner (see 9 FAM 603.2).
 
 #### 9 FAM 504.2-8(B)(5) (U) Receiving Requests from Petitioner, Applicant, or Representative
 
@@ -8831,13 +6609,13 @@ b. (U) As the final statutory responsibility for evaluating the factual evidence
 
 #### 9 FAM 504.2-8(C)(1) (U) Reaffirmation by USCIS
 
-(CT:VISA-1863; 11-15-2023)
+(CT:VISA-3013; 12-13-2024)
 
-a. (U) If USCIS reaffirms a petition which has been returned, and you have no additional factual evidence to submit to support the belief that an applicant is not entitled to status, except in the rare cases discussed in paragraph a below, you must process the case to conclusion.
+a. (U) If USCIS reaffirms a petition which has been returned, and you have no additional evidence to submit to support the belief that an applicant is not entitled to status, except in the rare cases discussed in paragraph a below, process the case to conclusion.
 
 (1) (U) When You Disagree with Reaffirmation but Have No Evidence:
 
-(a) (U) In the rare case where you may irreconcilably disagree with the USCIS decision to uphold the validity of the petition, if you have no new evidence to present which was not previously considered by USCIS, you must send the entire case to L/CA for review and discussion with USCIS/HQ. Such referrals should be rare, however, since the authority to revoke approved petitions rests with USCIS and protracted delay without sufficient reason is unfair to the visa applicant.
+(a) (U) In the rare case where you may irreconcilably disagree with the USCIS decision to uphold the validity of the petition, if you have no new evidence to present which was not previously considered by USCIS, send the entire case to L/CA for review and discussion with USCIS/HQ. Such referrals should be rare, however, since the authority to revoke approved petitions rests with USCIS and protracted delay without sufficient reason is unfair to the visa applicant.
 
 (b) (U) It should be remembered that under INA 205, USCIS may only revoke a petition approved under INA 204 for good and sufficient cause. Although you may believe that the evidence warrants revocation of the approved petition, USCIS must examine the evidence and provide the petitioner with an opportunity to rebut the derogatory evidence before revoking the approval of the petition.
 
@@ -8867,7 +6645,7 @@ c. (U) If you issue a visa based on the reconstructed petition, you should packa
 
 #### 9 FAM 504.2-8(C)(4) (U) Recommending Reinstatement of Petition
 
-(CT:VISA-1863; 11-15-2023)
+(CT:VISA-3013; 12-13-2024)
 
 a. (U) If you believe that a petition revoked under 8 CFR 205.1(a)(3) warrants USCIS consideration for humanitarian reasons, you should prepare a memorandum requesting such consideration and forward it with the petition to USCIS. In evaluating requests for reinstatement of a petition under such circumstances, USCIS has considered the following factors:
 
@@ -8885,7 +6663,7 @@ a. (U) If you believe that a petition revoked under 8 CFR 205.1(a)(3) warrants U
 
 (7) (U) If beneficiary has strong family ties in the United States.
 
-b. (U) In the case of a petition approved by a USCIS office, you must send the memorandum and petition through NVC (see 9 FAM 504.2-8(B)(1) above) to the USCIS District Director having jurisdiction over the petitioner’s place of residence in the United States. If the petition was approved either by a USCIS officer abroad or by a consular officer, you must also send the petition and memorandum to NVC which will route it to the designated USCIS service center or office in the United States.
+b. (U) In the case of a petition approved by a USCIS office, send the memorandum and petition through NVC (see 9 FAM 504.2-8(B)(1) above) to the USCIS District Director having jurisdiction over the petitioner’s place of residence in the United States. If the petition was approved either by a USCIS officer abroad or by a consular officer, also send the petition and memorandum to NVC which will route it to the designated USCIS service center or office in the United States.
 
 c. (U) If you do not believe that the humanitarian reasons are sufficient to warrant USCIS action, but the beneficiary or other interested party inquires about such action, you should instruct the individual concerned to communicate with the approving USCIS office.
 
@@ -8909,7 +6687,7 @@ b. (U) At NVC, the electronic case record will be updated to document the fact t
 
 ---
 
-## 504.3 MANAGING IMMIGRANT VISA NUMBERS [REDACTED]
+## 504.3 (U) MANAGING IMMIGRANT VISA NUMBERS
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM050403.html*
 
@@ -9063,7 +6841,7 @@ b. (U) When Simultaneous Issuance of Visas is Required: When one IV applicant ca
 
 ---
 
-## 504.4 PRE-APPOINTMENT PROCESSING [REDACTED]
+## 504.4 (U) PRE-APPOINTMENT PROCESSING
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM050404.html*
 
@@ -9931,91 +7709,7 @@ f. (U) Record of Transfer by Transferring IV Unit: Once the receiving IV unit in
 
 ---
 
-## 504.5 PRE-INTERVIEW PROCESSING [REDACTED]
-
-*Source: https://fam.state.gov/FAM/09FAM/09FAM050405.html*
-
-#### 9 FAM 504.5
-
-(U) Pre-Interview Processing
-
-(CT:VISA-1926; 02-26-2024) (Office of Origin: CA/VO)
-
-#### 9 fam 504.5-1 (U) statutory and regulatory Authorities
-
-#### 9 FAM 504.5-1(A) (U) Immigration and Nationality Act
-
-(CT:VISA-1; 11-18-2015)
-
-INA 222(b) (8 U.S.C. 1202(b)); INA 222(e) (8 U.S.C. 1202(e)).
-
-#### 9 FAM 504.5-1(B) (U) Code of Federal Regulations
-
-(CT:VISA-1; 11-18-2015)
-
-22 CFR 42.62; 22 CFR 42.6.
-
-#### 9 FAM 504.5-1(C) (U) Public Law
-
-(CT:VISA-1; 11-18-2015)
-
-Public Law 106-113, sec. 237.
-
-#### 9 FAM 504.5-2 (U) Overview - Preparing for Appointment with Applicant
-
-(CT:VISA-1325; 07-23-2021)
-
-a. (U) When appearing at the appointed time for the formal visa appointment, an applicant is entitled to receive prompt attention. The post should pull and review the appointment list and case files prior to the appointment date.
-
-b. (U) Send unclassified material to the document checker for review. You must review classified material.
-
-#### 9 FAM 504.5-3 (U) Prescreening by Locally Engaged Staff (LE STAFF)
-
-#### 9 FAM 504.5-3(A) (U) Initial Duties of Document Checker
-
-(CT:VISA-1926; 02-26-2024)
-
-a. (U) When the applicant presents the documents, post must check the documents for completeness and legibility. The document checker should ensure each question on Form DS-260, Online Application for Immigrant Visa and Alien Registration, has been answered. If Form DS-260 is incomplete, the document checker must reopen the application via the “Reopen DS-260” button at the top of the online IV application report and direct the applicant to log back into the Consular Electronic Application Center, complete the missing information, and resubmit the Form DS-260.
-
-b. (U) Correcting a DS-260: If any answers on Form DS-260 need correction or amplification, you can make the corrections using the “Add Remarks” function associated with the section of the application that needs correction.
-
-(1) (U) Minor Errors: Post may correct minor errors (including minor discrepancies in name spellings if NIV and IVO are correct) in the DS-260 by making a remark directly in CEAC. IV applications are made under oath therefore the interviewing officer must verbally point out errors, explain any modifications consular staff made via remarks, and ask the applicant to swear to the entire DS-260, (or DS-160 in the case of a K visa), including those modifications. However, for any major changes, an officer or LE staff must reopen the DS-260 so the applicant can make necessary corrections.
-
-(2) (U) Major Errors: Fields that are material to adjudication are considered major and must be completed by the applicant.
-
-(a) Unavailable
-
-(b) Unavailable
-
-(c) Unavailable
-
-#### 9 FAM 504.5-3(B) (U) Photograph Requirements
-
-(CT:VISA-397; 07-14-2017)
-
-a. (U) Need for Good Quality Photographs: One of the most common problems the Department of Homeland Security (DHS) encounters with IV packets is a poor-quality photograph. The IV photograph is a crucial item—ultimately it will become the image on the bearer's "green card." Posts should ensure that photographs are in accordance with these instructions, as well as the instructions on photographs found in paragraph b below.
-
-b. (U) In the rush to process cases quickly, you may be tempted to accept substandard photos rather than refusing the applicants until they bring in new ones. However, in the long run, those applicants will be better served if posts require them to retake poor quality photos. The applicants will ultimately be spared the time and trouble of having to repeat the process in DHS secondary inspection at the port of entry (POE), or having their Form I-551, Permanent Resident Card, questioned at some future point because of the poor-quality photo.
-
-c. (U) See 9 FAM 303.6-2(A)(1) for guidance on photo standards.
-
-#### 9 FAM 504.5-3(C) (U) Paying Processing Fee
-
-(CT:VISA-1926; 02-26-2024)
-
-a. (U) Once the case is documentarily complete and Form DS-260 is complete, ensure that the applicant has paid the processing fee. The applicant must pay before the interview. In situations described in 9 FAM 504.6-5(B), the cashier must not collect a new processing fee. After the fee has been paid, you can interview the applicant.
-
-b. (U) Most cases are processed through the National Visa Center (NVC) and the processing fee will have already been collected in the United States before the case was forwarded to post. For paper IVIS cases, NVC's Post Supplement Report, included in the file of cases scheduled by the NVC, will indicate whether the fee has been paid. If the Post Supplement Report is unavailable, post can determine if the fee has been paid using the IVIS Beneficiary Report in the CCD. Post can also review the fee payment details for PIVOT cases in the IVO case notes once loaded into the system. If there are any questions about whether a fee was paid while a case was at the NVC, post should email NVCPost@state.gov.
-
-#### 9 FAM 504.5-4 (U) Inspection of Original Document and Endorsement of Certified or Mechanically Reproduced Copies
-
-(CT:VISA-1325; 07-23-2021)
-
-(U) When an applicant presents a mechanically reproduced copy of any of the required documents listed under 22 CFR 42.65(b), it is important that consular section personnel inspect the original document. For paper files, after inspection, the consular section must endorse the paper copy with a rubber stamp that imprints the name of the post and the fact that the original has been seen and compared. When copies of these required documents have been uploaded electronically into a consular system (for MIV cases), the consular section personnel will check the box in the system that indicates that the original was seen and compared. This procedure does not constitute a certification within the meaning of Item 47 of the Tariff of Fees, since neither the full signature of a consular officer nor the official seal of the post is used or required. This service is performed without fee, whether on public documents required under INA 222(b) or on documents submitted in support of Form ETA-9089, Application for Permanent Employment Certification. See 9 FAM 504.1-3 paragraph (d) for additional guidance on the verification of documents by a consular officer.
-
----
-
-## 504.6 COLLECTION OF IMMIGRANT VISA FEES [REDACTED]
+## 504.6 (U) COLLECTION OF IMMIGRANT VISA FEES
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM050406.html*
 
@@ -10143,263 +7837,7 @@ b. Unavailable
 
 ---
 
-## 504.7 INTERVIEW BY CONSULAR OFFICER
-
-*Source: https://fam.state.gov/FAM/09FAM/09FAM050407.html*
-
-#### 9 FAM 504.7
-
-Interview by Consular Officer
-
-(CT:VISA-1943; 03-07-2024) (Office of Origin: CA/VO)
-
-#### 9 FAM 504.7-1 Statutory and Regulatory Authorities
-
-#### 9 FAM 504.7-1(A) Immigration and Nationality Act
-
-(CT:VISA-1; 11-18-2015)
-
-INA 101(a)(16) (8 U.S.C. 1101(a)(16)); INA 221(a) (8 U.S.C. 1201(a)); INA 222(e) (8 U.S.C. 1202(e)).
-
-#### 9 FAM 504.7-1(B) Code of Federal Regulations
-
-(CT:VISA-1; 11-18-2015)
-
-22 CFR 42.62; 22 CFR 42.67; 22 CFR 42.71.
-
-#### 9 FAM 504.7-1(C) Executive Order
-
-(CT:VISA-1; 11-18-2015)
-
-E.O. 10718.
-
-#### 9 FAM 504.7-2 Requirement for an Interview
-
-(CT:VISA-1943; 03-07-2024)
-
-a. Interview Requirement: Although the regulation permits the waiver of the personal appearance for a child under the age of 14, the principal beneficiary, regardless of age, of any IV petition must appear in person.
-
-b. Timeliness of Interview: The interview with you is the most significant part of the visa issuing process to ensure the full and correct application of the law. Section 237 of Public Law 106-113 and subsequent legislation require that the Department establish a policy under which immediate relative (and fiancé(e)) visas be processed within 30 days of receipt of the necessary information from the applicant and the Department of Homeland Security (DHS); all other family-based IVs must be processed within 60 days. The Department expects all IV units to strive to meet the 30/60-day requirements.
-
-c. Interview Even if Documentation is Missing:
-
-(1) In addition to the inconvenience and expense caused to the applicant (particularly an applicant applying with family members), it is generally inefficient for the IV unit if an application is not taken and the interview not conducted on the appointment date. In a busy IV unit, the number of daily interviews is set to maximize the use of space and personnel. A canceled interview results in a gap in that day’s productivity without gain since the interview must be rescheduled for another day. In addition, there is no guarantee that the applicant will be found eligible the second time around. Rescheduling causes administrative backlogs, which, in turn, result in lost time answering correspondence and responding to telephone inquiries.
-
-(2) As a general rule, therefore, you should accept applications from and interview all applicants appearing on the appointed date. If an applicant fails to present all the required documentation, the applicant should nevertheless pay the processing fee and be interviewed by you and then refused under INA 221(g) due to the missing documentation. You should tell the applicant or a member of the family to mail or bring in the missing documentation and issuance fee. Advise the applicant that the visa(s) will be issued immediately if the documentation is found acceptable and the applicant is otherwise eligible for the visa.
-
-#### 9 FAM 504.7-3 Conducting an Interview
-
-#### 9 FAM 504.7-3(A) Personal Interview of Visa Applicants by Consular Officer
-
-(CT:VISA-1943; 03-07-2024)
-
-a. You must conduct visa interviews fairly and professionally. Any semblance of aggressive cross-examination, assumption of bad faith, or entrapment must be avoided. Applicants should be given sufficient time to answer questions without interruption and should be treated with dignity and respect regardless of the adjudication decision. In cases where the decision is difficult or may be controversial, you must make a thorough record of the interview so that the basis for your decision is fully documented. See 9 FAM 504.11.
-
-b. Interviewing visa applicants is one of your most demanding jobs, requiring composure, judgment, and diplomatic skills. Techniques for good interviewing, including the critical skill of how to ask the right questions, deserve careful attention. Training materials on effective interviewing and fraud interviews are available through the Fraud Prevention Program’s Consular Affairs web page.
-
-c. Sources of Background Investigation Information Not Revealed: Ensure that interviews are conducted to persuade the applicant to make full and frank disclosure of all information bearing on the visa application without disclosure by the officer of the actual sources of information obtained during background investigations.
-
-#### 9 FAM 504.7-3(B) Action Fee Receipts
-
-(CT:VISA-1943; 03-07-2024)
-
-Consular sections collect the visa processing fee or other applicable fee when the visa record (including CCD) indicates that the fee has not yet been collected (e.g. by NVC) or when an additional fee is necessary (see 9 FAM 504.6-5). The document checker will flag the fee payment for the consular officer's review. However, the consular officer has ultimate responsibility to verify the fee was paid. For fees paid at post, request the two fee receipts printed through ACRS and issued by the cashier for the processing fee. The consular officer must initial both receipt copies, return the customer copy to the applicant, and retain the Department's copy. See 7 FAH-1 H-743.1.
-
-#### 9 FAM 504.7-4 Oath and Execution of Application
-
-#### 9 FAM 504.7-4(A) Explaining Significance of Oath to Applicant
-
-(CT:VISA-1867; 11-17-2023)
-
-At the outset of the interview, inform the applicant that the interview will be based on answers given to the questions on Form DS-260, Online Application for Immigrant Visa and Alien Registration, and any others that might arise from examination of the supporting documents. Clarify that the applicant will be required to swear or affirm that all statements made during the interview and on the form are true. Also inform the applicant of the significance of such oath or affirmation. You may refer to 18 U.S.C. 1001, which provides a penalty for making a false statement or using a false document in any matter within the jurisdiction of any department or agency of the U.S. Government.
-
-#### 9 FAM 504.7-4(B) Establishing that Applicant Understands Contents of Form DS-260
-
-(CT:VISA-1867; 11-17-2023)
-
-Establish that the applicant answered the questions on Form DS-260, Online Application for Immigrant Visa and Alien Registration, or, if assisted by someone else, that the applicant nevertheless is fully aware of the nature of the application and the answers given and has no questions about the application. In most cases, you can accomplish this by asking the applicant a few of the questions on the form and comparing the oral responses with the written replies. Should the applicant appear to have inadequate knowledge of the contents of the application, you must go over orally all questions having a bearing on the applicant’s eligibility to receive a visa. To discourage professional intermediaries from coaching applicants, avoid establishing a set pattern in questioning applicants.
-
-#### 9 FAM 504.7-4(C) Oath/Affirmation and Signature
-
-(CT:VISA-1943; 03-07-2024)
-
-a. You must be satisfied that the applicant has read the completed form, or, if the applicant is unable to read, they must be informed of the contents. You must ask the applicant to subscribe to information in the form. If the applicant is unwilling to subscribe to the information unless changes are made, the required changes must be made. You must inform the applicant that all changes will be become a part of the official record associated with their application. The application must be subscribed to or affirmed and signed by or on behalf of the applicant before you.
-
-b. Collecting the signature: You must collect the biometric signature from the applicant when you administer the oath.
-
-(1) All applicants over the age of 14 who are legally competent and physically capable must biometrically sign their application under oath by providing a fingerprint. You must use the IVO Oath Administration box to collect the biometric and record the administration of the oath. The fields in the IVO Oath Administration box will be pre-populated with the applicant's information; you must administer the oath, collect the biometric signature, and certify that the oath has been administered.
-
-(a) You may encounter an applicant who, while legally competent to attest to the application, is physically unable to provide a biometric signature. Generally, you will only encounter this situation in cases in which the fingerprints were waived. However, not all individuals who have had their fingerprints waived are exempt from the biometric signature requirement. A full set of fingerprints is not required for the biometric signature, only 1 fingerprint is required. The quality of the fingerprint does not need to meet the standard for the ten-print collection. You should attempt to collect a biometric signature from all individuals except those without fingers. In situations in which the applicant is physically incapable of providing the biometric signature, you must select "PHYSICALLY UNABLE TO PROVIDE FINGERPRINT AS AN ELECTRONIC SIGNATURE" in the Oath Taker field and annotate the Oath Remarks field with the reason for the lack of biometric signature. For example, if the applicant has no fingers, you should remark "THE APPLICANT DOES NOT HAVE FINGERS, PHYSICAL SIGNATURE OBTAINED." Unless subject to the exceptions below, you must collect the applicant's physical signature or mark. The signature may be collected either on the form set forth below in 9 FAM 504.7-4(C) paragraph (e) - Biometric Signature Exemption or on a separate piece of paper. This page must be scanned into the case and retained as part of the visa record. You must include on the paper form with the applicant's signature, the case number (located on the left-hand side of the confirmation page), and the applicant's full name.
-
-(b) If the applicant is unable to provide a biometric signature and is illiterate or is otherwise unable to sign the application but has been informed of the contents and is willing to attest, you must witness the applicant placing their signature or mark in the space provided for signature on the paper form.
-
-(c) A self-attesting applicant may not refuse to provide a biometric signature. For information on refusal to provide biometric signature by a proxy see 9 FAM 504.7-4(C) paragraph b(2)(c) below.
-
-(d) If you refuse the IV application and the applicant does not submit additional evidence demonstrating they overcome the basis of refusal within a year, the applicant is required to complete a new DS-260, be placed under oath again, and to biometrically sign the new application.
-
-(2) If the applicant is under the age of 14, a proxy must take the oath and biometrically sign the application on behalf of the minor, regardless of whether the minor was fingerprinted. A parent, a legal guardian, or an individual having legal custody of, or a legitimate interest in the applicant may act as the applicant's proxy to attest to and biometrically sign the application. When administering and recording the attestation and biometric signature for a minor you must indicate in the IVO Oath Administration box that the applicant is not self-attesting by selection "NO" to the question "The Applicant is self-attesting to the Oath." You must select "Minor (younger than age 14)" from the REASON drop down in the IVO Oath Administration box:
-
-(a) If there are other applicants associated with the case, the IVO Oath Administration will automatically default to the principal applicant as the oath taker and pre-populate that individual’s information. You can select an alternative adult associated with the case using the “Other Applicant – ID” drop down. You should administer the oath and collect the biometric signature as appropriate.
-
-(b) If no other adult associated with the case is available, an individual not associated with the case may attest and biometrically sign on behalf of the minor, in which case you must select the option for “Other Non-Applicant” and then select the appropriate relationship from the “Relation to Applicant” dropdown. The options on this drop down include Parent, Legal Guardian, Adoptive/Prospective Parent, Attorney, and Other. If you select “Other,” you must explain the relationship in the Oath Remark field, then administer the oath and collect the biometric signature as appropriate.
-
-(c) A proxy who is associated with the case who has been fingerprinted cannot refuse to provide a biometric signature. Only a non-associated proxy may refuse to provide a biometric signature. If the proxy refuses to provide a biometric signature, you must indicate in the IVO Oath Administration box that the proxy was “Unwilling to provide a fingerprint as an electronic signature” and collect a physical signature from the proxy on either the form set forth below in 9 FAM 504.7-4(C) paragraph f - Proxy Signature or a separate printed sheet of paper. This page must be scanned into the case and retained as a part of the visa record. If you do not use the confirmation page as the signature page, you must include the case number (located on the left-hand side of the confirmation page), the applicant’s full name, and the full name of the proxy.
-
-(3) If the applicant is over the age of 14 but legally or mentally incapacitated, a proxy must take the oath and biometrically sign the application on behalf of the applicant. A parent, a legal guardian, or an individual having legal custody of, or a legitimate interest in the applicant may act as the applicant’s proxy for purposes of attesting to and biometrically signing the application. When administering and recording the attestation and biometric signature for an incapacitated adult, you must indicate in the IVO Oath Administration box that the applicant is not self-attesting by selecting “NO” to the question “The Applicant is self-attesting to the Oath.” You must select “Legally/Mentally Incapacitated Adult” from the REASON drop down in the IVO Oath Administration box:
-
-(a) If there are other applicants associated with the case, the IVO Oath Administration will automatically default to the principal applicant as the oath taker and pre-populate that individual’s information. You can select an alternative adult associated with the case using the “Other Applicant – ID” drop down. You should administer the oath and collect the biometric signature as appropriate.
-
-(b) If no other adult associated with the case is available, an individual not associated with the case may attest and biometrically sign on behalf applicant, in which case you must select the option for “Other Non-Applicant” and then select the appropriate relationship from the “Relation to Applicant” dropdown. The options on this drop down include Parent, Legal Guardian, Adoptive/Prospective Parent, Attorney, and Other. If you select “Other” you must explain the relationship in the Oath Remark field. You then administer the oath and collect the biometric signature as appropriate.
-
-(c) A proxy who is associated with the case who has been fingerprinted cannot refuse to provide a biometric signature. Only a non-associated proxy may refuse to provide a biometric signature. If the proxy refuses to provide a biometric signature you must collect a physical signature from the proxy on either the applicant’s DS-260 confirmation page or a separate printed sheet of paper. This page must be scanned into the case and retained as a part of the visa record. If you do not use the confirmation page as the signature page, you must include the case number (located on the left-hand side of the confirmation page), the applicant’s full name, the full name of the proxy, and the proxy’s relationship to the applicant.
-
-c. Administering the Oath/Affirmation:
-
-(1) You Must State the Following Words: "Do you affirm that the statements made by you in this application and interview are true and correct to the best of your knowledge?" The applicant must affirm, "I do", or if unable to speak give a physical indication of their affirmation.
-
-(2) Posting Statement Near Fingerprint Scanner: Consular sections must display the required text below at any place where an applicant's fingerprints are collected or verified, in the window above the fingerprint scanner, or on the counter next to the scanner, whichever works best for the consular section, and where it is clearly visible to the applicant. Consular sections that have television monitors in the waiting areas may also wish to place the text there but must still display it in the window above or on the counter next to the fingerprint scanner. At consular sections where officers interview in a language other than English, you should display this text in English and a translation in the appropriate local language(s).
-
-(3) Required Text:
-
-“By submitting my fingerprint, I am certifying under penalty of perjury that I have read and understood the instructions and questions in my visa application and have reviewed the responses, all of which were made by me, and certify that my responses are true and correct. Furthermore, I certify under penalty of perjury that I will tell the truth during my interview and that all statements made by me during my interview will be accurate and complete to the best of my knowledge.”
-
-(4) You must ensure the applicant is aware of what they are agreeing to by submitting their fingerprints for collection or verification. You are not required to read the posted text to the applicant word for word.
-
-d. Your Signature: Your signature and consular title will be automatically recorded in the IVO system at the time of adjudication.
-
-e. Biometric Signature Exemption:
-
-SIGNATURE AND AFFIRMATION FOR AN IMMIGRANT VISA APPLICANT EXEMPT FROM BIOMETRIC SIGNATURE REQUIREMENT
-
-I, ______________________, understand that if I am issued a visa, I am required to display and surrender my visa to the United States Immigration Officer at the port of entry where I apply to enter the United States and that possession of a visa does not entitled me to enter the United States if, at the time, I am found ineligible under the immigration law.
-
-I understand that any willfully false or misleading statement or willful concealment of material facts made by me in my Online Application for an Immigrant Visa and Alien Registration, or during my immigrant visa interview may subject me to permanent exclusion from the United States or may subject me to criminal prosecution and/or deportation.
-
-I affirm, under penalty of perjury, that I have read and understood the questions in my immigrant visa application and that all statements that appear in my immigrant visa application have been made by me and are accurate and complete to the best of my knowledge and belief. Furthermore, I affirm under penalty of perjury that all statements that I have made during my visa interview are accurate and complete to the best of my knowledge and belief.
-
-I do affirm, that if admitted to the United States, I will not engage in activities which would be prejudicial to the public interest, or endanger the welfare, safety, or security of the United States; in activities which would be prohibited by the laws of the United States relating to espionage, sabotage, public disorder, or in other activities subversive to the national security; in any activity the purpose of which is the opposition or the control or overthrow of, the Government of the United States, by force, violence, or other unconstitutional means.
-
-I understand that if I am issued an immigrant visa and I am a male between the ages of 18 and 25, I am required by law to register with the Selective Service System in accordance with the Military Service Act.
-
-I understand all of the foregoing statements, having asked for and obtained an explanation on every point which was not clear to me.
-
-__________________________ __________________
-
-(Signature of Applicant) (Date)
-
-__________________________
-
-(Case Number)
-
-Subscribed and affirmed before me this __________ day of ________, _________ at __________________.
-
-__________________________
-
-(Consular Officer)
-
-f. Proxy Signature:
-
-SIGNATURE AND AFFIRMATION FOR A PROXY EXECUTING AN IMMIGRANT VISA APPLICATION ON BEHALF OF AN APPLICANT
-
-I, __________________, am executing an immigrant visa application on behalf of ___________________. I know the applicant personally and have first-hand knowledge about the facts underlining the statements on the DS-260, Online Application for an Immigrant Visa and Alien Registration. I have agreed to sign this form instead of providing a biometric signature.
-
-I understand that if (name), is issued a visa, they will be required to display and surrender this visa to the United States Immigration Officer at the port of entry where they apply to enter the United States. I further understand that possession of a visa does not entitle them to enter the United States if, at the time, they are found ineligible under the immigration law. If I do not accompany (name) to the port of entry, I will ensure that this information is communicated to the individual accompanying (name).
-
-I understand that any willfully false or misleading statement or willful concealment of a material fact made on the application, or during the visa interview may subject me to criminal prosecution.
-
-I affirm, under penalty of perjury, that I have read and understand the statements made in the immigrant visa application and that all statements are accurate and complete to the best of my knowledge and belief. Furthermore, I affirm, under penalty of perjury that all statements that I have made during the visa interview are accurate and complete to the best of my knowledge and belief.
-
-I understand that if the applicant is issued an immigrant visa and is a male between the ages of 18 and 25, he is required by law to register with the Selective Service System in accordance with the Military Service Act.
-
-I understand all of the foregoing statements, having asked for and obtained an explanation on every point which was not clear to me.
-
-__________________________ __________________
-
-(Signature of Proxy) (Date)
-
-__________________________
-
-(Case Number)
-
-Subscribed and affirmed before me this __________ day of ________, _________ at __________________.
-
-__________________________
-
-(Consular Officer)
-
-#### 9 FAM 504.7-5 USCIS Victims of Domestic Violence Pamphlet
-
-#### 9 FAM 504.7-5(A) Review of USCIS Victims of Domestic Violence Pamphlet During Interview
-
-(CT:VISA-1411; 11-03-2021)
-
-During Interview of Each Spouse Applying for an IR1, CR1 or F2A (F21, C21, FX1, or CX1) IV, You Must:
-
-(1) Provide a copy of the USCIS pamphlet, "Information on the Legal Rights Available to Immigrant Victims of Domestic Violence in the United States and Facts about Immigrating on a Marriage-Based Visa," in English or another appropriate language.
-
-(2) Orally review with the applicant, in their primary language, if feasible, or otherwise in either the language spoken in the country of application or English, the synopsis of the points contained in the pamphlet (synopsis provided below in 9 FAM 504.7-5(B) below).
-
-(3) Add case notes in IVO that the pamphlet was received, read, and understood by the applicant.
-
-#### 9 FAM 504.7-5(B) Synopsis of USCIS Pamphlet for Applicants for K Nonimmigrant Visas and Family-Based Immigrant Visas
-
-(CT:VISA-1522; 03-30-2022)
-
-a. Why Are We Providing the Pamphlet?
-
-(1) The International Marriage Broker Regulation Act (IMBRA) requires that the United States government provide, to an immigrating fiancé(e) or spouse of a citizen or resident of the United States, an information pamphlet on legal rights and resources for immigrant victims of domestic violence. Immigrants are often afraid to report acts of domestic violence to the police or to seek other forms of assistance. Such fear causes many immigrants to remain in abusive relationships.
-
-(2) IMBRA also provides for the United States government to provide, to an immigrating fiancé(e) or spouse of a U.S. citizen who has a history of criminal or domestic violence, a copy of the citizen’s criminal background information.
-
-(3) One of IMBRA’s goals is to provide applicants with accurate information about the immigration process and how to access help if a relationship becomes abusive.
-
-b. What is Domestic Violence?
-
-(1) The pamphlet provides detailed explanations of the term “domestic violence” and two related offenses; sexual assault and child abuse.
-
-(2) Domestic violence involving current or former partners is a pattern of behavior where one intimate partner or spouse threatens or abuses the other partner or spouse. Abuse may include physical harm, forced sexual relations, emotional manipulation (including isolation or intimidation), and economic and/or immigration-related threats.
-
-(2) Under all circumstances, domestic violence, sexual assault, and child abuse are illegal in the United States. All people in the United States are guaranteed protection from abuse under the law. Any victim of domestic violence can seek help. An immigrant victim of domestic violence may be eligible for immigration protections.
-
-(3) The pamphlet is intended to help the applicant understand U.S. laws regarding domestic violence and how to get help if the applicant needs it.
-
-c. What are the Legal Rights for Victims of Domestic Violence in the United States?
-
-All people in the United States, regardless of immigration or citizenship status, are guaranteed basic protections under both civil and criminal law. Laws governing families provide you with:
-
-· The right to obtain a protection order for you and your child(ren).
-
-· The right to legal separation or divorce without the consent of your spouse.
-
-· The right to share certain marital property. In cases of divorce, the court will divide any property or financial assets you and your spouse have together.
-
-· The right to ask for custody of your child(ren) and financial support. Parents of children under the age of 21 often are required to pay child support for any child not living with them.
-
-d. What Services are Available to Victims of Domestic Violence and Sexual Assault in the United States?
-
-(1) In the United States, victims of these crimes can access help provided by government or nongovernmental agencies, which may include counseling, interpreters, emergency housing, and even monetary assistance.
-
-(2) The telephone numbers or “hotlines” listed in the pamphlet have operators trained to help victims 24 hours a day free of charge. Interpreters are available, and these numbers can connect the victim with other free services for victims in the victim's local area, including emergency housing, medical care, counseling, and legal advice. If the victim cannot afford to pay a lawyer, they may qualify for a free or low-cost legal aid program for immigrant crime or domestic violence victims.
-
-e. What Immigration Options May Be Available to a Victim of Domestic Violence, Sexual Assault, or Other Crime?
-
-The pamphlet outlines three ways immigrants who become victims of domestic violence, sexual assault, and some other specific crimes may apply for legal immigration status for themselves and their child(ren): (1) self-petitions for legal status under the Violence Against Women Act (VAWA); (2) cancellation of removal under VAWA; or (3) U NIV status. Because a victim’s application is confidential, no one - including an abuser, crime perpetrator, or family member - will be told that the victim applied. A victim of domestic violence should consult an immigration lawyer who works with other victims to discuss immigration options that may be available.
-
-f. How Does the U.S. Government Regulate “International Marriage Brokers”?
-
-Under IMBRA, “international marriage brokers” are required to give the foreign national client background information on the U.S. client who wants to contact the foreign national client, including information contained in Federal and State sex offender public registries, and to get the foreign national client’s written permission before giving the U.S. client the foreign national client’s contact information. If the applicant is a foreign national client, the agency is required to give the applicant a copy of the pamphlet. It is prohibited from doing business with individuals who are under 18 years of age.
-
-g. Can a K NIV Applicant Rely on Criminal Background Information that USCIS has Compiled on a U.S. Citizen Fiancé(e) or Spouse?
-
-IMBRA requires the U.S. Government to share any criminal background information on a K NIV petitioner with the fiancé(e) or spouse who is applying for a K visa as the beneficiary of such a petition. The criminal background information compiled by USCIS comes from various public sources, as well as information provided by the U.S. citizen clients on immigration applications. USCIS does not have access to all criminal history databases in the United States. The U.S. citizen sponsor may not tell the truth in the sponsorship application. It is also possible the U.S. citizen has a history of abusive behavior but was never arrested or convicted. Therefore, the criminal background information an applicant receives may not be complete. The intent of the law is to provide available information and resources to immigrating fiancé(e)s and spouses. Ultimately, the applicant is responsible for deciding whether they feel safe in the relationship.
-
-h. Can Foreign Fiancé(e)s or Spouses Who are Victims of Domestic Violence Also be Victims of Human Trafficking?
-
-Other forms of exploitation, including human trafficking, can sometimes occur alongside domestic violence, when the exploitation involves compelled or coerced labor, services, or commercial sex acts. The pamphlet contains information on how to obtain help regarding human trafficking.
-
----
-
-## 504.8 IMMIGRANT VISA CLEARANCES [REDACTED]
+## 504.8 (U) IMMIGRANT VISA CLEARANCES
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM050408.html*
 
@@ -10505,7 +7943,7 @@ Unavailable
 
 ---
 
-## 504.9 IMMIGRANT VISA ADJUDICATIONS [REDACTED]
+## 504.9 (U) IMMIGRANT VISA ADJUDICATIONS
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM050409.html*
 
@@ -10613,7 +8051,7 @@ e. (U) See 9 FAM 504.2-6(D)(1) for information about convictions information and
 
 ---
 
-## 504.10 IMMIGRANT VISA ISSUANCE [REDACTED]
+## 504.10 (U) IMMIGRANT VISA ISSUANCE
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM050410.html*
 
@@ -10621,7 +8059,7 @@ e. (U) See 9 FAM 504.2-6(D)(1) for information about convictions information and
 
 (U) Immigrant Visa Issuance
 
-(CT:VISA-2141; 03-26-2025) (Office of Origin: CA/VO)
+(CT:VISA-2194; 06-17-2026) (Office of Origin: CA/VO)
 
 #### 9 FAM 504.10-1 (U) statutory and regulatory Authorities
 
@@ -10883,7 +8321,7 @@ c. (U) Illustration of IV Envelope:
 
 #### 9 FAM 504.10-2(E)(4) (U) Social Security Registration
 
-(CT:VISA-1869; 11-22-2023)
+(CT:VISA-2194; 06-17-2026)
 
 a. (U) The Social Security Act requires that every new immigrant, regardless of age, be issued a Social Security number (SSN) when admitted to the United States. Immigrants applying to enter the United States may apply for their SSN on the DS-260, Social Security Number Information Page, if they will be 18 years of age or older upon their arrival. Those who do so can expect to receive their SSN card at their new U.S. address within three weeks of arriving. See paragraph c below for further explanation.
 
@@ -10897,7 +8335,7 @@ We are pleased you intend to immigrate to the United States. Upon admission to t
 
 If You Requested a Social Security Number When You Applied for Your Visa
 
-If you, your parents, or proper applicant requested an SSN card as part of your visa application, [U.S. Department of State (DoS) Form DS-230 (Part II, Questions 43a and 43b) or electronic form DS-260 (question 63a and 63b)], when you arrive in the United States, the U.S. DoS and the U.S. Department of Homeland Security (DHS) will send the Social Security Administration (SSA) the information needed to issue you an SSN card.
+If you, your parents, or proper applicant requested an SSN card as part of your visa application, [U.S. Department of State (DoS) Form DS-260 (question 63a and 63b)], when you arrive in the United States, the U.S. DoS and the U.S. Department of Homeland Security (DHS) will send the Social Security Administration (SSA) the information needed to issue you an SSN card.
 
 The Social Security Administration will automatically assign you an SSN and issue you a Social Security card after you arrive in the United States. If you already have an SSN, a replacement card will be issued. You do not need to fill out a special application or go to a Social Security office to get an SSN.
 
@@ -11265,7 +8703,7 @@ b. (U) If the appropriate local translation is not available, consular sections 
 
 #### 9 FAM 504.10-5(A) (U) Issuing Replacement Visas
 
-(CT:VISA-1869; 11-22-2023)
+(CT:VISA-2194; 06-17-2026)
 
 a. (U) Beyond Applicant's Control During Same Fiscal Year of Initial Issuance: If you are satisfied that an applicant will be or was unable to use an IV, including a Diversity Visa (DV), during its validity because of reasons beyond the applicant’s control and for which the applicant is not responsible, and the applicant is seeking a replacement visa during the original IV/DV's fiscal year of issuance, then you may issue a replacement visa with the originally allocated visa number within the same fiscal year. Recall and cancel the originally issued visa and collect once again the appropriate IV application processing fee (including the Diversity Visa Fee for a DV applicant). The only circumstance in which a new fee is not needed for a replacement visa is for certain adoptees, described in paragraph c below. In the case of an immediate relative only, you may issue a replacement visa in the year following the fiscal year in which the original IV was issued.
 
@@ -11279,7 +8717,7 @@ c. (U) In the case of an IR/IH-3 or IR/IH-4 re-application, waive the fee for a 
 
 (3) (U) The inability to use the visa was attributable to factors beyond the control of the adopting parent or parents and of the applicant.
 
-d. (U) Temporary Appearance and Interview Waiver Authority for Certain Replacement Visa Applicants: You may waive the personal appearance and interview requirements of IV applicants whose visas were issued on or after August 4, 2019, but who did not travel to the United States with their visa, so long as they (1) are seeking and qualify for an IV in the same classification and pursuant to the same approved petition as the previously granted IV or are seeking and qualify for an IV in a classification which was automatically converted due to the death or naturalization of the petitioner of the previously issued IV, (2) have no changed circumstances that could affect their eligibility for the visa, and (3) are willing to affirm under penalty of perjury to the information provided on the Form DS-260 or Form DS-230. This discretionary waiver authority is effective through December 13, 2023.
+d. (U) Temporary Appearance and Interview Waiver Authority for Certain Replacement Visa Applicants: You may waive the personal appearance and interview requirements of IV applicants whose visas were issued on or after August 4, 2019, but who did not travel to the United States with their visa, so long as they (1) are seeking and qualify for an IV in the same classification and pursuant to the same approved petition as the previously granted IV or are seeking and qualify for an IV in a classification which was automatically converted due to the death or naturalization of the petitioner of the previously issued IV, (2) have no changed circumstances that could affect their eligibility for the visa, and (3) are willing to affirm under penalty of perjury to the information provided on the Form DS-260. This discretionary waiver authority is effective through December 13, 2023.
 
 #### 9 FAM 504.10-5(B) (U) Returning Visa Numbers for Issued Unused Visas
 
@@ -11305,7 +8743,7 @@ b. (U) In the event an IV has been lost or mutilated, a duplicate visa may be is
 
 ---
 
-## 504.11 IMMIGRANT VISA REFUSALS [REDACTED]
+## 504.11 (U) IMMIGRANT VISA REFUSALS
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM050411.html*
 
@@ -11673,7 +9111,7 @@ b. (U) You should not confuse this annotation procedure with specific waiver inf
 
 ---
 
-## 504.12 REVOCATION OF IMMIGRANT VISAS [REDACTED]
+## 504.12 (U) REVOCATION OF IMMIGRANT VISAS
 
 *Source: https://fam.state.gov/FAM/09FAM/09FAM050412.html*
 
@@ -11774,281 +9212,5 @@ b. (U) If you find that the evidence is sufficient to overcome the basis for rev
 (2) (U) If you have already sent notice to the Department, and/or the issuing office per the above guidance, send the appropriate notifications that you have issued a new IV. You should submit CLOK removal requests for any revocation-related entries (or contact the Department for entries with DPT refusal sites) and contact the CA Service Desk for removal of the red REVOKED banner from any applicable NIV records.
 
 c. (U) Per 9 FAM 504.6-5(B), you may not collect a fee in connection with the application for, or issuance of, a reinstated visa.
-
----
-
-## 504.13 TERMINATION OF IMMIGRANT VISA REGISTRATION
-
-*Source: https://fam.state.gov/FAM/09FAM/09FAM050413.html*
-
-#### 9 FAM 504.13
-
-TERMINATION OF IMMIGRANT VISA REGISTRATION
-
-(CT:VISA-2095; 10-07-2024) (Office of Origin: CA/VO)
-
-#### 9 fam 504.13-1 statutory and regulatory AUTHORITIES
-
-#### 9 FAM 504.13-1(A) Immigration and Nationality Act
-
-(CT:VISA-1; 11-18-2015)
-
-INA 203(g) (8 U.S.C. 1153(g); INA 221(g) (8 U.S.C. 1201(g)).
-
-#### 9 FAM 504.13-1(B) Code of Federal Regulations
-
-(CT:VISA-2095; 10-07-2024)
-
-8 CFR 205.1(a)(1); 22 CFR 42.43; 22 CFR 42.83.
-
-#### 9 FAM 504.13-2 Inactive Cases
-
-#### 9 FAM 504.13-2(A) Termination of Inactive Cases
-
-(CT:VISA-1413; 11-03-2021)
-
-INA 203(g) provides for termination of registration of the visa petition of any individual who fails to apply for an IV within one year following notification to the applicant of the availability of a visa. But INA 203(g) also permits reinstatement of the registration where the individual establishes within 2 years following the date of notification of the availability of such visa that such failure was due to circumstances beyond their control.
-
-#### 9 FAM 504.13-2(A)(1) When a Case is “Inactive”
-
-(CT:VISA-2015; 06-21-2024)
-
-An applicant becomes liable to possible termination of registration under INA 203(g) if the applicant:
-
-(1) Has not made an application for a visa within one year of notice of visa availability. The beneficiary has one year to make an application for a visa, beginning on the date the notice of visa availability is issued. However, if there is retrogression within that year, then the case cannot be deemed inactive until there has been a full year of visa availability.
-
-(2) Does not respond to the appointment notice included with the Immigrant Visa Appointment Package, meaning that the applicant fails to appear for a visa application interview on the scheduled appointment date and fails to take further action on the case within one year of the scheduled interview;
-
-(3) Is refused at the interview under INA 221(g), and fails to present evidence purporting to overcome the basis for a refusal under INA 221(g) within one-year following the refusal; or
-
-(4) Fails to comply with the Follow-up Instruction Package for Immigrant Visa Applicants or fails to log into their CEAC account within one year before the case is sent from NVC to post, assuming that the case has been current during that time.
-
-#### 9 FAM 504.13-2(A)(2) Who is Subject to 203(g)?
-
-(CT:VISA-2015; 06-21-2024)
-
-a. Applicants Whose Cases are Subject to Termination Under 203(g): INA 203(g) procedures apply to all IV classifications, except as noted in 9 FAM 504.13-2(A)(2) paragraph b below. The covered classifications include those established by approval of IV petitions I-130, I-140, and I-360 for applicants who are immediate relatives, family-preference immigrants, employment-preference immigrants, and special immigrants.
-
-b. Applicants Whose Cases are Not Subject to Termination Under 203(g):
-
-(1) INA 203(g) procedures do not apply to applicants in categories for which numbers are unavailable, and applicants in limited-duration programs with specific timelines dictated by other statutory or regulatory provisions. For example, special immigrants whose entitlement to status is established by approval of Form DS-1884 are subject to the limited validity of that form as described in 22 CFR 42.34(b) and not the termination procedures under INA 203(g).
-
-(2) Administrative Processing: Applications refused under INA 221(g) for administrative processing are not subject to INA 203(g) provisions during the period that the application is undergoing administrative processing.
-
-(3) Unavailability of Documentation or Information to Overcome INA 221(g) Refusal: Applications refused under INA 221(g) for reasons other than administrative processing are subject to termination under 203(g), but an applicant who makes a credible assertion that documentation or information is not available within one year of the INA 221(g) refusal would not be subject to INA 203(g) provisions.
-
-(4) Beneficiaries of More than One Approved Petition: If an applicant is the beneficiary of more than one approved visa petition, you would terminate only the petition for which the beneficiary failed to make a timely application. All other petitions would remain valid.
-
-(5) Beneficiaries of New Petition Filed by Same Petitioner: If the same petitioner files a new petition for the same beneficiary, and the original petition was revoked under INA 203(g), the original priority date would not be valid.
-
-(6) “Following-to-Join” Applicants: An applicant who is “following to join” the principal applicant is not subject to INA 203(g).
-
-(7) Applicants with pending I-601A waivers: Applicants who are awaiting processing of a waiver application by USCIS are not subject to termination.
-
-(8) Applicants who are refused under INA 212(a): Applicants who are refused under a ground of ineligibility under INA 212(a) are not subject to the provisions of INA 203(g), as they are not in one of the categories in 9 FAM 504.13-2(A)(1).
-
-(9) Applicants who are seeking to Adjust Status in the United States: If USCIS sends a petition to the NVC but one of the conditions below applies, then the registration should not be terminated, assuming that it has not been previously terminated appropriately. If the NVC or a consular section becomes aware that one of these circumstances applies, it should return the petition to USCIS with a note or cover memorandum indicating that the applicant is seeking to adjust status in the United States.
-
-(a) The applicant indicated an election to adjust status on the petition form or other USCIS filing [and USCIS forwarded the petition to the Department in error]; or
-
-(b) The applicant initially elected consular processing but took action (such as filing an I-485) within one year of visa availability to instead request adjustment of status processing.
-
-(10) Cases that have not had one full year of visa availability must not be terminated. If there is retrogression, post must wait for a full year of visa availability before the Term 1 letter can be sent.
-
-#### 9 FAM 504.13-2(A)(3) Identifying Inactive Cases
-
-(CT:VISA-2090; 10-03-2024)
-
-a. Consular managers should periodically use the various reporting features available in IVIS to monitor the status of IV cases, including those considered inactive and undergoing termination processing, and INA 221(g) refusal cases.
-
-b. The termination process should be initiated if the applicant or designated third party has not applied or responded to follow-up contact by post or the National Visa Center (NVC) within one year after receiving notification of the availability of a visa, i.e., after receiving Packet 4, or the modified follow up (MFL) letter. See 9 FAM 504.4-5(C)(1). Cases should also be terminated if the applicant or designated third party fails to present evidence purporting to overcome the basis of an INA 221(g) refusal within one year. You should refer to 9 FAM 504.13-2(B)(1) below regarding termination of registration.
-
-#### 9 FAM 504.13-2(B) Notification of Possible Termination of Registration
-
-#### 9 FAM 504.13-2(B)(1) Possible Termination Notification Requirements
-
-(CT:VISA-2090; 10-03-2024)
-
-a. Upon receipt of an approved petition granting a beneficiary immediate relative or preference status, the National Visa Center sends the beneficiary, and any third party authorized by the applicant to receive notices on their behalf an instruction packet notifying them of receipt of the petition and advising them what steps, if any, to take in applying for a visa. See 9 FAM 504.4-2(B). The NVC is responsible for the dispatch of the vast majority of instruction packets, but posts may provide instruction packets for a limited number of exceptional cases. See 9 FAM 504.4-2(C). Notification of possible termination of registration begins at the instruction packet stage as described in this guidance.
-
-b. You or NVC must send a follow-up package including notification of possible termination of registration pursuant to INA 203(g) in cases in which applicants have not responded to the instruction package for IV applicants within one year. In the case of an applicant whose priority date has not been reached on the one-year anniversary, you or NVC should send this follow-up package when the applicant's priority date is reached.
-
-c. You or NVC may choose to initiate the termination process by notifying the applicant and any third party representative designated by the applicant in writing (by electronic means or physical mail) with only the notice of possible termination of registration, a form letter automatically generated by the automated IV processing system.
-
-(1) If the applicant and/or their third party representative responds requesting that registration not be terminated, then the follow-up instruction package for IV applicants outlined below should be sent.
-
-(2) Alternatively, you or NVC may choose to send the instruction package as an initial notification in writing (by electronic means or physical mail).
-
-(3) The Follow-Up Package Consists of:
-
-(a) Notice of Possible Termination of Registration;
-
-(b) Form DS-2001, Notification of Applicant Readiness; and
-
-(c) Instructions for Accessing Form DS-260, Online Application for Immigrant Visa and Alien Registration.
-
-d. All cases (IVIS and PIVOT) held at NVC will have notifications of termination sent directly to the applicant, petitioner, and attorney of record. The follow-up package sent from NVC consists of:
-
-(1) Notice of Possible Termination of Registration; and
-
-(2) A response request containing the following:
-
-(a) Yes, I wish to pursue my immigrant visa application, please send me information on applying for my immigrant visa. I understand I will have to resubmit all required fees and documents to continue the immigrant visa process.
-
-(b) No, I do not want to pursue my immigrant visa application for one of the following reasons:
-
-(i) I have adjusted status (please send a copy of both sides of your alien registration card);
-
-(ii) I have received an immigrant visa through another petition and am now a permanent resident (please send us a copy of both sides of your alien registration card);
-
-(iii) I am no longer interested in immigrating to the United States; or
-
-(iv) Other (please explain).
-
-#### 9 FAM 504.13-2(B)(2) Applicant Response to Notification
-
-(CT:VISA-2015; 06-21-2024)
-
-a. Applicant Advises Documentarily Qualified/Completed:
-
-(1) If the applicant’s response to the follow-up package is to return Form DS-2001, Notification of Applicant Readiness, and the DS-260, you must process the applicant in the same manner as any other applicant who responds to the instruction package for IV applicants (i.e., background checks will be conducted, a number will be requested, a medical exam will be scheduled, and the applicant will be sent an appointment letter).
-
-(2) If the applicant’s response to the follow-up package is sent to NVC, NVC will renew the process of collecting fees as outlined in 9 FAM 504.6-5(B).
-
-b. Applicant Fails to Respond: If the applicant does not respond or comply with the follow-up instructions within one year and a visa is available, you or NVC must initiate proceedings to terminate the applicant’s IV registration.
-
-#### 9 FAM 504.13-2(C) Extension of One-Year Period of Registration
-
-(CT:VISA-1413; 11-03-2021)
-
-a. Failure to Appear: The end of the one-year period to apply for the visa is the mandated date triggering termination of the petition for inactivity. The one-year period stops, however, if during that time the applicant takes substantive steps to apply for the visa, such as rescheduling the IV appointment date. If the applicant reschedules the appointment date within one year of an initial failure to appear the one-year period to apply for the visa would begin anew on the new appointment date.
-
-b. 221(g) refusals: The one-year period is extended each time an applicant presents evidence reasonably purporting to overcome the INA 221(g) ineligibility.
-
-#### 9 FAM 504.13-2(D) Initiating Termination of Registration
-
-(CT:VISA-2090; 10-03-2024)
-
-a. Notice of Termination of Registration Letter (Termination 1): If, after one year, the applicant or their third party representative does not request a new visa appointment date or has failed to present evidence to overcome an INA 221(g) refusal requesting evidence from the applicant, post will use the features of IVIS to run the "Report of Cases Subject to Possible Termination" and must send the automatically generated Notice of Termination of Registration letter (also known as the Termination 1 letter) to all inactive cases on that report. It is essential that consular managers take steps to ensure that data entry is kept as up to date as possible so that this report and others are as accurate as possible with respect to which cases are inactive. It is also vital that consular personnel use the “date of last contact” filed in the automated application so that active cases are not improperly placed.
-
-b. Final Notice of Cancellation (Termination 2): When one year has passed following the notification being sent of the Notice of Termination of Registration (Termination 1 letter), and the applicant (or representative) has not established that a basis for reinstatement of registration exists, post must send the applicant and any third party authorized by the applicant to receive notices on their behalf the Final Notice of Cancellation of Registration (also known as the Termination 2 letter), which is generated automatically by the automated system.
-
-c. Post should ensure at a minimum that the Notice of Termination of Registration is sent to the electronic or physical address on file for the applicant and any third party authorized by the applicant to receive notices on their behalf.
-
-#### 9 FAM 504.13-2(E) Termination Notices
-
-#### 9 FAM 504.13-2(E)(1) Notice of Termination of Registration For Posts
-
-(CT:VISA-1123; 07-22-2020)
-
-NOTICE OF TERMINATION OF REGISTRATION
-
-United States Department of State Washington, D.C. 20520
-
-Dear Visa Applicant:
-
-We refer to your application for an immigrant visa. Section 203(g) of the Immigration and Nationality Act requires that your registration be canceled and any petition approved on your behalf canceled, if you do not apply for your immigrant visa within one year of being advised of visa availability, or fail to present evidence purporting to overcome the basis of your refusal under INA 221(g) within one year following the refusal.
-
-You were advised of this requirement on _______________________, but we have not received a response from you since then. As a result, you are hereby notified that your application for a visa has been canceled and any petition approved on your behalf has also been canceled.
-
-Your application may be reinstated and any petition revalidated if, within one year, you can establish that your failure to pursue your immigrant visa application was due to circumstances beyond your control.
-
-If you have any questions or are experiencing difficulty in complying with the above instructions, please contact the National Visa Center at the address below:
-
-DOS Visa
-
-P.O. Box 65446
-
-Potomac Falls, VA 20165
-
-Nvc.state.gov/inquiry
-
-#### 9 FAM 504.13-2(E)(2) Final Notice of Cancellation of Registration for Posts
-
-(CT:VISA-1123; 07-22-2020)
-
-FINAL NOTICE OF CANCELLATION OF REGISTRATION
-
-United States Department of State Washington, D.C. 20520
-
-Dear:
-
-This office previously notified you that as of ____________________ your registration for an immigrant visa was cancelled, and any petition approved on your behalf was also cancelled. We informed you that your application might be reinstated if, within one year, you could establish that your failure to pursue your immigrant visa application was due to circumstances beyond your control.
-
-Since you have failed to do so, the record of your registration and any petition approved on your behalf and all supporting documents have been destroyed; any Department of Labor certification has been returned to your prospective employer.
-
-Principal Applicant:
-
-Case Number:
-
-Sincerely,
-
-Letter Termination 2
-
-#### 9 FAM 504.13-3 Reinstatement of Terminated Petitions
-
-#### 9 FAM 504.13-3(A) Requests for Reinstatement
-
-(CT:VISA-2090; 10-03-2024)
-
-a. After the One-Year Period has Ended: If the applicant or agent is able to persuade you within one year following issuance of Notice of Termination of Registration (Termination 1 letter) that the failure to appear within the first year was due to circumstances beyond their control, the applicant would be entitled to reinstatement of the petition and a new visa appointment. The date that you agree to set the new appointment would start another one-year period in which to apply.
-
-b. Notification of Change of Address: The applicant is responsible for providing the visa-issuing post with current contact information or physical address. The applicant’s failure to receive the notice of termination because they neglected to notify post of their change of contact information is not a “reason beyond the applicant’s control” for not pursuing the application. However, please ensure that all parties to the case have been duly notified as indicated in 9 FAM 504.13-2(D) paragraph (c).
-
-c. "Circumstances Beyond Control": Whether an applicant has established that the failure to apply for the visa was due to circumstances beyond control is a factual determination to be made by you and depends upon your assessment of the unique circumstances of the case. Circumstances beyond the applicant's control will generally be factors that have arisen outside of the applicant's normal circumstances, including medical emergency or natural disaster. Convenience or a wish not to travel to the visa interview within the one-year period is not a factor outside of the applicant's control.
-
-d. You must reinstate cases if there was not one full year of visa availability when the Term 1 letter was sent. If there is retrogression, the Term 1 letter cannot be sent until one full year has passed.
-
-e. You must also reinstate cases if post has not met the notification requirements or if the case has been prematurely terminated due to system or other error.
-
-f. Requests for AOs: The Department encourages you to submit AO requests to L/CA whenever you are in doubt as to whether INA 203(g) should be applied or if the case requires reinstatement.
-
-#### 9 FAM 504.13-3(B) Reinstatement Procedures
-
-(CT:VISA-2090; 10-03-2024)
-
-a. If during the one year following the notification of the Notice of Termination of Registration (Termination 1 letter), the applicant or designated representative satisfies you that failure to pursue the application was due to circumstances beyond the applicant’s control, you must reinstate the application and petition.
-
-b. Reinstating Cases for Documentarily Completed Applicants: If the applicant's case is documentarily completed, post will renew all clearances that are over six months old and, if the priority data is current, request a visa number from the Immigration Visa Control and Reporting Division (CA/VO/DO/I).
-
-c. Reinstating Cases for Applicants Not Documentarily Completed: If the applicant requesting reinstatement of the case is not yet documentarily completed, post must:
-
-(1) Give the applicant and any third party authorized by the applicant to receive notices on their behalf a new Instruction Package for Immigrant Visa Applicants; and
-
-(2) Ensure that IVIS is updated to reflect this action.
-
-#### 9 FAM 504.13-4 Disposition of Documents in Terminated Cases
-
-#### 9 FAM 504.13-4(A) Petitions Terminated Under INA 203(g)
-
-(CT:VISA-2090; 10-03-2024)
-
-a. Disposition of Visa Petitions: Due diligence requires us to protect the privacy of the applicant/petitioner by destroying the original or supporting documents if the applicant/petitioner/designated third party fails to respond to notifications from posts or the National Visa Center. Therefore, when a case is terminated under INA 203(g), posts and the National Visa Center must take the following action to dispose of visa petitions:
-
-(1) Notify the petitioner, applicant, and agent that the petition was revoked under INA 203(g) (Termination 2 letter);
-
-(2) Destroy the physical petition and copies of supporting documents filed with the petition;
-
-(3) Return unused labor certs along with the petition to the approving USCIS office; and
-
-(4) Return original documents (i.e., birth, death, marriage, divorce certificates) to the petitioner (if filed with the petition), or to the beneficiary or agent (if filed during the application process).
-
-(5) For PIVOT cases, purge the digital record by updating the case status to Administratively Closed.
-
-b. Disposition of Unused Labor Certifications: If the certification will not be used because registration has been terminated you must return the petition and the supporting documents to the approving office of the Department of Homeland Security/United States Citizenship and Immigration Services (DHS/USCIS) under cover of a memorandum.
-
-#### 9 FAM 504.13-4(B) Pre-IMMACT 90 P3 and P6 Petitions
-
-(CT:VISA-1413; 11-03-2021)
-
-a. IMMACT 90 provided for the conversion of employment-based petitions (P3 and P6) to the new E2 and E3 classifications, allowing two years for such conversion. If the beneficiaries did not apply within two years, the petitions have expired. In such cases, post must take the following actions:
-
-(1) Return the labor certification, along with any attached documentation, to the employer or attorney of record;
-
-(2) Attach a memo with the following text:
-
-"We are returning the enclosed labor certification (ETA 750A & B) which you filed on behalf of (name of beneficiary). The accompanying Form I-140, Immigrant Petition for Alien Worker, which you filed at the same time, has expired after at least two years. During this two years, a visa number was available, but the beneficiary failed to apply for an IV. The petition is part of a group of employment-based petitions which converted to another visa classification under the provisions of the Immigration Act of 1990. The petition has now expired and neither our office nor the Department of State is retaining any record of the petition. The labor certification is returned to you for appropriate action."
-
-b. Labor Certification Returned as Undeliverable: If the labor certification is returned as undeliverable, post may destroy the certification and any attached documents. Any significant original documents (i.e., birth, death, marriage certificates, etc.) should be returned to the petitioner or beneficiary (whoever submitted it).
 
 ---
