@@ -1,7 +1,7 @@
 # Marion County Local Court Rules (LR49)
 
 > **Source:** https://www.in.gov/courts/files/marion-local-rules.pdf
-> **Fetched:** 2026-05-14
+> **Fetched:** 2027-01-01
 > **Format:** verbatim conversion of the official PDF source
 
 > **NOT LEGAL ADVICE.** Generated content is a drafting aid; verify
@@ -135,6 +135,7 @@ Misdemeanor case which is in pre-disposition status.
       the co-defendants is accepted into the PAIR program, the accepted defendant may be
       severed and transferred to the designated Mental Health Court without the non-accepted
       co-defendant(s) case(s).
+
 (c) Misdemeanor Cases
       Subject to the provisions of paragraphs (a) and (b) above, any subsequent Misdemeanor
       case filed against a defendant shall be assigned and/or transferred to the Court where the
@@ -157,6 +158,7 @@ Misdemeanor case which is in pre-disposition status.
       provisionally accepted, the case may, at the discretion of the Judicial Officer, be
       transferred to the Mental Health Alternative Court.
 (e) Change of Venue Cases
+
       All cases received by the criminal division on change of venue from outside Marion
       County shall be assigned to a room within the division on a random basis by the same
       method used to assign cases of original jurisdiction in Marion County.
@@ -331,7 +333,7 @@ LR49-CR00-107. DISCOVERY
     prosecuting attorney intends to use in the hearing or trial or which were obtained
     from or belong to the accused.
 
-(6) Any record of prior criminal convictions that may be used for impeachment of
+(6)Any record of prior criminal convictions that may be used for impeachment of
    the persons whom the State intends to call as witnesses at the hearing or trial.
 
 (7) All evidence required by Indiana Rules of Evidence 404(B), at least thirty (30)
@@ -340,61 +342,62 @@ LR49-CR00-107. DISCOVERY
 
 (8) All law enforcement records (“Recordings”), which includes video and audio
     recorded by law enforcement agencies during their investigations; this includes
-    but is not limited to recordings made by body-worn cameras, dashboard cameras,
-    and in-vehicle cameras. Not included in this section are written or recorded
-    statements of persons the State intends to call as witnesses, as required by (a)(1)
-    and any written, oral, or recorded statements made by the accused or by a
-    codefendant, as required by (a)(2). Absent a showing of good cause, these
-    Recordings must remain in the possession of defense counsel and may not be
-    given to anyone outside the defense counsel’s staff except experts hired for
-    consultation on the specific case before the court. No one may duplicate,
-    distribute, transmit, or broadcast these Recordings without express written court
-    authorization. Defendants may review in the presence of counsel or counsel’s
-    staff. Either side may seek to introduce these Recordings as exhibits. However,
-    any court filing containing these Recordings must be designated as not for public
-    access.
+    but is not limited to recordings made by body-worn cameras, dashboard
+    cameras, and in-vehicle cameras. Not included in this section are written or
+    recorded statements of persons the State intends to call as witnesses, as required
+    by (a)(1) and any written, oral, or recorded statements made by the accused or
+    by a codefendant, as required by (a)(2). Defendants may review in the presence
+    of counsel or counsel’s staff. Either side may seek to introduce these
+    Recordings as exhibits.. In extraordinary circumstances, either party may seek
+    to seal or exclude otherwise disclosable materials from public access. A party
+    must file a written request with the court after which notice will be provided
+    and a hearing will be held in accordance with the processes found in A.C.R.
+    Rules 6(C)-(D) or Indiana Code section 5-14-3-5.5. The material shall be
+    treated as confidential from the time of the filing or tendering until the court
+    rules on the request.
 
 (9) All records received by law enforcement from laptops, cellular telephones, or
     other electronic communication devices, whether received from a provider or
     from a search by law enforcement, and records received by law enforcement
     from providers of social media applications and/or peer-to-peer payment
-    applications. These records include digital cell phone extraction reports, could-
-    based storage, and surveillance camera footage. Absent a showing of good
-    cause, these records must remain in the possession of defense counsel and may
+    applications. These records include digital cell phone extraction reports, cloud-
+    based storage, and surveillance camera footage. Defendants may review in the
+    presence of counsel or counsel’s staff. Either side may seek to introduce these
+    records as exhibits. In extraordinary circumstances, either party may seek to
+    seal or exclude otherwise disclosable materials from public access. A party
+    must file a written request with the court after which notice will be provided
+    and a hearing will be held in accordance with processes found in A.C.R. Rules
+    6(C)-(D) or Indiana Code section 5-14-3-5.5. The material shall be treated as
 
-             not be given to anyone outside defense counsel’s staff except experts hired for
-             consultation on the specific case before the court. Non one may duplicate,
-             distribute, transmit, or broadcast these records without express written court
-             authorization. Defendants may review in the presence of counsel or counsel’s
-             staff. Either side may seek to introduce these records as exhibits. However, any
-             court filing containing these records must be designated as not for public access.
+              confidential from the time of the filing or tendering until the court rules on the
+              request.
 
-          (10) All alleged victim(s) medical records demonstrating the injury intrinsic to the
-             elements of the charge. (“Witness Medical Records”). Absent a showing of
-             good cause, witness medical records must remain in the possession of defense
-             counsel and may not be given to anyone outside defense counsel’s staff except
-             experts hired for consultation on the specific case before the court. No one may
-             duplicate, distribute, transmit, or broadcast Witness Medical Records without
-             express written court authorization. Defendants may review in the presence of
-             counsel or counsel’s staff. Either side may seek to introduce Witness Medical
-             Records as exhibits. However, any court filing containing these records must be
-             designated as not for public access.
+           (10) All alleged victim(s) medical records demonstrating the injury intrinsic to the
+               elements of the charge. (“Witness Medical Records”). Absent a showing of
+               good cause, witness medical records must remain in the possession of defense
+               counsel and may not be given to anyone outside defense counsel’s staff except
+               experts hired for consultation on the specific case before the court. No one may
+               duplicate, distribute, transmit, or broadcast Witness Medical Records without
+               express written court authorization. Defendants may review in the presence of
+               counsel or counsel’s staff. Either side may seek to introduce Witness Medical
+               Records as exhibits. However, any court filing containing these records must be
+               designated as not for public access.
 
-    (b)   The State shall disclose to defense counsel any material or information within its
-          possession or control that tends to negate the guilt of the accused as to the offense
-          charged or would tend to reduce the punishment therefore.
+a.     The State shall disclose to defense counsel any material or information within its
+       possession or control that tends to negate the guilt of the accused as to the offense
+       charged or would tend to reduce the punishment therefore.
 
-    (c)   The State may perform these obligations in any manner mutually agreeable to the
-          prosecutor and defense counsel.
+b.     The State may perform these obligations in any manner mutually agreeable to the
+       prosecutor and defense counsel.
 
-3. DEFENDANT DISCLOSURE
+             10. DEFENDANT DISCLOSURE
 
-    (a)      Defendant's counsel shall furnish the State with the following material and
+a.           Defendant's counsel shall furnish the State with the following material and
              information within his/her possession or control.
 
-          (1) Any defense that he/she intends to make at a hearing or trial.
+      i.       Any defense that he/she intends to make at a hearing or trial.
 
-          (2) The names and last known addresses of persons whom the defense intends to call
+     ii.      The names and last known addresses of persons whom the defense intends to call
               as witnesses, with their relevant written or recorded statements and any record of
               prior criminal convictions known to him/her. The defense may refrain from
               providing a witness’ address under this rule if the defense in good faith believes
@@ -409,45 +412,45 @@ LR49-CR00-107. DISCOVERY
               motion or request a statement showing that the attorney making the motion or
               request has made a reasonable effort to reach agreement with opposing counsel
 
-          concerning the matter set forth in the motion or request. This statement shall
-          recite in addition, the date, time and place of this effort to reach agreement,
-          whether in person or by telephone and the names of all parties and attorneys
-          participation therein. If an attorney for any party advises the court in writing that
-          an opposing attorney has refused or delayed meeting and discussing the issue of
-          witness address disclosure, the Court may take such action as is appropriate. The
-          court may deny a discovery motion filed by a party who has failed to comply
-          with the requirements of this subsection.
-      (3) Any books, papers, documents, photographs, or tangible objects he/she intends to
-          use as evidence.
+             concerning the matter set forth in the motion or request. This statement shall
+             recite in addition, the date, time and place of this effort to reach agreement,
+             whether in person or by telephone and the names of all parties and attorneys
+             participation therein. If an attorney for any party advises the court in writing that
+             an opposing attorney has refused or delayed meeting and discussing the issue of
+             witness address disclosure, the Court may take such action as is appropriate. The
+             court may deny a discovery motion filed by a party who has failed to comply
+             with the requirements of this subsection.
+      iii.   Any books, papers, documents, photographs, or tangible objects he/she intends to
+             use as evidence.
 
-      (4) Medical, scientific, or expert witness evaluations, statements, reports, or
-          testimony that may be used at a hearing or trial.
+      iv.    Medical, scientific, or expert witness evaluations, statements, reports, or
+             testimony that may be used at a hearing or trial.
 
-      (5) All Evidence required by Indiana Rules of Evidence 404(B), at least 30 days
-          prior to trial, or within two (2) weeks following the request for trial, whichever is
-          later.
+       v.    All Evidence required by Indiana Rules of Evidence 404(B), at least 30 days
+             prior to trial, or within two (2) weeks following the request for trial, whichever is
+             later.
 
-(b)      After the formal charge has been filed, upon written motion by the State, the
-         Court may require the accused, among other things, to:
+b.           After the formal charge has been filed, upon written motion by the State, the
+             Court may require the accused, among other things, to:
 
-      (1) Appear in a line-up.
+        i.   Appear in a line-up.
 
-      (2) Speak for identification by witnesses to an offense.
+       ii.   Speak for identification by witnesses to an offense.
 
-      (3) Be fingerprinted.
+      iii.   Be fingerprinted.
 
-      (4) Pose for photographs not involving re-enactment of a scene.
+      iv.    Pose for photographs not involving re-enactment of a scene.
 
-      (5) Try on articles of clothing.
+       v.    Try on articles of clothing.
 
-      (6) Allow the taking of specimens of material from under his/her fingernails.
+      vi.    Allow the taking of specimens of material from under his/her fingernails.
 
-      (7) Allow the taking of samples of his/her blood, hair, and other materials of
-          his/her body that involve no unreasonable intrusion.
+     vii.    Allow the taking of samples of his/her blood, hair, and other materials of
+             his/her body that involve no unreasonable intrusion.
 
-      (8) Provide a sample of his/her handwriting.
+     viii.   Provide a sample of his/her handwriting.
 
-      (9) Submit to a reasonable physical or medical inspection of he/her body.
+      ix.    Submit to a reasonable physical or medical inspection of he/her body.
 
   Whenever the personal appearance of the accused is required for the foregoing purposes,
 reasonable notice of the time and place of such appearance shall be given by the State to
@@ -455,56 +458,56 @@ the accused and his/her counsel, who shall have the right to be present. Provisi
 made for appearances for such purposes in an order admitting the accused to bail or
 providing for his/her release.
 
-4. ADDITIONS, LIMITATIONS, AND PROTECTIVE ORDER.
+             11. ADDITIONS, LIMITATIONS, AND PROTECTIVE ORDER.
 
-    (a)         Discretionary Disclosures.
-          Upon a showing of materiality to the preparation of the defense, and if the request is
-          reasonable, the court, in its discretion, may require disclosure to defense counsel of
-          relevant material and information not covered by this Rule.
+  a.         Discretionary Disclosures.
+       Upon a showing of materiality to the preparation of the defense, and if the request is
+       reasonable, the court, in its discretion, may require disclosure to defense counsel of
+       relevant material and information not covered by this Rule.
 
-    (b)          Denial of Disclosure.
-          The Court may deny disclosure authorized by this Rule if it finds that there is a
-          substantial risk to any person of physical harm, intimidation, bribery, economic
-          reprisals, or unnecessary annoyance or embarrassment resulting from such disclosure to
-          counsel.
+  b.          Denial of Disclosure.
+       The Court may deny disclosure authorized by this Rule if it finds that there is a
+       substantial risk to any person of physical harm, intimidation, bribery, economic
+       reprisals, or unnecessary annoyance or embarrassment resulting from such disclosure to
+       counsel.
 
-    (c)        Matters Not Subject to Disclosure.
+  c.          Matters Not Subject to Disclosure.
 
-            (1) Work product. Disclosure hereunder shall not be required of legal research or
-                records, correspondence, reports or memoranda to the extent that they contain the
-                opinions, theories, or conclusions of the State or members of its legal or
-                investigative staffs, or of defense counsel or his/her staff.
-            (2) Informants. Disclosure of an informant's identity shall not be required where
-                there is a paramount interest in non-disclosure and a failure to disclose will not
-                infringe the Constitutional rights of the accused. Disclosure shall not be denied
-                hereunder of the identity of witnesses to be produced at a hearing or trial.
+        i.    Work product. Disclosure hereunder shall not be required of legal research or
+              records, correspondence, reports or memoranda to the extent that they contain the
+              opinions, theories, or conclusions of the State or members of its legal or
+              investigative staffs, or of defense counsel or his/her staff.
+       ii.    Informants. Disclosure of an informant's identity shall not be required where
+              there is a paramount interest in non-disclosure and a failure to disclose will not
+              infringe the Constitutional rights of the accused. Disclosure shall not be denied
+              hereunder of the identity of witnesses to be produced at a hearing or trial.
 
-              (a) Either side may apply for a protective order for non-disclosure of requested
-                  discovery.
+             (a) Either side may apply for a protective order for non-disclosure of requested
+                 discovery.
 
-    (d)         Restrictions on production of discovery. Upon Motion to the Presiding Judge
-                of the Courtroom pursuant to Trial Rule 26(c), discovery provided to an
-                opposing party containing subject matter that is sensitive in nature, as determined
-                by the Court, may be prevented from duplication or distribution, in any capacity.
-                Upon granting of those Motions, attorneys of record shall be the only people in
-                possession of the copies of the restricted discovery. The defendant may view the
-                discovery in a meeting with their counsel, however they are not permitted to their
-                own copy of the discovery. Should a defendant elect for a pro se representation,
-                they may view the discovery in a closed hearing, but are not permitted to their
-                own copy of the discovery.
+  d.           Restrictions on production of discovery. Upon Motion to the Presiding Judge
+               of the Courtroom pursuant to Trial Rule 26(c), discovery provided to an
+               opposing party containing subject matter that is sensitive in nature, as determined
+               by the Court, may be prevented from duplication or distribution, in any capacity.
+               Upon granting of those Motions, attorneys of record shall be the only people in
+               possession of the copies of the restricted discovery. The defendant may view the
+               discovery in a meeting with their counsel, however they are not permitted to their
+               own copy of the discovery. Should a defendant elect for a pro se representation,
+               they may view the discovery in a closed hearing, but are not permitted to their
+               own copy of the discovery.
 
-    (e)         Sanctions. Any violation of this rule may result in a sanction deemed
-                appropriate by the Court.
+  e.           Sanctions. Any violation of this rule may result in a sanction deemed
+               appropriate by the Court.
 
-  5. DEPOSITIONS
+12. DEPOSITIONS
 
-     Any sworn tape-recorded interview in which the prosecutor, the defense attorney and the
-  witnesses are present shall be considered a deposition under the Indiana Trial Rules. Deputy
+   Any sworn tape-recorded interview in which the prosecutor, the defense attorney and the
+witnesses are present shall be considered a deposition under the Indiana Trial Rules. Deputy
 
    prosecutors and public defenders shall cooperate in using such recorded statements instead of
    formal depositions under any circumstance that will expedite case preparation.
 
-   6. FILING REQUIREMENTS
+   13. FILING REQUIREMENTS
 
        All pleadings, petitions, and motions shall be filed electronically with the Clerk of Courts
        during filing hours established by the Clerk and the Court and shall be accompanied by a
@@ -520,31 +523,32 @@ Amended effective September 24, 2018
 LR49-CR20-109. CONTINUANCES, INITIAL HEARINGS and STATUS OF
 COUNSEL
 
-      (a) Felonies/misdemeanors. In order for a party to continue a setting in a felony or
-          misdemeanor case, trial or otherwise, the party shall file a verified written motion
-          stating in detail the reasons why the setting needs to be continued. The motion shall
-          also include the type of hearing, the custody status of the defendant, opposing
-          counsel's position, and three (3) suggested dates that have been agreed upon by the
-          parties for the Court to consider. Such motion shall be filed at least five (5) days
-          before the setting that the party desires the Court to continue unless the time has been
-          modified by the judge presiding over the cause. A written order shall accompany the
-          motion. Until such motion is granted by the court, it shall be deemed denied.
+      a. Felonies/misdemeanors. In order for a party to continue a setting in a felony or
+         misdemeanor case, trial or otherwise, the party shall file a verified written motion
+         stating in detail the reasons why the setting needs to be continued. The motion shall
+         also include the type of hearing, the custody status of the defendant, opposing
+         counsel's position, and three (3) suggested dates that have been agreed upon by the
+         parties for the Court to consider. Such motion shall be filed at least five (5) days
+         before the setting that the party desires the Court to continue unless the time has been
+         modified by the judge presiding over the cause. A written order shall accompany the
+         motion. Until such motion is granted by the court, it shall be deemed denied.
 
-      (b) Misdemeanors. If a party files a motion for Waiver of Initial Hearing and the only
-          future court event is scheduled is an initial hearing, or if a party files a motion to add
-          a new case event, then the party shall include in the motion the type of future case
-          event requested and shall provide suggested dates, per the Trial Court’s scheduling
-          guidelines. Such motion shall be filed at least five (5) days before the date on which
-          the hearing is currently set, unless the time has been modified by the Judge presiding
-          over the cause. A written order shall accompany the motion.
+      b. Misdemeanors. If a party files a motion for Waiver of Initial Hearing and the only
+         future court event is scheduled is an initial hearing, or if a party files a motion to add
+         a new case event, then the party shall include in the motion the type of future case
+         event requested and shall provide suggested dates, per the Trial Court’s scheduling
+         guidelines. Such motion shall be filed at least five (5) days before the date on which
+         the hearing is currently set, unless the time has been modified by the Judge presiding
+         over the cause. A written order shall accompany the motion.
 
-      (c) Status of Counsel. When an attorney’s appearance is filed and the only future case
-          event scheduled is Status of Counsel, then the Status of Counsel hearing shall be
-          converted to a Pre Trial Conference, unless an accompanying Motion to Continue is
-          also filed, which would follow the Local Rule for Continuances.
+      c. Status of Counsel. When an attorney’s appearance is filed and the only future case
+         event scheduled is Status of Counsel, then the Status of Counsel hearing shall be
+         converted to a Pre Trial Conference, unless an accompanying Motion to Continue is
+         also filed, which would follow the Local Rule for Continuances.
 
-      (d) Continuances for In-Custody Defendants. No Criminal Court shall grant a
-         continuance in excess of fourteen (14) calendar days for in-custody Class D/Level 6
+                      d. Continuances for In-Custody Defendants. No Criminal Court
+                         shall grant a continuance in excess of fourteen (14) calendar days
+                         for in-custody Class D/Level 6
 
       felony and Misdemeanor cases, or in excess of thirty (30) calendar days for in-custody
       Major Felony Cases, without good cause shown.
@@ -592,8 +596,8 @@ LR49-CR00-112. MANDATORY CONSECUTIVE SENTENCES
 LR49-CR00-113. TRANSFER OF PRISONERS TO THE INDIANA
 DEPARTMENT OF CORRECTIONS
 
-       Unless otherwise ordered by the Court, any defendant sentenced for a felony offense,
-       other than Level 6 Felonies, shall be sentenced to the Indiana Department of Corrections.
+       Unless otherwise ordered by the Court, any defendant sentenced for a felony offense, other
+       than Level 6 Felonies, shall be sentenced to the Indiana Department of Corrections.
        A defendant sentenced for a Level 6 felony offense with the earliest possible release date
        in excess of 366 days shall be sentenced to the Indiana Department of Corrections unless
        otherwise ordered by the Court.
@@ -617,10 +621,30 @@ LR49-CR00-114. CASE MANAGEMENT GUIDELINES
 Presiding Judge of the Courtroom, all criminal matters with an Adult Detention Center defendant
 shall be tried, plead or dismissed as follows:
 
+               Misdemeanor Class A                                 90 days
+               Misdemeanor Classes B & C                           60 days
+               Felony- Murder                                      365 days
+               Felony – Class A/Levels 1 & 2                       270 days
+               Felony – Class B/Levels 3 & 4                       180 days
+               Felony – Class C/Level 5                            120 days
+               Felony – Class D/Level 6                            90 days
+
 (b) Initial Discovery. Initial Discovery is to be provided within the following timeframe:
+
+       Murder                                        30 days after the Initial Hearing
+       Classes A&B/Levels 1,2,3, & 4 Felonies        20 days after the Initial Hearing
+       Class C/Level 5 Felonies                      20 days after the Initial Hearing
+       Class D/Level 6 Felonies                      at the Initial Hearing
+       Misdemeanors                                  at the Initial Hearing
 
 (c) State’s Notice of Intended Witnesses & Exhibits. The State of Indiana is to file Notice of
 Intended Witnesses & Exhibits within the following timeframe:
+
+       Murder                                        30 days after the initial discovery filing
+       Classes A&B/Levels 1,2,3, & 4 Felonies        20 days after the initial discovery filing
+       Class C/Level 5 Felonies                      20 days after the initial discovery filing
+       Class D/Level 6 Felonies                      30 days prior to the first trial setting
+       Misdemeanors                                  30 days prior to the first trial setting
 
 (d) Defendant’s Notice of Intended Witnesses & Exhibits. In all criminal cases, the defendant
 is to file a Notice of Intended Witnesses & Exhibits within five (5) days after receipt of the
@@ -628,6 +652,11 @@ State’s Notice of Intended Witnesses & Exhibits.
 
 (e) Depositions. Depositions are to be scheduled within the following timeframe following the
 receipt of the Notice of Intended Witnesses & Exhibits
+
+       Murder                                        60 days
+       Classes A &B/Levels 1,2,3, & 4 Felonies       45 days
+       Classes C &D/Levels 5 & 6 Felonies            30 days
+       Misdemeanors                                  30 days
 
        Counsel seeking depositions are to confer with opposing counsel to determine dates that
 are mutually convenient to all counsel and the potential deponent.
@@ -638,6 +667,13 @@ by statute or rule, including but not limited to Motions to Suppress, Indiana Ru
 of Witnesses & Exhibits for all criminal cases.
 
 (g) Final Witness List, Final Exhibit List, and Motion(s) in Limine.
+
+       Misdemeanors                  5 days prior to the schedule Final Pre-Trial Conference
+       Class D/Level 6 Felonies      5 days prior to the schedule Final Pre-Trial Conference
+       Class C/Level 5 Felonies      15 days prior to the scheduled trial date
+       Classes A & B/Levels          30 days prior to the scheduled trial date
+       1, 2, 3, & 4 Felonies
+       Murder                        30 days prior to the scheduled trial date
 
 (h) Objections/Responses to Motion(s) in Limine. For all criminal cases, objections and
 responses to Motions in Limine must be filed within two (2) days after receiving said Motion in
@@ -859,7 +895,7 @@ cases shall be allocated at follows:
                a. 7% shall be randomly filed in Circuit Court, and
                b. 93% shall be filed in Superior Court, divided randomly and evenly among
                Courts D01, D02, D03, D04, D05, D06, D11, D12, and D13.
-       5.Protective Order (PO) cases that do not involve a relationship as defined by IC 35-
+       5. Protective Order (PO) cases that do not involve a relationship as defined by IC 35-
        31.5-2-128
                a. 7% shall be randomly filed in Circuit Court, and
 
@@ -917,6 +953,7 @@ management system.
 Effective August 26, 2024
 
 LR49-TR3.1-201. WITHDRAWAL OF APPEARANCE
+
 All withdrawals of appearances shall be in writing and by leave of Court. Permission to
 withdraw shall be given only after the withdrawing attorney has given his client ten days written
 notice of his intention to withdraw, has filed a copy of such with the Court; and has provided the
@@ -929,6 +966,7 @@ appearance unless the same has been filed with the Court at least ten days prior
 except for good cause shown.
 
 LR49-TR4.12-202 WRIT OF ATTACHMENT: PROCEDURE
+
 A.      Writ of Attachment Upon failure of a judgment defendant or garnishee to appear as
 ordered for a scheduled hearing when either copy or personal service has been obtained and
 unless otherwise directed by the Court, the judgment creditor may schedule a hearing on a Rule
@@ -1274,7 +1312,7 @@ shall be used solely for the purpose of discovery and shall not be used as a sub
 taking of a deposition. For good cause shown and upon leave of Court additional interrogatories
 may be propounded.
 
-B.      Answers and Objections. Answers or objections to interrogatories under Rule TR 31 or
+B.     Answers and Objections. Answers or objections to interrogatories under Rule TR 31 or
 33 shall set forth in full the interrogatories being answered or objected to immediately preceding
 the answer or objection.
 
@@ -1480,233 +1518,7 @@ MORTGAGE
 
 4. This rule shall be applied prospectively to actions filed after October 5, 2009.
 
-                                   MARION SUPERIOR COURT
-
-                     COMMITMENT TO RESPECT AND CIVILITY
-I will maintain the highest level of professional integrity and personal courtesy in all dealings with parties,
-counsel, witnesses and courts.
-
-I will advise clients that I am bound by the responsibilities and restrictions set forth in the Rules of Professional
-Conduct in all matters relating to the handling of their cases.
-
-I will pursue the advancement of clients’ legitimate objectives, but I will not participate in litigation based upon
-vengeance or other inappropriate emotions.
-
-I will use legal procedures for the fullest benefit of clients without misusing or abusing the legal process.
-
-I will not intentionally speak or act in an abrasive, hostile, offensive or acrimonious manner toward parties,
-counsel or courts.
-
-I will not knowingly misstate, mischaracterize or fail to disclose relevant facts or legal authority.
-
-I will familiarize myself with and comply with all requirements of the common law, the trial rules, the local
-rules, and the court policy and procedure.
-
-I will endeavor to have clients fully disclose assets and liabilities, informally exchange information and confer
-with opposing counsel to discuss settlement, stipulate undisputed matters, and identify issues prior to scheduled
-hearings.
-
-I will strive to reach agreements on procedural and preliminary matters consistent with clients’ legitimate
-objectives.
-
-I will honor promises and commitments in an effort to raise the level of professionalism and civility.
-
-I will, whenever possible, encourage clients to reach amicable settlement of all issues after careful review of
-statutes and reasonable consideration of the risks, costs, delay and emotional trauma of trial.
-
-I will not seek judicial intervention in matters that can be resolved through cooperation and communication
-between counsel and parties.
-
-I will not resort to ex parte proceedings in the absence of extreme emergency, as the interests of justice and fair
-play mandate notice to the opposing party.
-
-I will not abuse time limitations set by courts, will be punctual and prepared for all court appearances and I will
-notify the court promptly when a case has been settled or must be continued.
-
-I will prepare clients and witnesses for court appearances and advise them of the conduct required of them in
-order to promote the prompt and efficient administration of justice and to avoid conduct that brings disorder,
-disruption and disrespect upon the courts.
-
-________________________                             _______________________________________
-Date                                                        Signature
-
-                            IN THE MARION SUPERIOR COURT
-
-                                     APPEARANCE FORM
-                       Initiating / Responding Party / Intervening Party
-
-(Caption)                           )                Cause No. _______________________________
-                                    )                 (To be supplied by Clerk when case is filed.)
-                                    )
-
-     Check if Pro Se
-
-1.   ________________________________________________________________
-     Name of party
-
-2.   Attorney information (as applicable for service of process): (Pro Se litigants must complete this)
-
-      Name: ___________________________________ Atty. Number:_______________________
-     Address: __________________________________ Phone: ____________________________
-     __________________________________________ FAX: _____________________________
-     __________________________________________ Email Address:______________________
-
-3.       Will accept Fax service:   Yes ______ No ________
-
-4.       Are there now or have there been within the last twelve months pending related cases?
-         Yes _____ No _____ If yes, list case and cause number below:
-
-         If the caption has a name other than that of the parties, please explain.
-
-         Caption _____________________________________ Cause No. _________________________
-
-         Status_______________________________________________
-
-         Caption _____________________________________ Cause No. _________________________
-
-         Status_______________________________________________
-
-         Caption _____________________________________ Cause No. _________________________
-
-         Status_______________________________________________
-
-5.       Additional information required by state or local rule:
-         ________________________________________________________________________
-
-         ________________________________________________________________________
-
-         ________________________________________________________________________
-
-6.     This appearance form has been served on all parties and/or counsel.
-
-7.     I have reviewed and discussed the Commitment to Respect and Civility with my client and agree to
-       aspire to its goals.
-
-                                                            ___________________________________
-                                                                   Attorney or Pro Se Signature
-
-                                                             _____________________________________
-                                                                   Printed
-
-   Pursuant to Trial Rule 3.1, this form shall be filed upon the first appearance in the case. In
-  emergencies, the requested information shall be supplied when it becomes available. Parties
-shall advise the court of change in information previously provided to the court. The Division of
-                       State Court Administration has approved this format.
-
-PURSUANT TO TRIAL RULE 3.1(E), THIS APPEARANCE FORM SHALL BE
-UPDATED PROMPTLY SHOULD THERE BE ANY CHANGE IN OR SUPPLEMENT
-TO THE INFORMATION PREVIOUSLY SUPPLIED TO THE COURT
-
-STATE OF INDIANA              )               IN THE MARION SUPERIOR COURT
-                              ) SS:           CIVIL DIVISION, ROOM ____
-COUNTY OF MARION              )               CAUSE NO. ______________________
-
-_________________________________             )
-                                              )
-_________________________________             )
-                                              )
-       Plaintiff(s),                          )
-                                              )
-VS.                                           )
-                                              )
-_________________________________             )
-                                              )
-_________________________________             )
-                                              )
-       Defendant(s).                          )
-
-                 NOTICE AND ORDER FOR SETTLEMENT CONFERENCE
-       This matter, having come before the Court on Plaintiff’s Complaint for Decree of
-Foreclosure, and the Court, being duly advised in the premises, now finds that it is appropriate to
-schedule this matter for a settlement conference.
-       IT IS THEREFORE ORDERED BY THE COURT:
-       1.   That this matter is scheduled for a settlement conference to be held on the ______ day
-            of    _______________,       20___      at   ________    a.m./p.m.       Defendant(s),
-            __________________________________________________, is/are to appear in this
-            Court, in person and, if represented by counsel, with said counsel. Plaintiff(s)
-            _________________________________________ is/are to appear, by counsel and
-            by an authorized officer of Plaintiff(s), either in person or by telephone on the above-
-            referenced date and time. If Plaintiff(s) elects to be available by telephone only,
-            Plaintiff(s) shall call the Court at the appropriate time and at the following telephone
-            number:    (317) _____________________.          The Defendant(s) shall execute the
-            enclosed Confirmation of Attendance form and return said confirmation to the Court
-            office within fifteen (15) days following receipt of this Notice.
-            Failure to execute the Confirmation of Attendance within fifteen (15) days will
-            result in cancellation of the settlement conference. If the parties choose to conduct
-
-     the Settlement Conference at an alternate location, date and time, Plaintiff’s counsel
-     is to notify the Court in writing.
-2.   To adequately assess the loss mitigation options available, the homeowner or primary
-     borrower shall mail copies of the following documents to the Court and to the lender’s
-     attorney at least 7 days prior to the settlement conference.
-       (a)         two (2) most recent pay stubs;
-       (b)         two (2) most recent bank statements;
-       (c)         two (2) most recent tax returns;
-       (d)         a worksheet containing the Defendant(s) monthly expenditures (sample
-                   attached).
-       (e)         Financial documents must be provided to Plaintiff’s attorney seven
-                   (7) days prior to the settlement conference.
-3.   During the course of the settlement conference, Plaintiff(s), by counsel, and through
-     the corporate representative, shall convey and explain, as necessary, any and all loss
-     mitigation options which may be available to the Defendant(s). Those options may
-     include one or more of the following:
-       (a)         Repayment Plan: The amount past due on your loan would be spread out
-                   over a certain time period.
-       (b)         Modification: A loan modification is a written agreement between you
-                   and the lender that permanently changes the terms of the loan.
-       (c)         Deed in Lieu of Foreclosure: You would transfer ownership of your
-                   home to the lender. You would be given a short period of time to move
-                   from your home. You would receive a full release of your debt, or a
-                   substantial reduction of the debt.
-       (d)         Reinstatement of Your Loan: You would pay the total amount past due
-                   in one lump sum
-       (e)         Sell Your Property: This means that your property would be sold by you
-                   prior to the foreclosure. Approval is required if your sale does not pay
-                   off your lender in full.
-4.   The settlement conference shall be an informal process. No evidence will be taken at
-     the settlement conference nor any findings be made as to the allegations of Plaintiff’s
-
-           Complaint or any responses thereto filed by or on behalf of the Defendant(s). The
-           parties hereto shall be prepared to negotiate, in good faith, an amicable resolution of
-           the pending matter and shall have the authority to enter into a binding agreement at
-           the conclusion of the settlement conference.
-           SO ORDERED this ________ day of _________________, 20___.
-
-                                    ________________________________________
-                                    JUDGE, MARION SUPERIOR COURT
-
-DISTRIBUTION:
-
-Attorney(s) of Record
-Defendant(s)
-
-                                ) SS:          CIVIL DIVISION, ROOM ____
-COUNTY OF MARION                )              CAUSE NO. ______________________
-                                )
-         Plaintiff(s),          )
-                                )
-                VS.             )
-                                )
-         Defendant(s).          )
-
-                         DEFENDANT(S) CONFIRMATION OF ATTENDANCE
-                                AT SETTLEMENT CONFERENCE
-                The Defendant(s), __________________________________________________
-
-  in the above-captioned cause, confirm that they _____ will _____ will not be attending
-
-  ____ in person or ____ by telephone, the Settlement Conference scheduled to take place in
-          this Court on the ______________________________________________ day of
-          ________________________________________________________ , 20____ at
-
-___________ a.m./p.m.
-          This Confirmation is to be filed with the Court within fifteen (15) days of receiving
-the Notice and Order for Settlement Conference from this Court.
-          If the Defendant(s) will not be attending the Settlement Conference, please state the
-reason:
-
-Dated:
-Signature of Defendant(s):
+*Civil division forms can be found at www.indycourts.org
 
                   MARION SUPERIOR COURT
                   ADMINISTRATIVE RULES
@@ -1719,491 +1531,259 @@ LR49-AR1(E)-302    RULES ON CASELOAD ALLOCATION
 
 LR49-AR00-303      COURT ADMINISTRATOR
 
-LR49-TR78-304      JUDICIAL OFFICERS
+LR49-AR00-304      AMENDMENT OF ADMINISTRATIVE RULES
 
-LR49-AR00-305      BUDGETARY PROCEDURES
+LR49-AR15-305      COURT REPORTER SERVICES
+LR49-AR00-306      LATE FEES
 
-LR49-AR00-306      AMENDMENT OF ADMINISTRATIVE RULES
+     LR49-AR00-300. Executive Committee
 
-LR49-AR15-307      COURT REPORTER SERVICES
+A.   Creation. An Executive Committee comprised of four judges: one Chief Judge and three
+     Associate Chief Judges, shall exercise the powers enumerated in Indiana code section 33-33-49-
+     14.5.
 
-LR49-AR00-308      PURCHASES MADE WITH FEDERAL GRANT FUNDS
+B.   Qualifications. The candidates for the Executive Committee should possess management,
+     administrative and leadership skills, and demonstrate a capacity to work effectively with other
+     branches of government. A judge serving on the Executive Committee may be a candidate for a
+     consecutive term.
 
-LR49-AR00-309      EX PARTE COMMUNICATION IN PROBLEM SOLVING
-                   COURTS
+C.   Statement of Candidacy. Any qualified judge wishing to be a candidate for the Executive
+     Committee must submit a Statement of Candidacy form to the current Executive Committee no
+     less than 30 days prior to the election. The Executive Committee shall be responsible for
+     distributing Statement of Candidacy forms to judges eligible to vote.
 
-LR49-AR00-310      LATE FEES
+D.   Election. The Court shall hold an election no later than November 15, 2026 and every third year
+     thereafter for a term beginning January 1 of the following year. Judges are eligible to vote in the
+     election if they will remain in office as of January 1 of the following year (hereinafter "eligible
+     judge"). Election shall be held by secret ballot. The Executive Committee shall be elected to a
+     three (3) year term of office by a two-thirds (2/3) vote of eligible judges. Under no circumstances
+     shall more than two (2) members of the Executive Committee be members of the same political
+     party
 
-LR49-AR16-311      ELECTRONIC FILING
+E.   Process. The Executive Committee shall be elected in the following manner:
 
-LR49-AR00-300. Executive Committee
+           1. Time and Place. The Court Administrator shall serve as clerk of the election
+           (hereinafter "Clerk"). The election shall be held at a time and place to be announced by
+           the Clerk, no later than November 15. The Clerk shall give 30 days’ notice in advance of
+           an election. The Clerk shall prepare ballots listing in alphabetical order the name and
+           political party of each candidate for the Executive Committee. Each judge eligible to vote
+           shall receive a ballot. Each judge shall vote in person or by absentee ballot for four (4)
+           candidates, no more than two (2) of whom are members of the same political party. Any
+           ballot, which is cast for more, or less, than four (4) candidates or more, or less, than two
+           candidates from the same party, shall be void and not counted.
 
-A.     Creation. An Executive Committee comprised of four judges: one Presiding Judge and
-three Associate Presiding Judges, shall exercise the power of the Court. The Executive
-Committee shall be elected to a two-year term of office by a two-thirds (2/3) vote of the total
-number of judges sitting on the Court. No more than two members of the Executive Committee
-may be members of the same political party.
+           2. Absentee Ballots. An absentee ballot is only valid for the first ballot. An eligible judge
+           may vote by absentee ballot on the form provided by the Executive Committee not less
+           than three days prior to the election in the Court Administrator’s office.
 
-B.     Qualifications. The candidates for the Executive Committee should possess
-management, administrative and leadership skills, and a capacity to work effectively with other
-branches of government.
+            3. Insufficient number of candidates. Nominations from the floor will not be accepted
 
-C.      Election. The Court shall hold an election on the second Thursday of November in even
-numbered years for a term beginning January 1 of the following year. Election shall be held by
-secret ballot.
+ unless there is an insufficient number of eligible candidates on the date of the election. In
+ the case of an insufficient number, up to four (4) candidates may be nominated from the
+ floor prior to the first ballot being cast. The nominee must be seconded by an eligible
+ judge and the candidate nominated and seconded from the floor must be present to accept
+ or reject the nomination.
 
-1.      Statement of Candidacy. Any qualified judge wishing to be a candidate for the
-Executive Committee must notify the Executive Committee in writing not less than 30 days prior
-to the election. The Executive Committee shall be responsible for adopting and distributing
-Statement of Candidacy forms. Nominations from the floor will not be accepted unless there are
-an insufficient number of qualified candidates on the date of the election.
+ If a candidate nominated from the floor accepts the nomination, the Clerk will instruct the
+ judges to handwrite the candidate’s name on their ballot and indicate whether they intend
+ to select that candidate.
 
-2.      Election. The election shall be held at a time and place to be announced by the
-Executive Committee. The Court Administrator shall serve as clerk of the election (hereinafter
-"Clerk"). The Clerk shall prepare ballots listing in alphabetical order the name and political
-party of each candidate for the Executive Committee. Each judge eligible to vote shall receive a
-ballot. Each judge shall vote in person or by absentee ballot for four candidates, no more than
-two of whom are members of the same political party. Any ballot, which is cast for more than
-four candidates or more than two candidates from the same party, shall be void and not counted.
-        A qualified judge may vote by absentee ballot on the form provided by the Executive
-Committee not less than three days prior to the election in the Court Administrator’s office. An
-absentee ballot is only valid for the first ballot.
+ 4. Voting. On each ballot, eligible judges shall vote for the number of vacancies
+ remaining on the Executive Committee, provided that no more than two (2) of the four
+ (4) elected members be of the same political party. Non-conforming ballots shall be void
+ and not be counted.
 
-3.      Process. The Executive Committee shall be elected in the following manner:
+     a. The First Ballot. Eligible judges may vote in person or by absentee ballot on the
+     first ballot. Any candidate receiving a two-thirds (2/3) vote of the eligible judges is
+     elected to the Executive Committee, subject to the political party limit in this
+     subsection. The Clerk shall announce the results. If vacancies remain after the first
+     ballot, the Executive Committee shall proceed to a subsequent vote pursuant to
+     following process.
 
-On the first ballot, each judge shall cast a ballot for four candidates no more than two of whom
-are members of the same political party. Any ballot cast with less than four candidates marked
-will not be counted.
+     b. The Second and Subsequent Ballots. On the second and subsequent ballot, only
+     those eligible judges present may vote and only for the number of vacancies remaining.
+     Before each ballot, the Clerk shall announce the political party and number of
+     candidates needed to complete the Executive Committee and shall announce the results
+     after the vote is taken. A candidate is elected upon receiving two-thirds (2/3) votes of
+     the eligible judges voting in person. If fewer than the requisite number reaches that
+     threshold, the candidate with the lowest vote total on that ballot shall be dropped and
+     balloting shall continue until the Executive Committee is filled. Any vacancy that
+     cannot be filled by this process shall be filled by the chair of the Marion County Judicial
+     Selection Committee.
 
-On a second and subsequent ballot, each judge shall cast a ballot for the total number of
-vacancies remaining on the Executive Committee after the previous ballot but in no event shall
-the Executive Committee have more than two members of the same political party.
+5. Post-Election.
 
-1 Revised 12/04/2000
+     a. As soon as practicable, the Clerk shall forward the names of those judges elected
+     to serve on the Executive Committee to the Chair of the Marion County Judicial
+     Selection Committee. The Clerk shall retain the ballots for 60 days after the election
+     and then destroy them.
 
-If, on the first ballot, four candidates receive a two-thirds (2/3) vote of the total number of judges
-eligible to vote, and no more than two are from the same political party they will comprise the
-Executive Committee.
+     b. The newly elected Executive Committee members may apply for the position of
+     Chief Judge.
 
-If fewer than four judges receive a two-thirds (2/3) vote on the first ballot, then that judge or
-those judges receiving a two-thirds (2/3) vote, shall be members of the Executive Committee and
-other ballots shall be taken to fill the vacancy on the Executive Committee.
+     c. The Chair of the Judicial Selection committee shall consider the
+     feedback of incumbent Executive Committee members and superior
+     court judges in an executive session and shall select one (1) member
+     of the Executive Committee as the Chief Judge.
 
-If a second ballot is required to complete the Executive Committee because fewer than four
-judges received a two-thirds (2/3) vote, all subsequent ballots shall be determined by a two-thirds
-(2/3) vote of eligible judges voting in person at the time of the subsequent ballot.
-If fewer than the candidates necessary to complete the Executive Committee receive a two-thirds
-(2/3) vote of those voting, then subsequent ballots shall be taken at which time the judge with the
-lowest number of votes on the previous ballot shall be dropped from the ballot and a vote taken
-until the Executive Committee is selected.
+F.   Executive Committee Vacancy. Any vacancy created during the three (3) year term of the
+     Executive Committee shall be filled in the following manner:
 
-4.      Results. The Clerk shall count the ballots and announce the vote totals. The ballots shall
-be retained by the Clerk for 60 days after the election and then destroyed.
+     An election to fill the position for the remainder of the term shall be taken no sooner than ten (10)
+     days, but no more than thirty days after the vacancy is created or the intention to vacate is submitted.
 
-5.     Term. Members of the Executive Committee shall be elected to serve a two-year term
-and shall not be prohibited from serving additional terms.
+     The Chief Judge, or if the Chief Judge is unavailable, the Executive Committee member of the
+     same political party as the Chief Judge, shall set the date for the election and notify all appointed
+     or retained judges who are serving as of the date and time for the election (hereinafter the "full
+     court" as defined by Indiana code section 33-33-49-5.5). The election will be held in the same
+     manner as an election year selection.
 
-6.      Presiding Judge. The Presiding Judge of the Executive Committee shall be elected from
-the four members of the Executive Committee by a majority vote of the total number of judges
-present and eligible to vote. The remaining three members of the Executive Committee shall
-serve as Associate Presiding Judges.
+     Any qualified judge who wishes to run for a position on the Executive Committee shall send a
+     written statement of candidacy to the Court Administrator no less than five (5) days prior to the
+     scheduled election. A judge who is elected to fill a vacancy shall serve the remainder of the term
+     of the judge he or she is replacing.
 
-7.     Executive Committee Vacancy. Any vacancy created during the two-year term of the
-Executive Committee shall be filled in the following manner:
+     If the vacancy is that of Chief Judge, an election to fill the vacancy on the Executive Committee
+     shall be held consistent with this procedure. The position of Chief Judge will be chosen pursuant
+     to subsection 300(E)(4).
 
-A vote to fill the position for the remainder of the term shall be taken within 30 days after the
-vacancy is created.
+     LR49-AR00-301. Administrative Management
+      A. Divisions. The Executive Committee shall, by Rules of the Court, divide the work of the
+         Court into various divisions, including but not limited to the following:
 
-The Presiding Judge of the Executive Committee shall set a date for the election to fill the vacant
-position of the Executive Committee.
+                     1. Civil Division;
 
-Any qualified judge wishing to be a candidate for the vacancy on the Executive Committee must
-notify the Executive Committee in writing not less than ten days prior to the election. A
-qualified judge shall be a judge from the same political party as the judge whose position on the
-Executive Committee is being filled.
+                     2. Criminal Division; and
 
-The Court Administrator shall serve as the Clerk of the election, and shall prepare ballots listing
-in alphabetical order the name and political party of each candidate for the vacancy of the
-Executive Committee.
+                     3. Family Division.
 
-1 Revised 12/04/2000
+     The Executive Committee shall appoint a chair for each division for a period of three years.
 
-The election to fill a vacancy on the Executive Committee shall be filled by a vote as set out in
-LR49-AR00-300(C).
+     B. Meetings.
 
-A judge who is elected to fill a vacancy shall serve the remainder of the term of the judge he or
-she is replacing.
+                 1. Executive Committee Meetings. The Executive Committee shall meet regularly as
+                 it deems necessary. The Chief Judge shall call and preside over meetings of the
+                 Executive Committee and other meetings of the Court.
+                 2. Meetings of the Full Court. The Chief Judge may call a meeting of the full court
+                 upon proper notice given and shall call a meeting of the full court at the request of at least
+                 three (3) judges.
 
-If the vacancy is the position of Presiding Judge, when the vacancy is filled, a second ballot shall
-be taken with respect to the four judges comprising the Executive Committee, and the judge
-receiving the most votes shall become the Presiding Judge.
+                 3. Voting. Judges may cast their votes in person or by written proxy at any duly
+                 constituted meeting of the Marion Superior Court. All votes shall be by voice vote unless
+                 any judge present shall request a written ballot. Proxies may only be given to another
+                 member of the court. Electronic mail voting is permitted. Any action taken by the
+                 Executive Committee may only be overruled by a vote of eighty-five (85%) of the full
+                 court sitting at the time the vote is taken.
 
-If the vacancy is not the position of Presiding Judge, the Presiding Judge shall continue to serve
-in that capacity until the end of his or her term.
+          4. Notice. Notice of meetings of the full court shall be given in writing to each judge
+          at least twenty-four hours before such scheduled special meeting.
 
-If the vacancy that occurs is not the position of the Presiding Judge, the Presiding Judge shall set
-the date for the election and send notice to all superior court judges. The date of the election
-shall not be less than 30 days from the date when notice is issued.
+          5. Quorum. The presence of one-third (1/3) of the judges shall constitute a quorum for
+          any meeting of the full court. Proxies shall be included in determining whether a quorum
+          exists.
 
-If the vacancy that occurs is the position of Presiding Judge, the three Associate Presiding Judges
-shall determine the date of the election and shall serve notice in accordance with paragraph i.
-
-Any qualified judge who wishes to run for a position on the Executive Committee shall send
-written notice to the Court Administrator not less than ten days prior to the scheduled election.
-Any notice received after the tenth day preceding the election shall be void and the judge’s name
-shall not be added to the ballot.
-
-D.      Authority. The Executive Committee is responsible for the operation and conduct of the
-Court. Each member of the Executive Committee shall have an equal vote in all matters
-pertaining to the operation of the Court. In the event of a tie, the Presiding Judge’s vote shall be
-the tiebreaking vote. Beginning with the election of the Executive Committee in 2007, no
-Presiding Judge may be elected from the same political party as the Presiding Judge who served
-the previous term. Action may be taken upon a majority vote of the Executive Committee,
-except for the reassignment of a judge to a different courtroom which shall require a unanimous
-vote.
-
-E.      Duties. The Executive Committee shall have the following duties, which are subject to
-the review process as outlined in LR49-AR00-300(F):
-
-1.     Initiate policy concerning the Court's internal operations and its position on external
-matters affecting the Court;
-
-2.     Represent the Court in its relations with other agencies of government, the bar, the
-general public, the news media, and in ceremonial functions;
-
-1 Revised 12/04/2000
-
-3.     Counsel and assist other judges in the performance of their responsibilities in the
-administration of the Court;
-
-4.      Assign judges and judicial officers in the interest of speedy, economical and uniform
-disposition of cases;
-
-5.    Establish policies concerning such matters as personnel management, case
-flow management, and other areas of concern that effect the management of the Court.
-
-6.     Be responsible for the fiscal operations of the Court;
-
-7.     Appoint a magistrate under Ind. Code § 33-4-7;
-
-8.     Appoint the Court Administrator and the Chief Probation Officer; and other personnel
-necessary to maintain the efficient operation of the Court;
-
-9.    Review and take any action necessary concerning the performance of the Court
-Administrator and the Court Services Agency; and
-
-10.    Report all actions and proposed actions to the General Term through minutes or
-otherwise.
-
-F.      Review. With the exception of subsections (1) and (2) below, any judge affected by a
-decision of the Executive Committee may call for a vote to override the decision, at the first
-General Term Meeting following the decision. However, if there are fewer than ten days
-between the date of the decision and the next scheduled General Term Meeting, the vote shall be
-taken at the second meeting following the announcement of the decision. A decision of the
-Executive Committee may be overruled by a two-thirds (2/3) vote of the total number of judges
-sitting on the Court. A call to override a decision of the Executive Committee shall be filed in
-writing with the Presiding Judge with copy service to all judges sitting on the Marion Superior
-Court.
-        Re-assignment of Judges. Decisions of the Executive Committee, which re-assign a
-judge to a different courtroom or a substantially different type of caseload without the written
-consent of the affected judge, will not be effective until approved by a two-thirds (2/3) vote of
-the total number of judges sitting on the Court.
-
-        Staffing. Decisions of the Executive Committee, concerning staffing levels or transfer of
-staff employees for the Court without the written consent of the affected judge, will not be
-effective until approved by a two-thirds (2/3) vote of the total number of judges sitting on the
-Court.
-
-G.     Meetings. The Executive Committee shall meet regularly as it deems necessary. The
-Presiding Judge shall call and preside over meetings of the Executive Committee and other
-meetings of the Court.
-
-H.     Committees. The Executive Committee may establish such committees to be appointed
-by the Presiding Judge, as may be useful to establish policy and to consult with the Executive
+C. Committees. The Executive Committee may establish such committees to be appointed by
+the Chief Judge, as may be useful to establish policy and to consult with the Executive
 Committee.
 
-LR49-AR00-301. Administrative Management
-        A. The Executive Committee shall, by Rules of the Court, divide the work of the Court
-into various divisions, including but not limited to the following:
+D. Personnel Administration. The Executive Committee may determine the assignment of
+judges as follows pursuant to Indiana code section 33-33-49-14.5:
 
-               1. Civil Division;
-               2. Criminal Division; and
-               3. Family Division
+          1. Assignment of Judges. The Executive Committee shall have the authority to assign
+             newly filed cases, offices, and courtrooms for trial judges. Considerations may
+             include incumbency, expertise, abilities, seniority and performance of a judge.
 
-The Executive Committee shall appoint a chair for each division for a period of two years. The
-chairs of the divisions shall alternate between parties unless there is only one judge in a division.
+          2. Reassignment of Cases. The Executive Committee shall have the authority to
+             reassign cases in the interests of the speedy, economical, and uniform disposition of
+             cases.
+          3. Staffing. The Executive Committee shall see that the court at all times is provided
+             with resources necessary to effectively run court operations. The Executive
+             Committee shall make decisions with consideration to the best interest of the court
+             and the community.
 
-       B. The Executive Committee shall determine the assignment of judges following a
-general election as follows:
-
-           1. An incumbent judge shall be allowed the option of remaining in a particular
-       division or room.
-
-           2. The expertise and abilities of the judge shall be given consideration.
-
-          3. Seniority shall be a primary consideration, but not the sole determinant factor.
-       Seniority is defined as length of service as a judge on the Marion Superior or former
-       Marion Municipal Courts
-
-          4. The desire of the particular judge regarding his or her assignment shall be given
-       consideration.
-
-           5. The political balance of each division shall be considered along with the desire to
-       maintain racial and gender diversity within each division. All appointments shall reflect
-       the bipartisan composition of the Court, whenever possible.
-
-           6. Reassignment of a sitting judge to a different courtroom requires a unanimous
-       vote of the Executive Committee.
-
-       C. The Executive Committee shall fill a vacancy on the Court in the following manner:
-
-               1. Any qualified judge wishing to be a candidate for the vacancy on the Court
-       shall notify the Executive Committee in writing not more than ten days after the vacancy
-       is created.
-               2. The Executive Committee may interview any qualified judge interested in
-       reassignment to fill a vacancy
-
-               3. The Executive Committee shall consider the criteria used for assignment of
-
-       judges following an election in determining who shall fill a vacancy.
-
-              4. The Executive Committee shall fill the vacancy within 30 days after the
-        vacancy is created or as soon as possible.
-
-        D. The Executive Committee shall assign cases, offices and courtrooms for judges or
-reassignment of newly filed cases in the interests of the speedy, economical and uniform
-disposition of cases.
-
-       E. Pursuant to LR49-AR00-300(G), the Executive Committee shall determine the
-number of hearing judges, commissioners, referees, bail commissioners, court reporters,
-probation officers, and other personnel required to efficiently serve the Court. The salaries of the
-personnel shall be fixed and paid as provided by law.
-
-        F. The Executive Committee shall prepare and administer a budget for the Court so that
-the Court is provided with supplies and sufficient personnel. Each judge shall appoint the
-judge's bailiffs, clerks, court reporters and secretary.
-
-        G. On the first Monday of each month, unless otherwise designated, the Presiding Judge
-of the Executive Committee shall preside over a General Term Meeting of the judges. A special
-order book shall be kept for the Court in which shall be entered all appropriate records, rules,
-orders and assignments of the Court.
-
-               1. Voting: Judges may cast their votes in person or by written proxy at any duly
-       constituted meeting of the Marion Superior Court. All votes shall be by voice vote unless
-       any judge present shall request a written ballot. Proxies may only be given to another
-       member of the court to be exercised as directed.
-
-              2. Special Meetings: The presiding judge may call a special meeting upon
-       proper notice given and shall call a special meeting at the request of at least three of the
-       judges of the Marion Superior Court.
-
-                3. Notice: Notice of any special meeting shall be given in writing to each judge
-       at least 24 hours before such scheduled special meeting.
-
-              4. Quorum: The presence of one-third (1/3) of the judges shall constitute a
-       quorum for any meeting of the Marion Superior Court. Proxies shall be included in
-       determining whether a quorum exists.
-
-Amended effective March 26, 2021
+          4. Magistrates. Employment decisions regarding magistrates shall be performed by the
+             Executive Committee consistent with Indiana code section 33-33-49-15.5.
 
 LR49-AR1(E)-302. Rules on Caseload Allocation.
+
        A. Purpose. Caseload allocations shall allow the judges of the Marion Superior Court to
 make thoughtful, timely, reasonable and just decisions.
 
        B. Procedure. The Executive Committee shall at least annually:
+              1. Review and assess information regarding case flow management from any
+                 source with a view toward the improvement of the Court's case flow from filing
+                 to disposition;
 
-               1. Review and assess literature on case flow management from any source with a
-                  view toward the improvement of the Court's case flow from filing to
-                  disposition;
+              2. Review and consider suggestions made by members of the bar, the public and
+                 other interested parties; and
 
-               2. Review and consider suggestions made by members of the bar, the public and
-                  other interested parties; and
+              3. Review and analyze the statistics or current workload and case flow within the
+                 Court.
 
-               3. Review and analyze the statistics or current workload and case flow within the
-                  Court.
+                  a. Civil cases shall be assigned in accordance with LR49-TR3-200
+                     Random Filing of Civil Cases. Criminal cases shall be filed in
+                     accordance with LR49-CR 2.2-100 Random Assignment of
+                     Criminal Cases and LR49-CR 2.3-101 Case Consolidation.
 
-                   a. Civil cases shall be assigned in accordance with LR49-TR3-200
-                      Random Filing of Civil Cases. Criminal cases shall be filed in
-                      accordance with LR49-CR 2.2-100 Random Assignment of
-                      Criminal Cases and LR49-CR 2.3-101 Case Consolidation.
+                  b. Any change involving caseloads, whether it is type of case or
+                     number of cases, shall require a majority vote of the Executive
+                     Committee and is subject to review under LR49-AR00-
+                     300(F)(2).
 
-                      b.       Any change involving caseloads, whether it is type of case or
-                               number of cases, shall require a majority vote of the Executive
-                               Committee and is subject to review under LR49-AR00-300(F)(2).
+                  c. In deciding changes, the Executive Committee shall give due
+                     weight to the expertise and abilities of each judge, the stress
+                     associated with the types of cases and caseloads, and the goal of
+                     keeping each judge competent in the various areas of the law.
+                     Seniority shall be a consideration, but not the determinant factor
+                     for caseload allocation or courtroom assignment.
 
-                      c.       In deciding changes, the Executive Committee shall give due
-                               weight to the expertise and abilities of each judge, the stress
-                               associated with the types of cases and caseloads, and the goal of
-                               keeping each judge competent in the various areas of the law.
-                               Seniority shall be a consideration, but not the determinant factor
-                               for caseload allocation or courtroom assignment.
-
-                     d.        As new judges are appointed or elected to the Court, the Executive
-                               Committee shall assign them to courtrooms using the same criteria.
+                  d. As new judges are appointed or elected to the Court, the
+                     Executive Committee shall assign them to courtrooms using the
+                     same criteria.
 
       C. Implementation. The Clerk of the Court shall maintain systems as required to
 implement orders of the Court relating to case allocation.
 
-        D. Record Keeping. All matters of statistics and case flow management shall be
-collected and maintained by personnel in the office of Marion County Court Administration. All
-judges and their staffs shall be responsible for the collection and preparation of these statistics in
-a form and manner directed by the Executive Committee.
-
-       (Effective January 1, 2020)
+        D. Record Keeping. All matters of statistics and case flow management shall be collected
+and maintained by personnel in Marion County Court Administration. All judges and their staffs
+shall be responsible for the collection and preparation of these statistics in a form and manner
+directed by the Executive Committee.
 
 LR49-AR00-303 Court Administrator
 
-       The Court Administrator shall have the following duties:
+The Court Administrator shall have the following duties:
 
-       A. Coordinate preparation of a budget for the Court.
+       A. Coordinate preparation of a budget for the Court and supervise expenditures of the
+          Court.
 
-       B. Supervise expenditures of the Court, including but not limited to the following:
+       B. Hire staff for the Court Administration, including Jury Pool and the Legal Resource
+       Center, and other personnel necessary to maintain the efficient operation of the Court.
 
-               1.   Jury meals, lodging and per diem expenses;
-               2.   Witness fees;
-               3.   Pauper transcripts;
-               4.   Contractual legal services;
-               5.   Contractual professional services;
-               6.   Maintenance agreements; and
-               7.   Any other claims designated by the judges of the Court.
+       C. Supervise the management of Court Administration in accordance with rules
+       and guidelines established by the Executive Committee.
 
-       C. Report expenditures of the Court not less than quarterly to the Executive Committee.
+       D. Provide orientation and continuing education programs for judicial officers and other
+       Court personnel.
 
-      D. Hire administrative officers for the Court Services Agency, the Domestic Relations
-Counseling Bureau, the Jury Pool, the Marion County Law Library, and other personnel
-necessary to maintain the efficient operation of the Court.
+       E. Coordinate the maximum utilization of available courtrooms.
 
-       E. Supervise the management of the Court Services Agency, Domestic Relations
-Counseling Bureau, the General Term Reporter, and the Marion County Law Library in
-accordance with rules and guidelines established by the Executive Committee.
+       F. Develop and implement uniform personnel classifications and guidelines to comply
+       the Fair Labor Standards Act.
 
-       F. Provide orientation and continuing education programs for judicial officers and other
-Court personnel.
+       G. Review and analyze the statistics of the Court and file quarterly reports with the
+       Indiana Office of Court Services
 
-      G. Coordinate support services to handle purchasing and explore the advantages of group
-purchasing for the Court.
+       H. Any other duties established by the Executive Committee.
 
-       H. Coordinate the maximum utilization of available courtrooms.
+LR49-AR00-304 Amendment of Administrative Rules
 
-       I. Develop and implement uniform personnel classifications and guidelines to comply
-the Fair Labor Standards Act.
+A.         The Administrative Rules of the Marion Superior Court may be amended by a
+majority vote of the full court.
 
-       J. Review and analyze the statistics of the Court and file quarterly reports with the
-office of the State Court Administrator.
+B.         Any judge who wishes to propose an amendment to the Administrative Rules shall
+submit the proposed amendment to the Chief Judge.
 
-       K. Any other duties established by the Executive Committee.
-
-LR49-TR78-304 Judicial Officers
-
-       The Court may employ judicial officers, including magistrates and commissioners, to
-perform limited judicial functions under the authority of the Court and subject to judicial
-approval. The judge or judges to whom they are assigned may recommend commissioners.
-
-       A. Qualifications. Judicial officers shall be residents of Marion County in good
-standing as members of the Indiana bar, be admitted to practice of law at least five years, and
-possess any other qualifications required by statute or rule of court.
-
-       B. Duties. Judicial officers shall assist the Court by performing such functions as
-conducting preliminary and interlocutory hearings in criminal and civil cases, presiding over
-disputed discovery proceedings, receiving testimony as referees or masters, and hearing other
-causes and motions, all of which are subject to judicial approval.
-
-       C. Selection. The Executive Committee may advertise notice of prospective
-appointments of judicial officers publicly to encourage applications for consideration.
-Applicants may be interviewed with regard to their potential proficiency as judicial officers. The
-Executive Committee may appoint a screening committee to review the applicants and make
-recommendations on their qualifications.
-
-       Where the application is for a Commissioner, the judge or judges to whom they are
-assigned shall select the applicant to be appointed by the Executive Committee. If the judges are
-unable to agree, the applicant shall be selected and appointed by the Executive Committee.
-
-       Appointments shall require ratification by a majority vote by secret ballot of the total
-number of judges sitting on the Court. The Executive Committee shall make the appointments.
-All appointments shall reflect the bipartisan composition of the Court, whenever possible.
-
-        D. Term. Judicial officers shall serve at the discretion of the Executive Committee. The
-Executive Committee shall assign magistrates. Supervising judges may recommend termination
-of the employment of their commissioners. If both judges agree, employment shall be
-terminated. If one of the supervising judges does not agree, the Executive Committee shall
-determine the issue of continued employment.
-
-       E. Annual Evaluation. Magistrates and Commissioners shall be evaluated annually.
-
-LR49-AR00-305 Budgetary Procedures
-       A. Budgets. The Executive Committee shall prepare and submit a unified budget for the
-Court to be funded upon approval of the City-County Council.
-
-        B. Annual Procedure. Each year the Executive Committee shall establish a schedule
-for the Court and its divisions to submit a proposed budget for budget preparation, review and
-submission by the Executive Committee with the goal of providing for the effective functioning
-of the Court, as follows:
-                1. Each judge and administrative officer shall submit written budget requests to
-                    the Court Administrator.
-
-               2. The Executive Committee shall meet to review the budget requests and may
-                  request further information from the judges and administrative officers or any
-                  other source.
-
-               3. The Executive Committee shall establish and set budget priorities and direct
-                  the Court Administrator to prepare the budget proposal for submission to the
-
-                   City-County Council.
-
-        C. Allocation of Resources. The Executive Committee shall establish guidelines for
-allocation of individual line items in the yearly budget approved by the City-County Council.
-Each judge shall be allocated an adequate amount at the beginning of the year for office
-expenses, including supplies, stationery, equipment, association dues, disciplinary fees and
-travel.
-
-        D. Claims. All claims shall be submitted to the Court Administrator for review to
-determine compliance with budgetary policies and guidelines approved by the Executive
-Committee. The Court Administrator shall then forward all approved claims consistent with the
-Executive Committee's policies and guidelines to the Marion County Auditor for payment. Any
-claim or expenditures exceeding or otherwise inconsistent with budgetary policies or guidelines
-must be submitted to the Executive Committee for approval prior to incurring any such expense.
-No judge may individually approve any claim or expenditure, which exceeds the amount
-allocated to each judge.
-
-        E. Transfers within Budget Character. If the Court Administrator, with the approval
-of the judge, or a judge, determines that a transfer is necessary within budget characters and
-within division, they shall have the authority to sign off on that transfer for submittal to the
-Marion County Auditor.
-
-        F. Transfers between Budget Characters. If the Court Administrator, with the
-approval of the judge, or a judge, determines that a transfer between budget characters is
-necessary, a written proposal with explanation shall be submitted to the Executive Committee for
-approval. Upon approval, determination will be made if a transfer is possible. This action
-requires the approval of both division heads, and action by the City-County Council. If no
-transfer is possible, a “Request for Fiscal Ordinance” will then be presented to the Marion
-County Auditor for submission to the City-County Council.
-
-        G. Additional Appropriation. If the Court Administrator, with the approval of the
-judge, or a judge, determines that an additional appropriation is necessary, a written proposal
-shall be submitted to the Executive Committee for approval. Upon approval, determination will
-be made if a transfer is possible. This action also requires the approval of both division heads. If
-no transfer is possible, a “Request for Fiscal Ordinance” will be presented to the Marion County
-Auditor for submission to the City-County Council.
-
-       H. Mandate. The Executive Committee shall exercise all mandates for the adequate
-provision of court services, personnel or other expenditures.
-
-        I. Compliance with Laws. The Executive Committee and the Court Administrator
-shall closely monitor all budget submissions, claims, expenditures and other financial records to
-assure strict compliance with all laws, rules and regulations.
-
-LR49-AR00-306 Amendment of Administrative Rules
-       A. The Administrative Rules of the Marion Superior Court may be amended by a
-majority vote of all qualified judges.
-
-       B. Any judge who wishes to propose an amendment to the Administrative Rules shall
-submit the proposed amendment to the Presiding Judge.
-
-       C. After receiving a proposed amendment, the Presiding Judge shall distribute copies of
-the proposed amendment to all judges and schedule a meeting not less than 30 days later to
-discuss and vote on the amendment.
-
-LR49-AR15-307 Court Reporter Services: Model One
+LR49-AR15-305 Court Reporter Services: Model One
 
 Application of Rule. All courts of record in Marion County, Indiana hereby adopt the following
 local rule by which all Court Reporter services shall be governed.
@@ -2215,26 +1795,27 @@ A. Definitions. The following definitions shall apply under this local rule:
             the record.
 
        2. Equipment means all physical items owned by the Court or other governmental entity
-          and used by a Court Reporter in performing court-reporting services. Equipment
-          shall include, but not be limited to, telephones, computer hardware, software
-          programs, disks, tapes, and any other device used for recording and storing, and
-          transcribing electronic data.
+          and used by a Court Reporter in performing court-reporting services. Equipment shall
+          include, but not be limited to, telephones, computer hardware, software programs,
 
-       3. Work Space means that portion of the Court's facilities dedicated to each Court
-          Reporter, including but not limited to actual space in the courtroom and any
-          designated office space.
+   disks, tapes, and any other device used for recording and storing, and transcribing
+   electronic data.
 
-       4. Page means the page unit of transcript, which results when a recording is transcribed
-          in the form required by Indiana Rule of Appellate Procedure 28A. A page does not
-          include an Exhibit Page.
+3. Work Space means that portion of the Court's facilities dedicated to each Court
+   Reporter, including but not limited to actual space in the courtroom and any
+   designated office space.
 
-       5. Recording means the electronic, mechanical, stenographic or other recording made as
-          required by Indiana Rule of Trial Procedure 74.
+4. Page means the page unit of transcript, which results when a recording is transcribed
+   in the form required by Indiana Rule of Appellate Procedure 28A. A page does not
+   include an Exhibit Page.
 
-       6. Regular hours worked means those hours which the Court is regularly scheduled to
-          work during any given work week. Depending on the particular Court, these hours
-          may vary from Court to Court within the county but remain the same for each work
-          week.
+5. Recording means the electronic, mechanical, stenographic or other recording made as
+   required by Indiana Rule of Trial Procedure 74.
+
+6. Regular hours worked means those hours which the Court is regularly scheduled to
+   work during any given work week. Depending on the particular Court, these hours
+   may vary from Court to Court within the county but remain the same for each work
+   week.
 
 7. Gap hours worked means those hours worked that are in excess of the regular hours
    worked but are hours not in excess of forty (40) hours per work week.
@@ -2246,10 +1827,10 @@ A. Definitions. The following definitions shall apply under this local rule:
    reason of the employee having worked gap hours and/or overtime hours as defined
    herein, and for which an employee would otherwise be entitled to receive regular pay
    and/ or overtime pay. An employee’s compensatory time off for gap hours worked
-   shall be computed at an hour for hour basis. Compensatory time off for overtime
-   hours worked shall be computed at a rate of one and one half compensatory time for
-   each hour of overtime hours accrued. An employee shall receive compensatory time
-   off for gap hours and/or overtime hours in lieu of gap and/or overtime pay.
+   shall be computed at an hour for hour basis. Compensatory time off for overtime hours
+   worked shall be computed at a rate of one and one half compensatory time for each
+   hour of overtime hours accrued. An employee shall receive compensatory time off for
+   gap hours and/or overtime hours in lieu of gap and/or overtime pay.
 
 10. Work week means a seven (7) consecutive day week that consistently begins and ends
     on the same days throughout the year; i.e. Sunday through Saturday, Wednesday
@@ -2260,198 +1841,154 @@ A. Definitions. The following definitions shall apply under this local rule:
     into divisions. The divisions are as follows: Civil Division, Criminal Division, and
     Family Division.
 
-12. County indigent transcript means a transcript that is paid for from county funds and is
-    for the use on behalf of a litigant who has been declared indigent by a court.
+        12. County indigent transcript means a transcript that is paid for from county funds and is
+            for the use on behalf of a litigant who has been declared indigent by a court.
 
-13. State indigent transcript means a transcript that is paid for from state funds and is for
-    the use on behalf of a litigant who has been declared indigent by a court.
+        13. State indigent transcript means a transcript that is paid for from state funds and is for
+            the use on behalf of a litigant who has been declared indigent by a court.
 
-14. Private transcript means a transcript, including but not limited to a deposition
-    transcript that is paid for by a private party.
+        14. Private transcript means a transcript, including but not limited to a deposition
+            transcript that is paid for by a private party.
 
-15. Expedited Transcript means a transcript that is to be completed within seven (7) days
-    of the request for the transcript.
+        15. Expedited Transcript means a transcript that is to be completed within seven (7) days
+            of the request for the transcript.
 
-16. Schedule of Transcript Supplies means those supplies and or services necessary for
-    the binding of the transcript and exhibit binders pursuant to Appellate Rules 28 and
-    29. Transcript supplies shall include, but not be limited to CD ROM disks, software
-    disks, tabs and binders.
+        16. Schedule of Transcript Supplies means those supplies and or services necessary for
+            the binding of the transcript and exhibit binders pursuant to Appellate Rules 28 and
+            29. Transcript supplies shall include, but not be limited to, CD ROM disks, software
+            disks, tabs, and binders.
 
-17. Minimum Transcript Fee means the minimum fee charged for the preparation of a
-    transcript or any portion thereof.
+        17. Minimum Transcript Fee means the minimum fee charged for the preparation of a
+            transcript or any portion thereof.
 
-18. Exhibit Page means all documentary, non-documentary and oversized exhibits and
-    includes an index of exhibits pursuant to Appellate Rule 29.
+        18. Exhibit Page means all documentary, non-documentary and oversized exhibits and
+            includes an index of exhibits pursuant to Appellate Rule 29.
 
-     19. Court Reporter Agreement means a contractual agreement between Marion County
-         Circuit and Superior Courts, by and through its Executive Committee and Supervising
-         Judge with the Court Reporter outlining and defining the reporter’s terms of
-         employment.
+        19. Court Reporter Agreement means a contractual agreement between Marion County
+            Circuit and Superior Courts, by and through its Executive Committee and Supervising
+            Judge with the Court Reporter outlining and defining the reporter’s terms of
+            employment.
 
-     20. Government transcript is a transcript requested by an agent of the county or state on
-         behalf of an indigent party, or by a prosecutor.
+        20. Government transcript is a transcript requested by an agent of the county or state on
+            behalf of an indigent party, or by a prosecutor.
 
-     21. Indigent transcript means any transcript the Court has ordered to be prepared at no
-        cost. (See also Appellate Rule 40.)
+        21. Indigent transcript means any transcript the Court has ordered to be prepared at no
+            cost. (See also Appellate Rule 40.)
 
 B.   The Court Reporter shall type all transcripts outside of regular work hours and receive
      payment via the Court’s approved transcript ordering site by the ordering party for all
      transcripts completed at the per page rate, with the exception of those transcripts prepared
      pursuant to paragraph B(9) below. Work on transcripts shall be considered and treated as
-     private practice, except the Court Reporter shall advise the Judge when they receive a
-     transcript request.
 
-     A Court Reporter Agreement shall be entered addressing the following topics and any
-     other terms of employment:
+private practice, except the Court Reporter shall advise the Judge when they receive a
+transcript request.
 
-     1. Court Reporters shall be paid an annual salary for time spent working under the
-     control, direction, and direct supervision of the Court during any regular work hours, gap
-     hours, or overtime hours.
+   A Court Reporter Agreement shall be entered addressing the following topics and any
+   other terms of employment:
 
-     2. The annual salary paid to the court reporter shall be based upon 37.5 working hours per
-     week.
+1. Court Reporters shall be paid an annual salary for time spent working under the control,
+   direction, and direct supervision of the Court during any regular work hours, gap hours, or
+   overtime hours.
 
-     3. The amount of the annual salary shall be set by the Marion Superior Court salary
-     classification schedule.
+2. The annual salary paid to the court reporter shall be based upon 37.5 working hours per
+   week.
 
-     4. Court Reporters shall not type any transcripts during regular work hours, except for
-     indigent transcripts. The Court Reporter will receive payment directly from the ordering
-     party for transcripts, except for indigent transcripts, pursuant to the per page fee schedule.
+3. The amount of the annual salary shall be set by the Marion Superior Court salary
+   classification schedule.
 
-     5. A Court Reporter shall be entitled to additional compensation beyond regular salary if
-     the court reporter works beyond the regular work hours of the court, but not for preparing
-     transcripts, except for indigent transcripts. Additional work shall be compensated under
-     one of the two options set forth as follows:
+4. Court Reporters shall not type any transcripts during regular work hours, except for
+   indigent transcripts. The Court Reporter will receive payment directly from the ordering
+   party for transcripts, except for indigent transcripts, pursuant to the per page fee schedule.
 
-             (a) Gap hours shall be paid in the amount equal to the hourly rate of the annual
-     salary and overtime hours shall be paid in the amount of one and one-half (1 ½) times the
-     hourly rate of the annual salary OR
+5. A Court Reporter shall be entitled to additional compensation beyond regular salary if the
+   court reporter works beyond the regular work hours of the court, but not for preparing
+   transcripts, except for indigent transcripts. Additional work shall be compensated under
+   one of the two options set forth as follows:
 
-               (b) Compensatory time off from regular work hours shall be given in the amount
-       equal to the number of gap hours worked; and compensatory time off from regular work
-       hours shall be given in the amount of one and one-half (1 ½) times the number of
-       overtime hours worked.
+           (a) Gap hours shall be paid in the amount equal to the hourly rate of the annual
+   salary and overtime hours shall be paid in the amount of one and one-half (1 ½) times the
+   hourly rate of the annual salary OR
 
-       6. The Marion Circuit Court through its Circuit Court Judge and the Marion Superior
-          Court, by and through its Executive Committee and the Supervising Judge shall
-          determine which of the preceding two (2) options listed in paragraph 5 shall be
-          utilized.
+           (b) Compensatory time off from regular work hours shall be given in the amount
+   equal to the number of gap hours worked; and compensatory time off from regular work
+   hours shall be given in the amount of one and one-half (1 ½) times the number of overtime
+   hours worked.
 
-       7. If a Court Reporter elects to engage in private practice through recording a deposition
-          and/or preparing a deposition transcript, such private practice shall be conducted
-          outside of regular working hours.
+6. The Marion Circuit Court through its Circuit Court Judge and the Marion Superior
+   Court, by and through its Executive Committee and the Supervising Judge shall
+   determine which of the preceding two (2) options listed in paragraph 5 shall be utilized.
+
+7. If a Court Reporter elects to engage in private practice through recording a deposition
+   and/or preparing a deposition transcript, such private practice shall be conducted outside
+   of regular working hours.
 
        8. If a Court Reporter elects to engage in private practice through recording a deposition
-          and/or preparing of a deposition transcript, then the Court may agree to the use of
-          court equipment for such purposes. The Court Reporter Agreement must, at a
-          minimum designate the following:
+          and/or preparing of a deposition transcript, then the Court may agree to the use of court
+          equipment for such purposes. The Court Reporter Agreement must, at a minimum
+          designate the following:
 
-          (a) the reasonable market rate for the use of equipment, work space and supplies;
+              (a) the reasonable market rate for the use of equipment, work space and supplies;
 
-          (b) the method by which records are to be kept for the use of equipment, work space
-          and supplies;
+              (b) the method by which records are to be kept for the use of equipment, work space
+              and supplies;
 
-          (c) the method by which the court reporter is to reimburse the court for the use of the
-          equipment, work space and supplies.
+              (c) the method by which the court reporter is to reimburse the court for the use of the
+              equipment, work space and supplies.
 
-       9. A Court Reporter shall prepare all indigent transcripts, as ordered by the Court,
-          during regular working hours. There shall be no per page charge to the Court for
-          preparation of indigent transcripts.
+           9. A Court Reporter shall prepare all indigent transcripts, as ordered by the Court, during
+              regular working hours. There shall be no per page charge to the Court for preparation
+              of indigent transcripts.
 
 C. Per Page Fees: For preparation of a transcript of any proceeding in the Marion Circuit and
-Superior courts, the following fees shall be charged to the requester:
+   Superior courts, the following fees shall be charged to the requester:
 
-       1. For the preparation of a county indigent transcript --- Three Dollars ($3.00).
-          For the preparation of a county indigent transcript --- Three Dollars and Fifty Cents
-          ($3.50). Effective January 1, 2020.
-          For the preparation of a county indigent transcript --- Four Dollars ($4.00). Effective
-          January 1, 2021
-          For the preparation of a county indigent transcript --- Four Dollars and Fifty Cents
-          ($4.50). Effective January 1, 2022.
+           1. For the preparation of a county indigent transcript --- Four Dollars and Fifty Cents ($4.50).
 
-       2. For the preparation of a state indigent transcript --- Three Dollars and Fifty Cents
-       ($3.50).
-           For the preparation of a state indigent transcript --- Four Dollars ($4.00). Effective
-           January 1, 2020.
+           2. For the preparation of a state indigent transcript --- Four Dollars and Fifty Cents ($4.50).
 
-           For the preparation of a state indigent transcript --- Four Dollars and Fifty Cents
-           ($4.50). Effective January 1, 2021.
+           3. For the preparation of a transcript for the County Prosecuting Attorney transcript ---
+           Four Dollars and Fifty Cents ($4.50).
 
-       3. For the preparation of a transcript for the County Prosecuting Attorney --- Four
-       Dollars ($4.00).
-           For the preparation of a transcript for the County Prosecuting Attorney transcript ---
-           Four Dollars and Fifty Cents ($4.50). Effective January 1, 2020
+           4. For the preparation of a private transcript --- Four Dollars and Fifty Cents ($4.50).
 
-       4. For the preparation of a private transcript --- Four Dollars and Fifty Cents ($4.50).
+           5. For all expedited transcripts, (those to be completed within seven (7) days of the date
+              of the request) --- Five Dollars and Fifty Cents ($5.50).
 
-       5. For all expedited transcripts, (those to be completed within seven (7) days of the date
-       of the request) --- Five Dollars and Fifty Cents ($5.50).
+           6. For the preparation of all daily transcripts, (those to be completed within 24 hours of
+              the request) --- Eight Dollars ($8.00). A Court Reporter may charge a minimum
+              transcript fee of Fifty Dollars ($50.00).
 
-       6. For the preparation of all daily transcripts, (those to be completed within 24 hours of
-       the request) --- Eight Dollars ($8.00). A Court Reporter may charge a minimum
-       transcript fee of Fifty Dollars ($50.00).
+           7. For the preparation of non-appellate expedited transcript with hyperlinked
+              timestamped audio --- up to Three Dollars ($3.00) per audio minute.
 
-       7. The Court Reporter’s time spent assembling the transcript and exhibit binders shall be
-       set forth and charged at the Court Reporter’s regular hourly rate based upon the court
-       reporter’s annual compensation.
+           8. For audio recordings with basic transcription --- Thirty Dollars ($30.00) per day of
+              individual case proceedings.
 
-       8. The maximum fee for copies of any transcript shall be One Dollar ($1.00) per page.
+           9. The Court Reporter’s time spent assembling the transcript and exhibit binders shall be
+              set forth and charged at the Court Reporter’s regular hourly rate based upon the court
+              reporter’s annual compensation.
 
-       9. The maximum fee for preparing a compact disc recording of a proceeding is one
-       dollar ($1.00), which should be paid to the Court.
+      10.The maximum fee for copies of any transcript shall be One Dollar ($1.00) per page.
 
-       10. The transcript supplies used in the preparation and assembly of the transcript and
-       exhibit binders shall be itemized and charged in accordance with the fee schedule set out
-       in the Schedule of Transcript Supplies and Fees on file in the Court Administrator’s
-       office.
+      11.The maximum fee for preparing a compact disc recording of a proceeding is one dollar
+         ($1.00), which should be paid to the Court.
 
-       11. Each Court Reporter shall, on an annual basis, file a written report with the Indiana
-       Supreme Court, Office of State Court Administration disclosing all transcript fees
-       received by the Court Reporter for the preparation of County indigent, State indigent or
-       private transcripts. The report shall be made on forms prescribed by the Division of State
-       Court Administration and timely filed with that office.
+      12. The transcript supplies used in the preparation and assembly of the transcript and
+         exhibit binders shall be itemized and charged in accordance with the fee schedule set out
+         in the Schedule of Transcript Supplies and Fees on file in the Court Administrator’s
+         office.
 
-Amended effective March 26, 2021
+       13. Each Court Reporter shall, on an annual basis, file a written report with the Indiana
+         Supreme Court, Indiana Office of Court Services, disclosing all transcript fees received
+         by the Court Reporter for the preparation of County indigent, State indigent or private
+         transcripts. The report shall be made on forms prescribed by the Indiana Office of Court
+         Services and timely filed with that office.
 
-LR49-AR00-308 Purchases Made with Federal Grant Funds
-The Court may, from time to time, receive federal funds through grant programs or other
-initiatives. Pursuant to federal regulations (including the Office of Management and Budget’s
-Circular A-102, United States Department of Justice Common Rule 28CFR 66.36 and any other
-agency common rules associated with procurement) on sub-awards and procurement that restrict
-certain activities with entities that have been debarred or suspended from federal funding, the
-Court adopts the following rule.
+LR49-AR00-306 Late Fees
+      In accordance with Indiana code section 33-37-5-22, the Marion Superior Court may
+impose a late payment fee of $25.00 for failing to pay costs, fines or civil penalties.
 
-       A. Purchases using Federal Funds. Purchase orders through City Purchasing shall be
-          required for all grant funded purchases. These purchases would include without
-          limitation equipment and supplies.
-
-       B. Contractual Agreements. Services purchased from any entity with federal grant
-          dollars shall require a contract executed by the Executive Committee. All such
-          contracts shall then be forwarded to the City Purchasing Department, and purchase
-          orders would then be issued for services to be performed under the terms of the
-          contract.
-
-       C. Other Expenditure of Federal Funds. Any expenditure of federal funds other than
-          salaries shall be subject to the procedures and requirements of the City Purchasing
-          Department.
-
-       D. With the exception of federal fund expenditures provided for in this rule, other
-          expenditures and purchasing procedures followed by the court are not subject to the
-          procedures and requirements of the City Purchasing Department, except as otherwise
-          required by statute.
-
-LR49-AR00-309 Ex Parte Communication in Problem Solving Courts
-       In order to effectively monitor participant progress, a judge may initiate, permit, or
-       consider ex parte communications when serving on therapeutic or problem-solving
-       courts, mental health court, or drug treatment court. In this capacity, judges may assume
-       a more interactive role with parties, treatment providers, probation officers, social
-       workers, and others. All such communication will be promptly disclosed to all parties.
-
-LR49-AR00-310 Late Fees
-        In accordance with IC 33-37-5-22 the Marion Superior Court may impose a late payment
-fee of $25.00 for failing to pay costs, fines or civil penalties.
-
-                 MARION COUNTY LOCAL PROBATE RULES
+                  MARION COUNTY LOCAL PROBATE RULES
 
 LR49-PR00 Rule 400. TITLE, AUTHORITY, PURPOSE, SCOPE,
                APPLICATION AND ADDITIONAL RULES
@@ -2712,7 +2249,6 @@ estate or may, upon the petition of the personal representative or any intereste
 converted to a supervised estate and closed as such.
 
 LR49-PR00 Rule 407. BONDS IN ESTATES AND WILL CONTESTS
-
 407.1 Except as hereinafter provided, in every unsupervised and supervised estate the personal
 representative shall file a corporate surety bond in an amount determined by the Court to be
 adequate to protect distributees, creditors and taxing authorities.
@@ -3082,7 +2618,6 @@ Instructions to Personal Representatives of Supervised Estates MSCPR Form 412.3 
 completed and filed with the Court. No substitute form will be accepted by the Court.
 
 LR49-PR00 Rule 413. GUARDIANSHIPS
-
 413.1 Presence of Incapacitated Person. In all guardianship or protective proceedings seeking
 to declare an adult incapacitated, either the person alleged to be incapacitated shall be present at
 the hearing, or the petitioner shall present sufficient medical evidence to establish that a court
@@ -3286,7 +2821,7 @@ provided with notice of the hearing.
                accounting, subject to affirmation in each biennial accounting that the funds
                remain on deposit.
        2.      The sole beneficiary named on the account so created must be “The Guardianship
-               (or Guardianship Estate) of ________” [name of minor].
+               (or Guardianship Estate) of          ” [name of minor].
        3.      Any such restricted account must provide that no principal or interest may be
                withdrawn from the account without a written order of the Court, and with the
                following restriction placed on the face of the account or in the investment
@@ -3351,7 +2886,7 @@ whether a fee agreement requires payment from estate assets of fees in excess of
 or guardian.
 
 420.4 Partial fees in a supervised estate may be requested when:
-       1.      An intermediate accounting has been approved, or
+        1.     An intermediate accounting has been approved, or
        2.      The Court finds upon petition that a tax advantage will result from payment of
                partial fees.
 
@@ -3375,1528 +2910,40 @@ attorney will result in a reduction of fees.
 420.9 The Court has no jurisdiction to rule on fee petitions when there is a guardianship over
 the person only.
 
-                   INDEX OF MARION COUNTY PROBATE FORMS
+*Marion Superior Probate Forms can be found at www.indycourts.org
 
-The forms listed below are referred to in the Local Rules of the Marion Superior Court, Probate
-Division (“MSCPR”), and are numbered in correspondence with the pertinent Rule.
+MARION CIRCUIT AND SUPERIOR COURT FAMILY LAW RULES
 
-FORM NO.
+   LR49-FR00-500.   FAMILY LAW COMMITMENT TO RESPECT AND CIVILITY
 
-Form 401.1-A          Application for Appointment of Personal Representative
+   LR49-FR00-501.   TITLE AND SCOPE
 
-Form 401.1-B          Application for Appointment of Guardian
+   LR49-FR00-502.   ADMINISTRATIVE PROCEDURES
 
-Form 401.1            Petition to Appoint Personal Representative
+   LR49-FR00-503.   NOTICE AND SPECIAL DISCLOSURE REQUIREMENTS
 
-Form 401.2            Proof of Lost Will and Affidavit
+   LR49-FR00-504.   FINANCIAL DECLARATION FORM
 
-Form 402.2            Suggested Form of Attorney Fee Agreement
+   LR49-FR00-505.   CHILD SUPPORT GUIDELINES
 
-Form 402.4            Notice to Court and Order Setting Hearing
+   LR49-FR00-506.   SUBMISSION OF AGREED MATTERS
 
-Form 409.4.           Attorney’s Undertaking In Guardianships
+   LR49-FR00-507.   TEMPORARY RESTRAINING ORDERS
 
-Form 409.5            Acceptance of Restrictions on Guardianship Account
+   LR49-FR00-508.   CHILD CUSTODY AND VISITATION: REFERRALS FOR
+                    INVESTIGATION AND REPORT
 
-Form 412.0            Instructions to Guardians of the Person with Sample Annual Report
+   LR49-FR00-509.   ATTORNEY FEES
 
-Form 412.1            Instructions to Guardians of Estate
+   LR49-FR00-510.   PARENTING TIME ORDERS
 
-Form 412.2            Instructions to Personal Representatives of Supervised Estate
+   LR49-FR00-511.   CASE MANAGEMENT CONFERENCES
 
-Form 412.3            Instructions to Personal Representatives of Unsupervised Estate
+   LR49-FR00-512.   TERMINATION OF REPRESENTATIVE CAPACITY
 
-Form 413.3            Physician’s Report
+   APPENDIX A       SUMMONS AND APPEARANCE FORM
 
-Form 413.4            Attorney’s Affidavit Regarding Notice
-
-Form 418.6 (A)        Attorney’s Undertaking in Minor’s Settlement
-
-Form 418.6 (B)        Acceptance of Restrictions on Minor’s Settlement Account
-
-Form 421.1            Affidavit for Transfer of Assets without Administration
-
-     Marion County Probate Form 401.1-A Application for Appointment of Personal
-                                  Representative
-
-STATE OF INDIANA                )          IN THE MARION SUPERIOR COURT
-                                ) SS:      PROBATE DIVISION
-COUNTY OF MARION                )          CAUSE NO: 49D08 ______________________
-
-IN THE MATTER OF THE         )
-UNSUPERVISED / SUPERVISED ) [choose one]
-ESTATE OF __________________ )
-
-      APPLICATION FOR APPOINTMENT OF PERSONAL REPRESENTATIVE
-
-                        [If there are Co-Personal Representatives, then
-                      complete one form for each personal representative]
-
-CONTACT INFORMATION:
-
-Name of Petitioner:    ___________________________________________________
-
-Address of Petitioner: ___________________________________________________
-
-[Including street
-
-number, city, zip]     ___________________________________________________
-
-Home Phone Number: ___________________________________________________
-
-Cell Phone Number:     ___________________________________________________
-
-E-Mail:                ___________________________________________________
-
-EDUCATIONAL BACKGROUND:
-Do you have a High School Education?             Yes ____        No ____
-
-If you do not have a High School
-
-Education, do you have a GDI?                    Yes ____        No ____
-
-Do you have a college education?                 Yes ____        No ____
-
-If so, please list college, number of years attended, and the year you obtained a degree, and the
-
-type of degree you obtained.
-
-______________________________________________________________________
-______________________________________________________________________
-______________________________________________________________________
-
-Do you have a post graduate or professional degree?                  Yes ____        No ____
-
-If so, please identify educational institution, the year you obtained that degree, and the degree
-you obtained.
-______________________________________________________________________
-______________________________________________________________________
-______________________________________________________________________
-
-EMPLOYMENT:
-Name of Employer:          _________________________________________________________
-
-Address of Employer:       _________________________________________________________
-
-Length of Employment: _________________________________________________________
-
-If you are not currently employed, please state whether you are retired, or a homemaker, or a
-surviving spouse or surviving partner of the deceased person, and please describe your most
-occupation or work experience before your retirement or before you stopped working outside
-your home.
-______________________________________________________________________________
-______________________________________________________________________________
-
-FINANCIAL EXPERTISE:
-Please list all prior experience in financial management, including investments and checkbook
-management:
-______________________________________________________________________________
-______________________________________________________________________________
-______________________________________________________________________________
-
-FELONY CONVICTIONS:
-Do you have any prior felony convictions Yes ____             No ____
-If so, list date of conviction and type of felony.
-
-AFFIRMATION OF PETITIONER:
-      As Petitioner requesting my appointment as Personal Representative of the Estate of
-_________________________________________, I hereby state as follows:
-       1.      That I have a attained 18 years of age and I am not incapacitated in any manner
-that would interfere with my administration of the decedent's estate.
-         2.      That my attorney is _______________________________________________,
-with offices located at _________________________________________________________
-___________________________________________________________________________.
-That my attorney's Phone Number is:       __________________________________________
-That my attorney's Fax Number is:         __________________________________________
-That my attorney's E-Mail address is:  __________________________________________
-       3.     That I have provided my attorney with my Social Security Number and the date of
-my birth.
-         4.      That I accept my appointment as fiduciary.
-       5.     That I agree to submit personally to the Jurisdiction of this Court in any
-proceeding that relates to the estate of the decedent.
-
-AFFIRMATION AND VERIFICATION:
-       I affirm under the Penalties of perjury that the foregoing information is true and correct.
-That as a condition of my appointment as fiduciary in this matter, I hereby waive the privilege
-associated with this information and authorize my attorney to disclose this information to the
-Court, upon Court order, in the event of my failure to render an account as required by law or
-other determination of a breach of my fiduciary duty.
-
-Dated:        This _____ day of _________________, 20____.
-
-                                                  _____________________________________
-                                                  Signature of Petitioner
-
-Marion County Probate Form 401.1-B Application for Appointment of Guardian
-
-STATE OF INDIANA )                                   IN THE MARION SUPERIOR COURT )
-SS:                                                  PROBATE DIVISION
-COUNTY OF MARION )                                   CAUSE NO: 49D08 ___________________
-
-IN THE MATTER OF THE GUARDIANSHIP )
-OF THE ________ OF ____________________)
-
-                   APPLICATION FOR APPOINTMENT OF GUARDIAN
-           [If there are Co-Guardians, then complete one form for each Co-Guardian]
-
-CONTACT INFORMATION:
-
-Name of Petitioner:           ___________________________________________________
-Address of Petitioner:        ___________________________________________________
-[Including street number,     ___________________________________________________
-city, zip]                    ___________________________________________________
-Home Phone Number:            ___________________________________________________
-Cell Phone Number:            ___________________________________________________
-E-Mail:                       ___________________________________________________
-
-EDUCATIONAL BACKGROUND:
-
-Do you have a High School Education?                           Yes ____      No ____
-If you do not have a High School Education,
-do you have a GDI?                                             Yes ____ No ____
-Do you have a college education?                               Yes ____ No ____
-If so, please list college, number of years attended, and the year you obtained a degree, and the
-type of degree you obtained.
-______________________________________________________________________
-______________________________________________________________________
-______________________________________________________________________
-
-Do you have a post graduate or professional degree           Yes ____ No ____
-
-If so, please identify educational institution, the year you obtained that degree, and the degree
-you obtained.
-_____________________________________________________________________________
-_____________________________________________________________________________
-
-EMPLOYMENT:
-
-Name of Employer: _________________________________________________________
-Address of Employer: _________________________________________________________
-Length of Employment: _________________________________________________________
-If you are not currently employed, please state whether you are retired, or a homemaker, or a
-surviving spouse or surviving partner of the deceased person, and please describe your most
-occupation or work experience before your retirement or before you stopped working outside
-your home.
-______________________________________________________________________________
-______________________________________________________________________________
-
-FINANCIAL EXPERTISE:
-
-Please list all prior experience in financial management, including investments and checkbook
-management:
-______________________________________________________________________________
-______________________________________________________________________________
-______________________________________________________________________________
-
-FELONY CONVICTIONS:
-
-Do you have any prior felony convictions                   Yes ____ No ____
-
-If so, list date of conviction and type of felony.
-____________________________________________________________________________
-____________________________________________________________________________
-
-AFFIRMATIONS OF PETITIONER:
-
-As Petitioner requesting my appointment as Guardian of the Estate of
-_________________________________________, I hereby state as follows:
-        1. That I have a attained 18 years of age and I am not incapacitated in any manner that
-would interfere with my administration of the estate (property) of the minor or incapacitated
-adult.
-        2. That my attorney is _______________________________________________, with
-offices located at _________________________________________________________
-___________________________________________________________________________.
-That my attorney's Phone Number is: __________________________________________
-That my attorney's Fax Number is: __________________________________________
-That my attorney's E-Mail address is: __________________________________________
-        3. That I have provided my attorney with my Social Security Number and the date of my
-birth.
-        4. That I accept my appointment as fiduciary.
-        5. That I agree to submit personally to the Jurisdiction of this Court in any proceeding
-that relates to the estate of the minor or incapacitated adult.
-
-AFFIRMATION AND VERIFICATION:
-
-I affirm under the Penalties of perjury that the foregoing information is true and correct. That as
-a condition of my appointment as fiduciary in this matter, I hereby waive the privilege associated
-with this information and authorize my attorney to disclose this information to the Court, upon
-Court order, in the event of my failure to render an account as required by law or other
-determination of a breach of my fiduciary duty.
-
-Dated:         This _____ day of _________________, 20____.
-
-                                             _________________________________________
-                                             Signature of Petitioner
-
-Marion County Probate Form 401.1.    Petition to Appoint Personal Representative
-STATE OF INDIANA         )     IN THE MARION SUPERIOR COURT
-                         ) SS: PROBATE DIVISION
-COUNTY OF MARION         )     CAUSE NO. 49D08_____________________________
-
-IN THE MATTER OF THE         )
-UNSUPERVISED / SUPERVISED ) [choose one]
-ESTATE OF __________________ )
-
-              PETITION TO APPOINT PERSONAL REPRESENTATIVE,
-             FOR PROBATE OF WILL, AND FOR ISSUANCE OF LETTERS
-
-       Comes now ________, the Petitioner, [delete or modify the next clause depending on
-whether the Petitioner is appearing in person in Court or whether he or she is a non-resident
-whose attorney is appearing alone]in person and by counsel / by counsel, and respectfully
-request the Court to appoint h__ as Personal Representative of the Estate of _________,
-deceased, and in support thereof, states the following:
-       1.    _________ (“the Decedent”), a__ ___married ___male, age ____, having been
-born on ______, died testate on ____________, while domiciled at ______________________
-_______________________ in Marion County, Indiana.
-       2.      On ________, Decedent properly executed h___ Last Will and Testament by
-executing an acknowledgment of said will and verification of its execution by _________ and
-______, witnesses thereto. The original of said Last Will is attached hereto or submitted
-with this Petition.
-        3.      The Petitioner herein, _________________, is a person qualified to serve as
-Personal Representative of the Estate of the Decedent in that: In Item _____ of h___ Will, the
-Decedent nominated ________________________ to serve as her personal representative and as
-hereinafter set forth and in the accompanying Application, is otherwise suitable qualified to serve
-as a fiduciary.
-       4.      The Petitioner’s current residence address [if an individual] business address [if a
-corporate fiduciary] is as follows: _________________________________________[
-        5.      The Petitioner is at least eighteen (18) years old and is not incapacitated by mental
-or physical health impairment, or infirmity, in any manner which would interfere with the ability
-to serve as a fiduciary.
-       6.      The name, office address, attorney number, telephone number, fax number and e-
-mail address of the attorney for the Petitioner are as follows:
-       7.      [As required by I.C. §29-1-10-1, if the Petitioner is a nonresident individual or
-corporate fiduciary, the petition must also include the following:
-               a.      a statement that the Petitioner accepts the appointment as fiduciary;
-              b.      a statement providing the name, address and telephone number of the
-       resident agent appointed by the Petitioner to accept service of process, notices, and other
-       documents in the fiduciary proceeding;
-
-               c.      a statement that the Petitioner has agreed to submit personally to the
-       jurisdiction of the Court in any proceeding that relates to the estate of the decedent or
-       protected person. ]
-        8.      The name, residence address, and relationship to the Decedent of each person
-entitled to receive a devise, bequest, or distributive share from the Decedent’s estate are as
-follows: [insert list or table]
-        9.      To the Petitioner’s best knowledge, the Decedent’s estate is believed to be solvent
-and to consist of the following assets with the following approximate market value:
-                A.      Real Property:                                    $ ____________
-                B.      Motor Vehicles:                                      ____________
-                C.      Household Goods:                                     ____________
-                D..     Other Tangible Personal Property:                    ____________
-                E.      Intangible Personal Property:                        ____________
-       10.     That the names and addresses of Decedent's known creditors are as follows:
-       11.     [Delete if not applicable] Item ____ of the Decedent’s Last Will specifically
-authorizes the administration of h__ estate to be unsupervised.
-       12.     [Alternative to ¶ 11] As shown by the attached signed consents, all persons who
-are named beneficiaries in the Decedent’s Last Will consent to the Court opening the estate
-under unsupervised administration; consent to _______________________________ being
-appointed as personal representative of the estate; and consent that the Court should require no
-bond, or a minimum bond, to secure h___ performance as personal representative.
-         WHEREFORE, the Petitioner prays the Court for an order appointing _____as Personal
-Representative of the Estate of ______, decedent, directing Letters [Testamentary / of
-Administration] be issued upon the taking of an oath, and that said Petitioner be authorized to
-proceed with the unsupervised administration of the decedent's estate; that bond not be required
-but if it is so required it be established in the minimum amount; and for all other relief which is
-proper in the premises.
-        I ____________ hereby affirm under the penalties for perjury that the statements in this
-Petition are true and correct.
-
-                                              _______________________________[signature]
-                                              __________[printed name], Petitioner
-
-                                              _________________________[attorney signature]
-                                              Printed name of Attorney and Atty. I.D. number
-                                              Law firm name [if any]
-                                              Attorney’s mailing address
-                                              Attorney’s telephone number
-                                              Attorney’s fax number and e-mail address
-
-Marion County Probate Form 401.2.
-
-      STATE OF INDIANA               )              IN THE MARION SUPERIOR COURT
-                                     ) SS:          PROBATE DIVISION
-      COUNTY OF MARION               )              CAUSE NO. 49D08\
-
-      IN THE MATTER OF               ):
-
-      THE ESTATE OF                  )
-
-            AFFIDAVIT REGARDING ORIGINAL WILL OFFERED FOR PROBATE
-                              ELECTRONICALLY
-
-      The undersigned hereby alleges and represents as follows:
-
-      1. Affiant concurrently is filing a petition for probate of the Last Will and Testament of
-      the above named Decedent and for appointment as the Personal Representative of the
-      estate
-
-      2. Affiant possesses Decedent's original Last Will and Testament and the copy submitted
-      for probate herewith is a true and accurate copy of the Will.
-
-      3. Decedent gave no indication to Affiant or anyone else, to Affiant's knowledge, of any
-      intention to revoke this Will.
-
-      4. Affiant will retain or deposit with the attorney for the Personal Representative the
-      original of the electronically filed Will until the Decedent’s estate is closed and the
-      Personal Representative is released from liability. If the Will is offered only to Spread the
-      Will of Record Affiant will retain or deposit with their attorney the original of the
-      electronically filed Will until the expiration of the time for filing a will contest.
-
-      5. Upon the Court's request, or as otherwise required by statute the original Last Will and
-      Testament will be delivered to the Court.
-
-      Further Affiant sayeth not.
-
-      I affirm under penalties of perjury that the foregoing representations are true.
-
-      ______________________
-      Affiant
-
-Before me, a Notary Public in and for said County and State, personally appeared
-__________________________ who acknowledged the execution of the foregoing
-affidavit and who, having been duly sworn, stated that any representations therein
-contained are true.
-Witness my hand and Notarial Seal this ____ day of ______________, ____.
-
-                                            ____________________________________
-                                                             , Notary Public
-                             Printed
-County of Residence:                        My Commission Expires: _____________
-
-      Marion County Probate Form 401.3 Proof of Lost Will and Affidavit
-
-      STATE OF INDIANA             )               IN THE MARION SUPERIOR COURT
-                                   )         SS:   PROBATE DIVISION
-      COUNTY OF MARION             )               CAUSE NO. 49D08
-
-      IN THE MATTER OF:            )
-                                   )
-      THE ESTATE OF                )         CAUSE NO. 49D08 ____________________
-
-              PROOF OF LOST WILL AND AFFIDAVIT REGARDING
-         WHETHER ORIGINAL WILL DESTROYED WITH INTENT TO REVOKE
-
-      The undersigned hereby alleges and represents as follows:
-      1. Affiant is acquainted with the affairs of the above-entitled Decedent.
-      2. While Affiant has not located Decedent's original Last Will and Testament, Affiant
-      believes that the copy submitted for probate herewith is a true and accurate copy of
-      Decedent's said Will as executed.
-      3. Decedent gave no indication to Affiant or anyone else, to Affiant's knowledge of any
-      intention to revoke said Will.
-      4. Affiant believes that Decedent did not destroy said original Will with the intent to
-      revoke.
-      Further Affiant sayeth not.
-      I affirm under penalties of perjury that the foregoing representations are true.
-      ________________________
-      Affiant
-      Before me, a Notary Public in and for said County and State, personally appeared
-      __________________________ who acknowledged the execution of the foregoing
-      affidavit and who, having been duly sworn, stated that any representations therein
-      contained are true.
-      Witness my hand and Notarial Seal this ____ day of ______________, ____.
-
-                                                   ____________________________________
-                                                                    ,Notary Public
-                                   Printed
-County of Residence:                         My Commission Expires: _____________
-
-Marion County Probate Form 402.2.              Suggested Form of Attorney Fee Agreement
-
-       The following suggested form of engagement letter does not necessarily address
-       all issues (regarding the scope of the attorney’s work, the attorney-client
-       relationship with the fiduciary, or the determination, billing and payment of the
-       attorney’s fee) that should be addressed with respect to a particular estate or
-       guardianship.
-
-                                                Date
-
-Petitioner                                             Co-Petitioner (if any)
-Address                                                Address
-
-RE: Estate of ___________________________________________
-
-Dear ______________:
-
-        I am pleased that you have chosen me and my law firm to represent your interests with
-respect to the matters involving the estate of ___________ (deceased) (protected person). Under
-the Indiana Rules of Professional Conduct, it is advisable that we confirm in writing the terms and
-conditions under which this law firm will provide services to you so that both we and you can
-concentrate on the provision of the services you require.
-
-        You have agreed to pay for the legal services provided by me at the rate of $______ an
-hour. From time to time, it may be necessary to also utilize the services of other professional
-members of the firm in order to properly provide appropriate representation for you. Our fees for
-legal services will be billed on an hourly basis according to the billing rates charged by each
-attorney or paralegal of our firm. These rates currently range from $________ per hour for
-beginning associates to $________ per hour for more senior associates and to $________ per hour
-for partners. Paralegal time is charged at $________ per hour. These billing rates are subject to
-adjustment at the beginning of a calendar year.
-
-        In matters involving supervised probate estates and guardianship estates, the Court will
-determine the amount of attorneys’ fees, expenses and fees to you and our firm that it will permit
-the estate to pay as costs of administration. In the event the Court authorizes fees in an amount less
-than you agree to in this agreement, you (agree) (do not agree) to personally pay the difference.
-Almost always, the fees and expenses we collect are in the amount authorized by the Court but
-given unforeseen circumstances that may apply to this case, I cannot make that commitment at the
-outset.
-
-        Our fees are not contingent in any way upon the outcome of your case, but will reflect the
-uniqueness, complexity and the difficulty of obtaining the resolution of the matters at issue. Due
-to the many variables which affect the time needed to provide the services you have requested, I
-am unable to provide you with an estimate of your total fees.
-
-        I have requested advancement against attorney fees and expenses of _________ ($ ). In
-the event of a supervised estate or guardianship, this advancement and all future advancements, if
-any, may not be paid from the assets of the estate without order of the Court. That amount will be
-placed into my trust account for your credit towards payment of the future fees and expenses of
-this law firm. You agree to keep that amount current in my trust account so that I will always have
-money in the trust account to pay on your behalf the attorney fees and expenses as they are
-incurred.
-
-        The following are firm billing policies which you should know. We will provide you with
-invoices on a monthly basis. The invoices will describe our services and itemize our expenses in
-accordance with our standard firm policies. These invoices reflect attorney services rendered
-during the month, the incurrence of litigation expenses and the current balance of your amount in
-our trust account. If the statement reflects an amount due you are expected to pay the amount upon
-receipt of the bill and replenish the retainer as set forth above. The bill for services rendered
-represents our time devoted to your case and our expenditures made on your behalf during the
-preceding month. Therefore, the services and costs may have been rendered up to thirty days or
-more prior to your receipt of the bill. Expenses which you agree to pay include such items as:
-________________________________________________________________
-_____________________________________________________________________________.
-If we anticipate that certain major expenses will be incurred, we may request that you pay these
-expenses directly in advance of when they are incurred.
-
-        Payment of each invoice is due upon receipt. Subject to any limitations imposed by the
-Indiana Rules of Professional Conduct, our firm will be entitled to cease work on any aspect of
-this representation if any invoices are not paid within thirty (30) days after the invoice is mailed.
-If any attorney fees or expenses remain unpaid by the time the bills are prepared for the following
-month, we reserve the right to assess a one percent late fee on all unpaid balances. If we are
-required to resort to collection proceedings to recover any amounts from you, we will also be
-entitled to recover all costs incurred concerning such collection proceedings including reasonable
-attorneys’ fees incurred either by us or separate counsel.
-
-        You shall have the right at any time to terminate our services and representation upon
-written notice to the firm. Such termination shall not, however, relieve you of the obligation to
-pay for all services rendered and costs or expenses incurred on your behalf prior to the date of such
-termination. As permitted by law, we reserve the right to retain your files until all invoices have
-been paid in full.
-
-        We reserve the right to ask the Court’s permission to withdraw from your representation
-if, among other things, you fail to honor the terms of this engagement letter, you fail to cooperate
-or follow our advice on a material matter, or any fact or circumstances would, in our view, render
-our continuing representation unlawful or unethical. If we elect to withdraw from your
-representation, you agree to take all steps necessary to free us of any obligation to perform further,
-including the execution of any documents reasonably necessary to complete our withdrawal, and
-we will be entitled to be paid for all services rendered and costs and expenses incurred on your
-behalf through the date of withdrawal.
-
-        During the course of our representation of you, I encourage you to call to discuss any
-questions or concerns that you may have. I have found that communication is the best means
-available for avoiding misunderstanding or undue anxiety regarding a pending case. You will find
-that I may not always be available to speak with you over the telephone. Commitments to other
-clients, regularly scheduled court appearances, depositions and other responsibilities both within
-and outside my office sometimes precludes my availability to speak with a client when such calls
-are received. I have given you all of my telephone numbers and want you to feel free to try to
-reach me after normal business hours.
-
-        By signing this letter, you agree with the terms of this engagement letter. I have enclosed
-an additional original of this letter for your signature. Please sign in the appropriate space and
-return it to me in the enclosed self-addressed, stamped envelope.
-
-         Again, I welcome the opportunity to represent you in this case. Please keep a copy of this
-letter for your files.
-
-                                             Sincerely,
-
-                                             LAW FIRM
-
-                                             Attorney
-
-The undersigned acknowledges that she and he have read this letter and agree to all of the terms
-set forth herein.
-
-_________________                            ________________________________
-Date                                         Name
-
-_________________                            ________________________________
-Date                                         Name
-
-Marion County Probate Form 402.4 Notice to Court and Order Setting Hearing
-STATE OF INDIANA         )     IN THE MARION SUPERIOR COURT
-                         ) SS: PROBATE DIVISION
-COUNTY OF MARION         )     CAUSE NO. 49D08_____________________________
-
-IN THE MATTER OF:                             )
-                                              )
-THE ESTATE/GUARDIANSHIP OF                    )
-                                              )
-_____________________                         )
-
-                       NOTICE OF POSSIBLE NON-COMPLIANCE
-
-        Comes now ___________________, attorney for __________________ [fiduciary]
-heretofore appointed as [guardian / personal representative] on _________________by the Court
-to serve in such capacity, and, pursuant to MCPR 402.4, hereby notifies the Court that __he is
-concerned that said fiduciary is not timely performing or improperly performing h___ fiduciary
-duties to the [protected person or creditors and beneficiaries of the estate].
-        Wherefore, the Court is requested to set the matter for hearing and require the fiduciary to
-personally appear and account to the Court for all actions taken or not taken by the fiduciary.
-                                               Respectfully submitted,
-
-                                              LAW FIRM
-                                              Attorneys for the Fiduciary
-
-                                              __________________________________
-                                              Attorney, #_________
-
-Attorney Contact Information
-
-CERTIFICATE OF SERVICE
-
-       The undersigned hereby certifies that a copy of the foregoing was served upon the
-following by first class, United States mail, postage prepaid, this _____day of _______, 2_____:
-Fiduciary
-Address
-
-Beneficiary
-Address
-
-Creditor
-Address
-
-                                              __________________________________________
-                                              Attorney
-
-STATE OF INDIANA             )       IN THE MARION SUPERIOR COURT
-                             ) SS:   PROBATE DIVISION
-COUNTY OF MARION             )       CAUSE NO. 49D08_____________________________
-
-IN THE MATTER OF:                           )
-                                            )
-THE ESTATE/GUARDIANSHIP OF                  )
-                                            )
-_____________________                       )
-
-                  ORDER TO APPEAR FOR COMPLIANCE HEARING
-
-        This matter came before the Court on a Notice of Possible Non-Compliance filed by the
-attorney for the personal representative/guardian heretofore appointed to serve by the Court in
-this cause.
-        AND THE COURT being duly advised in the premises, hereby issues an Order that the
-personal representative/guardian __________________________________ and their counsel
-______________________________________ shall appear in this Court on the ______ day of
-_______________________, 20____, at _______ o’clock ____.m. to report to the Court on the
-actions of the personal representative/guardian in this matter.
-        The Clerk is hereby directed to mail a copy of this Order to the personal
-representative/guardian, their attorney, the protected person and all heirs/beneficiaries and
-creditors.
-        ALL OF WHICH IS ORDERED this ______ day of _______________, 20_____.
-                                       __________________________________________
-                                       David Certo, Judge, Marion Superior Court
-                                       Probate Division
-
-SERVE PERSONAL REPRESENTATIVE/GUARDIAN AT:
-_________________________________
-_________________________________
-
-SERVE ATTONEY FOR PERSONAL REPRESENTATIVE/GUARDIAN AT:
-_________________________________
-_________________________________
-_________________________________
-
-SERVE PROTECTED PERSON/HEIR/BENEFICIARY AT:
-_________________________________
-_________________________________
-_________________________________
-
-SERVE CREDITOR AT:
-_________________________________
-_________________________________
-_________________________________
-
-Marion County Probate Form 409.4. Attorney’s Undertaking in Guardianship
-
-STATE OF INDIANA              )       IN THE MARION SUPERIOR COURT
-                              ) SS:   PROBATE DIVISION
-COUNTY OF MARION              )       CAUSE NO. 49D08_____________________________
-
-IN THE MATTER OF:     )
-                      )
-THE GUARDIANSHIP OF )
-                      )
-_____________________ )
-
-DATE OF BIRTH_____________
-
-       ATTORNEY’S UNDERTAKING AND OBLIGATION IN GUARDIANSHIP
-
-         I, the undersigned guardian, having been appointed by the Probate Court of Marion
-County on this date, hereby authorize attorney, _______________________________, to deposit
-all of the next guardianship assets, in the amount of $ ______________________, in a bank
-account or brokerage account in my name as guardian with the restriction that withdrawal of
-principal or income may be made ONLY on written order of this Court.
-
-Date: ________________        _____________________________________
-                                     Guardian
-
-                                      _____________________________________
-                                      Co-Guardian
-
-       I, the undersigned, as an officer of this Court, hereby assume and undertake personal
-responsibility to the above-named incapacitated person and to the Court to make the restricted
-deposit designated above and to deliver a copy of the Depository Institution’s Acceptance Of
-Restrictions On Guardianship Account in accordance with Marion County Probate Form
-413.8 (A) evidencing such restricted deposit to the Court within thirty (30) days from date or to
-refund all of said funds to the Court forthwith upon demand.
-
-Date:_________________                ________________________________
-                                             Attorney
-
-Marion County Probate Form 409.5. Acceptance of Restrictions on Guardianship Account
-
-STATE OF INDIANA              )       IN THE MARION SUPERIOR COURT
-                              ) SS:   PROBATE DIVISION
-COUNTY OF MARION              )       CAUSE No. 49D08_____________________________
-
-IN THE MATTER OF:                             )
-THE ESTATE/GUARDIANSHIP OF                    )
-_____________________                         )
-
-         DEPOSITORY INSTITUTION’S ACCEPTANCE OF RESTRICTIONS
-                      ON GUARDIANSHIP ACCOUNT
-
-        The undersigned hereby certifies that he or she is an authorized officer or employee of a
-financial institution or brokerage firm (“Undersigned Institution”) whose name appears below
-and further certifies that the following account has been opened:
-Type of account: _______________________________________________________________
-Account number: ______________________________________________________________
-Amount deposited: ____________________________________________________________
-Account opened in name of: ______________________________________________________
-Authorized signer on account: ____________________________________________________
-       The Undersigned Institution further certifies and agrees that:
-       1.      The terms of such account include a restriction that withdrawal of principal or
-interest may be made only on written order of the Marion Superior Court, Probate
-Division and that the Undersigned Institution agrees to comply with said restriction and to retain
-a copy of the court’s order restricting the account.
-        2.      No funds shall be released by the Undersigned Institution unless a certified order
-is tendered to the Undersigned Institution, bearing the signature of the Judge of the Court and the
-seal of the Marion Superior Court 8, Probate Division.
-         3.     If the Undersigned Institution is uncertain as to whether funds should be released,
-it shall telephone the Probate Court at (317) 327-5063 with its request for instructions.
-       4.     If a fiduciary attempts to withdraw funds without a certified court order, the
-Undersigned Institution shall promptly notify the Court in writing as to the fiduciary’s attempt to
-withdraw funds without a certified court order.
-Date:__________________                       ____________________________________
-                                              (Name of Financial Institution)
-                                              _______________________________
-                                              (Signature)
-                                              _______________________________
-                                              (Printed)
-
-Marion County Probate Form 412.0.             Instructions to Guardian of the Person with
-Sample Annual Report
-                  MARION SUPERIOR COURT – PROBATE DIVISION
-
-GUARDIANSHIP OF _____________________________________________________
-
-CAUSE NUMBER_____________________________
-
-              COURT’S INSTRUCTIONS TO GUARDIAN OF THE PERSON
-
-       Please read carefully before you date and sign. One copy of this form must be filed
-with the Court before your appointment as guardian is confirmed by the Court. Keep a
-copy for your records.
-        You have been appointed as the guardian of an individual who is unable to care for his or
-her own personal affairs. It is important that you fully realize your duties and responsibilities.
-Listed below are some of your duties.
-        You should be represented at all times by an attorney of record. Your attorney is
-required to notify the Court if you are not properly performing your duties to the protected
-person. By signing these Instructions you agree that the filing of that notice does not violate the
-attorney-client privilege. If the Court receives such notice it will set the matter for hearing and
-require you to personally appear and account to the Court for all actions taken or not taken by
-you as guardian.
-        The Instructions which follow are to be considered by you as Orders of the Court which
-require you to perform as directed. The Court appreciates your efforts on behalf of the protected
-person.
-David Certo,
-Judge, Marion Superior Court
-Probate Division
-
-       As Guardian of the person, you have the following duties and authority:
-1.     You must be or become sufficiently acquainted with the protected person and maintain
-       sufficient contact with the protected person to know his or her capabilities, disabilities,
-       limitations, needs, opportunities, and physical and mental health.
-2.     You are responsible to make sure the protected person has an adequate place to live that
-       is appropriate for the protected person’s needs. You can decide where the protected
-       person will live. You must obtain approval of the Court before you move the protected
-       person to another residence or health facility that is more than fifty miles away.
-3.     You are responsible to make sure that the protected person receives needed and
-       appropriate medical care. You can consent to medical or other professional care and
-       treatment for the protected person’s health and welfare. You can consent to the protected
-       person’s admission to a health care facility.
-4.     You shall, to the extent possible, encourage and promote the self-reliance and
-       independence of the protected person.
-
-5.     You can, to the extent that the protected person is able, delegate to the protected person
-       certain responsibilities for decisions affecting the protected person’s well-being.
-6.     You or your attorney must notify the Court if your address changes.
-7.     You must file a report with the Court at least every two years. The report must state the
-       present residence of the protected person and a statement of the protected person’s
-       current condition and general welfare. A sample report form is attached. Failure to file
-       the report may result in your removal as guardian.
-
-       I authorize my attorney to notify the Court in the event that he or she has reason to
-believe that I am not timely performing or am improperly performing my duties to the
-protected person even if such information would be otherwise confidential.
-       I acknowledge that I have carefully and completely read the above instructions and
-received a copy for my records. I agree to properly carry out my duties.
-
-       Dated this _________day of _________________________________, 20 _____.
-
-_______________________________              ___________________________________
-Signature, Guardian                          Signature, Guardian
-
-_______________________________              ___________________________________
-Print, Guardian                              Print, Guardian
-
-      I acknowledge that I have carefully and completely discussed the above instructions
-with my client before this form was signed and believe that he or she is fully aware of and
-capable of performing the duties required of a guardian of the estate.
-
-_______________________________              ___________________________________
-Signature, Attorney                          Signature, Attorney
-
-_______________________________              ___________________________________
-Print, Attorney                              Print, Attorney
-
-                 MARION SUPERIOR COURT – PROBATE DIVISION
-
-GUARDIANSHIP OF _____________________________________________________
-
-CAUSE NUMBER_____________________________
-
-                          REPORT OF GUARDIAN OF PERSON
-
-      The undersigned, _____________________________, as guardian of the person of
-
-______________________________ [name of protected person], respectfully reports:
-
-1.    List the protected person’s current address: _______________________________
-
-2.    What type of residence is this? [House, apartment, nursing home, etc.] ___________
-
-3.    What is the protected person’s current condition and health? ___________________
-
-      _________________________________________________________________
-
-4.    When did you, the Guardian, last personally see the protected person? ____________
-
-      ____________________________________________________
-
-5.    Does the guardianship of the person of the protected person need to remain in effect?
-
-      ____________ If not, why not? ___________________________________________
-
-      I affirm, under the penalties of perjury, that the above statements are true.
-
-Dated: _________________________                 ___________________________________
-                                                 Signature of Guardian
-
-                                                 ___________________________________
-                                                 Printed Name of Guardian
-
-                                                 ___________________________________
-                                                 Guardian’s Address
-                                                 ___________________________________
-                                                 ___________________________________
-                                                 Guardian’s Telephone Number
-
-Marion County Probate Form 412.1.            Instructions to Guardian of Estate
-                  MARION SUPERIOR COURT – PROBATE DIVISION
-
-GUARDIANSHIP OF _____________________________________________________
-
-CAUSE NUMBER_____________________________
-
-                COURT’S INSTRUCTIONS TO GUARDIAN OF ESTATE
-
-       Please read carefully before you date and sign. One copy of this form must be filed
-with the Court before your appointment as guardian is confirmed by the Court. Keep one
-copy for your records.
-
-                                          Introduction:
-        You have been appointed as the guardian of an individual who is unable to care for his or
-her own financial affairs. It is important that you fully realize your duties and responsibilities.
-Listed below are some of your duties, but not all of them.
-       You must be represented at all times by an attorney of record. Your attorney is required to
-reasonably supervise and guide your actions as guardian unless and until that attorney is permitted
-by order of the Court to withdraw from representing you.
-        Your attorney is required to notify the Court in the event that you are not timely
-performing or improperly performing your fiduciary duties to the protected person, and by
-signing these Instructions you agree that the filing of that notice does not violate the attorney-
-client privilege. If the Court receives such notice, it will set the matter for hearing and will
-require you to personally appear and account to the Court for all actions taken or not taken by
-you as guardian. You are required to notify the Court in writing in the event that your attorney is
-not timely performing or improperly performing his or her duties to reasonably supervise and
-guide your actions as guardian. Upon receipt of the notice, the Court will set the matter for
-hearing and require you and your attorney to personally appear and account to the Court for all
-actions taken or not taken by the attorney.
-         The Instructions which follow are to be considered by you as Orders of the Court which
-require you to perform as directed. Although your attorney will file all papers with the Court, the
-ultimate responsibility to see that all accounts and other documents are accurately prepared and
-filed, rests with you and you can be found personally liable should you not properly perform.
-The Court appreciates your efforts on behalf of the protected person.
-
-David Certo,
-Judge, Marion Superior Court
-Probate Division
-
-        As Guardian you are required to:
-   1.      Locate, collect and maintain all property owned by the protected person. Keep motor
-           vehicles and real estate insured and protected.
-
-2.    Have your attorney file with the Court, within ninety (90) days after your appointment,
-      a verified inventory and appraisal of all the property belonging to the protected person,
-      with values as of the date you were appointed. You must provide a copy of the
-      inventory to the protected person (if over fourteen (14) years of age) and to certain
-      other persons as set out in Indiana Code §29-3-9-5.
-3.    Have your attorney file with the Court a verified current account of all the income and
-      expenditures of the guardianship every two (2) years after your appointment, consisting
-      of three schedules. The first schedule must include all assets listed on the inventory or
-      on the last current account along with any additions or adjustments to the inventory.
-      The second schedule must be an itemized list of expenditures, supported by attached
-      cancelled checks or facsimiles of paid checks as evidence of payment. The third
-      schedule must be a recapitulation indicating the remaining property after subtracting
-      expenditures.
-4.    Pay bond premiums as they become due.
-5.    File and pay taxes on the protected person’s income and assets.
-6.    Have your attorney file a final accounting with the Court upon the termination of the
-      guardianship, whether due to the death of the protected person, or for any other reason.
-7.    Keep all of the assets of the protected person separate from your own. Guardianship
-      funds should never be co-mingled with personal funds. Unauthorized use of the
-      guardianship funds will result in personal liability.
-8.    Open a guardianship checking account in your name “as guardian of (the protected
-      person)” This account shall be used for all payments or disbursements on behalf of the
-      protected person. The account should be in the protected person’s Social Security
-      number, not yours. It cannot be a joint account. Make sure that the financial institution
-      you are utilizing will provide you with cancelled checks or images of paid checks and
-      evidence of payments made from the account..
-9.    Real estate, automobiles and other accounts and investments should be held in the name
-      of the protected person.
-10.   All investment accounts and other bank account holdings should be retitled as follows:
-      “John Smith Guardianship, Mary Jones Guardian.”
-11.   Obtain approval from the Court to use guardianship assets, other than for normal bills.
-12.   Do not self-deal. Do not buy anything from or sell anything to the protected person. Do
-      not borrow anything from the protected person.
-13.   If applicable, timely qualify the protected person for Medicaid or other public
-      assistance.
-14.   It is the duty of the guardian to protect and preserve the protected person’s property, to
-      account for the use of the property faithfully, and to perform all the duties required by
-      law of a guardian.
-15.   The guardian has the same duties and responsibilities concerning the protected person
-      whether or not the protected person is a relative of the guardian.
-
-   16.      NEVER pay attorney fees or compensation to yourself from assets of the guardianship
-            without first obtaining the advance written approval of the Court.
-   17.      If any questions arise during the guardianship, immediately consult with your attorney.
-       I authorize my attorney to notify the Court in the event that he or she has reason to
-believe that I am not timely performing or improperly performing my fiduciary duties to the
-protected person even if such information would be otherwise confidential.
-
-       I acknowledge that I have carefully and completely read the above instructions and
-received a copy for my records. I agree to properly carry out my duties.
-
-         Dated this _________day of _________________________________, 20 _____.
-
-   _______________________________            ___________________________________
-   Signature, Guardian                        Signature, Guardian
-
-   _______________________________            ___________________________________
-   Print, Guardian                            Print, Guardian
-
-      I acknowledge that I have carefully and completely discussed the above instructions
-with my client before this form was signed and believe that he or she is fully aware of and
-capable of performing the duties required of a guardian of the estate.
-
-   _______________________________            ___________________________________
-   Signature, Attorney                        Signature, Attorney
-
-   _______________________________            ___________________________________
-   Print, Attorney                            Print, Attorney
-
-Marion County Probate Form 412.2. Instructions to Personal Representative of Supervised Estate
-                        MARION SUPERIOR COURT – PROBATE DIVISION
-
-SUPERVISED ESTATE OF _____________________________________________________
-
-CAUSE NUMBER_____________________________
-
-                 COURT’S INSTRUCTIONS TO PERSONAL REPRESENTATIVE
-                               OF SUPERVISED ESTATE
-
-       Please read carefully before you date and sign. One copy of this form must be filed with the
-Court before your appointment as personal representative is confirmed by the Court. Keep one copy
-for your records.
-                                                 Introduction:
-        You have been appointed as the personal representative of the estate of a deceased person. By your
-appointment, the Court has placed in you the highest trust that you will perform your duties in the best
-interests of all beneficiaries and creditors of the estate. It is important that you fully realize your duties and
-responsibilities. Listed below are some, but not all of them.
-       You must be represented at all times by an attorney of record. Your attorney is required to
-reasonably supervise and guide your actions as personal representative unless and until that attorney is
-permitted by order of the Court to withdraw from representing you.
-        Your attorney is required to notify the Court in the event that you are not timely performing or
-improperly performing your fiduciary duties to the beneficiaries and creditors of the estate and by signing
-these Instructions, you agree that the filing of that notice does not violate the attorney-client privilege. If
-the Court receives such notice, it will set the matter for hearing and require you to personally appear and
-account to the Court for all actions taken or not taken by you as personal representative. You are required
-to notify the Court in writing in the event that your attorney is not timely performing or improperly
-performing his or her duties to reasonably supervise and guide your actions as personal representative.
-Upon receipt of the notice, the Court will set the matter for hearing and require you and your attorney to
-personally appear and account to the Court for all actions taken or not taken by the attorney.
-       The Instructions which follow are to be considered by you as Orders of the Court which require you
-to perform as directed. Although your attorney will file all papers with the Court, you, as personal
-representative, are ultimately responsible to see that the estate is properly and promptly administered, and
-you are personally liable for incorrect distributions, payments, or acts, as well as any unpaid taxes or costs
-of administration. The Court appreciates your efforts on behalf of the estate.
-David Certo
-Judge, Marion Superior Court
-Probate Division
-        As Personal Representative, you are required to:
-       1.     Locate, collect and maintain all property owned by the decedent.
-       2.     Keep motor vehicles and real estate insured and protected.
-       3.     Immediately fill out a change of address at the post office to have the decedent’s mail
-forwarded to you.
-
-       4.       No later than two (2) months after your appointment, have your attorney file in this Court
-an inventory describing all property belonging to the estate, with date of death values, and forthwith serve
-a copy of the inventory on all known heirs, beneficiaries or distributees of the estate.
-       5.       Estate Checking Account.
-             A. Open a separate checking account in your name “as personal representative for the estate of
-    (the decedent).” Obtain a federal tax I.D. number for the checking account. Do not use your Social
-    Security number or decedent’s Social Security number.
-             B. DO NOT put any of your funds or anyone else’s funds in this account.
-             C. Always pay for estate expenses by checks from this account. Do not pay any expenses with
-    cash.
-             D. Make sure that the bank is willing to return cancelled checks or electronic versions of the
-    checks to you.
-             E. Keep records of all deposits including the identity of the person or entity paying the money
-    into the estate.
-         6.     Determine all debts that the decedent owed. Look through decedent’s tax returns and other
-papers. Talk to anyone who knew decedent’s business. Consult your attorney as to payment of debts, costs
-of administration, bond premiums, and funeral bills. Some debts may be unenforceable. Some may have
-priority over others.
-         7.     Have your attorney provide written notice of the administration of the estate to all known
-creditors of the estate.
-         8.     If the decedent owned a business or was involved in contracts which were not yet fully
-performed, have your attorney obtain directions from the Court as to those matters.
-         9.     DO NOT MAKE any distribution of personal property or real estate to an heir or devisee
-without prior Court order.
-         10.    NEVER borrow estate property or put it to your own personal use.
-         11.    Prepare and file income tax returns for the tax year in which the decedent died and any
-returns for prior years if needed. Timely prepare and file any estate, inheritance or fiduciary tax returns and
-pay taxes as they come due.
-         12.    Accounting. Indiana law requires the estate to be closed within one (1) year of your
-appointment as personal representative. Before the estate can be closed, you must file with the Court a final
-accounting of your actions as personal representative.
-             A. Have your attorney file your final accounting, consisting of three (3) schedules, after the
-    administration of the estate has been completed.
-             B. The first schedule must include all assets listed on the inventory, any income and additional
-    assets obtained during administration, and any adjustments to the inventory.
-             C. The second schedule must be an itemized list of expenditures. Documentation for each
-    expense shall include: (a) the payee; (b) check number or other identifying number on the instrument;
-    (c) the amount disbursed; and, (d) if the reason for disbursement is not apparent from the description of
-    the payee, a description of the reason for the disbursement sufficient to substantiate the reason for the
-    disbursement as part of the administration of the estate. Cancelled checks or facsimile copies of paid
-    checks for each expenditure must be attached as evidence of payment.
-
-            D. The third schedule must be a recapitulation indicating the remaining estate property after
-    subtracting expenditures. A proposed distribution must be furnished to all interested parties, including
-    heirs.
-        13.    After the Court approves your final account, make distribution to the proper people and file
-a supplemental report with the Court, attaching receipts.
-        14.    Notify the Court and your attorney of any change in your address or telephone number.
-        15.    NEVER pay yourself or your attorney any fees from assets of the estate without a prior
-Court Order, unless your attorney confirms to you that the law or local court rules allow you to reimburse
-yourself from estate assets for necessary expenses that you previously paid with your personal funds.
-        16.    Keep a record of the time you spend working on the estate. You are entitled to a reasonable
-fee, unless you waive a fee. Time records will help the Court determine your fee.
-        17.    Always contact your attorney for advice if you are unsure as to any act as personal
-representative. Have your attorney counsel you in relation to the estate and explain anything that you do
-not fully understand.
-        18.    Do not sell an estate asset without prior Court Order unless the Will, in very specific terms,
-authorizes sale without court order. Consult your attorney about this.
-        I authorize my attorney to notify the Court in the event that he or she has reason to believe
-that I am not timely performing or improperly performing my fiduciary duties to the beneficiaries
-and creditors of the estate even if such information would be otherwise confidential.
-
-       I acknowledge that I have carefully and completely read the above instructions and received
-a copy for my records. I agree to properly carry out my duties.
-
-       Dated this _________day of _________________________________, 20 _____.
-
-   _______________________________            ___________________________________
-   Signature, Personal Representative         Signature, Personal Representative
-   _______________________________            ___________________________________
-   Print, Personal Representative             Print, Personal Representative
-
-        I acknowledge that I have carefully and completely discussed the above instructions with my
-client before this form was signed and believe that he or she is fully aware of and capable of
-performing the duties required of a personal representative of a supervised estate.
-    _______________________________ ___________________________________
-    Signature, Attorney                    Signature, Attorney
-    _______________________________ ___________________________________
-    Print, Attorney                        Print, Attorney
-
-Marion County Probate Form 412.3. Instructions to Personal Representative of
-Unsupervised Estate
-                   MARION SUPERIOR COURT – PROBATE DIVISION
-
-SUPERVISED ESTATE OF _____________________________________________________
-
-CAUSE NUMBER_____________________________
-
-            COURT’S INSTRUCTIONS TO PERSONAL REPRESENTATIVE
-                         OF UNSUPERVISED ESTATE
-
-       Please read carefully before you date and sign. One copy of this form must be filed
-with the Court before your appointment as personal representative is confirmed by the
-Court. Keep one copy for your records.
-
-                                           Introduction:
-        You have been appointed as the personal representative of the estate of a deceased person.
-By your appointment, the Court has placed in you the highest trust that you will perform your
-duties in the best interests of all beneficiaries and creditors of the estate. It is important that you
-fully realize your duties and responsibilities. Listed below are some, but not all of them.
-       You must be represented at all times by an attorney of record approved to so act by written
-order of the Court. Your attorney is required to reasonably supervise and guide your actions as
-personal representative unless and until that attorney is permitted by order of the Court to withdraw
-from representing you.
-        Your attorney is required to notify the Court in the event that you are not timely
-performing or improperly performing your fiduciary duties to the beneficiaries and creditors of
-the estate and by signing these Instructions you agree that the filing of that notice does not
-violate the attorney-client privilege. If the Court receives such notice it will set the matter for
-hearing and require you to personally appear and account to the Court for all actions taken or not
-taken by you as personal representative. You are required to notify the Court in writing in the
-event that your attorney is not timely performing or improperly performing their duties to
-reasonably supervise and guide your actions as personal representative. Upon receipt of the
-notice, the Court will set the matter for hearing and require you and your attorney to personally
-appear and account to the Court for all actions taken or not taken by the attorney.
-        The Instructions which follow are to be considered by you as Orders of the Court which
-require you to perform as directed. Although your attorney will file all papers with the Court, you,
-as personal representative, are ultimately responsible to see that the estate is properly and promptly
-administered, and you are personally liable for incorrect distributions, payments, or acts, as well
-as any unpaid taxes or costs of administration.
-The Court appreciates your efforts on behalf of the estate.
-David Certo
-Judge, Marion Superior Court
-Probate Division
-
-       As personal representative, you are required to:
-
-       1.      Locate, collect and maintain all property owned by the decedent.
-       2.      Keep motor vehicles and real estate insured and protected.
-       3.     Immediately fill out a change of address at the post office to have the decedent’s
-mail forwarded to you.
-       4.      Within two (2) months of your appointment you must either:
-           A. file with the Court an inventory conforming with the requirements of I.C. 29-1-7.5-
-   3.2 (b) and forthwith serve a copy of the inventory on all known heirs, beneficiaries or
-   distributees of the estate, or,
-           B. file with the Court a verified certification that an inventory conforming with the
-   requirements of I.C. 29-1-7.5-3.2 has been prepared, that it is available to be furnished to
-   distributees on request and that notice of preparation of the inventory and its availability has
-   been forthwith served on all known heirs, beneficiaries or distributees.
-       5.      Estate Checking Account.
-           A. Open a separate checking account in your name “as personal representative for the
-   estate of (the decedent).” Obtain a federal tax I.D. number for the checking account. Do not
-   use your Social Security number or decedent’s Social Security number.
-           B. DO NOT put any of your funds or anyone else’s funds in this account.
-           C. Always pay for estate expenses by checks from this account. DO NOT pay any
-   expenses with cash..
-           D. Make sure that the bank is willing to return cancelled checks or electronic copies
-   or digital images of the paid checks to you.
-           E. Keep records of all deposits, including the identity of each person or entity paying
-   the money into the estate.
-       6.      Determine all debts that the decedent owed. Look through decedent’s tax returns
-and other papers. Talk to anyone who knew decedent’s business. Consult your attorney as to
-payment of debts, costs of administration, bond premiums, and funeral bills. Some debts may be
-unenforceable. Some may have priority over others.
-      7.      Have your attorney provide written notice of the administration of the estate to all
-known creditors of the estate.
-       8.      NEVER borrow estate property or put it to your own personal use.
-       9.      DO NOT distribute any estate assets until assets (including personal property) are
-appraised, and consult with your attorney prior to making any distribution.
-        10.    Prepare and file income tax returns for the tax year in which the decedent died and
-any returns for prior years if needed. Timely prepare and file any estate, inheritance or fiduciary
-tax returns and pay taxes as they come due.
-
-         11.     After you fully complete the estate administration, you must file a closing
-statement with the Court verifying that all proper claims, expenses and taxes have been paid, that
-all assets have been properly distributed, and that a copy of the closing statement has been sent to
-all distributes, fully accounting for all assets, expenses and distributions made to the heirs.
-      12.      Notify the Court and your attorney of any change in your address or telephone
-number.
-       13.     Keep a record of the time you spend working on the estate. You are entitled to a
-reasonable fee, unless you waive a fee. Time records will help the Court determine your fee.
-       14.     Always contact your attorney for advice if you are unsure as to any act as personal
-representative. Have your attorney counsel you in relation to the estate and explain anything that
-you do not fully understand.
-
-       I authorize my attorney to notify the Court in the event that he or she has reason to
-believe that I am not timely performing or improperly performing my fiduciary duties to the
-beneficiaries and creditors of the estate even if such information would be otherwise
-confidential.
-
-       I acknowledge that I have carefully and completely read the above instructions and
-received a copy for my records. I agree to properly carry out my duties.
-
-       Dated this _________day of _________________________________, 20 _____.
-
-   _______________________________            ___________________________________
-   Signature, Personal Representative         Signature, Personal Representative
-
-   _______________________________            ___________________________________
-   Print, Personal Representative             Print, Personal Representative
-
-        I acknowledge that I have carefully and completely discussed the above instructions
-with my client before this form was signed and believe that he or she is fully aware of and
-capable of performing the duties required of a personal representative of a supervised
-estate.
-
-   _______________________________            ___________________________________
-   Signature, Attorney                        Signature, Attorney
-
-   _______________________________            ___________________________________
-   Print, Attorney                            Print, Attorney
-
-Marion County Probate Form 413.3. Physician’s Report
-
-STATE OF INDIANA              )         IN THE MARION SUPERIOR COURT
-                              ) SS:     PROBATE DIVISION
-COUNTY OF MARION              )         CAUSE NO. 49D08___________________________
-
-IN THE MATTER OF:                       )
-                                        )
-THE GUARDIANSHIP OF                     )
-                                        )
-__________________________              )
-
-                                      PHYSICIAN’S REPORT
-
-Dr. ____________________________________, a physician licensed to practice medicine in all
-its branches in the State of Indiana, submits the following Report on __________, the alleged
-incapacitated person (“Person”) named above, based on an examination of said person conducted
-within the last three (3) months, on the ___ day of __________, 20___.
-
-1. The nature and type of the Person’s disability or other incapacity is:
-______________________________________________________________________________
-______________________________________________________________________________
-____________________________________________________________________________
-
-2. The Person’s mental and physical condition, and, when appropriate, their educational
-condition, adaptive behavior and social skills are:
-______________________________________________________________________________
-______________________________________________________________________________
-
-3. In my opinion, the Person is [     ] totally or [   ] only partially incapable of making personal
-and financial decisions.
-
-A. The kinds of decisions which the Person can and cannot make are:
-______________________________________________________________________________
-______________________________________________________________________________
-______________________________________________________________________________
-
-B. The facts and/or reasons supporting this opinion are: _________________________________
-______________________________________________________________________________
-______________________________________________________________________________
-______________________________________________________________________________
-______________________________________________________________________________
-
-4. In my opinion, the most appropriate living arrangement for the Person is:
-______________________________________________________________________________
-______________________________________________________________________________
-______________________________________________________________________________
-
-A. The most appropriate treatment or rehabilitation plan for the Person is:
-______________________________________________________________________________
-______________________________________________________________________________
-______________________________________________________________________________
-
-B. The facts and / or reasons supporting this opinion are: ________________________________
-______________________________________________________________________________
-______________________________________________________________________________
-______________________________________________________________________________
-
-5. The Person [ ] can [ ] cannot appear in Court without creating a threat to his or her health or
-safety.
-Explain the specific risk to the Person’s health or safety if he or she appears in Court.
-______________________________________________________________________________
-______________________________________________________________________________
-______________________________________________________________________________
-______________________________________________________________________________
-
-The report must be signed by a physician. If the description of the Person’s mental, physical and
-educational condition, adaptive behavior or social skills is based on evaluations by other
-professionals, all professionals preparing or contributing evaluations must sign the report.
-Evaluations on which the report is based must been performed within three (3) months of the
-date of the filing of the petition.
-        I/We affirm under the penalties of perjury that the foregoing representations are true.
-Physician:
-Name:                                                 Signature:
-_________________________________                     ____________________________________
-Street Address:_________________________________________________________________
-City: ______________________ State: _______ Zip: _________ Phone: __________________
-Other professionals who performed evaluations upon which this report is based:
-Name:                                                 Signature:
-_________________________________                     ____________________________________
-Profession: _______________________________________________
-Street Address:_________________________________________________________________
-City: ______________________ State: _______ Zip: _________ Phone: __________________
-Other professionals who performed evaluations upon which this report is based (continued)
-Name:                                                 Signature:
-_________________________________                     ____________________________________
-Profession: _______________________________________________
-
-Street Address:_________________________________________________________________
-City: ______________________ State: _______ Zip: _________ Phone: __________________
-
-Name:                                        Signature:
-_________________________________            ____________________________________
-Profession: _______________________________________________
-Street Address:_________________________________________________________________
-City: ______________________ State: _______ Zip: _________ Phone: __________________
-
-Marion County Probate Form 413.4.          Attorney’s Affidavit Regarding Notice
-
-STATE OF INDIANA               )       IN THE MARION SUPERIOR COURT
-                               ) SS:   PROBATE DIVISION
-COUNTY OF MARION               )       CAUSE NO. 49D08___________________________
-
-IN THE MATTER OF:                      )
-                                       )
-THE GUARDIANSHIP OF                    )
-                                       )
-__________________________             )
-
-                ATTORNEY’S AFFIDAVIT CERTIFYING COMPLIANCE
-                 WITH REQUIREMENTS FOR NOTICE REGARDING
-                     TEMPORARY GUARDIANSHIP PETITION
-
-        Comes now _________________________________, as attorney for the petitioner in
-this proceeding, and being first duly sworn, certifies the following facts under I.C. §29-3-3-4(b):
-1.     Before the filing of the petition for appointment of a temporary guardian in this proceeding,
-       the undersigned attorney has made the following efforts to give notice to the alleged
-       incapacitated person or minor named above or to his or her attorney, and to all other
-       interested persons described in I.C. §29-3-6-1(a)(3) or (a)(4), as applicable:
-       _______________________________________________________________________
-
-       _______________________________________________________________________
-
-       _______________________________________________________________________
-
-       _______________________________________________________________________
-
-       _______________________________________________________________________
-
-2.     The reasons why advance notice cannot or should not be given to one or more interested
-       persons are as follows:
-       _______________________________________________________________________
-
-       _______________________________________________________________________
-
-       _______________________________________________________________________
-
-       _______________________________________________________________________
-
-       I certify, under the penalties for perjury, that the foregoing statements are true and
-accurate to the best of my knowledge.
-
-                                        __________________________________
-                                        Signature of Attorney for Petitioner
-
-                                        __________________________________
-                                        Printed Name of Attorney for Petitioner
-
-NOTE: The purpose of this form is to comply with requirements stated in In Re
-Anonymous, 729 N.E.2d 566 (Ind. 2000) and In the Matter of Anonymous, 786
-N.E.2d 1185 (Ind. 2003), as well as Trial Rule 65(B) and the Rules and Canons
-prohibiting improper ex parte contacts with the Court. See also subsection (b) of
-I.C. §29-3-3-4 as added by P.L. 178-2011, section 3.
-
-       Marion County Probate Form 418.6 (A). Attorney’s Undertaking in Minor’s Settlement
-
-STATE OF INDIANA                 )            IN THE MARION SUPERIOR COURT
-                                 ) SS:        PROBATE DIVISION
-COUNTY OF MARION                 )            CAUSE NO. 49D08___________________________
-
-IN THE MATTER OF:          )
-                           )
-THE MINOR’S SETTLEMENT OF )
-                           )
-__________________________ )
-
-                   ATTORNEY’S UNDERTAKING AND OBLIGATION
-                     REGARDING MINOR’S SETTLEMENT AND
-                        BANK OR BROKERAGE ACCOUNT
-
-        I, the undersigned parent of the above-named minor, hereby authorize attorney
-______________________________________, to deposit all of the net settlement funds, in the
-amount of $_______________, in a bank account or brokerage account in the minor’s sole name
-with the restriction that withdrawal of principal or interest may be made ONLY on written order
-of this Court.
-
-Date:____________________            __________________________________________
-                                     Parent
-
-        I, the undersigned, as an officer of this Court, hereby assume and undertake personal
-responsibility to the above-named minor and to the Court to make the restricted deposit
-designated above and to deliver a copy of the Depository Institution’s Acceptance Of
-Restrictions On Minor’s Settlement Account in accordance with Marion County Probate
-Form 418.6 (B) evidencing such restricted deposit to the Court within thirty (30) days from date
-or to refund all of said funds to the Court forthwith upon demand.
-
-Date:_________________               ________________________________
-                                            Attorney
-
-Marion County Probate Form 418.6 (B). Acceptance of Restrictions on Minor’s Settlement
-Account
-
-STATE OF INDIANA                         )             IN THE MARION SUPERIOR COURT
-                                         ) SS:         PROBATE DIVISION
-COUNTY OF MARION                         )             CAUSE NO. 49D08___________________________
-
-IN THE MATTER OF:          )
-THE MINOR’S SETTLEMENT OF )
-__________________________ )
-
-              DEPOSITORY INSTITUTION’S ACCEPTANCE OF RESTRICTIONS
-                        ON MINOR’S SETTLEMENT ACCOUNT
-
-        The undersigned hereby certifies that he or she is an authorized officer or employee of the
-financial institution or brokerage firm (“Undersigned Institution”) whose name appears below and
-further certifies that the following account has been opened:
-Type of account: _______________________________________________________________
-Account number: ______________________________________________________________
-Amount deposited: ____________________________________________________________
-Account opened in name of: ______________________________________________________
-Name of Account Beneficiary: ____________________________________________________
-         The Undersigned Institution further certifies and agrees that:
-        1.      The terms of such account include a restriction that withdrawal of principal or
-interest may be made only on written order of the Marion Superior Court, Probate Division;
-that the Undersigned Institution retain a copy of the Court’s Order restricting account; and
-that the financial institution or brokerage firm agrees to comply with said restriction.
-         2.         Funds shall not be released by the Undersigned Institution unless a certified order is tendered to the
-financial institution or brokerage firm bearing the signature of the Judge of the Court and the seal of the Marion Superior
-Court 8, Probate Division.
-        3.        If the Undersigned Institution is uncertain as to whether funds should be released, it shall telephone the
-Probate Court at (317) 327-5063 with its request for instructions.
-         4.       If a fiduciary attempts to withdraw funds without a certified court order, the Undersigned Institution
-shall promptly notify the Court in writing as to the fiduciary’s attempt to withdraw funds without a certified court order.
-Date:__________________                                _____________________________________
-                                                       (Name of Financial Institution)
-                                                       ________________________________
-                                                       (Signature)
-                                                       ________________________________
-                                                       (Printed Name and Title of Authorized Signer)
-
-Marion County Probate Form 421.1 Affidavit for Transfer of Assets Without Administration
-
-NOTE: This affidavit need not be filed with the Court unless the person signing the affidavit
-wants to request a Court order under I.C. 29-1-8-4.5. If this affidavit is not filed with the Court,
-omit the text “In the Marion Superior Court, Probate Division” and the Cause number from the
-caption below.
-
-STATE OF INDIANA                 )           IN THE MARION SUPERIOR COURT
-                                 ) SS:       PROBATE DIVISION
-COUNTY OF MARION                 )           CAUSE NO: 49D08 ______________________
-
-IN THE MATTER OF:           )
-                            )
-THE ESTATE OF _____________ )
-
-        AFFIDAVIT FOR TRANSFER OF ASSETS WITHOUT ADMINISTRATION
-
-The undersigned, being duly sworn, states that:
-       1.      The above decedent died on the ____ of _________________, 20__, (testate)
-(intestate) while domiciled in Marion County, Indiana.
-       2.      No petition for the appointment of a personal representative of the decedent’s estate is
-pending or has been granted in any jurisdiction.
-       3.      At least forty-five (45) days have elapsed since the death of said decedent.
-       4.      The value of the gross probate estate of the decedent, wherever located, less
-       liens and encumbrances, does not exceed $50,000.00.
-       5.      The person or persons set forth in paragraph 6 below are entitled to the property as set
-forth after their names, by reason of:
-       A.      Being a beneficiary under the Will of the decedent, which was admitted to probate
-               without administration in the Marion Superior Court 8, Probate Division, under Cause
-               No. __________ in Marion County, Indiana, as recorded in the office of the Clerk of
-               the Court on the ___day of _________________, 20___, a copy of which probated
-               Will is attached as Exhibit “A”.
-       B.      Being the surviving spouse, dependent child or children of the decedent.
-       C.      Other reasons:
-               _________________________________________________________
-               _________________________________________________________.
-
-       6.       The following person or persons are entitled to receive, without Administration, the
-following listed property from the person, firm or Corporation shown after the property, subject to
-liens and encumbrances:
-
-      7.        The undersigned affiant, as claimant, has notified each person identified in the
-previous Paragraph of the claimant’s intention to present an affidavit pursuant to IC 29-1-8-1.
-       8.       The undersigned affiant, as claimant, is entitled to payment or delivery of the
-property on behalf of each person identified in this affidavit.
-       9.       This affidavit is made for the purpose of inducing the above-named holder(s) of the
-decedent’s above-described property to turn the property over to the persons indicated in Paragraph
-7 or to the undersigned affiant on behalf of such persons, as provided by law. (See I.C. §§ 29-1-8-1
-and 29-1-8-2)
-       I affirm under the penalties for perjury that the foregoing representations are true.
-Date: __________________                          _____________________________________
-                                                  Signature of Affiant
-
-                                                  _____________________________________
-                                                  Printed Name of Affiant
-
-                                                  _____________________________________
-                                                  Affiant’s Address
-                                                  _____________________________________
-
-                                                  _____________________________________
-                                                  Affiant’s Telephone Number
-
-                 MARION CIRCUIT AND SUPERIOR COURT
-
-                          FAMILY LAW RULES
-
-LR49-FR00-500.    FAMILY LAW COMMITMENT TO RESPECT AND CIVILITY
-
-LR49-FR00-501.    TITLE AND SCOPE
-
-LR49-FR00-502.    ADMINISTRATIVE PROCEDURES
-
-LR49-FR00-503.    NOTICE AND SPECIAL DISCLOSURE REQUIREMENTS
-
-LR49-FR00-504.    FINANCIAL DECLARATION FORM
-
-LR49-FR00-505.    CHILD SUPPORT GUIDELINES
-
-LR49-FR00-506.    SUBMISSION OF AGREED MATTERS
-
-LR49-FR00-507.    TEMPORARY RESTRAINING ORDERS
-
-LR49-FR00-508.    CHILD CUSTODY AND VISITATION: REFERRALS FOR
-                  INVESTIGATION AND REPORT
-
-LR49-FR00-509.    ATTORNEY FEES
-
-LR49-FR00-510.    PARENTING TIME ORDERS
-
-LR49-FR00-511.    CASE MANAGEMENT CONFERENCES
-
-LR49-FR00-512.    TERMINATION OF REPRESENTATIVE CAPACITY
-
-APPENDIX A        SUMMONS AND APPEARANCE FORM
-
-APPENDIX B        CHILD SUPPORT INFORMATION FORM
+   APPENDIX B       CHILD SUPPORT INFORMATION FORM
 
 LR49-FR00-500. FAMILY LAW COMMITMENT TO RESPECT AND CIVILITY
 
@@ -5003,22 +3050,22 @@ scheduled hearing time and report to the Court.
 (Amended effective August 17, 2017)
 
 LR49-FR00-503. NOTICE AND SPECIAL DISCLOSURE REQUIREMENTS
-         A.       Notice. In all relevant family law matters, the moving party shall give notice of the time,
+         A.      Notice. In all relevant family law matters, the moving party shall give notice of the time,
 place of the hearing or trial and that matters may be heard and determined in a party’s absence, by
 summons, subpoena, order to appear, notice of hearing, served upon the adverse party at least seven days
 prior to the hearing or trial and file a copy of the notice with the Court. Proof of service by certified mail
 or sheriff is generally required.
 
-        B.       Other Pending Legal Proceedings. In all family matters, the moving party shall provide
+        B.      Other Pending Legal Proceedings. In all family matters, the moving party shall provide
 the court with written notice of all other pending legal proceedings in which either party is involved. The
 written notice shall include the cause number, name and location of the court, names of parties involved
 and nature of the legal proceeding, per the appearance form in Appendix A.
 
-        C.       Ex Parte Proceedings. The Court in its discretion shall decline to issue an order on any ex
+        C.      Ex Parte Proceedings. The Court in its discretion shall decline to issue an order on any ex
 parte petition for emergency relief absent a showing the moving party has complied with Trial Rule 65
 and Indiana case law.
 
-         D.       Parent Education Class. Within thirty (30) days of filing a dissolution involving minor
+         D.      Parent Education Class. Within thirty (30) days of filing a dissolution involving minor
 children or paternity proceeding, the parties shall attend and ensure that the court is provided with written
 certification that the parties have completed a Court-approved parent education class, unless waived by
 the Court. A list of Court-approved providers is on the Court’s website.
@@ -5073,7 +3120,6 @@ Forms constitutes mandatory discovery and Indiana Trial Rule 37 sanctions apply.
 supplemented if additional material becomes available pursuant to Indiana Trial Rule 26(E)(2).
 
 LR49-FR00-505. CHILD SUPPORT GUIDELINES
-
 A. Child Support Worksheet Required. In all proceedings involving child support or
 educational expenses, a Child Support Worksheet shall be provided with any settlement agreement,
 final decree, or at the time of any hearing or trial.
@@ -5106,11 +3152,11 @@ immediate order were issued, or as otherwise as delineated in this Rule.
 
 A. Joint Order. If the court finds that an order shall be entered, the court may enjoin both parties
 from:
-        1.       Transferring, encumbering, concealing, selling or otherwise disposing of any joint
+       1.        Transferring, encumbering, concealing, selling or otherwise disposing of any joint
 property of the parties or asset of the marriage without the written consent of parties or the permission of
 the court;
 
-         2.       Removing any child of the parties then residing in the State of Indiana from the State
+        2.       Removing any child of the parties then residing in the State of Indiana from the State
 with the intent to deprive the court of jurisdiction over such child without the prior written consent of all
 parties or the permission of the court.
 
@@ -5281,7 +3327,7 @@ post dissolution or paternity decree action.
                          MARION COUNTY, INDIANA
                          MASS TORT LOCAL RULES
 
-                             Amended effective December 9, 2019
+                              Amended effective December 9, 2019
 
                                            PREAMBLE
 The Indiana Supreme Court has recognized the advent of multiple claims by large numbers of
@@ -5303,9 +3349,9 @@ these Rules apply to a given situation, the more docket-specific or document-spe
 control.
 
         B. Filing. Documents filed prior to October 28, 2016, are stored within each case or the
-master docket on File & ServeXpress. Documents filed after October 28, 2016, must be filed using
-the Indiana E-Filing System (“IEFS”). Parties may use any E-Filing Service Provider (“EFSP”)
-certified to participate in IEFS.
+master docket on File & ServeXpress. Documents filed after October 28, 2016, must be filed using the
+Indiana E-Filing System (“IEFS”). Parties may use any E-Filing Service Provider (“EFSP”) certified
+to participate in IEFS.
 
         C. Service. The Indiana Supreme Court through its Office of Judicial Administration has
 authorized Parties to continue to use File & ServeXpress for electronic service and storage of
@@ -5494,11 +3540,11 @@ and whether opposing counsel objected to the motion.
         Such notices are not required for agreed extensions of deadlines related to master or case-
 specific discovery responses.
 
-        B. Time for Response to All Motions. Notwithstanding LR49-TR5-203, any party
-objecting to a motion shall have 10 days from the date of filing to file a response, except for motions
-filed pursuant to Indiana Trial Rule 41, or as otherwise provided by Mass Tort Local Rule or Court
-order. The party filing the motion or any other interested party in the case may file a reply thereto
-within seven days of the responsive filing.
+       B. Time for Response to All Motions. Notwithstanding LR49-TR5-203, any party objecting
+to a motion shall have 10 days from the date of filing to file a response, except for motions filed
+pursuant to Indiana Trial Rule 41, or as otherwise provided by Mass Tort Local Rule or Court order.
+The party filing the motion or any other interested party in the case may file a reply thereto within
+seven days of the responsive filing.
 
       The Court will not await a response before ruling on the following motions: defendants’
 motions to enlarge time, to file an oversize brief, or to withdraw an appearance.
@@ -5755,7 +3801,7 @@ Identifying Mass Tort Docket Case, as set forth below.
                                 ) SS:
 COUNTY OF MARION                )                      CAUSE NO. 49D13-
 
-          Plaintiff,                        )
+           Plaintiff,                       )
                                             )          IDENTIFYING NOTICE
                                             )
 vs.                                         )
@@ -5768,8 +3814,8 @@ vs.                                         )
        Pursuant to Marion County Mass Tort Litigation Rules, Local Rule LR49-TR3- Rule
 600 the undersigned requests the Clerk of Court assign this case to Civil 13, the Mass Tort
 Docket.
-                                                _____________________________________
-                                                Attorney for ___________________________
+
+                                                Attorney for
                                                 Attorney Block
 Amended effective January 1, 2021
 
@@ -5780,9 +3826,9 @@ defendant is served with summons in the case, whichever time is later. No T.R. 1
 responsive pleadings may be filed until the time for Plaintiff to file his Verified Initial Disclosure
 Statement (“VIDS”) has expired. LR49-TR5 Rule 203(D) shall not apply in Asbestos Section cases.
 
-       B. Master Answers. Defendants may file Master Answers in response to Master
-Complaints. Any Master Answers shall be identified as “Defendant [Party Name]’s Master Answer to
-[Firm Name]’s [Single/Married/Deceased] Plaintiff Master [A/B/C] Complaint.” If a defendant has
+      B. Master Answers. Defendants may file Master Answers in response to Master Complaints.
+Any Master Answers shall be identified as “Defendant [Party Name]’s Master Answer to [Firm
+Name]’s [Single/Married/Deceased] Plaintiff Master [A/B/C] Complaint.” If a defendant has
 
 filed a Master Answer, the defendant’s case-specific answer shall refer to the defendant’s applicable
 Master Answer by TID number, if any, and may add any additional responses or defenses.
@@ -5847,11 +3893,11 @@ exposure of April 14-18, 1956: ABC General Contractors, 1234 Main Street, Conner
 described in 2, below, at the time of each such alleged exposure. State the identity of these persons,
 their trade, and their employer(s) (e.g., “Joe Smith, insulator, employee of XYZ Corporation.”).
 
-        B. “What”: The name or type of the asbestos-containing product or item the
-Plaintiff/Worker used or to which he or she was allegedly exposed, stating the manufacturer’s
-company name (e.g., “Allbrand 85% magnesia pipe covering”), being as particular as possible. If
-Plaintiff cannot remember the name of the product he alleges he used or to which he alleges he was
-exposed, he shall provide a detailed description of the product.
+        B. “What”: The name or type of the asbestos-containing product or item the Plaintiff/Worker
+used or to which he or she was allegedly exposed, stating the manufacturer’s company name (e.g.,
+“Allbrand 85% magnesia pipe covering”), being as particular as possible. If Plaintiff cannot remember
+the name of the product he alleges he used or to which he alleges he was exposed, he shall provide a
+detailed description of the product.
 
         C. “When”: The dates during which the Plaintiff/Worker was allegedly exposed to asbestos
 at each jobsite, setting forth the beginning and ending dates for each exposure period, including date,
@@ -5913,13 +3959,13 @@ requests being served. A single service letter to all defendants may be served a
 defendants, regardless of time of filing their appearance. If plaintiff serves all defendants by letter
 prior to the appearance of a defendant, the discovery shall be deemed served on the defendant.
 
-        B. Time for responding. In a non-exigent case, defendants shall respond to Plaintiff’s
-Master Set of Interrogatories and Production Requests within 120 days after the date of service or the
-filing of an Answer, whichever is later. In an exigent case, defendants shall respond to Plaintiff’s
-Master Set of Interrogatories and Production Requests or any other discovery within 60 days after the
-date that the Motion for Expedited Trial Setting was filed, the date of service of the discovery, or the
-filing of its Answer, whichever is later. Responses to any other case-specific discovery shall be due
-60 days after the date of service of the discovery requests, including requests for admission. A
+        B. Time for responding. In a non-exigent case, defendants shall respond to Plaintiff’s Master
+Set of Interrogatories and Production Requests within 120 days after the date of service or the filing of
+an Answer, whichever is later. In an exigent case, defendants shall respond to Plaintiff’s Master Set of
+Interrogatories and Production Requests or any other discovery within 60 days after the date that the
+Motion for Expedited Trial Setting was filed, the date of service of the discovery, or the filing of its
+Answer, whichever is later. Responses to any other case-specific discovery shall be due 60 days after
+the date of service of the discovery requests, including requests for admission. A
 
 defendant will not be required to respond to any discovery until after the defendant has filed its
 Answer, except for good cause shown by plaintiff.
@@ -5938,9 +3984,9 @@ Master Set of Interrogatories and Requests for Production no later than 120 days
 filed or the service of the discovery, whichever is later. In an exigent case, a plaintiff shall respond to
 Defendants’ Master Set of Interrogatories and Requests for Production no later than 30 days after the
 date that the Motion for Expedited Trial Setting was filed, the filing of the VIDS, or service of the
-discovery, whichever is later. Responses to any other case-specific discovery shall be due 60 days
-after the date of service of the discovery requests, including requests for admission. Defendants may
-serve Master Discovery by letter, which must specifically reference the TID number assigned to the
+discovery, whichever is later. Responses to any other case-specific discovery shall be due 60 days after
+the date of service of the discovery requests, including requests for admission. Defendants may serve
+Master Discovery by letter, which must specifically reference the TID number assigned to the
 document containing the discovery requests being served.
 
         B. Case-specific discovery. Individual defendants may serve additional written discovery in
@@ -6490,7 +4536,7 @@ order as previously set, in accordance with the provisions of this Rule.
 Management Order deadlines for that case are vacated unless already expired before the motion to
 continue was filed.
 
-            MARION COUNTY LOCAL SMALL CLAIMS RULES
+             MARION COUNTY LOCAL SMALL CLAIMS RULES
 
                                    GENERAL COMMENTS TO THE RULE
 
@@ -6529,10 +4575,10 @@ RULE LR49-SC01-101. PURPOSE, SCOPE AND AUTHORITY
 Adopted Oct. 15, 2012 effective March 1, 2013.
 
 RULE LR49-SC01-102. CITATION
-These rules may be cited as LR49-SC____.
+These rules may be cited as LR49-SC                   .
 
 4
- Advisory Committee Members: Chair John Day, Indiana State Representative, Alison Becker, Northern Indiana Public Service
+  Advisory Committee Members: Chair John Day, Indiana State Representative, Alison Becker, Northern Indiana Public Service
 Company; David Gilman, Attorney at Law; Christine Hayes Hickey, Partner at Rubin & Levin, P.C.; John Keeler, Attorney at Law;
 Phillip LaMere, Attorney at Bowman, Heintz, Boscia & Vician, P.C.; Nathaniel Lee, Partner at Lee & Fairman, LLP; Aida J. Ramirez,
 Law Clerk for the Hon. Louis F. Rosenberg, Judge, Circuit Court. The Court acknowledges with thanks the public service performed
@@ -6566,7 +4612,7 @@ reasonably prompt manner in compliance with these Rules. The Court shall post th
 both in the Court and on the Court website.
 Adopted Oct. 15, 2012, effective July 1, 2013.
 
-LR49-AR15-SC-106             COURT REPORTER SERVICES
+LR49-AR15-SC-106              COURT REPORTER SERVICES
 Court reporters in all Marion County Small Claims Courts will follow Model One of LR49-AR15-
 307 in the Marion County Administrative Local Rules.
 
@@ -7061,14 +5107,14 @@ RULE LR49-SC00-703. WEDDING FEES
    Comment: Officiating at weddings is a minor activity in all of the Small Claims Courts, except in
    Center Township. Wedding fees have been a substantial source of personal income for Center
 
-   Township judges since the inception of the Small Claims system more than forty (40) years ago.
-   Moreover, Justices of the Peace performed weddings for a fee for many years before they were
-   replaced by the current system. Changing views on the propriety of public officials accepting
-   fees as compensation and increases in the revenue derived from wedding fees require a
-   reevaluation of this practice. For these reasons, the Rule follows the Task Force
-   recommendation and requires that wedding fees for weddings performed in the Court or on
-   Court time be deposited in the Township General Fund.
-   Adopted Oct. 15, 2012, effective March 1, 2013, amended effective October 5, 2015
+    Township judges since the inception of the Small Claims system more than forty (40) years ago.
+    Moreover, Justices of the Peace performed weddings for a fee for many years before they were
+    replaced by the current system. Changing views on the propriety of public officials accepting
+    fees as compensation and increases in the revenue derived from wedding fees require a
+    reevaluation of this practice. For these reasons, the Rule follows the Task Force
+    recommendation and requires that wedding fees for weddings performed in the Court or on
+    Court time be deposited in the Township General Fund.
+    Adopted Oct. 15, 2012, effective March 1, 2013, amended effective October 5, 2015
 
 RULE LR49-SC00-704. LAW PRACTICE OF JUDGES
 A Judge shall not practice law before another Small Claims Court Judge.
@@ -7090,14 +5136,14 @@ Adopted Oct. 15, 2012, effective March 1, 2013.
 
 RULE LR49-SC00-706. AVAILABILITY OF RULES AND OTHER LEGAL
 REFERENCE MATERIAL
-   1. Sufficient copies of these Rules, the Indiana Small Claims Rules, the Small Claims Litigant’s
-      Manual and the brochure entitled Rights and Responsibilities shall be available at the Court.
-      The above materials shall be in English and Spanish. The Court may supplement the above
-      materials as it sees fit.
+    1. Sufficient copies of these Rules, the Indiana Small Claims Rules, the Small Claims Litigant’s
+       Manual and the brochure entitled Rights and Responsibilities shall be available at the Court.
+       The above materials shall be in English and Spanish. The Court may supplement the above
+       materials as it sees fit.
 
-   2. The Circuit Court shall be responsible for making the above materials available to locations
-      other than the Small Claims Court. These locations include, but are not limited to, the
-      Court’s website and Indianapolis Marion County Public Library branches.
+    2. The Circuit Court shall be responsible for making the above materials available to locations
+       other than the Small Claims Court. These locations include, but are not limited to, the
+       Court’s website and Indianapolis Marion County Public Library branches.
 
 Citation(s):
 

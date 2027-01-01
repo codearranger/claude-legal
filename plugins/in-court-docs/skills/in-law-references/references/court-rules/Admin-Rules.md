@@ -1,7 +1,7 @@
 # Indiana Administrative Rules (Ind. Admin. R.)
 
 > **Source:** https://rules.incourts.gov/pdf/PDF - Admin/admin.pdf
-> **Fetched:** 2026-05-14
+> **Fetched:** 2027-01-01
 > **Format:** verbatim conversion of the official PDF source
 
 > **NOT LEGAL ADVICE.** Generated content is a drafting aid; verify
@@ -10,62 +10,39 @@
 ---
 
 Indiana Administrative Rules
-Updated, Effective November 14, 2025
+Updated, Effective January 1, 2027
 
 Table of Contents
 
-     Rule 1. Preparation and Filing of Statistical Reports                                 2
+        Rule 1. Preparation and Filing of Statistical Reports                                 2
+        Rule 2. Reporting Fiscal Matters                                                      8
+        Rule 3. Administrative Districts                                                      9
+        Rule 4. Committees and Commissions                                                   10
+        Rule 5. Payment and Administration of Special Judges and Senior Judges Program       16
+        Rule 5.1. Notice of Commencement or Termination of Term in Office and Employment.    20
+        Rule 6. Court Case Records Media Storage Standards                                   21
+        Rule 7. Judicial Retention Schedules                                                 31
+        Rule 8. Uniform Case Numbering System                                                95
+        Rule 8.1. Uniform Appellate Case Numbering System                                   128
+        Rule 9. Court Records and Fees                                                      129
+        Rule 10. Security of Court Records                                                  133
+        Rule 11. Paper Size                                                                 136
+        Rule 12. Facsimile Transmission                                                     136
+        Rule 13. [Vacated]                                                                  138
+        Interim Rule 14. Remote Proceedings                                                 138
+        Rule 15. Court Reporters                                                            140
+        Rule 16. [Reserved]                                                                 144
+        Rule 17. Emergency petition for Administrative orders                               144
+        Rule 18. County Probation Departments                                               145
+        Rule 19. Court Security Plans                                                       147
+        Rule 20. Office of Judicial Administration                                          148
+        Rule 21. Criminal Case Reassignment and Special Judges                              148
+        Rule 22. Transfer of Criminal Cases                                                 150
 
-     Rule 2. Reporting Fiscal Matters                                                      8
-
-     Rule 3. Administrative Districts                                                      9
-
-     Rule 4. Committees and Commissions                                                   10
-
-     Rule 5. Payment and Administration of Special Judges and Senior Judges Program       16
-
-     Rule 5.1. Notice of Commencement or Termination of Term in Office and Employment.    20
-
-     Rule 6. Court Case Records Media Storage Standards                                   21
-
-     Rule 7. Judicial Retention Schedules                                                 31
-
-     Rule 8. Uniform Case Numbering System                                                95
-
-     Rule 8.1. Uniform Appellate Case Numbering System                                   128
-
-     Rule 9. Court Records and Fees                                                      129
-
-     Rule 10. Security of Court Records                                                  133
-
-     Rule 11. Paper Size                                                                 136
-
-     Rule 12. Facsimile Transmission                                                     136
-
-     Rule 13. [Vacated]                                                                  138
-
-     Interim Rule 14. Remote Proceedings                                                 138
-
-     Rule 15. Court Reporters                                                            140
-
-     Rule 16. [Reserved]                                                                 144
-
-     Rule 17. Emergency petition for Administrative orders                               144
-
-     Rule 18. County Probation Departments                                               145
-
-     Rule 19. Court Security Plans                                                       147
-
-     Rule 20. Office of Judicial Administration                                          148
-
-                                                  1
-
-      Rule 21. Criminal Case Reassignment and Special Judges                                          148
-
-      Rule 22. Transfer of Criminal Cases                                                             150
+                                                                1
 
 Rule 1. Preparation and Filing of Statistical Reports
-Effective January 1, 2025
+Effective July 1, 2026
 
 (A) Preparation of Forms.
 The Indiana Office of Judicial Administration (IOJA), pursuant to these rules and IC 33-24-6-3, shall
@@ -99,12 +76,12 @@ to try related cases as one.
         Murder, FA—Class A Felony, FB—Class B Felony, FC—Class C Felony, FD—Class D Felony,
         CM—Criminal Misdemeanor, MC—Miscellaneous Criminal, or IF—Infraction.
 
-                                                    2
+        (ii) For crimes committed on or after July 1, 2014 the case shall be designated as a MR—
+        Murder, F1—Level 1 Felony, F2—Level 2 Felony, F3—Level 3 Felony, F4—Level 4 Felony, F5—
+        Level 5 Felony, F6—Level 6 Felony, CM—Criminal Misdemeanor, MC—Miscellaneous Crim-
+        inal, or IF—Infraction.
 
-       (ii) For crimes committed on or after July 1, 2014 the case shall be designated as a MR—
-       Murder, F1—Level 1 Felony, F2—Level 2 Felony, F3—Level 3 Felony, F4—Level 4 Felony, F5—
-       Level 5 Felony, F6—Level 6 Felony, CM—Criminal Misdemeanor, MC—Miscellaneous Crim-
-       inal, or IF—Infraction.
+                                                    2
 
        (iii) When the defendant is charged with multiple charges involving different case type cat-
        egories, the case number shall be designated so as to reflect only the most serious charge
@@ -141,14 +118,14 @@ Rule 1(A), the following reports:
    (a) Quarterly statistical reports. The last day of the reporting period for the quarterly reports shall
    be March 31, June 30, September 30, and December 31.
 
-                                                    3
-
    (b) An annual operations report. The reporting period for the annual operations report begins on
    January 1 and ends on December 31.
 
 (2) The quarterly statistical reports and the annual operations report shall be filed with the IOJA no
 later than ten (10) calendar days after the end of the reporting period, in electronic format as estab-
 lished by the IOJA.
+
+                                                    3
 
 (3) Every trial judge or chief judge of a unified court system shall require the probation officer or pro-
 bation department subject to the judge's direction and control to comply with these reporting require-
@@ -158,18 +135,18 @@ ments.
 The judge of the court or the chief judge of a unified court system shall review all reports and con-
 firm, through a process established by the IOJA, the completion and filing of all reports.
 
-(E) County and Judicial District Caseload Plans; Authority of Judicial Officer
-to Serve in Other Courts.
+(E) Statewide, County, and Judicial District Caseload Plans; Authority of
+Judicial Officer to Serve in Other Courts.
 The judges of the courts of record in each county must, by a local rule, develop and implement a
 caseload allocation plan for the county that ensures an even distribution of judicial caseloads
 among the judges of the courts of record in the county. The judges of the courts of record in each
 judicial district (established by Administrative Rule 3) may, by local rule, develop a district caseload
-allocation plan that allows for the efficient adjudication of cases within the district. Upon request, a
-judicial officer of a court of record within a county or district may serve as acting judge in any matter
-in any court within the judicial officer's county, district, and contiguous counties. The acting judge
-serves as if the judicial officer were the elected judge in that court. The authority to serve as acting
-judge applies even when the regular judge of the other court is present and available in the building
-that contains the court.
+allocation plan that allows for the efficient adjudication of cases within the district. Upon request of
+the Judicial Conference of Indiana, IOJA, Supreme Court, or another judicial officer in a court of
+record, a judicial officer of a court of record may serve as acting judge in any matter in any other
+court of record in the state. The acting judge serves as if the judicial officer were the elected judge in
+that court. The authority to serve as acting judge applies even when the regular judge of the other
+court is present and available in the building that contains the court.
 
 (1) Schedule for Plans.
 The IOJA, with Supreme Court approval, shall prepare and publish a schedule for the submission
@@ -182,13 +159,13 @@ Based on the statistical reports submitted pursuant to this rule and a weighted 
 system, the IOJA shall prepare and publish annually a weighted caseload report on the caseload of
 the Indiana trial courts of record by court, county, and district.
 
-                                                     4
-
 (3) County Plans.
 The judges of the courts of record in each county must approve the county caseload allocation plan
 by not less than 75% vote. The chief judge or another judge designated by the courts of record in
 the county shall submit the approved county plan to the IOJA by the deadline established in the
 schedule.
+
+                                                     4
 
 (4) District Plans.
 The judges of the courts of record in a judicial district may approve, by not less than 75% vote, a dis-
@@ -219,12 +196,12 @@ Parental Rights (TPR) cases shall compile and report on court performance measur
 ifying cases in their jurisdiction. The IOJA shall draft and distribute procedures for and assist courts
 in the gathering and electronic submission of statistical data.
 
-                                                      5
-
 (2) Reporting Periods.
 All trial courts subject to this rule shall prepare a quarterly summary report of the court per-
 formances measures for their respective court to the IOJA. The last day of the reporting period for
 the quarterly reports shall be December 31, March 31, June 30, and September 30.
+
+                                                      5
 
 (3) Information for reports.
 The judge of the trial court subject to this rule may require clerks, court reporters, or any other
@@ -259,13 +236,13 @@ following defined court performance measures:
    from the filing of the original CHINS petition to the date the first permanency hearing is held on
    the case as defined by of IC 31-34-21-7
 
-                                                     6
-
    (c) Time to Termination of Parental Rights Petition: This measure is defined as the median num-
    ber of days from the filing of the original CHINS petition to the filing of the petition for termination
    of parental rights. This measure excludes automatic petitions for termination of parental rights
    that are filed under IC 31-35-2-4 and 31-35-2-4.5, and such petitions should not be counted in
    this measure.
+
+                                                     6
 
    (d) Time to Termination of Parental Rights: This measure is defined as the median number of
    days from the filing of the original CHINS petition to the day that the last order on the termination
@@ -300,11 +277,11 @@ judge of a trial court subject to this rule shall cause the quarterly reports to
 within ten (10) calendar days after the end of the reporting period in an electronic format as estab-
 lished by the IOJA.
 
-                                                    7
-
 (3) Information for Reports.
 The judge of a trial court, subject to this rule, may require clerks, court reporters, probation officers,
 or any employee of the court to furnish information required to complete and prepare the reports.
+
+                                                    7
 
 (4) Judge’s Confirmation of Reporting.
 The Judge of a Court or Chief Judge of a unified Court system shall review all reports and confirm
@@ -336,11 +313,12 @@ judge of the court, or chief judge of a unified court system, all information ne
 pletion of the revenue report form. In the case of a City or Town Court, if there is no clerk, the judge
 of a City or Town Court shall prepare such report.
 
-                                                    8
-
 (C) Budget and Expenditure Report.
 Within ten (10) days after the close of the calendar year, the judge of the court, or chief judge of a
 unified court system, or a judge’s designee shall gather all information necessary for the completion
+
+                                                   8
+
 of the budget and expenditure report including all county budget and expenditure information for
 indigent defense not included in a court budget.
 
@@ -380,11 +358,11 @@ Effective January 1, 2011
 
     (11) District 11, consisting of Warren, Fountain, Montgomery, Vermillion and Parke Counties;
 
+    (12) District 12, consisting of Clinton, Boone, Tipton and Hamilton Counties;
+
+    (13) District 13, consisting of Marion County;
+
                                                        9
-
-   (12) District 12, consisting of Clinton, Boone, Tipton and Hamilton Counties;
-
-   (13) District 13, consisting of Marion County;
 
    (14) District 14, consisting of Grant and Madison Counties.;
 
@@ -425,7 +403,7 @@ Indiana Code section 33-38-9-5 permits the Judicial Conference of Indiana to cre
 carry out its business. As directed by the Judicial Conference Board of Directors, each committee
 shall complete its duties as assigned.
 
-                                                    10
+                                                  10
 
 (2) Commission on Race and Gender Fairness.
 The Commission on Race and Gender Fairness shall study the status of race and gender fairness
@@ -2137,48 +2115,48 @@ Lis Pendens
 
                   Lis Pendens—                           destroy 20
                    Redemption                            years after
- 85-1.3-07                              1881-1987
+  85-1.3-07                             1881-1987
                  Record IC 34-2-                         date of last
                        29-3                                 entry.
 
                   Lis Pendens—                           destroy 20
- 85-1.3-08       Redemptions IC         1881-1987      years after fil-
+  85-1.3-08      Redemptions IC         1881-1987      years after fil-
                     34-2-29-3                                ing.
 
-  NOTE: IC 34-2-29-1 et seq. was repealed by P.L. 309-1987
+   NOTE: IC 34-2-29-1 et seq. was repealed by P.L. 309-1987
 
                     Index—Lis                            destroy 20
                      Pendens                             years after
- 85-1.3-09                                1877- +
+  85-1.3-09                               1877- +
                    Record (dis-                          date of last
                     cretionary)                             entry.
 
                                         JP to 1976       destroy 20
                  Transcript Order
                                         City 1847- +     years after
- 85-1.3-10       Book (to collect
+  85-1.3-10      Book (to collect
                                         Gen.Cts. to      date of last
                     judgments)
                                           current           entry.
 
                   Transcripts (to                        destroy 20
                                         JP to 1976
- 85-1.3-11         collect judg-                       years after fil-
+  85-1.3-11        collect judg-                       years after fil-
                                         City 1847- +
                       ments)                                 ing.
 
                   Transcript and
                  Insurance Order
- 87-1.3-12                              1877-1935         destroy.
+  87-1.3-12                             1877-1935         destroy.
                   Book (see also
                  85-1.3-10) (rare)
 
-  NOTE: ACTS 1877(r): 43:1 required foreign insurance com-
-  panies to file certain statements with the Auditor of State and
-Clerk of the Circuit Court, the latter to note “in vacation of entries
-of the order book of such court” the name of the company and its
-agent and the date of filing. Some courts created separate “order
-                      books” for this purpose.
+NOTE: ACTS 1877(r): 43:1 required foreign insurance companies
+to file certain statements with the Auditor of State and Clerk of the
+Circuit Court, the latter to note “in vacation of entries of the order
+ book of such court” the name of the company and its agent and
+the date of filing. Some courts created separate “order books” for
+                           this purpose.
 
                                    48
 
@@ -3139,7 +3117,7 @@ Estates
                   Bonds to Sell
                    Real Estate
 
-     NOTE: ORIGINAL BONDS, OATHS, & LETTERS ARE
+      NOTE: ORIGINAL BONDS, OATHS, & LETTERS ARE
  APPROVED BY THE COURT, ARE ENTERED IN THE ORDER
  BOOK WITH ORIGINALS FILED IN THE ESTATE CASE FILES.
 
@@ -3763,51 +3741,51 @@ Juvenile Court
                                     80
 
                                                                       written
-                                 ile                                approval of
+                                ile                                approval of
                                                                       IOJA.
 
                          Juvenile Wardship                       maintain under
             91-4.1-28                             1903- +
                             Case Files                              01-4.1-30.
 
-               Note: Under ACTS 1936(ss): 3:26(b), IC 12-1-3-10, 1976,
-             County Boards of Welfare filed for “the dismissal of such guard-
-            ianships”. These Case Files are not dismissed but such agency is
-                           ending its jurisdiction in such cases.
+            Note: Under ACTS 1936(ss): 3:26(b), IC 12-1-3-10, 1976, County
+            Boards of Welfare filed for “the dismissal of such guardianships”.
+            These Case Files are not dismissed but such agency is ending its
+                               jurisdiction in such cases.
 
 Paternity
 
-                                                         maintain Order per-
-                              Paternity                 manently in court; may
+                                                        maintain Order per-
+                             Paternity                 manently in court; may
             85-4.2-01R                       1941- +
-                                Book                    microfilm filled ledger
+                                Book                   microfilm filled ledger
                                                                for security.
 
-                                                        maintain permanently
-                                                        in court; may microfilm
-                               Docket
+                                                       maintain permanently
+                                                       in court; may microfilm
+                              Docket
             85-4.2-02R                       1941- + 3 years after disposition
                                Sheets
                                                             using standards of
                                                               Admin. R. 6.
 
-                                                        maintain permanently
-                              Paternity
-            85-4.2-03R                       1941- +    (may microfilm after 5
+                                                       maintain permanently
+                             Paternity
+            85-4.2-03R                       1941- +   (may microfilm after 5
                              Case Files
                                                                  years).
 
-                                                        maintain permanently
+                                                       maintain permanently
                              Dismissed
-                                                        (may microfilm after 2
-            87-4.2-04R        Paternity      1941- +
+                                                       (may microfilm after 2
+            87-4.2-04R       Paternity       1941- +
                                                        years from order of dis-
                              Case Files
                                                                  missal).
 
                              Shorthand
                                Notes/
-             91-4.2-05      Tapes/Disks      1941- +    maintain permanently.
+             91-4.2-05      Tapes/Disks      1941- +   maintain permanently.
                               Not Tran-
                                scribed
 
@@ -4482,7 +4460,7 @@ Trial Rule 77 Schedules (10)
                                                            hard copy at any time.
 
 Rule 8. Uniform Case Numbering System
-Effective January 1, 2025
+Effective January 1, 2027
 
                                                 95
 
@@ -5894,7 +5872,7 @@ effective 6/6/14)
 
 89D03 Wayne Superior Court 4 (transfer judge)
 
-89I01 Wayne/Hagerstown Town Court
+89I01 Wayne/Hagerstown Town Court (abolished effective January 1, 2027)
 
 90C01 Wells Circuit Court
 
@@ -5950,6 +5928,8 @@ Civil Case Types
    damages without request for eviction, suits regarding habitability, and other contract breaches,
    shall, depending on the amount in controversy, continue to be filed using the small claims (SC)
    or civil collections (CC) case types.)
+
+   FF— Civil Forfeiture
 
    GV— Grandparent Visitation
 
