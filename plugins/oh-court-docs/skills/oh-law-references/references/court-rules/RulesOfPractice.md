@@ -1,7 +1,7 @@
 # Ohio Rules of Practice of the Supreme Court (Sup. Ct. Prac. R.)
 
 > **Source:** https://www.supremecourt.ohio.gov/docs/LegalResources/Rules/practice/rulesofpractice.pdf
-> **Fetched:** 2026-05-14
+> **Fetched:** 2027-01-01
 > **Format:** verbatim conversion of the official PDF source
 
 > **NOT LEGAL ADVICE.** Generated content is a drafting aid;
@@ -11,26 +11,29 @@
 
 Rules of Practice
 
-               Effective May 1, 2025
+             Effective November 1, 2026
 
 The Supreme Court of Ohio
 
 Rules of Practice
-      Updated May 1, 2025
+    Updated November 1, 2026
 
-        Sharon L. Kennedy
-            CHIEF JUSTICE
+         Sharon L. Kennedy
+              CHIEF JUSTICE
 
-         Patrick F. Fischer
-        R. Patrick DeWine
-         Jennifer Brunner
-         Joseph T. Deters
-        Daniel R. Hawkins
-       Megan E. Shanahan
-              JUSTICES
+          Patrick F. Fischer
+          R. Patrick DeWine
+          Jennifer Brunner
+           Joseph T. Deters
+         Megan E. Shanahan
+            Marilyn Zayas
+                JUSTICES
 
-      Robert W. Horner, III
-       ADMINISTRATIVE DIRECTOR
+        Robert W. Horner, III
+        ADMINISTRATIVE DIRECTOR
+
+         Gina White Palmer
+     DEPUTY ADMINISTRATIVE DIRECTOR
 
 OFFICE OF THE CLERK
 
@@ -44,10 +47,10 @@ OFFICE OF THE CLERK
      supremecourt.ohio.gov
 
       Rules of Practice of the Supreme Court of Ohio
-                (Including amendments effective May 1, 2025)
+            (Including amendments effective November 1, 2026)
 The following Rules of Practice of the Supreme Court of Ohio include all
-amendments adopted and effective through May 1, 2025, and apply to practice and
-procedure in cases before the Supreme Court of Ohio.
+amendments adopted and effective through November 1, 2026, and apply to
+practice and procedure in cases before the Supreme Court of Ohio.
 
 Appendices following the rules include permissible forms. To ensure compliance
 with the rules, the complete text of the relevant rules should also be reviewed
@@ -83,7 +86,7 @@ SECTION 1.                  GENERAL RULES ......................................
 
           Rule 1.04.          Applicability ........................................................................................10
 
-          Rule 1.05.          Citation.................................................................................................10
+          Rule 1.05.          Citation .................................................................................................10
 
           Rule 1.06.          Construction .........................................................................................11
 
@@ -92,7 +95,7 @@ SECTION 2.               REQUIREMENTS FOR ATTORNEYS PRACTICING BEFORE
 
           Rule 2.01.          Prerequisites to Filing and Appearance ...............................................12
 
-          Rule 2.02.          Pro Hac Vice Admission......................................................................13
+          Rule 2.02.          Pro Hac Vice Admission ......................................................................13
 
           Rule 2.03.          Designation of Counsel of Record .......................................................14
 
@@ -100,102 +103,102 @@ SECTION 3.                FILING REQUIREMENTS ..................................
 
           Rule 3.01.          Citation, Style, and Format ..................................................................16
 
-          Rule 3.02.          Filing with the Supreme Court.............................................................16
+          Rule 3.02.          Filing with the Supreme Court .............................................................16
 
-          Rule 3.03.          Computation and Extension of Time ...................................................19
+          Rule 3.03.          Computation and Extension of Time ...................................................18
 
-          Rule 3.04.          Filing Fees to Institute a Case ..............................................................21
+          Rule 3.04.          Filing Fees to Institute a Case ..............................................................20
 
-          Rule 3.05.          Security Deposits in Original Actions .................................................21
+          Rule 3.05.          Security Deposits in Original Actions .................................................20
 
           Rule 3.06.          Affidavit of Indigence or Entry of Appointment of Counsel in Lieu
                               of Fees ..................................................................................................21
 
-          Rule 3.07.          Cover Page ...........................................................................................22
+          Rule 3.07.          Cover Page ...........................................................................................21
 
                                                                      1
 
-     Rule 3.08.       Signature ..............................................................................................23
+     Rule 3.08.       Signature ..............................................................................................22
 
-     Rule 3.09.       Mechanical Requirements ....................................................................23
+     Rule 3.09.       Mechanical Requirements ....................................................................22
 
-     Rule 3.10.       Number and Form of Copies................................................................26
+     Rule 3.10.       Number and Form of Copies................................................................25
 
      Rule 3.11.       Service of Documents; Notice When Documents Are Rejected for
-                      Filing ....................................................................................................26
+                      Filing ....................................................................................................25
 
-     Rule 3.12.       Maintaining Privacy of Personal Identifying Information ...................28
+     Rule 3.12.       Maintaining Privacy of Personal Identifying Information ...................27
 
-     Rule 3.13.       Corrections or Additions to Previously Filed Documents ...................29
+     Rule 3.13.       Corrections or Additions to Previously Filed Documents ...................28
 
-     Rule 3.14.       Name of Case .......................................................................................30
+     Rule 3.14.       Name of Case .......................................................................................29
 
-     Rule 3.15.       Filing of Joint Notice of Appeal ..........................................................30
+     Rule 3.15.       Filing of Joint Notice of Appeal ..........................................................29
 
-SECTION 4.        GENERAL MOTIONS AND APPLICATIONS..................................31
+SECTION 4.        GENERAL MOTIONS AND APPLICATIONS..................................30
 
-     Rule 4.01.       Motions; Responses .............................................................................31
+     Rule 4.01.       Motions; Responses .............................................................................30
 
-     Rule 4.02.       Request for Mediation..........................................................................31
+     Rule 4.02.       Request for Mediation..........................................................................30
 
-     Rule 4.03.       Frivolous Actions; Sanctions; Vexatious Litigators ............................32
+     Rule 4.03.       Frivolous Actions; Sanctions; Vexatious Litigators ............................31
 
-     Rule 4.04.       Recusal or Disqualification of a Justice ...............................................32
+     Rule 4.04.       Recusal or Disqualification of a Justice ...............................................31
 
-     Rule 4.05.       Application for Dismissal of a Case ....................................................33
+     Rule 4.05.       Application for Dismissal of a Case ....................................................32
 
-     Rule 4.06.       Substitution of Parties ..........................................................................34
+     Rule 4.06.       Substitution of Parties ..........................................................................33
 
-SECTION 5.        CASE TYPES ..........................................................................................35
+SECTION 5.        CASE TYPES ..........................................................................................34
 
-     Rule 5.01.       Appeals of Right ..................................................................................35
+     Rule 5.01.       Appeals of Right ..................................................................................34
 
-     Rule 5.02.       Jurisdictional Appeals ..........................................................................35
+     Rule 5.02.       Jurisdictional Appeals ..........................................................................34
 
-     Rule 5.03.       Certified-Conflict Cases.......................................................................36
+     Rule 5.03.       Certified-Conflict Cases.......................................................................35
 
-     Rule 5.04.       Certification of Questions of State Law from Federal Courts .............36
+     Rule 5.04.       Certification of Questions of State Law from Federal Courts .............35
 
-     Rule 5.05.       Administrative-Agency Appeals ..........................................................37
+     Rule 5.05.       Administrative-Agency Appeals ..........................................................36
 
-     Rule 5.06.       Original Actions ...................................................................................37
+     Rule 5.06.       Original Actions ...................................................................................36
 
-     Rule 5.07.       Practice-of-Law Cases .........................................................................37
+     Rule 5.07.       Practice-of-Law Cases .........................................................................36
 
-     Rule 5.08.       Petition Challenges, Election Contests, and Redistricting Cases ........38
+     Rule 5.08.       Petition Challenges, Election Contests, and Redistricting Cases ........37
 
-     Rule 5.09        Victim’s Rights Cases ..........................................................................38
+     Rule 5.09        Victim’s Rights Cases ..........................................................................37
                                                              2
 
-SECTION 6.        APPEALS OF RIGHT ...........................................................................39
+SECTION 6.        APPEALS OF RIGHT ...........................................................................38
 
-     Rule 6.01.       Institution of an Appeal of Right .........................................................39
+     Rule 6.01.       Institution of an Appeal of Right .........................................................38
 
-     Rule 6.02.       Ordering of the Record and Briefing ...................................................40
+     Rule 6.02.       Ordering of the Record and Briefing ...................................................39
 
-SECTION 7.        JURISDICTIONAL APPEALS..............................................................41
+SECTION 7.        JURISDICTIONAL APPEALS..............................................................40
 
-     Rule 7.01.       Institution of Jurisdictional Appeal......................................................41
+     Rule 7.01.       Institution of Jurisdictional Appeal ......................................................40
 
      Rule 7.02.       Memorandum in Support of Jurisdiction .............................................45
 
      Rule 7.03.       Memorandum in Response to Memorandum in Support of
-                      Jurisdiction ...........................................................................................47
+                      Jurisdiction ...........................................................................................46
 
-     Rule 7.04.       Prohibition Against Supplemental and Reply Memoranda .................48
+     Rule 7.04.       Prohibition Against Supplemental and Reply Memoranda .................47
 
      Rule 7.05.       Jurisdictional Memoranda in Case Involving Cross-Appeal ...............48
 
-     Rule 7.06.       Jurisdictional Memorandum of Friend of the Court ............................49
+     Rule 7.06.       Jurisdictional Memorandum of Friend of the Court ............................48
 
      Rule 7.07.       Effect of Pending Motion to Certify a Conflict upon a
-                      Jurisdictional Appeal ...........................................................................50
+                      Jurisdictional Appeal ...........................................................................49
 
-     Rule 7.08.       Determination of Jurisdiction ..............................................................51
+     Rule 7.08.       Determination of Jurisdiction ..............................................................50
 
-     Rule 7.09.       Appointment of Counsel in Felony Cases ...........................................52
+     Rule 7.09.       Appointment of Counsel in Felony Cases ...........................................51
 
-     Rule 7.10.       Improvidently Accepted Jurisdictional Appeals ..................................52
+     Rule 7.10.       Improvidently Accepted Jurisdictional Appeals ..................................51
 
 SECTION 8.        CERTIFIED-CONFLICT CASES ........................................................53
 
@@ -218,7 +221,7 @@ SECTION 9.        CERTIFICATION OF QUESTIONS OF STATE LAW FROM
 
                                                             3
 
-     Rule 9.04.       Parties...................................................................................................57
+     Rule 9.04.       Parties ...................................................................................................57
 
      Rule 9.05.       Briefing; Court Determination of Whether to Answer Question
                       Certified ...............................................................................................57
@@ -238,7 +241,7 @@ SECTION 10.       ADMINISTRATIVE-AGENCY APPEALS.................................
 
      Rule 10.03.      Institution of an Appeal from the Power Siting Board ........................60
 
-SECTION 11.       DEATH-PENALTY APPEALS ..............................................................61
+SECTION 11.       DEATH-PENALTY APPEALS..............................................................61
 
      Rule 11.01.      Institution of Death-Penalty Appeal of Right ......................................61
 
@@ -250,7 +253,7 @@ SECTION 11.       DEATH-PENALTY APPEALS ........................................
 
      Rule 11.05.      Briefing ................................................................................................66
 
-     Rule 11.06.      Application for Reopening...................................................................67
+     Rule 11.06.      Application for Reopening ...................................................................67
 
 SECTION 12.       ORIGINAL ACTIONS............................................................................70
 
@@ -258,7 +261,7 @@ SECTION 12.       ORIGINAL ACTIONS..............................................
 
      Rule 12.02.      Institution of an Original Action ..........................................................70
 
-     Rule 12.03.      Parties...................................................................................................71
+     Rule 12.03.      Parties ...................................................................................................71
 
      Rule 12.04.      Response to Complaint; Court Action .................................................71
 
@@ -268,7 +271,7 @@ SECTION 12.       ORIGINAL ACTIONS..............................................
 
      Rule 12.07.      Briefing ................................................................................................73
 
-                                                            4
+                                                             4
 
      Rule 12.08.   Expedited Election Cases .....................................................................73
 
@@ -325,7 +328,7 @@ SECTION 16.    BRIEFS ON THE MERITS ............................................
 
      Rule 16.01.   Limitation on Application of Briefing Rules .......................................86
 
-     Rule 16.02.   Appellant’s Brief..................................................................................86
+     Rule 16.02.   Appellant’s Brief ..................................................................................86
 
      Rule 16.03.   Appellee’s Brief ...................................................................................88
 
@@ -341,7 +344,7 @@ SECTION 16.    BRIEFS ON THE MERITS ............................................
 
      Rule 16.09.   Supplements to the Briefs ....................................................................93
 
-     Rule 16.10.   Pagination and Indexing of Supplements ............................................93
+     Rule 16.10.   Pagination and Indexing of Supplements ............................................94
 
 SECTION 17.    ORAL ARGUMENT ...............................................................................95
 
@@ -382,7 +385,7 @@ SECTION 18.    ENTRY OF SUPREME COURT JUDGMENT;
 
 SECTION 19.       MEDIATION PROCEEDINGS ...........................................................104
 
-     Rule 19.01.      Referral of Cases for Mediation.........................................................104
+     Rule 19.01.      Referral of Cases for Mediation .........................................................104
 
      Rule 19.02.      Privileges and Confidentiality............................................................105
 
@@ -394,28 +397,28 @@ SECTION 21.       AFFIDAVITS OF DISQUALIFICATION PROCEDURES .............108
 
      Rule 21.01.      Affidavits of Disqualification ............................................................108
 
-     Rule 21.02.      Proceedings after an Affidavit of Disqualification is Filed ...............110
+     Rule 21.02.      Proceedings after an Affidavit of Disqualification is Filed ...............112
 
      Rule 21.03.      Service of Documents Filed Relating to Affidavits of
-                      Disqualification ..................................................................................111
+                      Disqualification ..................................................................................114
 
-     Rule 21.04.      Sealed or Redacted Documents .........................................................111
+     Rule 21.04.      Sealed or Redacted Documents .........................................................114
 
-     Rule 21.05.      Application of Other Supreme Court Rules of Practice.....................111
+     Rule 21.05.      Application of Other Supreme Court Rules of Practice .....................114
 
-SECTION 22.       VICTIM’S RIGHTS CASES ................................................................112
+SECTION 22.       VICTIM’S RIGHTS CASES ................................................................115
 
-     Rule 22.01.      Institution of a Victim’s Rights Case .................................................112
+     Rule 22.01.      Institution of a Victim’s Rights Case .................................................115
 
      Rule 22.02       Expedited Scheduling Orders for Petition for an Extraordinary
-                      Writ ....................................................................................................112
+                      Writ ....................................................................................................115
 
      Rule 22.03       Expedited Scheduling Orders for Appeals from a Court of
-                      Appeals’ Interlocutory Decision ........................................................113
+                      Appeals’ Interlocutory Decision ........................................................116
 
                                                             7
 
-                                        INTRODUCTION
+                                       INTRODUCTION
 
         The Supreme Court is the highest court in the State of Ohio. The court consists of a Chief
 Justice and six Justices who are elected by the citizens of the state of Ohio to six-year terms. A
@@ -427,24 +430,25 @@ summarized below.
 
        The Supreme Court has original jurisdiction in the following types of cases:
 
-               (1)     Quo warranto;
+               (1)            Quo warranto;
 
-               (2)     Mandamus;
+               (2)            Mandamus;
 
-               (3)     Habeas corpus;
+               (3)            Habeas corpus;
 
-               (4)     Prohibition;
+               (4)            Prohibition;
 
-               (5)     Procedendo;
+               (5)            Procedendo;
 
-               (6)     Initiative, supplementary, or referendum petition challenges;
+               (6)            Initiative, supplementary, or referendum petition challenges;
 
-               (7)     General assembly and congressional redistricting;
+               (7)            General assembly and congressional redistricting;
 
-               (8)     Any cause on review as may be necessary to its complete determination;
+               (8)            Any cause on review as may be necessary to its complete
+               determination;
 
-               (9)     Admission to the practice of law, the discipline of persons admitted to the
-               practice of law, and all other matters relating to the practice of law.
+               (9)             Admission to the practice of law, the discipline of persons admitted
+               to the practice of law, and all other matters relating to the practice of law.
 
        The Supreme Court has appellate jurisdiction in the following types of cases:
 
@@ -461,7 +465,7 @@ summarized below.
                inferior to the court of appeals as a matter of right in cases in which the death
                penalty has been imposed (for an offense committed on or after January 1, 1995);
 
-                                                8
+                                                 8
 
               (4)    Appeals of the proceedings of certain administrative officers or agencies as
               provided by statute;
@@ -480,7 +484,7 @@ www.supremecourt.ohio.gov.
 
                                                 9
 
-                            SECTION 1.          GENERAL RULES.
+   SECTION 1.               GENERAL RULES.
 
 Rule 1.01.     Title.
 
@@ -566,55 +570,55 @@ Amended: April 1, 2025
 
                                                    11
 
-  SECTION 2.             REQUIREMENTS FOR ATTORNEYS PRACTICING BEFORE
-                               THE SUPREME COURT.
+      SECTION 2.                 REQUIREMENTS FOR ATTORNEYS PRACTICING
+                              BEFORE THE SUPREME COURT.
 
-Rule 2.01.    Prerequisites to Filing and Appearance.
+Rule 2.01.     Prerequisites to Filing and Appearance.
 
-(A)    Requirements
+(A)     Requirements
 
-       (1)    General
+        (1)    General
 
-              (a)     In order to file documents other than those required to perfect an appeal, or
-              to participate in oral argument, attorneys shall be registered for active status with
-              the Office of Attorney Services of the Supreme Court as required by Gov.Bar R.
-              VI or shall have complied with the pro hac vice requirements of Rule 2.02.
+               (a)     In order to file documents other than those required to perfect an appeal, or
+               to participate in oral argument, attorneys shall be registered for active status with
+               the Office of Attorney Services of the Supreme Court as required by Gov.Bar R.
+               VI or shall have complied with the pro hac vice requirements of Rule 2.02.
 
-              (b)     Only persons who are attorneys qualified pursuant to division (A)(1)(a) of
-              this rule may file documents on behalf of another person or on behalf of an entity.
+               (b)     Only persons who are attorneys qualified pursuant to division (A)(1)(a) of
+               this rule may file documents on behalf of another person or on behalf of an entity.
 
-       (2)    Death-penalty cases
+        (2)    Death-penalty cases
 
-              In addition to meeting the requirements of division (A)(1)(a) of this rule, in death-
-              penalty cases, any appointed attorney shall satisfy the certification requirements of
-              the Rules for Appointment of Counsel in Capital Cases and appear on the list of
-              attorneys certified to represent capital defendants on appeal.
+               In addition to meeting the requirements of division (A)(1)(a) of this rule, in death-
+               penalty cases, any appointed attorney shall satisfy the certification requirements of
+               the Rules for Appointment of Counsel in Capital Cases and appear on the list of
+               attorneys certified to represent capital defendants on appeal.
 
-       (3)    E-Filing Portal
+        (3)    E-Filing Portal
 
-              (a)     The use of the Supreme Court’s E-Filing Portal is optional.
+               (a)     The use of the Supreme Court’s E-Filing Portal is optional.
 
-              (b)     All persons who choose to file documents through the E-Filing Portal shall
-              register and set up an account through the E-Filing Portal. Registered users shall
-              be responsible for maintaining the accuracy of their E-Filing Portal account
-              information.
+               (b)     All persons who choose to file documents through the E-Filing Portal shall
+               register and set up an account through the E-Filing Portal. Registered users shall
+               be responsible for maintaining the accuracy of their E-Filing Portal account
+               information.
 
-              (c)     No registered user of the E-Filing Portal shall authorize or permit anyone to
-              use the registered user’s E-Filing Portal account except on behalf of the registered
-              user, in which event the registered user shall be deemed to be the filer.
+               (c)     No registered user of the E-Filing Portal shall authorize or permit anyone to
+               use the registered user’s E-Filing Portal account except on behalf of the registered
+               user, in which event the registered user shall be deemed to be the filer.
 
-(B)    Notice of appearance and withdrawal
+(B)     Notice of appearance and withdrawal
 
-       (1)    For attorneys registered for active status with the Office of Attorney Services of the
-       Supreme Court of Ohio, the first document filed by a party serves as the notice of
-       appearance of counsel for the attorneys who represent the filing party.
+        (1)    For attorneys registered for active status with the Office of Attorney Services of the
+        Supreme Court of Ohio, the first document filed by a party serves as the notice of
+        appearance of counsel for the attorneys who represent the filing party.
 
-       (2)     Any attorney who first appears in a case after the first document has been filed by
-       the party that the attorney represents shall do one of the following:
+        (2)     Any attorney who first appears in a case after the first document has been filed by
+        the party that the attorney represents shall do one of the following:
 
-                                                12
+                                                 12
 
-               (a)    File a notice of appearance identifying the party on whose behalf the
+               (a)     File a notice of appearance identifying the party on whose behalf the
                attorney is appearing;
 
                (b)    Specify on the document being filed that this is the attorney’s first
@@ -681,7 +685,7 @@ Rule 2.02.     Pro Hac Vice Admission.
 
 (D)    Notification and renewal
 
-       (1)    Within thirty days of being admitted pro hac vice before the Supreme Court, the
+       (1)     Within thirty days of being admitted pro hac vice before the Supreme Court, the
        attorney shall file a notice of permission to appear pro hac vice with the Office of Attorney
        Services of the Supreme Court as required by Gov.Bar R. XII.
 
@@ -728,7 +732,7 @@ January 1, 2023; April 1, 2025
 
                                                  15
 
-                       SECTION 3.            FILING REQUIREMENTS.
+                   SECTION 3.                     FILING REQUIREMENTS.
 
 Rule 3.01.      Citation, Style, and Format.
 
@@ -747,9 +751,9 @@ Rule 3.02.      Filing with the Supreme Court.
                 (a)    Filing is effectuated when the Clerk’s Office file-stamps a document and
                 dockets it in a case.
 
-                (b)    Documents filed with the Supreme Court shall be available for public access
-                pursuant to Sup.R. 44 through 47. A document that has been sealed pursuant to a
-                court order, administrative agency order, or board order, or is the subject of a
+                (b)     Documents filed with the Supreme Court shall be available for public access
+                pursuant to Sup.R. 11.09 through 11.16. A document that has been sealed pursuant
+                to a court order, administrative agency order, or board order, or is the subject of a
                 motion to seal pending in the Supreme Court, shall remain under seal and not be
                 made available for public access unless ordered by the Supreme Court.
 
@@ -765,7 +769,7 @@ Rule 3.02.      Filing with the Supreme Court.
                 business hours of the Clerk’s Office. Only documents that are timely received and
                 in compliance with these rules shall be filed by the Clerk.
 
-                (b)    Paper documents may be submitted for filing in person, by delivery service,
+                (b)     Paper documents may be submitted for filing in person, by delivery service,
                 or by mail addressed to the Clerk, The Supreme Court of Ohio, 65 S. Front St., 8th
                 Floor, Columbus, Ohio 43215-3431.
 
@@ -774,7 +778,7 @@ Rule 3.02.      Filing with the Supreme Court.
                 the next business day. They will be considered timely if the documents comply
                 with these rules and were received on or before the date they were due.
 
-                                                16
+                                                 16
 
 (3)   Filing electronic documents through the E-Filing Portal
 
@@ -811,51 +815,7 @@ Rule 3.02.      Filing with the Supreme Court.
       registered with the account of the person who submitted the documents through the
       E-Filing Portal.
 
-(4)   Filing electronic documents through the Ohio Department of Rehabilitation
-      and Correction’s law library
-
-      (a)     Filing of electronic documents by individuals incarcerated at Ohio
-      Department of Rehabilitation and Correction (“ODRC”) facilities from the facility’s
-      law library shall be made by sending the documents to the Court’s authorized email
-      address for inmate filing submissions. Only designated staff of ODRC shall
-      electronically send inmate filings to the Court. The Clerk shall refuse to file any
-      documents submitted by any individual other than authorized ODRC staff or sent
-
-                                        17
-
-      to an email address other than the email address authorized for inmate filing
-      submissions.
-
-      (b)      Any document filed by an inmate from an ODRC law library pursuant to
-      division (A)(4) of this rule shall meet all requirements of these rules, except that
-      multiple copies of a document are not required unless requested by the Clerk
-      pursuant to S.Ct.Prac.R. 3.10.
-
-      (c)      Any document filed by an inmate from an ODRC law library pursuant to
-      division (A)(4) of this rule shall be submitted as a Portable Document Format
-      (“PDF”) file.
-
-      (d)      Filing documents by an inmate from an ODRC law library does not alter
-      any filing deadlines imposed by the Rules of Practice of the Supreme Court of Ohio.
-
-      (e)     (i)     Documents received after 11:59:59 p.m. local observed time in
-              Columbus, Ohio, from an ODRC law library shall be deemed to be
-              submitted as of the next business day. The time of receipt of a document is
-              the time-stamp provided by the Supreme Court’s computer system, and the
-              time-stamp provided by any other computer system shall not alter the time
-              of receipt and effect of this rule.
-
-              (ii)     Documents submitted from an ODRC law library after 5:00:00
-              p.m. local observed time in Columbus, Ohio, will not be reviewed by the
-              Clerk’s Office until the next business day. They will be considered timely
-              if the documents comply with these rules and were received on or before
-              the date they were due in accordance with division (A)(4)(e)(i) of this rule.
-
-      (f)     After review by the Clerk’s Office, a separate communication that indicates
-      whether the documents were accepted for filing will be sent to the inmate by regular
-      mail to the address listed on the documents.
-
-(5)   Audio and video exhibits and files that cannot be converted into PDF format
+(4)   Audio and video exhibits and files that cannot be converted into PDF format
 
       (a)    Audio and video exhibits and files that cannot be converted into Portable
       Document Format (“PDF”) shall be submitted by mail, delivery service, or in-
@@ -866,56 +826,56 @@ Rule 3.02.      Filing with the Supreme Court.
       provide copies. The copies shall be identical to the filed version and shall comply
       with the provisions of this rule.
 
-(6)   Consideration for filing
+                                        17
 
-                                       18
+        (5)     Consideration for filing
 
-               Documents submitted by mail, delivery service, or through the E-Filing Portal shall
-               not be considered for filing until received by the Clerk’s Office.
+                Documents submitted by mail, delivery service, or through the E-Filing Portal shall
+                not be considered for filing until received by the Clerk’s Office.
 
-       (7)     Confirmation of delivery and filing deadlines
+        (6)     Confirmation of delivery and filing deadlines
 
-               (a)    Confirmation of delivery by any source other than the Clerk’s Office or the
-               E-Filing Portal does not verify actual receipt by the Clerk’s Office.
+                (a)    Confirmation of delivery by any source other than the Clerk’s Office or the
+                E-Filing Portal does not verify actual receipt by the Clerk’s Office.
 
-               (b)    The alteration of hours or procedures by any delivery service, including but
-               not limited to the United States Postal Service, shall not affect the filing deadlines
-               and requirements imposed by these rules.
+                (b)    The alteration of hours or procedures by any delivery service, including but
+                not limited to the United States Postal Service, shall not affect the filing deadlines
+                and requirements imposed by these rules.
 
-(B)    Prohibition against untimely filings
+(B)     Prohibition against untimely filings
 
-       No document may be filed after the filing deadlines imposed by these rules, set by Supreme
-       Court order, or as extended in accordance with Rule 3.03(B)(2) or 11.04(C). The Clerk
-       shall refuse to file a document that is not timely received in accordance with division (A)
-       of this rule. Except as provided in Rule 3.13, Rule 12.06, or Rule 12.08, motions to waive
-       this rule are prohibited and shall not be filed.
+        No document may be filed after the filing deadlines imposed by these rules, set by Supreme
+        Court order, or as extended in accordance with Rule 3.03(B)(2) or 11.04(C). The Clerk
+        shall refuse to file a document that is not timely received in accordance with division (A)
+        of this rule. Except as provided in Rule 3.13, Rule 12.06, or Rule 12.08, motions to waive
+        this rule are prohibited and shall not be filed.
 
-(C)    Rejection of noncomplying documents
+(C)     Rejection of noncomplying documents
 
-       The Clerk may reject documents that are not clearly legible or that fail to comply with the
-       requirements of these rules.
+        The Clerk may reject documents that are not clearly legible or that fail to comply with the
+        requirements of these rules.
 
 Effective Date: June 1, 1994
 Amended: April 1, 1996; April 28, 1997; July 1, 2004; October 1, 2005; January 1, 2008; January 1, 2010;
 January 1, 2013; January 1, 2015; April 14, 2015; July 22, 2015; January 1, 2017; March 1, 2019; January
 1, 2021; January 1, 2023; April 1, 2025
 
-Rule 3.03.     Computation and Extension of Time.
+Rule 3.03.      Computation and Extension of Time.
 
-(A)    Computation of time
+(A)     Computation of time
 
-       (1)     In computing any period of time prescribed or allowed by these rules or by an order
-       of the Supreme Court, the day of the act from which the designated period of time begins
-       to run shall not be included, and the last day of the period shall be included. If the last day
-       of the period is a Saturday, Sunday, or legal holiday, the period runs until 11:59:59 p.m.
-       local observed time in Columbus, Ohio on the next day that is not a Saturday, Sunday, or
-       legal holiday.
+        (1)     In computing any period of time prescribed or allowed by these rules or by an order
+        of the Supreme Court, the day of the act from which the designated period of time begins
+        to run shall not be included, and the last day of the period shall be included. If the last day
+        of the period is a Saturday, Sunday, or legal holiday, the period runs until 11:59:59 p.m.
+        local observed time in Columbus, Ohio on the next day that is not a Saturday, Sunday, or
+        legal holiday.
 
-       (2)    Notwithstanding Civ.R. 6(A), when the period of time prescribed or allowed is less
-       than seven days, as in expedited election cases under Rule 12.08, intermediate Saturdays,
-       Sundays, and legal holidays shall be included in the computation.
+                                                  18
 
-                                                  19
+      (2)    Notwithstanding Civ.R. 6(A), when the period of time prescribed or allowed is less
+      than seven days, as in expedited election cases under Rule 12.08, intermediate Saturdays,
+      Sundays, and legal holidays shall be included in the computation.
 
       (3)     When the Clerk’s Office of the Supreme Court is closed to the public for the entire
       day that constitutes the last day for doing an act, or is closed before the usual closing time
@@ -959,43 +919,43 @@ Rule 3.03.     Computation and Extension of Time.
                      the time prescribed by the rules for filing the brief or other document that is
                      the subject of the request.
 
-                     (ii)    The Clerk shall refuse to file a request for extension of time that is
-                     not tendered timely in accordance with this rule or if a stipulation to an
-                     agreed extension of time has already been filed under division (B)(2)(a) of
-                     this rule by the party filing the request.
+                                               19
 
-                                               20
+                            (ii)    The Clerk shall refuse to file a request for extension of time that is
+                            not tendered timely in accordance with this rule or if a stipulation to an
+                            agreed extension of time has already been filed under division (B)(2)(a) of
+                            this rule by the party filing the request.
 
-                             (iii) The filing of a request for extension of time automatically extends
-                             the time for filing the document for which the extension is sought until the
-                             Supreme Court rules on the request.
+                            (iii)  The filing of a request for extension of time automatically extends
+                            the time for filing the document for which the extension is sought until the
+                            Supreme Court rules on the request.
 
-         (3)       Effect of extension of time upon other parties on the same side
+        (3)       Effect of extension of time upon other parties on the same side
 
-                   When one party receives an extension of time under division (B)(2) of this rule, the
-                   extension shall apply to all other parties on that side, and no other party on that side
-                   may file to obtain another extension of time. The Clerk shall refuse to file a request
-                   or stipulation for extension of time by a party when another party on the same side
-                   has already obtained an extension of time.
+                  When one party receives an extension of time under division (B)(2) of this rule, the
+                  extension shall apply to all other parties on that side, and no other party on that side
+                  may file to obtain another extension of time. The Clerk shall refuse to file a request
+                  or stipulation for extension of time by a party when another party on the same side
+                  has already obtained an extension of time.
 
 Effective Date: June 1, 1994
 Amended: April 1, 1996; April 28, 1997; July 1, 2004; October 1, 2005; January 1, 2008; January 1, 2010;
 January 1, 2013; March 1, 2019; March 1, 2020; January 1, 2021; April 1, 2025
 
-Rule 3.04.         Filing Fees to Institute a Case.
+Rule 3.04.        Filing Fees to Institute a Case.
 
 The following filing fees are imposed by R.C. 2503.17 and shall be paid before a case is filed:
 
-      For filing a notice of appeal . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . $100
-      For filing a notice of cross-appeal . . . . . . . . . . . . . . . . . . . . . . . . . . . $100
-      For filing an order of a court of appeals certifying a conflict . . . . . . $100
-      For instituting an original action . . . . . . . . . . . . . . . . . . . . . . . . . . . . $100
+     For filing a notice of appeal . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . $100
+     For filing a notice of cross-appeal . . . . . . . . . . . . . . . . . . . . . . . . . . . $100
+     For filing an order of a court of appeals certifying a conflict . . . . . . $100
+     For instituting an original action . . . . . . . . . . . . . . . . . . . . . . . . . . . . $100
 
 Effective Date: June 1, 1994
 Amended: April 1, 1996; July 1, 2004; January 1, 2008; October 16, 2009; January 1, 2010; January 1,
 2013; April 1, 2025
 
-Rule 3.05.         Security Deposits in Original Actions.
+Rule 3.05.        Security Deposits in Original Actions.
 
 Except for original actions in habeas corpus, original actions also require a deposit in the amount
 of one hundred dollars as security for costs. The security deposit shall be paid before the case is
@@ -1006,12 +966,13 @@ Effective Date: June 1, 1994
 Amended: April 1, 1996; July 1, 2004; January 1, 2008; January 1, 2010; January 1, 2013; January 1,
 2021; April 1, 2025
 
-Rule 3.06.         Affidavit of Indigence or Entry of Appointment of Counsel in Lieu of Fees.
+                                                             20
 
-               [See Appendix A following these rules for an affidavit-of-indigence form.]
+Rule 3.06.      Affidavit of Indigence or Entry of Appointment of Counsel in Lieu of Fees.
 
-(A)      Affidavit of indigence
-                                                              21
+             [See Appendix A following these rules for an affidavit-of-indigence form.]
+
+(A)    Affidavit of indigence
 
        An affidavit of indigence may be filed in lieu of filing fees or security deposits. The
        affidavit shall be notarized and executed within six months prior to being filed in the
@@ -1027,123 +988,126 @@ Effective Date: June 1, 1994
 Amended: April 1, 1996; July 1, 2004; January 1, 2008; January 1, 2010; January 1, 2013; January 1,
 2021; April 1, 2025
 
-Rule 3.07.     Cover Page.
+Rule 3.07.      Cover Page.
 
        Each document filed in the Supreme Court shall contain a cover page, which shall be white.
        The cover page shall contain only the following information:
 
-               (A)   The case name and the case number assigned when the case was filed in the
-               Supreme Court;
+                (A)   The case name and the case number assigned when the case was filed in the
+                Supreme Court;
 
-               (B)     The nature of the proceeding in the Supreme Court (e.g., appeal, original
-               action in mandamus);
+                (B)     The nature of the proceeding in the Supreme Court (e.g., appeal, original
+                action in mandamus);
 
-               (C)    If the proceeding is an appeal, the name of the court or the administrative
-               agency from which the appeal is taken;
+                (C)    If the proceeding is an appeal, the name of the court or the administrative
+                agency from which the appeal is taken;
 
-               (D)  The title of the document (e.g., notice of appeal, appellant’s merit brief,
-               memorandum in support of jurisdiction);
+                (D)  The title of the document (e.g., notice of appeal, appellant’s merit brief,
+                memorandum in support of jurisdiction);
 
-               (E)     The volume number if the document is split into multiple volumes;
+                (E)    The volume number if the document is split into multiple volumes;
 
-               (F)     An identification of the party on whose behalf the document is filed;
+                (F)    An identification of the party on whose behalf the document is filed;
 
-               (G)    The name, attorney-registration number, address, telephone number, and e-
-               mail address, if available, of each attorney who has filed an appearance in the case;
-               an indication as to which party each attorney represents; and, where two or more
-               attorneys represent a party, designation of counsel of record in accordance with
-               Rule 2.03. A party who is not represented by an attorney shall indicate the party’s
-               name, address, and telephone number.
+                (G)     The name, attorney-registration number, address, telephone number, and e-
+                mail address, if available, of each attorney who has filed an appearance in the case;
+                an indication as to which party each attorney represents; and, where two or more
+                attorneys represent a party, designation of counsel of record in accordance with
+
+                                                 21
+
+                Rule 2.03. A party who is not represented by an attorney shall indicate the party’s
+                name, address, and telephone number.
 
 Effective Date: June 1, 1994
 Amended: April 1, 1996; June 1, 2000; February 1, 2001; July 1, 2004; February 1, 2007; January 1, 2008;
 January 1, 2010; January 1, 2013; January 1, 2017; March 1, 2019; April 1, 2025
 
-                                                  22
+Rule 3.08.      Signature.
 
-Rule 3.08.     Signature.
+(A)     Paper documents
 
-(A)    Paper documents
+        The original of every paper document filed in the Supreme Court shall be signed by an
+        attorney representing the party on whose behalf the document is filed. A party who is not
+        represented by an attorney shall sign the document being filed.
 
-       The original of every paper document filed in the Supreme Court shall be signed by an
-       attorney representing the party on whose behalf the document is filed. A party who is not
-       represented by an attorney shall sign the document being filed.
+(B)     Electronic documents
 
-(B)    Electronic documents
-
-       A document that is filed through the E-Filing Portal pursuant to Rule 3.02 shall include a
-       scanned version of the person’s original signature or a signature line with a forward slash
-       followed by an “s” followed by the person’s name in print (e.g., /s “John T. Smith”).
+        A document that is filed through the E-Filing Portal pursuant to Rule 3.02 shall include a
+        scanned version of the person’s original signature or a signature line with a forward slash
+        followed by an “s” followed by the person’s name in print (e.g., /s “John T. Smith”).
 
 Effective Date: June 1, 1994
 Amended: April 1, 1996; June 1, 2000; February 1, 2001; July 1, 2004; February 1, 2007; January 1, 2008;
 January 1, 2010; January 1, 2013; January 1, 2015; March 1, 2019; April 1, 2025
 
-Rule 3.09.     Mechanical Requirements.
+Rule 3.09.      Mechanical Requirements.
 
-(A)    Applicability to paper and electronic documents
+(A)     Applicability to paper and electronic documents
 
-       The requirements of this rule apply to both paper documents and electronic documents
-       submitted through the E-Filing Portal, unless a provision is clearly inapplicable to
-       electronically filed documents.
+        The requirements of this rule apply to both paper documents and electronic documents
+        submitted through the E-Filing Portal, unless a provision is clearly inapplicable to
+        electronically filed documents.
 
-(B)    General
+(B)     General
 
-       (1)     Typeface; single-sided
+        (1)     Typeface; single-sided
 
-               (a)     Every original document filed with the Supreme Court shall be single-sided,
-               shall be typewritten or prepared by computer, word processor, or other standard
-               typographic process, and shall comply with the requirements of this rule. The Clerk
-               of the Supreme Court shall scan and make part of the record only the single-sided
-               pages of a document.
+                (a)     Every original document filed with the Supreme Court shall be single-sided,
+                shall be typewritten or prepared by computer, word processor, or other standard
+                typographic process, and shall comply with the requirements of this rule. The Clerk
+                of the Supreme Court shall scan and make part of the record only the single-sided
+                pages of a document.
 
-               (b)    The text of all documents shall be at least 12-point type and in one of the
-               following typefaces:
+                (b)    The text of all documents shall be at least 12-point type and in one of the
+                following typefaces:
 
-                       (i)     Times New Roman;
+                                                  22
 
-                       (ii)    Cambria;
+              (i)     Times New Roman;
 
-                       (iii)   Calibri;
+              (ii)    Cambria;
 
-                                                  23
+              (iii)   Calibri;
 
-                     (iv)   Arial Standard (i.e., not Black, Rounded, Unicode, or Narrow);
+              (iv)    Arial Standard (i.e., not Black, Rounded, Unicode, or Narrow);
 
-                     (v)    Palatino Linotype;
+              (v)     Palatino Linotype;
 
-                     (vi)   Century Schoolbook.
+              (vi)    Century Schoolbook.
 
-             (c)      If one of the typefaces specified by division (B)(1)(b) of this rule is not
-             available, the filing party shall use a typeface that is substantially equivalent to the
-             typefaces listed in that division and that has no more than eighty characters to a line
-             of text.
+      (c)      If one of the typefaces specified by division (B)(1)(b) of this rule is not
+      available, the filing party shall use a typeface that is substantially equivalent to the
+      typefaces listed in that division and that has no more than eighty characters to a line
+      of text.
 
-             (d)     Italic type may be used only for case citations and emphasis.
+      (d)     Italic type may be used only for case citations and emphasis.
 
-             (e)     The Clerk of the Supreme Court may accept a handwritten document for
-             filing only in an emergency, provided the document is legible.
+      (e)     The Clerk of the Supreme Court may accept a handwritten document for
+      filing only in an emergency, provided the document is legible.
 
-             (f)    The text of all documents must be sufficiently dark to be legible when
-             scanned.
+      (f)    The text of all documents must be sufficiently dark to be legible when
+      scanned.
 
-      (2)    Paper
+(2)   Paper
 
-             (a)     All documents shall be on opaque, unglazed, 20 to 22-pound weight white
-             paper, 8 1/2 by 11 inches in size.
+      (a)     All documents shall be on opaque, unglazed, 20 to 22-pound weight white
+      paper, 8 1/2 by 11 inches in size.
 
-             (b)    The original shall not be stapled or otherwise bound and shall not contain
-             dividers or tabs.
+      (b)    The original shall not be stapled or otherwise bound and shall not contain
+      dividers or tabs.
 
-             (c)     All margins shall be at least one inch, and the left margin shall be justified.
+      (c)     All margins shall be at least one inch, and the left margin shall be justified.
 
-             (d)     Documents shall not be enclosed in notebooks or binders and shall not have
-             plastic cover pages.
+      (d)     Documents shall not be enclosed in notebooks or binders and shall not have
+      plastic cover pages.
 
-      (3)    Spacing and footnotes
+(3)   Spacing and footnotes
 
-             The text of all documents shall be double-spaced. Footnotes and quotations may
-             be single-spaced; however, they shall also be in 12-point type.
+      The text of all documents shall be double-spaced. Footnotes and quotations may
+      be single-spaced; however, they shall also be in 12-point type.
+
+                                        23
 
 (C)   Copy of an opinion or decision
 
@@ -1151,55 +1115,52 @@ Rule 3.09.     Mechanical Requirements.
       attached to a document filed with the Supreme Court, the copy shall be either of the
       following:
 
-                                               24
+             (a)    A photocopy of the opinion or decision issued directly by the court or
+             agency;
 
-               (a)    A photocopy of the opinion or decision issued directly by the court or
-               agency;
+             (b)     An electronically generated copy that meets the requirements of division
+             (B)(3) of this rule, except that an electronically generated copy of an opinion may
+             be single-spaced.
 
-               (b)    An electronically generated copy that meets the requirements of division
-               (B)(3) of this rule, except that an electronically generated copy of an opinion may
-               be single-spaced.
+      (2)    Unless otherwise required by these rules or the Supreme Court Rules for the
+      Reporting of Opinions, parties are discouraged from attaching to briefs any legal decision
+      generally accessible through online legal-research databases.
 
-       (2)    Unless otherwise required by these rules or the Supreme Court Rules for the
-       Reporting of Opinions, parties are discouraged from attaching to briefs any legal decision
-       generally accessible through online legal-research databases.
+(D)   Supplements to briefs
 
-(D)    Supplements to briefs
+      Any supplement to the briefs filed pursuant to Rule 16.09 may be prepared and reproduced
+      by photocopying the relevant documents in the record, even if those documents do not
+      comply with the mechanical requirements of division (B) of this rule, provided that the
+      requirements as to paper size and paper type are met and each page of the supplement is
+      clearly legible. Both sides of the paper may be used in preparing a supplement.
 
-       Any supplement to the briefs filed pursuant to Rule 16.09 may be prepared and reproduced
-       by photocopying the relevant documents in the record, even if those documents do not
-       comply with the mechanical requirements of division (B) of this rule, provided that the
-       requirements as to paper size and paper type are met and each page of the supplement is
-       clearly legible. Both sides of the paper may be used in preparing a supplement.
+(E)   Volumes
 
-(E)    Volumes
+      (1)    Paper documents
 
-       (1)     Paper documents
+             Any paper document filed with the Supreme Court that exceeds two inches in
+             thickness shall be numbered in two or more parts, with each part containing a cover
+             page and a certificate of service.
 
-               Any paper document filed with the Supreme Court that exceeds two inches in
-               thickness shall be numbered in two or more parts, with each part containing a cover
-               page and a certificate of service.
+      (2)    Electronic documents
 
-       (2)     Electronic documents
+             Any electronic document filed with the Supreme Court that exceeds three-hundred
+             pages shall be submitted as two or more Portable Document Format (“PDF”) files,
+             with each PDF file containing a cover page and a certificate of service.
 
-               Any electronic document filed with the Supreme Court that exceeds three-hundred
-               pages shall be submitted as two or more Portable Document Format (“PDF”) files,
-               with each PDF file containing a cover page and a certificate of service.
+      (3)    Cover page
 
-       (3)     Cover page
+             When a document is submitted in multiple volumes, all volumes shall contain a
+             cover page as required by Rule 3.07.
 
-               When a document is submitted in multiple volumes, all volumes shall contain a
-               cover page as required by Rule 3.07.
+                                              24
 
-(F)    Failure to comply
+(F)     Failure to comply
 
-       Documents that fail to comply with the requirements of this rule may be stricken by the
-       Supreme Court.
+        Documents that fail to comply with the requirements of this rule may be stricken by the
+        Supreme Court.
 
 Effective Date: June 1, 1994
-
-                                               25
-
 Amended: April 1, 1996; June 1, 2000; February 1, 2001; July 1, 2004; February 1, 2007; January 1, 2008;
 January 1, 2010; January 1, 2013; January 1, 2015; March 1, 2019; January 1, 2021; April 1, 2025
 
@@ -1240,12 +1201,13 @@ Rule 3.11.      Service of Documents; Notice When Documents Are Rejected for Fil
 
         The requirements of this rule apply to both paper documents and electronic documents
         submitted through the E-Filing Portal or by e-mail. The E-Filing Portal does not provide
-        service of documents, and all parties submitting documents through the E-Filing Portal
-        shall still comply with all the requirements imposed by this rule.
 
-(B)     Service requirement
+                                                  25
 
-                                                  26
+      service of documents, and all parties submitting documents through the E-Filing Portal
+      shall still comply with all the requirements imposed by this rule.
+
+(B)   Service requirement
 
       (1)    (a)     Except as provided by division (B)(1)(b) of this rule, when a party or a
              friend of the court files any document with the Clerk of the Supreme Court, that
@@ -1256,7 +1218,7 @@ Rule 3.11.      Service of Documents; Notice When Documents Are Rejected for Fil
              (b)     A party is not required to serve a copy of a complaint filed to institute an
              original action, any documents that are submitted with a complaint filed to institute
              an original action, a form containing omitted personal identifiers as required by
-             Sup.R. 45(D), or an affidavit of indigency or entry appointing counsel submitted in
+             Sup.R. 11.13, or an affidavit of indigency or entry appointing counsel submitted in
              lieu of a filing fee. This division shall not apply to an amended complaint filed
              under Rule 3.13 and Civ.R. 15(A) in an original action.
 
@@ -1288,110 +1250,109 @@ Rule 3.11.      Service of Documents; Notice When Documents Are Rejected for Fil
       complaint filed to institute the original action, shall be personal, by e-mail, or by facsimile
       transmission.
 
-(D)   Certificate of service; certificate of filing
+                                                26
 
-      (1)      Unless a document is filed jointly and is signed by all parties to the case, or is not
-      required to be served pursuant to division (B)(1)(b) of this rule, all documents presented
-      for filing with the Clerk shall contain a certificate of service. The certificate of service
+(D)     Certificate of service; certificate of filing
 
-                                                27
+        (1)      Unless a document is filed jointly and is signed by all parties to the case, or is not
+        required to be served pursuant to division (B)(1)(b) of this rule, all documents presented
+        for filing with the Clerk shall contain a certificate of service. The certificate of service
+        shall state the date and manner of service and identify the names of the persons served and
+        shall be signed by the party or the friend of the court who files the document.
 
-       shall state the date and manner of service and identify the names of the persons served and
-       shall be signed by the party or the friend of the court who files the document.
+        (2)     In an appeal from the Public Utilities Commission or the Power Siting Board, the
+        notice of appeal shall also contain a certificate of filing to demonstrate that the appellant
+        filed a notice of appeal with the docketing division of the Public Utilities Commission in
+        accordance with Ohio Adm. Code 4901-1-02(A) and 4901-1-36.
 
-       (2)     In an appeal from the Public Utilities Commission or the Power Siting Board, the
-       notice of appeal shall also contain a certificate of filing to demonstrate that the appellant
-       filed a notice of appeal with the docketing division of the Public Utilities Commission in
-       accordance with Ohio Adm. Code 4901-1-02(A) and 4901-1-36.
+(E)     Failure to provide service
 
-(E)    Failure to provide service
+        (1)     When a party or friend of the court fails to serve a party or parties to the case in
+        accordance with division (B) of this rule, any party adversely affected may file a motion to
+        strike the document that was not served. Within ten days after a motion to strike is filed,
+        the party or friend of the court against whom the motion is filed may file a memorandum
+        in response.
 
-       (1)     When a party or friend of the court fails to serve a party or parties to the case in
-       accordance with division (B) of this rule, any party adversely affected may file a motion to
-       strike the document that was not served. Within ten days after a motion to strike is filed,
-       the party or friend of the court against whom the motion is filed may file a memorandum
-       in response.
+        (2)     If the Supreme Court determines that service was not made as required by this rule,
+        it may strike the document or, if the interests of justice warrant, order that the document be
+        served and impose a new deadline for filing any responsive document. If the Supreme
+        Court determines that service was made as required by this rule or that service was not
+        made but the movant was not adversely affected, it may deny the motion to strike.
 
-       (2)     If the Supreme Court determines that service was not made as required by this rule,
-       it may strike the document or, if the interests of justice warrant, order that the document be
-       served and impose a new deadline for filing any responsive document. If the Supreme
-       Court determines that service was made as required by this rule or that service was not
-       made but the movant was not adversely affected, it may deny the motion to strike.
+(F)     Notice to other parties when document is rejected for filing
 
-(F)    Notice to other parties when document is rejected for filing
-
-       If a document presented for filing is rejected by the Clerk under these rules, the party or
-       friend of the court who presented the document for filing shall promptly notify all of the
-       parties served with a copy of the document that the document was not filed in the case.
+        If a document presented for filing is rejected by the Clerk under these rules, the party or
+        friend of the court who presented the document for filing shall promptly notify all of the
+        parties served with a copy of the document that the document was not filed in the case.
 
 Effective Date: June 1, 1994
 Amended: April 1, 1996; April 28, 1997; July 1, 2004; October 1, 2005; January 1, 2008; January 1, 2010;
 January 1, 2013; January 1, 2015; September 29, 2017; September 13, 2018; March 1, 2019; January 1,
 2021; January 1, 2023; April 1, 2025
 
-Rule 3.12.     Maintaining Privacy of Personal Identifying Information.
+Rule 3.12.      Maintaining Privacy of Personal Identifying Information.
 
                       [See Appendix B for a sample personal-identifier form.]
 
-(A)    Presumption of public access
+(A)     Presumption of public access
 
-       Pursuant to Sup.R. 44 through 47 and as indicated in Rule 3.02(A)(1)(b), documents filed
-       with the Supreme Court are public records.
+        Pursuant to Sup.R. 11.09 through 11.16 and as indicated in Rule 3.02(A)(1)(b), documents
+        filed with the Supreme Court are public records.
 
-(B)    Redaction of personal identifiers
+                                                  27
 
-       (1)    To protect legitimate personal privacy interests, social security numbers and other
-       personal identifying information shall be redacted from documents before the documents
+(B)     Redaction of personal identifiers
 
-                                                  28
+        (1)     To protect legitimate personal privacy interests, social security numbers and other
+        personal identifying information shall be redacted from documents before the documents
+        are filed with the Supreme Court in accordance with Sup.R. 11.13. The responsibility for
+        redacting personal identifying information rests solely with the attorneys and parties who
+        file the documents. The Clerk of the Supreme Court will not review the documents to
+        confirm that personal identifying information has been excluded.
 
-       are filed with the Supreme Court in accordance with Sup.R. 45(D). The responsibility for
-       redacting personal identifying information rests solely with the attorneys and parties who
-       file the documents. The Clerk of the Supreme Court will not review the documents to
-       confirm that personal identifying information has been excluded.
+        (2)    If personal identifying information is redacted or omitted from a document, the
+        information shall be provided to the Supreme Court on a separate form that indicates what
+        information has been redacted or omitted, and provides the location of the redacted or
+        omitted information.
 
-       (2)    If personal identifying information is redacted or omitted from a document, the
-       information shall be provided to the Supreme Court on a separate form that indicates what
-       information has been redacted or omitted, and provides the location of the redacted or
-       omitted information.
+(C)     Motion for leave to redact
 
-(C)    Motion for leave to redact
-
-       Notwithstanding Rule 3.13, a party may file a motion for leave to redact the original of a
-       previously filed document if personal identifying information was not omitted or redacted
-       when the document was initially filed.
+        Notwithstanding Rule 3.13, a party may file a motion for leave to redact the original of a
+        previously filed document if personal identifying information was not omitted or redacted
+        when the document was initially filed.
 
 Effective Date: June 1, 1994
 Amended: April 1, 1996; June 1, 2000; February 1, 2001; July 1, 2004; February 1, 2007; January 1, 2008;
 January 1, 2010; January 1, 2013; April 1, 2025
 
-Rule 3.13.     Corrections or Additions to Previously Filed Documents.
+Rule 3.13.      Corrections or Additions to Previously Filed Documents.
 
-(A)    General
+(A)     General
 
-       A party who wishes to make corrections or additions to a previously filed document shall
-       file a revised document and copies that completely incorporate the corrections or additions.
+        A party who wishes to make corrections or additions to a previously filed document shall
+        file a revised document and copies that completely incorporate the corrections or additions.
 
-(B)    Time to file
+(B)     Time to file
 
-       (1)     The revised document shall be filed within the time permitted by these rules for
-       filing the original document, except that corrections or additions shall not be made to a
-       motion if a memorandum opposing the motion has already been filed. Except as provided
-       in division (B)(3) of this rule, the Clerk of the Supreme Court shall refuse to file an
-       untimely revised document.
+        (1)     The revised document shall be filed within the time permitted by these rules for
+        filing the original document, except that corrections or additions shall not be made to a
+        motion if a memorandum opposing the motion has already been filed. Except as provided
+        in division (B)(3) of this rule, the Clerk of the Supreme Court shall refuse to file an
+        untimely revised document.
 
-       (2)    Time permitted by these rules for filing any responsive document shall begin to run
-       when the revised document is filed.
+        (2)    Time permitted by these rules for filing any responsive document shall begin to run
+        when the revised document is filed.
 
-       (3)     When the time permitted by these rules to file the original document has expired, a
-       party may file a motion for leave to file a revised document. The revised document shall
-       be attached to the motion for leave. The Clerk shall refuse to file a motion for leave that
-       is not accompanied by the revised document, and motions to waive this rule are prohibited
-       and shall not be filed.
+        (3)     When the time permitted by these rules to file the original document has expired, a
+        party may file a motion for leave to file a revised document. The revised document shall
+        be attached to the motion for leave. The Clerk shall refuse to file a motion for leave that
 
-(C)    Revised document supersedes original
+                                                  28
 
-                                                  29
+        is not accompanied by the revised document, and motions to waive this rule are prohibited
+        and shall not be filed.
+
+(C)     Revised document supersedes original
 
         A revised document that is properly filed under this rule will supersede the original
         document, and the Supreme Court will not consider the original document that was filed.
@@ -1432,9 +1393,9 @@ Effective Date: June 1, 1994
 Amended: April 1, 1996; April 1, 2000; June 1, 2000; July 1, 2004; August 1, 2004; January 1, 2008;
 January 1, 2010; January 1, 2013; April 1, 2025
 
-                                                  30
+                                                  29
 
-             SECTION 4.             GENERAL MOTIONS AND APPLICATIONS.
+        SECTION 4.                      GENERAL MOTIONS AND APPLICATIONS.
 
 Rule 4.01.      Motions; Responses.
 
@@ -1475,54 +1436,54 @@ file a motion to refer a criminal appeal or a case related to the practice of la
 Effective Date: January 1, 2010
 Amended: January 1, 2013; April 1, 2025
 
-                                                  31
+                                                  30
 
-Rule 4.03.     Frivolous Actions; Sanctions; Vexatious Litigators.
+Rule 4.03.      Frivolous Actions; Sanctions; Vexatious Litigators.
 
-(A)    Supreme Court sanction
+(A)     Supreme Court sanction
 
-       A filing is frivolous if it is not reasonably grounded in fact or warranted by existing law or
-       a good-faith argument for the extension, modification, or reversal of existing law. If the
-       Supreme Court, sua sponte or on motion by a party, determines that a filing is frivolous or
-       is prosecuted for delay, harassment, or any other improper purpose, the Court may sanction
-       the person who signed or submitted the filing in his or her name, the represented party, or
-       both. Sanctions may include any sanction the Supreme Court considers just, including an
-       award to an opposing party of reasonable attorney fees and other litigation expenses.
+        A filing is frivolous if it is not reasonably grounded in fact or warranted by existing law or
+        a good-faith argument for the extension, modification, or reversal of existing law. If the
+        Supreme Court, sua sponte or on motion by a party, determines that a filing is frivolous or
+        is prosecuted for delay, harassment, or any other improper purpose, the Court may sanction
+        the person who signed or submitted the filing in his or her name, the represented party, or
+        both. Sanctions may include any sanction the Supreme Court considers just, including an
+        award to an opposing party of reasonable attorney fees and other litigation expenses.
 
-(B)    Vexatious litigator
+(B)     Vexatious litigator
 
-       The Supreme Court, of its own initiative or on motion by a party, may declare a party or
-       person who signed a filing to be a vexatious litigator if the party or person who signed a
-       filing habitually or persistently engaged in conduct warranting sanctions under Rule
-       4.03(A) whether or not the Court exercised its discretion to impose such sanctions. The
-       Court in any pending or future case may impose upon a vexatious litigator any restriction
-       on filing with the Court that the Court considers just. Such restrictions include requiring
-       leave of Court to file a document and prohibiting the filing of actions in the Supreme Court
-       without the filing fee or security for costs required by Rules 3.04 and 3.05.
+        The Supreme Court, of its own initiative or on motion by a party, may declare a party or
+        person who signed a filing to be a vexatious litigator if the party or person who signed a
+        filing habitually or persistently engaged in conduct warranting sanctions under Rule
+        3.04(A) whether or not the Court exercised its discretion to impose such sanctions. The
+        Court in any pending or future case may impose upon a vexatious litigator any restriction
+        on filing with the Court that the Court considers just. Such restrictions include requiring
+        leave of Court to file a document and prohibiting the filing of actions in the Supreme Court
+        without the filing fee or security for costs required by Rules 3.04 and 3.05.
 
 Effective Date: June 1, 1994
 Amended: April 1, 1996; April 28, 1997; July 1, 2004; October 1, 2005; January 1, 2008; January 1, 2010;
 January 1, 2013; April 1, 2025
 
-Rule 4.04.     Recusal or Disqualification of a Justice.
+Rule 4.04.      Recusal or Disqualification of a Justice.
 
-(A)    Definition
+(A)     Definition
 
-       As used in this rule, “justice” means the Chief Justice or any justice of the Supreme Court
-       or any judge of the court of appeals assigned to sit in place of the Chief Justice or a justice
-       pursuant to Article IV, Section 2 of the Ohio Constitution.
+        As used in this rule, “justice” means the Chief Justice or any justice of the Supreme Court
+        or any judge of the court of appeals assigned to sit in place of the Chief Justice or a justice
+        pursuant to Article IV, Section 2 of the Ohio Constitution.
 
-(B)    Request to recuse
+(B)     Request to recuse
 
-       (1)     A party to a case pending before the Supreme Court or the counsel for a party may
-       request the recusal of a justice by filing a request with the Clerk of the Supreme Court. The
-       request shall be in the form of a letter addressed to the Clerk that includes the name and
-       number of the case and the name of the justice whose recusal is being requested. The letter
-       shall be accompanied by an affidavit, signed by the party or party’s counsel, that includes
-       the specific basis for the recusal request and facts in support of the request. The filing party
-       shall serve the letter and affidavit as required by Rule 3.11(D).
+        (1)     A party to a case pending before the Supreme Court or the counsel for a party may
+        request the recusal of a justice by filing a request with the Clerk of the Supreme Court. The
+        request shall be in the form of a letter addressed to the Clerk that includes the name and
+        number of the case and the name of the justice whose recusal is being requested. The letter
+        shall be accompanied by an affidavit, signed by the party or party’s counsel, that includes
+        the specific basis for the recusal request and facts in support of the request. The filing party
+        shall serve the letter and affidavit as required by Rule 3.11(D).
 
-                                                  32
+                                                  31
 
        (2)     The request for recusal shall be filed promptly when a party or party’s counsel
        becomes aware of the existence of a basis for recusal. In a case in which oral argument is
@@ -1565,7 +1526,7 @@ dismissal of the case and shall comply with the service requirements of Rule 3.1
 Effective Date: January 1, 2013
 Amended: April 1, 2025
 
-                                                  33
+                                                  32
 
 Rule 4.06.     Substitution of Parties
 
@@ -1586,9 +1547,9 @@ Rule 4.06.     Substitution of Parties
 Effective: January 1, 2017
 Amended: April 1, 2025
 
-                                               34
+                                               33
 
-                             SECTION 5.              CASE TYPES.
+                            SECTION 5.                  CASE TYPES.
 
 Rule 5.01.     Appeals of Right.
 
@@ -1635,7 +1596,7 @@ Rule 5.02.     Jurisdictional Appeals.
 
        As used in these rules, a “jurisdictional appeal” is an appeal from a decision of a court of
        appeals that asserts one or more of the following:
-                                                35
+                                                34
 
                (1)    The case involves a substantial constitutional question, including an appeal
                from the decision of a court of appeals under App.R. 26(B) in a noncapital case,
@@ -1686,7 +1647,7 @@ Rule 5.04.     Certification of Questions of State Law from Federal Courts.
 Effective Date: January 1, 2013
 Amended: April 1, 2025
 
-                                                 36
+                                                 35
 
 Rule 5.05.     Administrative-Agency Appeals.
 
@@ -1734,7 +1695,7 @@ Rule 5.07.     Practice-of-Law Cases.
 Effective Date: January 1, 2013
 Amended: April 1, 2025
 
-                                                37
+                                                36
 
 Rule 5.08.     Petition Challenges, Election Contests, and Redistricting Cases.
 
@@ -1778,9 +1739,9 @@ Rule 5.09      Victim’s Rights Cases.
 
 Effective Date: May 1, 2025
 
-                                                38
+                                                37
 
-                            SECTION 6.          APPEALS OF RIGHT.
+                     SECTION 6.                      APPEALS OF RIGHT.
 
 Rule 6.01.    Institution of an Appeal of Right.
 
@@ -1810,12 +1771,12 @@ Rule 6.01.    Institution of an Appeal of Right.
 
               (d)     That one of the following is applicable:
 
-                      (i)      The case originated in the court of appeals;
+                      (i)     The case originated in the court of appeals;
 
                       (ii)    The case originated in the court of common pleas and is an appeal
                       of a contest of an election under R.C. 3515.15;
 
-                      (iii) The decision being appealed is from the denial of an application for
+                      (iii)   The decision being appealed is from the denial of an application for
                       DNA testing pursuant to R.C. 2953.73 by a person who has been sentenced
                       to death.
 
@@ -1825,7 +1786,7 @@ Rule 6.01.    Institution of an Appeal of Right.
               clerk of the court and reflecting the date the court filed its judgment entry for
               journalization with its clerk.
 
-                                                39
+                                                38
 
                (b)     In an appeal from a case that originated in the court of appeals, if the opinion
                of the court of appeals serves as its judgment entry, a date-stamped copy of the
@@ -1865,7 +1826,7 @@ Rule 6.02.     Ordering of the Record and Briefing.
 Effective Date: January 1, 2013
 Amended: March 1, 2019; April 1, 2025
 
-                                                  40
+                                                  39
 
                     SECTION 7.              JURISDICTIONAL APPEALS.
 
@@ -1902,7 +1863,8 @@ Rule 7.01.    Institution of Jurisdictional Appeal.
               (b)     A notice of appeal shall be designated and treated as a notice of cross-appeal
               if both of the following requirements are met:
 
-                      (i)     It is filed after the original notice of appeal was filed in the case;
+                      (i)             It is filed after the original notice of appeal was filed in the
+                      case;
 
                       (ii)   It is filed by a party against whom the original notice of appeal was
                       filed.
@@ -1911,7 +1873,7 @@ Rule 7.01.    Institution of Jurisdictional Appeal.
               response to appellant/cross-appellee’s memorandum and in support of jurisdiction
               for the cross-appeal shall be filed by the deadline imposed in Rule 7.05.
 
-                                                 41
+                                                 40
 
 (3)   Motion for stay in advance of filing a memorandum in support of jurisdiction
 
@@ -1921,8 +1883,8 @@ Rule 7.01.    Institution of Jurisdictional Appeal.
       accompanying memorandum in support of jurisdiction, provided both of the
       following conditions are satisfied:
 
-             (i)     A motion for stay of the court of appeals’ judgment is filed with the
-             notice of appeal;
+             (i)     A motion for stay of the court of appeals’ judgment is filed with
+             the notice of appeal;
 
              (ii)   A date-stamped copy of the court of appeals’ opinion and judgment
              entry being appealed is attached to the motion for stay.
@@ -1959,7 +1921,7 @@ Rule 7.01.    Institution of Jurisdictional Appeal.
       (c)    The provision for delayed appeal does not apply to appeals involving
       postconviction relief or appeals brought pursuant to App.R. 26(B). The Clerk shall
 
-                                        42
+                                        41
 
       refuse to file motions for delayed appeal involving postconviction relief or App.R.
       26(B).
@@ -2008,68 +1970,70 @@ Rule 7.01.    Institution of Jurisdictional Appeal.
              (ii)   A memorandum in support of jurisdiction that complies with the
              requirements of Rule 7.02, and that also has attached a date-stamped copy
 
-                                       43
+                                       42
 
-                    of the court of appeals’ decision denying the application for en banc
-                    consideration, or if en banc consideration is granted, the subsequent entry
-                    of judgment.
+                     of the court of appeals’ decision denying the application for en banc
+                     consideration, or if en banc consideration is granted, the subsequent entry
+                     of judgment.
 
-             (c)    If a timely sua sponte en banc consideration is initiated by the court of
-             appeals but an appeal to the Supreme Court has not been perfected, the appellant
-             may file a notice of appeal within forty-five days of the court of appeals’ final en
-             banc decision.
+              (c)    If a timely sua sponte en banc consideration is initiated by the court of
+              appeals but an appeal to the Supreme Court has not been perfected, the appellant
+              may file a notice of appeal within forty-five days of the court of appeals’ final en
+              banc decision.
 
-             (d)    A notice of appeal from a court of appeals’ opinion and judgment entry after
-             the court of appeals completes the sua sponte en banc consideration process shall
-             include both of the following:
+              (d)    A notice of appeal from a court of appeals’ opinion and judgment entry after
+              the court of appeals completes the sua sponte en banc consideration process shall
+              include both of the following:
 
-                    (i)      A notice of appeal that complies with the requirements of Rule
-                    7.01(B) and that indicates the date of the decision of the court of appeals
-                    initiating the sua sponte en banc consideration, the date of the court of
-                    appeals’ final decision on the sua sponte en banc consideration, and the date
-                    of the court of appeals’ opinion and judgment entry that is being appealed;
+                     (i)      A notice of appeal that complies with the requirements of Rule
+                     7.01(B) and that indicates the date of the decision of the court of appeals
+                     initiating the sua sponte en banc consideration, the date of the court of
+                     appeals’ final decision on the sua sponte en banc consideration, and the date
+                     of the court of appeals’ opinion and judgment entry that is being appealed;
 
-                    (ii)    A memorandum in support of jurisdiction that complies with the
-                    requirements of Rule 7.02 and that also has attached a date-stamped copy of
-                    the court of appeals’ decision initiating the sua sponte en banc consideration
-                    process and a date-stamped copy of the court of appeals’ final en banc
-                    consideration decision.
+                     (ii)    A memorandum in support of jurisdiction that complies with the
+                     requirements of Rule 7.02 and that also has attached a date-stamped copy of
+                     the court of appeals’ decision initiating the sua sponte en banc consideration
+                     process and a date-stamped copy of the court of appeals’ final en banc
+                     consideration decision.
 
-             (e)    If a party perfected a jurisdictional appeal with the Supreme Court in
-             accordance with Rule 7.01(A), and the court of appeals subsequently initiates
-             timely sua sponte en banc consideration, the party shall file a notice with the
-             Supreme Court. The Supreme Court shall stay consideration of the jurisdictional
-             memoranda until after the court of appeals’ en banc decision.
+              (e)    If a party perfected a jurisdictional appeal with the Supreme Court in
+              accordance with Rule 7.01(A), and the court of appeals subsequently initiates
+              timely sua sponte en banc consideration, the party shall file a notice with the
+              Supreme Court. The Supreme Court shall stay consideration of the jurisdictional
+              memoranda until after the court of appeals’ en banc decision.
 
 (B)   Contents of notice of appeal
 
-      (1)    The notice of appeal for a jurisdictional appeal shall contain all of the following:
+            [See Appendix F for a sample notice of appeal from a court of appeals.]
 
-             (a)    The name of the court of appeals whose judgment is being appealed;
+      (1)     The notice of appeal for a jurisdictional appeal shall contain all of the following:
 
-             (b)    The case name and number assigned to the case by the court of appeals;
+              (a)    The name of the court of appeals whose judgment is being appealed;
 
-             (c)    The date of the entry of the judgment being appealed;
+              (b)    The case name and number assigned to the case by the court of appeals;
 
-             (d)    A statement that one or more of the following are applicable:
+              (c)    The date of the entry of the judgment being appealed;
 
-                    (i)     The case raises a substantial constitutional question;
+              (d)    A statement that one or more of the following are applicable:
 
-                    (ii)    The case involves a felony;
+                     (i)     The case raises a substantial constitutional question;
 
-                                              44
+                                               43
 
-                      (iii)   The case is one of public or great general interest;
+                       (ii)    The case involves a felony;
 
-                      (iv)   The case involves termination of parental rights or adoption of a
-                      minor child, or both;
+                       (iii)   The case is one of public or great general interest;
 
-                      (v)   The case is an appeal of a court of appeals’ determination under
-                      App.R. 26(B);
+                       (iv)   The case involves termination of parental rights or adoption of a
+                       minor child, or both;
 
-                      (vi)    The case involves death-penalty postconviction proceedings;
+                       (v)   The case is an appeal of a court of appeals’ determination under
+                       App.R. 26(B);
 
-                      (vii)   The case involves the setting or denial of bail.
+                       (vi)    The case involves death-penalty postconviction proceedings;
+
+                       (vii)   The case involves the setting or denial of bail.
 
        (2)      In a jurisdictional appeal, if a party has timely moved the court of appeals to certify
        a conflict under App.R. 25, the notice of appeal shall be accompanied by a notice of
@@ -2097,59 +2061,61 @@ Effective Date: June 1, 1994
 Amended: April 1, 1996; April 1, 2000; June 1, 2000; July 1, 2004; August 1, 2004; January 1, 2008;
 January 1, 2010; July 1, 2010; October 1, 2011; January 1, 2013; January 1, 2017; April 1, 2025
 
+                                                 44
+
 Rule 7.02.      Memorandum in Support of Jurisdiction.
+
+                [See Appendix G following these rules for a sample memorandum.]
 
 (A)    Filing
 
+       In a jurisdictional appeal, unless otherwise provided in Rule 7.01, the appellant shall file a
+       memorandum in support of jurisdiction with the notice of appeal.
+
+(B)    Page limitation
+
+       (1)     Except in postconviction death-penalty cases, a memorandum in support of
+       jurisdiction shall not exceed fifteen numbered pages, exclusive of the table of contents, the
+       signature block, and the certificate of service.
+
+       (2)    In a postconviction death-penalty case there is no page limit for the memorandum
+       in support of jurisdiction.
+
+(C)    Parts of the memorandum
+
+       A memorandum in support of jurisdiction shall contain all of the following:
+
+                (1)    A table of contents, which shall include numbered propositions of law
+                arranged in order;
+
+                (2)    A thorough explanation of why a substantial constitutional question is
+                involved, why the case is of public or great general interest, or, in a felony case,
+                why leave to appeal should be granted;
+
+                (3)    A statement of the case and facts;
+
+                (4)    A brief and concise argument in support of each proposition of law.
+
+(D)    Attachments
+
+       (1)     A date-stamped copy of the court of appeals’ opinion and judgment entry being
+       appealed shall accompany the memorandum in support of jurisdiction. However, if a
+       delayed appeal has been granted or if a copy of the court of appeals’ opinion and judgment
+       entry has been attached to a motion for stay, then a date-stamped copy of the court of
+       appeals’ opinion and judgment entry is not required to accompany the memorandum in
+       support of jurisdiction. For purposes of this rule, a date-stamped copy of the court of
+       appeals’ judgment entry shall mean a copy bearing the file stamp of the clerk of the court
+       of appeals and reflecting the date on which the court of appeals filed its judgment entry
+       with its clerk under App.R. 22.
+
                                                  45
 
-      In a jurisdictional appeal, unless otherwise provided in Rule 7.01, the appellant shall file a
-      memorandum in support of jurisdiction with the notice of appeal.
+       (2)     In postconviction death-penalty cases, the appellant shall also attach the findings of
+       fact and conclusions of law issued by the trial court or a notice that no findings of fact or
+       conclusions of law were issued by the trial court.
 
-(B)   Page limitation
-
-      (1)     Except in postconviction death-penalty cases, a memorandum in support of
-      jurisdiction shall not exceed fifteen numbered pages, exclusive of the table of contents, the
-      signature block, and the certificate of service.
-
-      (2)    In a postconviction death-penalty case there is no page limit for the memorandum
-      in support of jurisdiction.
-
-(C)   Parts of the memorandum
-
-      A memorandum in support of jurisdiction shall contain all of the following:
-
-             (1)    A table of contents, which shall include numbered propositions of law
-             arranged in order;
-
-             (2)    A thorough explanation of why a substantial constitutional question is
-             involved, why the case is of public or great general interest, or, in a felony case,
-             why leave to appeal should be granted;
-
-             (3)     A statement of the case and facts;
-
-             (4)     A brief and concise argument in support of each proposition of law.
-
-(D)   Attachments
-
-      (1)     A date-stamped copy of the court of appeals’ opinion and judgment entry being
-      appealed shall accompany the memorandum in support of jurisdiction. However, if a
-      delayed appeal has been granted or if a copy of the court of appeals’ opinion and judgment
-      entry has been attached to a motion for stay, then a date-stamped copy of the court of
-      appeals’ opinion and judgment entry is not required to accompany the memorandum in
-      support of jurisdiction. For purposes of this rule, a date-stamped copy of the court of
-      appeals’ judgment entry shall mean a copy bearing the file stamp of the clerk of the court
-      of appeals and reflecting the date on which the court of appeals filed its judgment entry
-      with its clerk under App.R. 22.
-
-      (2)     In postconviction death-penalty cases, the appellant shall also attach the findings of
-      fact and conclusions of law issued by the trial court or a notice that no findings of fact or
-      conclusions of law were issued by the trial court.
-
-      (3)      The appellant may also attach any other judgment entries or opinions issued in the
-      case, if relevant to the appeal. The memorandum shall not include any other attachments.
-
-                                               46
+       (3)      The appellant may also attach any other judgment entries or opinions issued in the
+       case, if relevant to the appeal. The memorandum shall not include any other attachments.
 
 (E)    Refusal to file
 
@@ -2190,11 +2156,12 @@ Rule 7.03.     Memorandum in Response to Memorandum in Support of Jurisdiction.
 
                (b)    A brief and concise argument in support of the appellee’s position regarding
                each proposition of law raised in the memorandum in support of jurisdiction. An
+
+                                                 46
+
                appellee shall not submit additional or contrary propositions of law, but shall only
                respond to the propositions of law contained in the appellant’s memorandum in
                support of jurisdiction.
-
-                                                 47
 
        (2)     In a postconviction death-penalty case, there is no page limit, and there is no
        requirement as to contents for a memorandum in response to a memorandum in support of
@@ -2207,6 +2174,8 @@ Rule 7.03.     Memorandum in Response to Memorandum in Support of Jurisdiction.
        filing the memorandum in response shall be calculated from the date the last memorandum
        in support of jurisdiction was filed in the case.
 
+             [See Appendix E following these rules for the prescribed waiver form.]
+
 Effective Date: June 1, 1994
 Amended: April 1, 1996; April 1, 2000; April 1, 2002; July 1, 2004; January 1, 2008; January 1, 2010;
 January 1, 2013; January 1, 2015; April 1, 2025
@@ -2215,7 +2184,7 @@ Rule 7.04.     Prohibition Against Supplemental and Reply Memoranda.
 
 (A)    Supplemental memoranda
 
-       (1)   Except as provided in Rule 3.13, jurisdictional memoranda shall not be
+       (1)    Except as provided in Rule 3.13, jurisdictional memoranda shall not be
        supplemented.
 
        (2)     If a relevant authority is issued after the deadline has passed for filing a party’s
@@ -2236,14 +2205,15 @@ Rule 7.04.     Prohibition Against Supplemental and Reply Memoranda.
        be filed.
 
 Effective Date: June 1, 1994
+
+                                                 47
+
 Amended: April 1, 1996; April 1, 2000; April 1, 2002; July 1, 2004; January 1, 2008; January 1, 2010;
 January 1, 2013; April 1, 2025
 
 Rule 7.05.     Jurisdictional Memoranda in Case Involving Cross-Appeal.
 
 (A)    General
-
-                                                 48
 
        (1)   In a case involving a cross-appeal, the appellee/cross-appellant shall file a single
        memorandum that combines a memorandum in support of jurisdiction and any response to
@@ -2282,6 +2252,8 @@ Rule 7.06.     Jurisdictional Memorandum of Friend of the Court.
        Court to accept or decline to accept a jurisdictional appeal. Leave to file an amicus
        memorandum is not required.
 
+                                                 48
+
        (2)     An amicus memorandum shall conform to the requirements of Section 7, except
        that a copy of the court of appeals opinion and judgment entry is not required to be attached
        to the amicus memorandum.
@@ -2289,8 +2261,6 @@ Rule 7.06.     Jurisdictional Memorandum of Friend of the Court.
        (3)     A friend of the court shall not submit additional or contrary propositions of law, but
        shall only address the propositions of law contained in the appellant’s memorandum in
        support of jurisdiction.
-
-                                                 49
 
 (B)    Deadline for filing
 
@@ -2328,6 +2298,8 @@ Rule 7.07.     Effect of Pending Motion to Certify a Conflict upon a Jurisdictio
        the court of appeals to certify a conflict shall immediately file a notice of that determination
        with the Supreme Court.
 
+                                                 49
+
        (2)  In accordance with Rule 7.08, the Supreme Court will consider the jurisdictional
        memoranda filed in the jurisdictional appeal.
 
@@ -2336,8 +2308,6 @@ Rule 7.07.     Effect of Pending Motion to Certify a Conflict upon a Jurisdictio
        (1)     If both a certified conflict and jurisdictional appeal are perfected, the Supreme
        Court will review the court of appeals order certifying a conflict when it reviews the
        jurisdictional memoranda filed by the parties.
-
-                                                 50
 
        (2)    In accordance with Rules 7.08 and 8.02, the Supreme Court will issue an order
        determining both whether a conflict exists and whether to accept the jurisdictional appeal,
@@ -2373,6 +2343,8 @@ Rule 7.08.     Determination of Jurisdiction.
        appeal pending the outcome of any other case before the Supreme Court that may involve
        a dispositive issue.
 
+                                                50
+
 (B)    Decision on jurisdiction
 
        Upon review of the jurisdictional memoranda, the Supreme Court shall do one of the
@@ -2380,8 +2352,6 @@ Rule 7.08.     Determination of Jurisdiction.
 
                (1)    Accept the appeal and order that the case be briefed in accordance with
                Section 16;
-
-                                                51
 
                (2)    Accept the appeal and postpone or deny briefing on the merits due to
                another case that is pending before the Supreme Court;
@@ -2420,6 +2390,9 @@ When a case has been accepted for determination on the merits pursuant to Rule 7
 Court may later find that there is no substantial constitutional question or question of public or
 great general interest, that leave to appeal in a felony case was not warranted, or that the same
 question has been raised and passed upon in a prior appeal. Accordingly, the Supreme Court may
+
+                                                 51
+
 sua sponte dismiss the case as having been improvidently accepted or summarily reverse or affirm
 on the basis of precedent.
 
@@ -2428,7 +2401,7 @@ Amended: April 1, 1996; July 1, 2004; January 1, 2008; January 1, 2010; January 
 
                                                   52
 
-                     SECTION 8.           CERTIFIED-CONFLICT CASES.
+               SECTION 8.                     CERTIFIED-CONFLICT CASES.
 
 Rule 8.01.     Institution of a Certified-Conflict Case.
 
@@ -2532,8 +2505,8 @@ Amended: April 1, 1996; July 1, 2004; January 1, 2008; January 1, 2010; January 
 
                                                   55
 
-      SECTION 9.           CERTIFICATION OF QUESTIONS OF STATE LAW FROM
-                                  FEDERAL COURTS.
+      SECTION 9.                   CERTIFICATION OF QUESTIONS OF STATE LAW
+                                  FROM FEDERAL COURTS.
 
 Rule 9.01.     Institution of a Case Certifying a Question of State Law.
 
@@ -2681,7 +2654,7 @@ Rule 10.01.     Institution of an Appeal from a Decision of the Board of Tax App
        applications filed with and determined by the Board shall be taken to the court of appeals
        as provided for by R.C. 5717.04.
 
-       (3)    A notice of appeal from a decision of the Board of Tax Appeals shall be filed both
+       (3)     A notice of appeal from a decision of the Board of Tax Appeals shall be filed both
        with the Supreme Court and with the Board within thirty days from the date of the entry of
        the decision of the Board.
 
@@ -2877,24 +2850,24 @@ pleas
       the appellant shall, by written praecipe, order from the reporter a complete transcript of the
       proceedings.
 
-      (3)    A transcript prepared by a reporter under this rule shall be in the following form:
+      (3)     A transcript prepared by a reporter under this rule shall be in the following form:
 
-             (a)    The transcript shall include a front and back cover; the front cover shall bear
-             the case name and number and the name of the court in which the proceedings
-             occurred;
+              (a)    The transcript shall include a front and back cover; the front cover shall bear
+              the case name and number and the name of the court in which the proceedings
+              occurred;
 
-             (b)     The transcript shall be firmly bound on the left side;
+              (b)     The transcript shall be firmly bound on the left side;
 
-             (c)    The first page inside the front cover shall set forth the nature of the
-             proceedings, the date or dates of the proceedings, and the judge or judges who
-             presided;
+              (c)    The first page inside the front cover shall set forth the nature of the
+              proceedings, the date or dates of the proceedings, and the judge or judges who
+              presided;
 
-             (d)    The transcript shall be prepared on white paper, 8 1/2 by 11 inches in size,
-             with the lines of each page numbered and the pages sequentially numbered;
+              (d)    The transcript shall be prepared on white paper, 8 1/2 by 11 inches in size,
+              with the lines of each page numbered and the pages sequentially numbered;
 
-             (e)     An index of witnesses shall be included in the front of each volume of the
-             transcript and shall contain page and line references to direct, cross, re-direct, and
-             re-cross examination;
+              (e)     An index of witnesses shall be included in the front of each volume of the
+              transcript and shall contain page and line references to direct, cross, re-direct, and
+              re-cross examination;
 
                                                 63
 
@@ -3041,7 +3014,7 @@ Rule 11.05.    Briefing.
 
                                                   66
 
-               (5)    A party may obtain one forty-five day extension of time to file a merit brief
+               (5)     A party may obtain one forty-five day extension of time to file a merit brief
                in accordance with the provisions of Rule 3.03(B)(2).
 
 Effective: June 1, 1994
@@ -3113,8 +3086,8 @@ Rule 11.06.    Application for Reopening.
       If the Supreme Court grants the application, the Clerk of the Supreme Court shall serve
       notice on the clerk of the trial court, and the Supreme Court will do both of the following:
 
-             (1)     Appoint counsel to represent the applicant if the applicant is indigent and
-             not currently represented;
+             (1)     Appoint counsel to represent the applicant if the applicant is indigent
+                     and not currently represented;
 
              (2)   Impose conditions, if any, necessary to preserve the status quo during the
              pendency of the reopened appeal.
@@ -3231,7 +3204,7 @@ Rule 12.04.    Response to Complaint; Court Action.
        to the complaint or a motion to dismiss within twenty-one days of service of the summons
        and complaint.
 
-       (2)    If an amended complaint is filed under Rule 3.13, and Civ.R. 15(A), the
+       (2)    If an amended complaint is filed under Rule 3.13, and Civ.R. 15(A),      the
        respondent shall file an answer to the amended complaint or a motion to dismiss within
        twenty-one days of the filing of the amended complaint.
 
@@ -3655,7 +3628,7 @@ Rule 15.01.    Composition of the Record on Appeal.
 
                (a)     The original papers and exhibits to those papers;
 
-               (b)     The transcript of proceedings and exhibits, along with an electronic version
+               (b)      The transcript of proceedings and exhibits, along with an electronic version
                of the transcript, if available;
 
                (c)    Either the original journal entries, or certified copies, and the docket
@@ -3789,7 +3762,7 @@ Effective Date: June 1, 1994
 Amended: April 1, 1996; April 1, 2000; July 1, 2004; January 1, 2008; January 1, 2010; January 1, 2013;
 April 1, 2025
 
-Rule 15.08.     Supplementation of the Record.
+Rule 15.08.    Supplementation of the Record.
 
 If any part of the record is not transmitted to the Supreme Court but is necessary to the Supreme
 Court’s consideration of the questions presented on appeal, the Supreme Court, sua sponte or on
@@ -3797,10 +3770,10 @@ motion of a party, may direct that a supplemental record be certified and transm
 of the Supreme Court in accordance with Rule 15.03(B).
 
 Effective Date: June 1, 1994
-Amended: April 1, 1996; April 1, 2000; July 1, 2004; January 1, 2008; January 1, 2010; January 1, 2013;
-April 1, 2025
+Amended: April 1, 1996; April 1, 2000; July 1, 2004; January 1, 2008; January 1, 2010; January 1, 2013
+     ; April 1, 2025
 
-Rule 15.09.     Return of Record.
+Rule 15.09.    Return of Record.
 
 After the mandate has been issued in a case on appeal, the Clerk of the Supreme Court shall return
 the record to the clerk or custodian that transmitted the record.
@@ -3824,6 +3797,8 @@ Amended: April 1, 1996; April 1, 2000; June 1, 2000; July 1, 2004; January 1, 20
 January 1, 2013; April 1, 2025
 
 Rule 16.02.    Appellant’s Brief.
+
+                    [See Appendix F following these rules for a sample brief.]
 
 (A)    Time to file
 
@@ -3854,11 +3829,10 @@ Rule 16.02.    Appellant’s Brief.
 
                        (d)     The appendix.
 
-               (2)     A table of the authorities cited, listing the citations for all cases or other
-               authorities, arranged alphabetically; constitutional provisions; statutes; ordinances;
-
                                                   86
 
+               (2)     A table of the authorities cited, listing the citations for all cases or other
+               authorities, arranged alphabetically; constitutional provisions; statutes; ordinances;
                and administrative rules or regulations upon which appellant relies, with references
                to the pages of the brief where each citation appears;
 
@@ -3893,20 +3867,21 @@ Rule 16.02.    Appellant’s Brief.
 
 (C)    Page limit
 
-       (1)    Except in death-penalty appeals of right and in postconviction death-penalty
+       (1)     Except in death-penalty appeals of right and in postconviction death-penalty
        appeals, the appellant’s brief shall not exceed fifty numbered pages, exclusive of the table
        of contents, the table of authorities cited, the certificate of service, the signature block, and
        the appendix.
 
-       (2)    In death-penalty appeals of right filed pursuant to Rule 5.01(A)(1), (2), (4), or (6)
+       (2)     In death-penalty appeals of right filed pursuant to Rule 5.01(A)(1), (2), (4), or (6)
        and in postconviction death-penalty appeals filed pursuant to Rule 7, the appellant’s brief
        has no page limitation.
 
 Effective Date: June 1, 1994
-Amended: April 1, 1996; April 1, 2000; June 1, 2000; July 1, 2004; January 1, 2008; January 1, 2010;
-January 1, 2013; June 1, 2017; March 1, 2019; January 1, 2023; April 1, 2025
 
                                                   87
+
+Amended: April 1, 1996; April 1, 2000; June 1, 2000; July 1, 2004; January 1, 2008; January 1, 2010;
+January 1, 2013; June 1, 2017; March 1, 2019; January 1, 2023; April 1, 2025
 
 Rule 16.03.    Appellee’s Brief.
 
@@ -3940,7 +3915,7 @@ Rule 16.03.    Appellee’s Brief.
 
 (C)    Page limit
 
-       (1)    Except in death-penalty appeals of right and in postconviction death-penalty
+       (1)     Except in death-penalty appeals of right and in postconviction death-penalty
        appeals, the appellee’s brief shall not exceed fifty numbered pages, exclusive of the table
        of contents, the table of authorities cited, the certificate of service, the signature block, and
        the appendix.
@@ -3950,10 +3925,11 @@ Rule 16.03.    Appellee’s Brief.
        has no page limitation.
 
 Effective Date: June 1, 1994
-Amended: April 1, 1996; April 1, 2000; June 1, 2000; July 1, 2004; January 1, 2008; January 1, 2010;
-January 1, 2013; June 1, 2017; January 1, 2023; April 1, 2025
 
                                                   88
+
+Amended: April 1, 1996; April 1, 2000; June 1, 2000; July 1, 2004; January 1, 2008; January 1, 2010;
+January 1, 2013; June 1, 2017; January 1, 2023; April 1, 2025
 
 Rule 16.04.    Appellant’s Reply Brief.
 
@@ -3994,12 +3970,13 @@ Rule 16.05.    Merit Briefs in Case Involving Cross-Appeal.
 
 (B)    First brief
 
-       (1)     (a)      In every appeal involving termination of parental rights or adoption of a
+       (1)     (a)    In every appeal involving termination of parental rights or adoption of a
                minor child, or both, or the setting or denial of bail, the appellant/cross-appellee
-               shall file the first merit brief within twenty days from the date the clerk files the
-               record from the court of appeals.
 
                                                  89
+
+            shall file the first merit brief within twenty days from the date the clerk files the
+            record from the court of appeals.
 
             (b)    In every other appeal, the appellant/cross-appellee shall file the first merit
             brief within forty days from the date the clerk files the record from the court of
@@ -4043,10 +4020,11 @@ Rule 16.05.    Merit Briefs in Case Involving Cross-Appeal.
             brief within thirty days after the filing of the second brief. If the appellant/cross-
             appellee elects to file a reply brief in that party’s appeal, the third brief shall be a
             combined brief containing both a reply and a response to the arguments in the cross-
-            appeal. Otherwise, the third brief shall include only a response in opposition to the
-            cross-appeal.
 
                                                90
+
+               appeal. Otherwise, the third brief shall include only a response in opposition to the
+               cross-appeal.
 
        (2)     (a)     Except in death-penalty appeals of right and in postconviction death-penalty
                appeals, the third brief shall not exceed fifty numbered pages, exclusive of the table
@@ -4065,7 +4043,7 @@ Rule 16.05.    Merit Briefs in Case Involving Cross-Appeal.
                minor child, or both, or the setting or denial of bail, if a fourth brief is filed, it shall
                be filed within fifteen days after the filing of the third brief.
 
-               (b)    In every other appeal, if a fourth brief is filed, it shall be filed within twenty
+               (b)     In every other appeal, if a fourth brief is filed, it shall be filed within twenty
                days after the filing of the third brief.
 
        (2)     (a)     Except in death-penalty appeals of right and in postconviction death-penalty
@@ -4089,9 +4067,9 @@ Rule 16.06.    Brief of Friend of the Court.
        through 16.05, except that an amicus filing a brief in support of an appellant need not
        include the appendix required by Rule 16.02(B)(5).
 
-(B)    Time to file
-
                                                    91
+
+(B)    Time to file
 
        (1)     The cover page of an amicus brief shall identify the party on whose behalf the brief
        is being submitted or indicate that the brief does not expressly support the position of any
@@ -4129,17 +4107,17 @@ Rule 16.07.    Consequence of Failure to File Briefs.
        statement of facts and issues as correct and reverse the judgment if the appellant’s brief
        reasonably appears to sustain reversal.
 
-(C)    Failure to brief proposition of law
+(C)            Failure to brief proposition of law
 
-       (1)    If the appellant’s merit brief fails to address a proposition of law which was
-       accepted for review, the appellee may choose to brief the proposition of law, and the
-       Supreme Court may dismiss the proposition of law or may reach the merits of the
+       (1)                  If the appellant’s merit brief fails to address a proposition of law
+       which was accepted for review, the appellee may choose to brief the proposition of law,
+       and the Supreme Court may dismiss the proposition of law or may reach the merits of the
        proposition of law.
+
+                                                 92
 
        (2)     If the appellant substantially alters a proposition of law accepted by the Supreme
        Court, the Supreme Court may strike that brief.
-
-                                                 92
 
 Effective Date: June 1, 1994
 Amended: April 1, 1996; April 1, 2000; June 1, 2000; July 1, 2004; January 1, 2008; January 1, 2010;
@@ -4185,11 +4163,12 @@ Rule 16.09.    Supplements to the Briefs.
 
 Effective Date: June 1, 1994
 Amended: April 1, 1996; July 1, 2004; January 1, 2008; January 1, 2010; January 1, 2013; April 1, 2025
+
+                                                  93
+
 Rule 16.10.    Pagination and Indexing of Supplements.
 
 (A)    Pagination
-
-                                                  93
 
        The pages of the supplement shall be consecutively numbered in the bottom right-hand
        corner.
@@ -4520,7 +4499,7 @@ Rule 18.04.    Mandate.
 
                                                  101
 
-(B)     After motion for reconsideration
+(B)                            After motion for reconsideration
 
        (1)    If the Supreme Court denies a motion for reconsideration, the Clerk shall issue the
        mandate within one day after the Supreme Court files the judgment entry denying the
@@ -4620,7 +4599,8 @@ Rule 19.01.   Referral of Cases for Mediation.
 
               (e)    A notice related to counsel;
 
-              (f)    A motion for leave to redact personal identifiers as defined by Sup.R. 44(H);
+              (f)    A motion for leave to redact personal identifiers as defined by Sup.R.
+                     11.09(H);
 
               (g)    A motion to remand.
 
@@ -4683,9 +4663,9 @@ Rule 19.02.    Privileges and Confidentiality.
 
 (B)    Exceptions
 
-       All mediation communications are confidential with the following exceptions:
-
                                                 105
+
+       All mediation communications are confidential with the following exceptions:
 
                (1)    Parties may share all mediation communications with their attorneys,
 
@@ -4724,150 +4704,294 @@ Amended: April 1, 1996; January 1, 2010; January 1, 2013; April 1, 2025
 
 Rule 21.01.     Affidavits of Disqualification.
 
-(A)    Definition
+(A)    Description
 
-       As used in these rules, an “affidavit of disqualification” is an affidavit filed with the Clerk
-       of the Supreme Court seeking to disqualify a judge of the common pleas court (R.C.
-       2701.03), a judge of the probate court (R.C. 2101.39), a judge of the court of appeals (R.C.
-       2501.13), a judge of a municipal or county court (R.C. 2701.031), or a judge of the court
-       of claims (R.C. 2743.041).
+       An affidavit of disqualification is a filing through which a party or a party’s counsel may
+       request that the Chief Justice of the Supreme Court remove a judge from presiding over a
+       specific case for demonstrated claim of interest, bias, prejudice, or other specific
+       disqualifying circumstance. The affidavit must set forth specific facts sworn under oath
+       that show the alleged disqualifying facts. However, an affidavit of disqualification should
+       not be based only on a judge’s adverse rulings.
 
-(B)    Filing
+(B)    Definitions
 
-       Filing documents pursuant to this section shall be made either by submitting for filing in
-       person; by delivery service; or by mail addressed to the Clerk, The Supreme Court of Ohio,
-       65 S. Front St., 8th Floor, Columbus, Ohio 43215-3431, or by email to
-       AOD_Filing@sc.ohio.gov.
+       (1)     As used in these rules, an “affidavit of disqualification” is an affidavit filed with
+       the Clerk of the Supreme Court seeking to disqualify a judge of the common pleas court
+       (R.C. 2701.03), a judge of the probate court (R.C. 2101.39), a judge of the court of appeals
+       (R.C. 2501.13), a judge of a municipal or county court (R.C. 2701.031), or a judge of the
+       court of claims (R.C. 2743.041).
 
-(C)    Judgment
+       (2)    As used in these rules, a “supplemental affidavit of disqualification” is an affidavit
+       filed with the Clerk of the Supreme Court alleging new facts that have arisen since a
+       pending affidavit of disqualification was filed or an affidavit filed with the Clerk of the
+       Supreme Court supplementing the record with evidence that was not available when a
+       pending affidavit of disqualification was filed.
+
+       (3)     As used in these rules, a “successive affidavit of disqualification” is a subsequent
+       affidavit filed with the Clerk of the Supreme Court by the same party who filed or on whose
+       behalf was filed a prior affidavit that was denied or by counsel for the same party who filed
+       or on whose behalf was filed a prior affidavit that was denied regarding the same judge and
+       proceeding following the denial of a prior affidavit of disqualification against the same
+       judge in the same proceeding.
+
+(C)    Filing
+
+       Filing documents pursuant to this section shall be made either by filing in person, by
+       delivery service, or by mail addressed to the Clerk, The Supreme Court of Ohio, 65 S. Front
+       St., 8th Floor, Columbus, Ohio 43215-3431, or by email to AOD_Filing@sc.ohio.gov.
+
+(D)    Judgment
 
        Pursuant to Article IV, Section 5(C) of the Ohio Constitution, the Chief Justice of the
        Supreme Court, or any Justice designated by the Chief Justice, shall render judgment on
        the affidavit of disqualification.
 
-(D)    Filing Requirements
-
-       (1)   An affidavit of disqualification shall be filed with the Clerk of the Supreme Court
-       and comply with the requirements of R.C. 2701.03.
-
-       (2)     An affidavit of disqualification shall state specific allegations on which the claim
-       of interest, bias, prejudice, or disqualification is based and the facts to support each of those
-       allegations.
-
-       (3)     All facts stated to support the allegations in the affidavit of disqualification shall be
-       based on personal knowledge of the affiant, affidavits submitted with the affidavit of
-       disqualification and sworn to by individuals with personal knowledge of the allegations, or
-       transcripts or other relevant court records.
-
-       (4)    Pursuant to R.C. 2701.03(B), an affidavit of disqualification shall include the
-       following:
-
-                (a)     The jurat of a notary public or another person authorized to administer oaths
-                or affirmations;
-
                                                   108
 
+(E)   Filing Requirements
+
+      (1)   An affidavit of disqualification shall be filed with the Clerk of the Supreme Court
+      and comply with the requirements of R.C. 2701.03.
+
+      (2)     An affidavit of disqualification shall state specific allegations on which the claim
+      of interest, bias, prejudice, or disqualification is based and the facts to support each of those
+      allegations.
+
+      (3)     All facts stated to support the allegations in the affidavit of disqualification shall be
+      based on personal knowledge of the affiant, affidavits submitted with the affidavit of
+      disqualification and sworn to by individuals with personal knowledge of the allegations, or
+      transcripts or other relevant court records.
+
+      (4)    Pursuant to R.C. 2701.03(B), an affidavit of disqualification shall include the
+      following:
+
+              (a)     The jurat of a notary public or another person authorized to administer oaths
+              or affirmations. Pursuant to R.C. 147.542, the notarial certificate shall show:
+
+                      (1) The state and county venue where the notarization was performed;
+
+                      (2) The wording “sworn to and subscribed before me” or “affirmed to and
+                      subscribed before me;”
+
+                      (3) The date on which the notarial act was performed;
+
+                      (4) The signature of the notary, exactly as shown on the notary’s
+                      commission;
+
+                      (5) The notary’s printed name, displayed below the notary’s signature or
+                      inked stamp; and
+
+                      (6) The notary’s notarial seal and commission expiration date.
+
               (b)    A certificate of service that indicates a copy of the affidavit has been served
-              upon the judge against whom the affidavit is filed;
+              upon the judge against whom the affidavit is filed.
 
               (c)     A certificate of service that indicates a copy of the affidavit has been served
-              on all other parties, or their counsel, to the underlying case; and
+              on all other parties, or their counsel, to the underlying case.
 
               (d)     The date of the next scheduled hearing in the underlying case, or a statement
               that there is no hearing scheduled.
 
-      (5)    Pursuant to R.C. 2701.03, an affidavit of disqualification shall be filed not less than
-      seven calendar days before the date of the next scheduled hearing in the underlying case.
-
-      (6)     The Clerk of the Supreme Court shall refuse to file an affidavit of disqualification
-      that is not timely presented under Rule 21.01(D)(5) and R.C. 2701.03(B), or that fails to
-      comply with the requirements of Rule 21.01(D)(4) and R.C. 2701.03(B)(2), (3), or (4).
-
-(E)   Mechanical Requirements
-
-      (1)     In addition to the requirements imposed by R.C. 2701.03 and Rule 21.01(C), the
-      affidavit of disqualification shall include the following:
-
-              (a)     The case caption, case number, and court for the underlying case in which
-              the affiant is seeking disqualification of a judge;
-
-              (b)     The affiant’s full name and address;
-
-              (c)     If the affiant is represented by counsel, the name of the affiant’s attorney;
-
-              (d)     If the affiant is an attorney, the name and party status of the affiant’s client;
-              and
-
-              (e)     The name(s) and address(es) of all other parties to the underlying case.
-
-      (2)     When an affidavit is presented for filing in person, by delivery service, or by mail,
-      the affiant shall file an original and three copies of the affidavit of disqualification with the
-      Clerk of the Supreme Court.
-
-      (3)     When an affidavit is presented for filing by email, the affiant shall present the
-      affidavit as a Portable Document Format (“PDF”) file.
-
-      (4)     An affidavit of disqualification shall not exceed fifteen numbered pages, exclusive
-      of the certificate of service and any exhibits. Any pages over the limitation will be stricken.
-
-(F)   Filing Fee
-
-      There is no filing fee for filing an affidavit of disqualification.
-
                                                 109
 
+      (5)      The Clerk of the Supreme Court shall refuse to file an affidavit of disqualification
+      that fails to comply with the requirements of Rule 21.01(E)(4) and R.C. 2701.03(B)(2), (3),
+      or (4).
+
+(F)   Time for Filing
+
+      (1)    Pursuant to R.C. 2701.03(B), an affidavit of disqualification shall be filed not less
+      than seven calendar days before the date of the next scheduled hearing in the underlying
+      case.
+
+      (2)     An affidavit of disqualification submitted less than seven calendar days before the
+      date of the next scheduled hearing in the underlying case shall be accompanied by a motion
+      for leave to excuse the seven-day filing deadline.
+
+             (a) Although the motion does not need to be in the form of an affidavit, the affiant
+             must explain within the affidavit of disqualification or within a sworn statement
+             submitted with the affidavit of disqualification why it was impossible to comply
+             with the seven-day filing requirement.
+
+             (b) The motion must be served on the judge and all parties, or their counsel, in the
+             underlying case as provided for by Rule 21.03.
+
+      (3)      The Clerk of the Supreme Court shall refuse to file an affidavit of disqualification
+      that is not timely presented under Rule 21.01(F)(1) and R.C. 2701.03(B) unless the
+      affidavit is accompanied by a motion for leave pursuant to Rule 21.01(F)(2).
+
+(G)   Mechanical Requirements
+
+      (1)     In addition to the requirements imposed by R.C. 2701.03 and Rule 21.01(E), the
+      affidavit of disqualification shall include the following:
+
+             (a)     The case caption, case number, and court for the underlying case in which
+             the affiant is seeking disqualification of a judge;
+
+             (b)     The affiant’s full name and address;
+
+             (c)     If the affiant is represented by counsel, the name of the affiant’s attorney;
+
+             (d)     If the affiant is an attorney, the name and party status of the affiant’s client;
+             and
+
+             (e)     The name(s) and address(es) of all other parties to the underlying case.
+
+                                               110
+
+        (2)      When a document is submitted for filing by email, the document shall be presented
+        for filing as a Portable Document Format (“PDF”) file.
+
+        (3)      Audio and video exhibits and files that cannot be converted into PDF shall be
+        submitted by mail, delivery service, or in-person. The exhibits and files shall be presented
+        for filing on a compact disc, DVD, or USB drive and attached to a paper “Notice of Filing”
+        which shall include specific citations to the relevant timestamped portions of the exhibits
+        and files.
+
+        (4)    All documents shall comply with Rule 3.09, including the following requirements:
+
+               (a)    The text of all documents shall be at least 12-point type and in one of the
+               following typefaces:
+
+                       (i) Times New Roman;
+
+                       (ii) Cambria;
+
+                       (iii) Calibri;
+
+                       (iv) Arial Standard (i.e., not Black, Rounded, Unicode, or Narrow);
+
+                       (v) Palatino Linotype;
+
+                       (vi) Century Schoolbook.
+
+               (b)     The text of all documents shall be double-spaced.
+
+        (5)     An affidavit of disqualification shall not exceed fifteen numbered pages, exclusive
+        of the jurat, the certificate of service, and any exhibits. Any pages over the limitation will
+        be stricken.
+
+(H)     Prohibited Exhibits
+
+      The following exhibits are prohibited and shall not be submitted with an affidavit of
+      disqualification:
+
+        (1)    Unrelated pleadings or entries from the underlying case;
+
+        (2)    Medical or sexual assault reports or records;
+
+        (3)    Police reports;
+
+        (4)    Psychological or counseling reports or evaluations;
+
+        (5)    Any other information prohibited by court order; or
+
+                                                 111
+
+       (6)     Any other document that does not directly demonstrate bias or prejudice.
+
+(I)    Personal Identifiers and Confidential Information
+
+       (1)     To protect legitimate privacy interests, social security numbers, financial account
+       numbers, employer and employee identification numbers, names of minor children, names
+       of crime victims, and any confidential information protected by state or federal law shall
+       not be included in documents submitted to the Supreme Court for filing.
+
+       (2)     If a document contains social security numbers, financial account numbers,
+       employer and employee identification numbers, names of minor children, names of crime
+       victims, and any confidential information protected by state or federal law, the party or
+       attorney who submits the document shall redact the personal identifying and confidential
+       information before the document is submitted to the Supreme Court for filing.
+
+       (3)    Initials only, and not full names, shall be used for all minors and crime victims
+       referenced in documents submitted to the Supreme Court for filing.
+
+(J)    Filing Fee
+
+       There is no filing fee for filing an affidavit of disqualification.
+
 Effective Date: March 1, 2019
-Amended: January 1, 2023; April 1, 2025
+Amended: January 1, 2023; April 1, 2025; November 1, 2026
 
 Rule 21.02.    Proceedings after an Affidavit of Disqualification is Filed.
 
 (A)    General
 
-       (1)     Except as provided in R.C. 2701.03(D)(2) through (4), if the Clerk of Supreme
+       (1)     Except as provided in R.C. 2701.03(D)(2) through (43), if the Clerk of the Supreme
        Court accepts an affidavit of disqualification for filing, the affidavit deprives the judge
        against whom the affidavit was filed of any authority to preside in the case(s) identified in
        the affidavit until the Chief Justice, or a Justice designated by the Chief Justice, rules on
        the affidavit.
 
-       (2)     Upon review of the affidavit, the Chief Justice, or a Justice designated by the Chief
+       (2)    Pursuant to R.C. 2701.03(D)(4), if a prior affidavit of disqualification filed against
+       the judge by the affiant or on the affiant’s behalf in the same proceeding was denied, the
+       judge may continue to preside in the proceeding while a successive affidavit is pending.
+
+       (3)     Upon review of the affidavit, the Chief Justice, or a Justice designated by the Chief
        Justice, may request that the judge file a written response to the affidavit.
 
 (B)    Response of Judge
 
        (1)    If requested, the judge shall file the response with the Clerk of the Supreme Court
        in the form and within the time frame established by the Chief Justice, or a Justice
-       designated by the Chief Justice.
 
-       (2)     A judge may file a request for extension of time to submit a response, and the Chief
-       Justice, or a Justice designated by the Chief Justice, may grant an extension of time,
-       provided the request states good cause for an extension.
+                                                 112
 
-       (3)    The judge shall serve a copy of the response on the affiant and all parties, or their
-       counsel, in the underlying case as provided for by Rule 21.03.
+      designated by the Chief Justice. The response shall specifically and fully address, in detail,
+      each factual allegation in the affidavit of disqualification.
 
-       (4)     The response to the affidavit shall not exceed fifteen numbered pages, exclusive of
-       the certificate of service and any exhibits. Any pages over the limitation will be stricken.
+      (2)    If the judge decides that it is necessary to include supporting legal authority with
+      the response, the judge shall include a list of those authorities in an addendum to the
+      response.
 
-(C)    Reply to Response
+      (3)     A judge may file a request for extension of time to submit a response, and the Chief
+      Justice, or a Justice designated by the Chief Justice, may grant an extension of time,
+      provided the request states good cause for an extension.
 
-       No reply to a response from the judge shall be permitted and the Clerk of the Supreme
-       Court shall refuse to file a reply to a response from the judge.
+      (4)      The response to the affidavit shall comply with Rule 21.01(G)(2) through (4), (H),
+      and (I).
 
-(D)    Additional or Supplemental Affidavits of Disqualification
+      (5)    The judge shall serve a copy of the response on the affiant and all parties, or their
+      counsel, in the underlying case as provided for by Rule 21.03.
 
-       The Clerk of the Supreme Court may accept supplemental or additional affidavits of
-       disqualification regarding a pending case, provided that the supplemental or additional
-       affidavits meet the filing requirements set forth in Rule 21.01(C) and R.C. 2701.03.
+      (6)     The response to the affidavit shall not exceed fifteen numbered pages, exclusive of
+      the certificate of service and any exhibits. Any pages over the limitation will be stricken.
 
-                                               110
+(C)   Reply to Response
+
+      No reply to a response from the judge shall be permitted and the Clerk of the Supreme
+      Court shall refuse to file a reply to a response from the judge.
+
+(D)   Amended or Supplemental Affidavits of Disqualification
+
+      (1)    The Clerk of the Supreme Court may accept an amended affidavits of
+      disqualification regarding a pending case, provided that the amended affidavits
+
+             (a) Meets the filing requirements set forth in Rule 21.01(E) and R.C. 2701.03(B)
+             and
+
+             (b) Completely incorporates the corrections or additions pursuant to Rule 3.13.
+
+      (2)    The Clerk of the Supreme Court may accept a supplemental affidavit of
+      disqualification regarding a pending case, provided that the supplemental affidavit
+
+             (a) Meets the filing requirements set forth in Rule 21.01(E) and R.C. 2701.03(B);
+
+             (b) Alleges new facts that have arisen since a pending affidavit of disqualification
+             was filed. The affiant shall clearly identify the new facts; and
+
+             (c) Supplements the record with evidence that was unavailable when the pending
+             affidavit of disqualification was filed.
+
+                                               113
 
 (E)     Motion for Reconsideration
 
-        No motion for reconsideration may be filed and the Clerk of the Supreme Court shall refuse
-        to file a motion for reconsideration regarding an affidavit of disqualification.
+No motion for reconsideration may be filed and the Clerk of the Supreme Court shall refuse to file
+a motion for reconsideration regarding an affidavit of disqualification.
 
 Effective Date: March 1, 2019
-Amended: April 1, 2025
+Amended: April 1, 2025; November 1, 2026
 
 Rule 21.03.     Service of Documents Filed Relating to Affidavits of Disqualification.
 
@@ -4892,9 +5016,9 @@ Unless clearly inapplicable, Sections 3 and 4 shall apply and supplement these r
 Effective Date: March 1, 2019
 Amended: April 1, 2025
 
-                                               111
+                                               114
 
-                      SECTION 22.             VICTIM’S RIGHTS CASES.
+                       SECTION 22.            VICTIM’S RIGHTS CASES.
 
 Rule 22.01.       Institution of a Victim’s Rights Case.
 
@@ -4903,8 +5027,8 @@ Rule 22.01.       Institution of a Victim’s Rights Case.
        In a petition for an extraordinary writ or an appeal from a court of appeals’ decision in an
        interlocutory appeal in a victim’s rights case, the following shall apply:
 
-                (1) The relator or appellant shall designate on the cover page of the filing that the
-                matter is a victim’s rights case.
+                (1)             The relator or appellant shall designate on the cover page of the
+                filing that the matter is a victim’s rights case.
 
                 (2)     Upon the filing of the petition or appeal, the Clerk of the Supreme Court
                 shall immediately notify the clerk of the trial court for transmission of those
@@ -4937,7 +5061,7 @@ Rule 22.02       Expedited Scheduling Orders for Petition for an Extraordinary W
        The parties shall have five days from the filing of the answer by respondent to submit
        simultaneous briefs.
 
-                                                112
+                                                 115
 
 (C)    Entry of judgment
 
@@ -4985,7 +5109,7 @@ Interlocutory Decision.
        deadlines under divisions (A) through (D) of this rule.
 Effective Date: May 1, 2025
 
-                                                113
+                                                 116
 
                            APPENDICES
 

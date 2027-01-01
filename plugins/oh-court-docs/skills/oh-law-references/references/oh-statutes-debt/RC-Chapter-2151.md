@@ -1,7 +1,7 @@
 # Ohio Revised Code Chapter 2151 — Juvenile Court — Abuse, Neglect, Dependency
 
 > **Source:** https://codes.ohio.gov/ohio-revised-code/chapter-2151
-> **Fetched:** 2026-05-14
+> **Fetched:** 2027-01-01
 > **Format:** verbatim conversion of the Ohio LSC HTML
 > publication at `codes.ohio.gov`
 
@@ -1560,7 +1560,9 @@ Last updated January 1, 2025 at 6:52 AM
 
 (d) Require that the child receive appropriate medical or psychological treatment or counseling;
 
-(e) Make any other order that the court finds proper to address the child's habitual truancy, including an order requiring the child to not be absent without legitimate excuse from the public school the child is supposed to attend for thirty or more consecutive hours, forty-two or more hours in one school month, or seventy-two or more hours in a school year and including an order requiring the child to participate in a truancy prevention mediation program.
+(e) Maintain jurisdiction over the child during the subsequent school year for the purpose of monitoring the child's attendance;
+
+(f) Make any other order that the court finds proper to address the child's habitual truancy, including an order requiring the child to not be absent without legitimate excuse from the public school the child is supposed to attend for thirty or more consecutive hours, forty-two or more hours in one school month, or seventy-two or more hours in a school year and including an order requiring the child to participate in a truancy prevention mediation program.
 
 (2) If a child is adjudicated an unruly child for being an habitual truant and the court determines that the parent, guardian, or other person having care of the child has failed to cause the child's attendance at school in violation of section 3321.38 of the Revised Code, in addition to any order of disposition authorized by this section, all of the following apply:
 
@@ -1571,6 +1573,8 @@ Last updated January 1, 2025 at 6:52 AM
 (c) The court shall warn the parent, guardian, or other person having care of the child that any subsequent adjudication of the child as an unruly or delinquent child for being an habitual truant or for violating a court order regarding the child's prior adjudication as an unruly child for being an habitual truant, may result in a criminal charge against the parent, guardian, or other person having care of the child for a violation of division (C) of section 2919.21 or section 2919.24 of the Revised Code.
 
 (d) Not later than ten days after a child is adjudicated an unruly child for being an habitual truant, the court shall provide notice of that fact to the school district in which the child is entitled to attend school and to the school in which the child was enrolled at the time of the filing of the complaint.
+
+Last updated August 3, 2026 at 4:40 PM
 
 ## § 2151.355. Sealing of juvenile court records - definitions
 

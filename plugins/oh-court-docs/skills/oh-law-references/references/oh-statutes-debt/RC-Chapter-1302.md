@@ -1,7 +1,7 @@
 # Ohio Revised Code Chapter 1302 — Uniform Commercial Code — Sales (Article 2)
 
 > **Source:** https://codes.ohio.gov/ohio-revised-code/chapter-1302
-> **Fetched:** 2026-05-14
+> **Fetched:** 2027-01-01
 > **Format:** verbatim conversion of the Ohio LSC HTML
 > publication at `codes.ohio.gov`
 
@@ -11,6 +11,8 @@
 ---
 
 ## § 1302.01. Definitions - UCC 2-103 to 2-106
+
+Definitions [UCC 2-103 to 2-106]
 
 (A) As used in sections 1302.01 to 1302.98 of the Revised Code, unless the context otherwise requires:
 
@@ -48,6 +50,14 @@ An undivided share in an identified bulk of fungible goods is sufficiently ident
 
 (14) "Cancellation" occurs when either party puts an end to the contract for breach by the other and its effect is the same as that of "termination" except that the cancelling party also retains any remedy for breach of the whole contract or any unperformed balance.
 
+(15) "Hybrid transaction" means a single transaction involving a sale of goods and any of the following:
+
+(a) The provision of services;
+
+(b) A lease of other goods;
+
+(c) A sale, lease, or license of property other than goods.
+
 (B) Other definitions applying to sections 1302.01 to 1302.98 of the Revised Code are:
 
 (1) "Acceptance", as defined in section 1302.64 of the Revised Code;
@@ -78,9 +88,27 @@ An undivided share in an identified bulk of fungible goods is sufficiently ident
 
 (D) In addition, Chapter 1301. of the Revised Code contains general definitions and principles of construction and interpretation applicable throughout this chapter.
 
+Last updated July 20, 2026 at 2:56 PM
+
 ## § 1302.02. Scope - certain security and other transactions excluded - UCC 2-102
 
-Unless the context otherwise requires, sections 1302.01 to 1302.98, inclusive, of the Revised Code, apply to transactions in goods; they do not apply to any transaction which although in the form of an unconditional contract to sell or present sale is intended to operate only as a security transaction nor do sections 1302.01 to 1302.98, inclusive, of the Revised Code impair or repeal any statute regulating sales to consumers, farmers, or other specified classes of buyers.
+Scope; certain security and other transactions excluded [UCC 2-102]
+
+(A) Unless the context otherwise requires, and except as provided in division (C) of this section, sections 1302.01 to 1302.98 of the Revised Code, apply to transactions in goods and, in the case of a hybrid transaction, it applies to the extent provided under division (B) of this section.
+
+(B) In a hybrid transaction:
+
+(1) If the sale-of-goods aspects do not predominate, only the provisions of sections 1302.01 to 1302.98 of the Revised Code which relate primarily to the sale-of-goods aspects of the transactions apply, and the provisions that relate primarily to the transaction as a whole do not apply.
+
+(2) If the sale-of-goods aspects predominate, sections 1302.01 to 1302.98 of the Revised Code apply but do not preclude application in the appropriate circumstances of other law to aspects of the transaction which do not relate to the sale of goods.
+
+(C) Sections 1302.01 to 1302.98 of the Revised Code do not:
+
+(1) Apply to a transaction that, even though in the form of an unconditional contract to sell or present sale, operates only to create a security interest;
+
+(2) Impair or repeal a statute regulating sales to consumers, farmers, or other specified classes of buyers.
+
+Last updated July 20, 2026 at 2:57 PM
 
 ## § 1302.03. Goods to be severed from realty - recording - UCC 2-107
 
@@ -92,29 +120,41 @@ Unless the context otherwise requires, sections 1302.01 to 1302.98, inclusive, o
 
 ## § 1302.04. Formal requirements - statute of frauds - UCC 2-201
 
-(A) Except as otherwise provided in this section a contract for the sale of goods for the price of five hundred dollars or more is not enforceable by way of action or defense unless there is some writing sufficient to indicate that a contract for sale has been made between the parties and signed by the party against whom enforcement is sought or by his authorized agent or broker . A writing is not insufficient because it omits or incorrectly states a term agreed upon but the contract is not enforceable under this division beyond the quantity of goods shown in such writing.
+Formal requirements; statute of frauds [UCC-2-201]
 
-(B) Between merchants if within a reasonable time a writing in confirmation of the contract and sufficient against the sender is received and the party receiving it has reason to know its contents, it satisfies the requirements of division (A) of this section against such party unless written notice of objection to its contents is given within ten days after it is received.
+(A) Except as otherwise provided in this section, a contract for the sale of goods for the price of five hundred dollars or more is not enforceable by way of action or defense unless there is a record sufficient to indicate that a contract for sale has been made between the parties and signed by the party against whom enforcement is sought or by the party's authorized agent or broker. A record is not insufficient because it omits or incorrectly states a term agreed upon but the contract is not enforceable under this division beyond the quantity of goods shown in the record.
+
+(B) Between merchants if within a reasonable time a record in confirmation of the contract and sufficient against the sender is received and the party receiving it has reason to know its contents, it satisfies the requirements of division (A) of this section against the party unless notice in a record of objection to its contents is given within ten days after it is received.
 
 (C) A contract which does not satisfy the requirements of division (A) of this section but which is valid in other respects is enforceable:
 
 (1) if the goods are to be specially manufactured for the buyer and are not suitable for sale to others in the ordinary course of the seller's business and the seller, before notice of repudiation is received and under circumstances which reasonably indicate that the goods are for the buyer, has made either a substantial beginning of their manufacture or commitments for their procurement; or
 
-(2) if the party against whom enforcement is sought admits in his pleading, testimony, or otherwise in court that a contract for sale was made, but the contract is not enforceable under this provision beyond the quantity of goods admitted; or
+(2) if the party against whom enforcement is sought admits in the party's pleading, testimony, or otherwise in court that a contract for sale was made, but the contract is not enforceable under this provision beyond the quantity of goods admitted; or
 
 (3) with respect to goods for which payment has been made and accepted or which have been received and accepted in accordance with section 1302.64 of the Revised Code.
 
+Last updated July 20, 2026 at 2:58 PM
+
 ## § 1302.05. Final written expression - parol or extrinsic evidence - UCC 2-202
 
-Terms with respect to which the confirmatory memoranda of the parties agree or which are otherwise set forth in a writing intended by the parties as a final expression of their agreement with respect to such terms as are included therein may not be contradicted by evidence of any prior agreement or of a contemporaneous oral agreement but may be explained or supplemented:
+Final expression: parol or extrinsic evidence [UCC 2-202]
+
+Terms with respect to which the confirmatory memoranda of the parties agree or which are otherwise set forth in a record intended by the parties as a final expression of their agreement with respect to such terms as are included therein may not be contradicted by evidence of any prior agreement or of a contemporaneous oral agreement but may be explained or supplemented:
 
 (A) by course of performance, course of dealing, or usage of trade as provided in section 1301.303 of the Revised Code; and
 
-(B) by evidence of consistent additional terms unless the court finds the writing to have been intended also as a complete and exclusive statement of the terms of the agreement.
+(B) by evidence of consistent additional terms unless the court finds the record to have been intended also as a complete and exclusive statement of the terms of the agreement.
+
+Last updated July 20, 2026 at 2:59 PM
 
 ## § 1302.06. Seals inoperative - UCC 2-203
 
-The affixing of a seal to a writing evidencing a contract for sale or an offer to buy or sell goods does not constitute the writing a sealed instrument and the law with respect to sealed instruments does not apply to such a contract or offer.
+Seals inoperative [UCC 2-203]
+
+The affixing of a seal to a record evidencing a contract for sale or an offer to buy or sell goods does not constitute the record a sealed instrument and the law with respect to sealed instruments does not apply to such a contract or offer.
+
+Last updated July 20, 2026 at 3:00 PM
 
 ## § 1302.07. Formation in general - UCC 2-204
 
@@ -126,7 +166,11 @@ The affixing of a seal to a writing evidencing a contract for sale or an offer t
 
 ## § 1302.08. Firm offers - UCC 2-205
 
-An offer by a merchant to buy or sell goods in a signed writing which by its terms gives assurance that it will be held open is not revocable, for lack of consideration, during the time stated or if no time is stated for a reasonable time, but in no event may such period of irrevocability exceed three months; but any such term of assurance on a form supplied by the offeree must be separately signed by the offeror.
+Firm offers [UCC 2-205]
+
+An offer by a merchant to buy or sell goods in a signed record which by its terms gives assurance that it will be held open is not revocable, for lack of consideration, during the time stated or if no time is stated for a reasonable time, but in no event may such period of irrevocability exceed three months; but any such term of assurance on a form supplied by the offeree must be separately signed by the offeror.
+
+Last updated July 20, 2026 at 3:01 PM
 
 ## § 1302.09. Offer and acceptance in formation of contract - UCC 2-206
 
@@ -154,15 +198,19 @@ An offer by a merchant to buy or sell goods in a signed writing which by its ter
 
 ## § 1302.12. Modification, rescission, and waiver - UCC 2-209
 
-(A) An agreement modifying a contract within sections 1302.01 to 1302.98, inclusive, of the Revised Code, needs no consideration to be binding.
+Modification, rescission, and waiver [UCC 2-209]
 
-(B) A signed agreement which excludes modification or rescission except by a signed writing cannot be otherwise modified or rescinded, but except as between merchants such a requirement on a form supplied by the merchant must be separately signed by the other party.
+(A) An agreement modifying a contract within sections 1302.01 to 1302.98 of the Revised Code, needs no consideration to be binding.
+
+(B) A signed agreement which excludes modification or rescission except by a signed writing or other signed record cannot be otherwise modified or rescinded, but except as between merchants such a requirement on a form supplied by the merchant must be separately signed by the other party.
 
 (C) The requirements of section 1302.04 of the Revised Code, must be satisfied if the contract as modified is within its provisions.
 
 (D) Although an attempt at modification or rescission does not satisfy the requirements of division (B) or (C) of this section, it can operate as a waiver.
 
 (E) A party who has made a waiver affecting an executory portion of the contract may retract the waiver by reasonable notification received by the other party that strict performance will be required of any term waived, unless the retraction would be unjust in view of a material change of position in reliance on the waiver.
+
+Last updated July 20, 2026 at 3:02 PM
 
 ## § 1302.13. Delegation of performance - assignment of rights - UCC 2-210
 

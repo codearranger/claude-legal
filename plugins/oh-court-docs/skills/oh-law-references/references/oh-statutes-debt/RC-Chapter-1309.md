@@ -1,7 +1,7 @@
 # Ohio Revised Code Chapter 1309 — Uniform Commercial Code — Secured Transactions (Article 9)
 
 > **Source:** https://codes.ohio.gov/ohio-revised-code/chapter-1309
-> **Fetched:** 2026-05-14
+> **Fetched:** 2027-01-01
 > **Format:** verbatim conversion of the Ohio LSC HTML
 > publication at `codes.ohio.gov`
 
@@ -18,21 +18,23 @@
 
 ## § 1309.102. Definitions and index of definitions - UCC 9-102
 
+Definitions and index of definitions [UCC 9-102]
+
 (A) As used in this chapter, unless the context requires otherwise:
 
 (1) "Accession" means goods that are physically united with other goods in such a manner that the identity of the original goods is not lost.
 
-(2)(a) "Account," except as used in "account for," means a right to payment of a monetary obligation, whether or not earned by performance, (i) for property that has been or is to be sold, leased, licensed, assigned, or otherwise disposed of, (ii) for services rendered or to be rendered, (iii) for a policy of insurance issued or to be issued, (iv) for a secondary obligation incurred or to be incurred, (v) for energy provided or to be provided, (vi) for the use or hire of a vessel under a charter or other contract, (vii) arising out of the use of a credit or charge card or information contained on or for use with the card, or (viii) as winnings in a lottery or other game of chance operated or sponsored by a state, governmental unit of a state, or person licensed or authorized to operate the game by a state or governmental unit of a state.
+(2)(a) "Account," except as used in "account for," "account statement," "account to," "commodity account," "customer's account," "deposit account," and "statement of account," means a right to payment of a monetary obligation, whether or not earned by performance, (i) for property that has been or is to be sold, leased, licensed, assigned, or otherwise disposed of, (ii) for services rendered or to be rendered, (iii) for a policy of insurance issued or to be issued, (iv) for a secondary obligation incurred or to be incurred, (v) for energy provided or to be provided, (vi) for the use or hire of a vessel under a charter or other contract, (vii) arising out of the use of a credit or charge card or information contained on or for use with the card, or (viii) as winnings in a lottery or other game of chance operated or sponsored by a state, governmental unit of a state, or person licensed or authorized to operate the game by a state or governmental unit of a state.
 
-(b) "Account" includes health-care insurance receivables.
+(b) "Account" includes controllable accounts and health-care insurance receivables.
 
-(c) "Account" does not include (i) rights to payment evidenced by chattel paper or an instrument, (ii) commercial tort claims, (iii) deposit accounts, (iv) investment property, (v) letter-of-credit rights or letters of credit, or (vi) rights to payment for money or funds advanced or sold, other than rights arising out of the use of a credit or charge card or information contained on or for use with the card.
+(c) "Account" does not include (i) chattel paper, (ii) commercial tort claims, (iii) deposit accounts, (iv) investment property, (v) letter-of-credit rights or letters of credit, (vi) rights to payment for money or funds advanced or sold, other than rights arising out of the use of a credit or charge card or information contained on or for use with the card, or (vii) rights to payment evidenced by an instrument.
 
-(3) "Account debtor" means a person who is obligated on an account, chattel paper, or general intangible. "Account debtor" does not include a person who is obligated to pay a negotiable instrument, even if the instrument constitutes part of chattel paper.
+(3) "Account debtor" means a person who is obligated on an account, chattel paper, or general intangible. "Account debtor" does not include a person who is obligated to pay a negotiable instrument, even if the negotiable instrument evidences chattel paper.
 
 (4) "Accounting," except as used in "accounting for," means a record:
 
-(a) Authenticated by a secured party;
+(a) Signed by a secured party;
 
 (b) Indicating the aggregate unpaid secured obligations as of a date not more than thirty-five days earlier or thirty-five days later than the date of the record; and
 
@@ -64,11 +66,11 @@
 
 (b) Accounts arising out of the sale at the wellhead or minehead of oil, gas, or other minerals in which the debtor had an interest before extraction.
 
-(7) "Authenticate" means:
+(7) [Reserved.]
 
-(a) To sign; or
+(a) "Assignee," except as used in "assignee for benefit of creditors," means a person (i) in whose favor a security interest that secures an obligation is created or provided for under a security agreement, whether or not the obligation is outstanding, or (ii) to which an account, chattel paper, payment intangible, or promissory note has been sold. The term includes a person to which a security interest has been transferred by a secured party.
 
-(b) With present intent to adopt or accept a record, to attach to or logically associate with the record an electronic sound, symbol, or process.
+(b) "Assignor" means a person that (i) under a security agreement creates or provides for a security interest that secures an obligation, or (ii) sells an account, chattel paper, payment intangible, or promissory note. The term includes a secured party that has transferred a security interest to another person.
 
 (8) "Bank" means an organization that is engaged in the business of banking. "Bank" includes savings banks, savings and loan associations, credit unions, and trust companies.
 
@@ -76,13 +78,17 @@
 
 (10) "Certificate of title" means a certificate of title with respect to which a statute provides for the security interest in question to be indicated on the certificate as a condition or result of the security interest's obtaining priority over the rights of a lien creditor with respect to the collateral. The term includes another record maintained as an alternative to a certificate of title by the governmental unit that issues certificates of title if a statute permits the security interest in question to be indicated on the record as a condition or result of the security interest's obtaining priority over the rights of a lien creditor with respect to the collateral.
 
-(11)(a) "Chattel paper" means a record that evidences both a monetary obligation and a security interest in specific goods, a security interest in specific goods and software used in the goods, a security interest in specific goods and license of software used in the goods, a lease of specific goods, or a lease of specific goods and license of software used in the goods.
+(11) "Chattel paper" means either of the following:
 
-As used in division (A)(11)(a) of this section, "monetary obligation" means a monetary obligation secured by the goods or owed under a lease of the goods and includes a monetary obligation with respect to software used in the goods.
+(a) A right to payment of a monetary obligation secured by specific goods, if the right to payment and security agreement are evidenced by a record;
 
-(b) If a transaction is evidenced by records that include an instrument or series of instruments, the group of records taken together constitutes chattel paper.
+(b) A right to payment of a monetary obligation owed by a lessee under a lease agreement with respect to specific goods and a monetary obligation owed by the lessee in connection with the transaction giving rise to the lease, if both of the following apply:
 
-(c) "Chattel paper" does not include (i) charters or other contracts involving the use or hire of a vessel or (ii) records that evidence a right to payment arising out of the use of a credit or charge card or information contained on or for use with the card.
+(i) The right to payment and lease agreement are evidenced by a record;
+
+(ii) The predominant purpose of the transaction giving rise to the lease was to give the lessee the right to possession and use of goods.
+
+The term does not include a right to payment arising out of a charter or other contract involving the use or hire of a vessel, or a right to payment arising out of the use of a credit or charge card or information contained on or for use with the card.
 
 (12) "Collateral" means the property subject to a security interest or agricultural lien, including:
 
@@ -160,11 +166,15 @@ As used in division (A)(11)(a) of this section, "monetary obligation" means a mo
 
 (26) "Consumer transaction" means a transaction in which: (a) an individual incurs an obligation primarily for personal, family, or household purposes, (b) a security interest secures the obligation, and (c) the collateral is held or acquired primarily for personal, family, or household purposes. "Consumer transaction" includes consumer-goods transactions.
 
-(27) "Continuation statement" means an amendment of a financing statement that:
+(27)(a) "Continuation statement" means an amendment of a financing statement that:
 
-(a) Identifies, by its file number, the initial financing statement to which it relates; and
+(i) Identifies, by its file number, the initial financing statement to which it relates; and
 
-(b) Indicates that it is a continuation statement for, or that it is filed to continue the effectiveness of, the identified financing statement.
+(ii) Indicates that it is a continuation statement for, or that it is filed to continue the effectiveness of, the identified financing statement.
+
+(b) "Controllable account" means an account evidenced by a controllable electronic record that provides that the account debtor undertakes to pay the person that has control under section 1314.105 of the Revised Code of the controllable account record.
+
+(c) "Controllable payment intangible" means a payment intangible evidenced by a controllable electronic record that provides that the account debtor undertakes to pay the person that has control under section 1314.105 of the Revised Code of the controllable electronic record.
 
 (28) "Debtor" means:
 
@@ -178,7 +188,9 @@ As used in division (A)(11)(a) of this section, "monetary obligation" means a mo
 
 (30) "Document" means a document of title or a receipt of the type described in division (B) of section 1307.201 of the Revised Code.
 
-(31) "Electronic chattel paper" means chattel paper evidenced by a record consisting of information stored in an electronic medium.
+(31) [Reserved.]
+
+(a) "Electronic money" means money in an electronic form.
 
 (32) "Encumbrance" means a right, other than an ownership interest, in real property. "Encumbrance" includes mortgages and other liens on real property.
 
@@ -214,9 +226,9 @@ As used in division (A)(11)(a) of this section, "monetary obligation" means a mo
 
 (41) "Fixtures" means goods that have become so related to particular real property that an interest in them arises under real property law.
 
-(42) "General intangible" means any personal property, including things in action, other than accounts, chattel paper, commercial tort claims, deposit accounts, documents, goods, instruments, investment property, letter-of-credit rights, letters of credit, money, and oil, gas, or other minerals before extraction. "General intangible" includes payment intangibles and software.
+(42) "General intangible" means any personal property, including things in action, other than accounts, chattel paper, commercial tort claims, deposit accounts, documents, goods, instruments, investment property, letter-of-credit rights, letters of credit, money, and oil, gas, or other minerals before extraction. "General intangible" includes controllable electronic records, payment intangibles, and software.
 
-(43) "Good faith" has the same meaning as in section 1301.201 of the Revised Code.
+(43) [Reserved.]
 
 (44)(a) "Goods" means all things that are movable when a security interest attaches. "Goods" includes (i) fixtures, (ii) standing timber that is to be cut and removed under a conveyance or contract for sale, (iii) the unborn young of animals, (iv) crops grown, growing, or to be grown, even if the crops are produced on trees, vines, or bushes, and (v) manufactured homes.
 
@@ -230,7 +242,7 @@ As used in division (A)(11)(a) of this section, "monetary obligation" means a mo
 
 (47)(a) "Instrument" means a negotiable instrument or any other writing that evidences a right to the payment of a monetary obligation, is not itself a security agreement or lease, and is of a type that in ordinary course of business is transferred by delivery with any necessary indorsement or assignment.
 
-(b) "Instrument" does not include (i) investment property, (ii) letters of credit, or (iii) writings that evidence a right to payment arising out of the use of a credit or charge card or information contained on or for use with the card.
+(b) "Instrument" does not include (i) investment property, (ii) letters of credit, (iii) writings that evidence a right to payment arising out of the use of a credit or charge card or information contained on or for use with the card, or (iv) writings that evidence chattel paper.
 
 (48) "Inventory" means goods, other than farm products, that:
 
@@ -260,11 +272,17 @@ As used in division (A)(11)(a) of this section, "monetary obligation" means a mo
 
 (53) "Manufactured home" means a structure, transportable in one or more sections, that, in the traveling mode, is eight body feet or more in width or forty body feet or more in length, or, when erected on site, is three hundred twenty or more square feet, and that is built on a permanent chassis and designed to be used as a dwelling with or without a permanent foundation when connected to the required utilities, and includes the plumbing, heating, air conditioning, and electrical systems contained in the structure. "Manufactured home" includes any structure that meets all of the requirements of this paragraph except the size requirements and with respect to which the manufacturer voluntarily files a certification required by the United States secretary of housing and urban development and complies with the standards established under Title 42 of the United States Code.
 
-(54) "Manufactured-home transaction" means a secured transaction:
+(54)(a) "Manufactured-home transaction" means a secured transaction:
 
-(a) That creates a purchase-money security interest in a manufactured home, other than a manufactured home held as inventory; or
+(i) That creates a purchase-money security interest in a manufactured home, other than a manufactured home held as inventory; or
 
-(b) In which a manufactured home, other than a manufactured home held as inventory, is the primary collateral.
+(ii) In which a manufactured home, other than a manufactured home held as inventory, is the primary collateral.
+
+(b) "Money" has the same meaning as in section 1301.201 of the Revised Code, but does not include either of the following:
+
+(i) A deposit account;
+
+(ii) Money in an electronic form that cannot be subjected to control under section 1309.105 of the Revised Code.
 
 (55) "Mortgage" means a consensual interest in real property, including fixtures, that secures payment or performance of an obligation.
 
@@ -282,7 +300,7 @@ As used in division (A)(11)(a) of this section, "monetary obligation" means a mo
 
 (60) "Original debtor," except as used in division (C) of section 1309.310 of the Revised Code, means a person who, as debtor, entered into a security agreement to which a new debtor has become bound under division (D) of section 1309.203 of the Revised Code.
 
-(61) "Payment intangible" means a general intangible under which the account debtor's principal obligation is a monetary obligation.
+(61) "Payment intangible" means a general intangible under which the account debtor's principal obligation is a monetary obligation. The term includes a controllable payment intangible.
 
 (62) "Person related to," with respect to an individual, means:
 
@@ -320,7 +338,7 @@ As used in division (A)(11)(a) of this section, "monetary obligation" means a mo
 
 (65) "Promissory note" means an instrument that evidences a promise to pay a monetary obligation, does not evidence an order to pay, and does not contain an acknowledgment by a bank that the bank has received for deposit a sum of money or funds.
 
-(66) "Proposal" means a record authenticated by a secured party that includes the terms on which the secured party is willing to accept collateral in full or partial satisfaction of the obligation it secures pursuant to sections 1309.620, 1309.621, and 1309.622 of the Revised Code.
+(66) "Proposal" means a record signed by a secured party that includes the terms on which the secured party is willing to accept collateral in full or partial satisfaction of the obligation it secures pursuant to sections 1309.620, 1309.621, and 1309.622 of the Revised Code.
 
 (67) "Public-finance transaction" means a secured transaction in connection with which:
 
@@ -366,11 +384,7 @@ As used in division (A)(11)(a) of this section, "monetary obligation" means a mo
 
 (74) "Security agreement" means an agreement that creates or provides for a security interest.
 
-(75) "Send," in connection with a record or notification, means:
-
-(a) To deposit in the mail, deliver for transmission, or transmit by any other usual means of communication, with postage or cost of transmission provided for, addressed to any address reasonable under the circumstances; or
-
-(b) To cause the record or notification to be received within the time that it would have been received if properly sent under division (A)(74)(a) of this section.
+(75) [Reserved.]
 
 (76) "Software" means a computer program and any supporting information provided in connection with a transaction relating to the program. "Software" does not include a computer program that is included in the definition of goods.
 
@@ -378,7 +392,9 @@ As used in division (A)(11)(a) of this section, "monetary obligation" means a mo
 
 (78) "Supporting obligation" means a letter-of-credit right or secondary obligation that supports the payment or performance of an account, chattel paper, a document, a general intangible, an instrument, or investment property.
 
-(79) "Tangible chattel paper" means chattel paper evidenced by a record consisting of information that is inscribed on a tangible medium.
+(79) [Reserved.]
+
+(a) "Tangible money" means money in a tangible form.
 
 (80) "Termination statement" means an amendment of a financing statement that:
 
@@ -414,45 +430,51 @@ As used in division (A)(11)(a) of this section, "monetary obligation" means a mo
 
 (8) "Control" with respect to a document of title, has the same meaning as in section 1307.106 of the Revised Code.
 
-(9) "Customer" has the same meaning as in section 1304.01 of the Revised Code.
+(9) "Controllable electronic record" has the same meaning as in section 1314.102 of the Revised Code.
 
-(10) "Entitlement holder" has the same meaning as in section 1308.01 of the Revised Code.
+(10) "Customer" has the same meaning as in section 1304.01 of the Revised Code.
 
-(11) "Financial asset" has the same meaning as in section 1308.01 of the Revised Code.
+(11) "Entitlement holder" has the same meaning as in section 1308.01 of the Revised Code.
 
-(12) "Holder in due course" has the same meaning as in section 1303.32 of the Revised Code.
+(12) "Financial asset" has the same meaning as in section 1308.01 of the Revised Code.
 
-(13) "Issuer," with respect to a letter of credit or letter-of-credit right, has the same meaning as in section 1305.01 of the Revised Code.
+(13) "Holder in due course" has the same meaning as in section 1303.32 of the Revised Code.
 
-(14) "Issuer," with respect to a security, has the same meaning as in section 1308.08 of the Revised Code.
+(14) "Issuer," with respect to a letter of credit or letter-of-credit right, has the same meaning as in section 1305.01 of the Revised Code.
 
-(15) "Issuer," with respect to a document of title, has the same meaning as in section 1307.102 of the Revised Code.
+(15) "Issuer," with respect to a security, has the same meaning as in section 1308.08 of the Revised Code.
 
-(16) "Lease," "lease agreement," "lease contract," "leasehold interest," "lessee," "lessee in ordinary course of business," "lessor," and "lessor's residual interest" have the same meanings as in section 1310.01 of the Revised Code.
+(16) "Issuer," with respect to a document of title, has the same meaning as in section 1307.102 of the Revised Code.
 
-(17) "Letter of credit" has the same meaning as in section 1305.01 of the Revised Code.
+(17) "Lease," "lease agreement," "lease contract," "leasehold interest," "lessee," "lessee in ordinary course of business," "lessor," and "lessor's residual interest" have the same meanings as in section 1310.01 of the Revised Code.
 
-(18) "Merchant" has the same meaning as in section 1302.01 of the Revised Code.
+(18) "Letter of credit" has the same meaning as in section 1305.01 of the Revised Code.
 
-(19) "Negotiable instrument" has the same meaning as in section 1303.03 of the Revised Code.
+(19) "Merchant" has the same meaning as in section 1302.01 of the Revised Code.
 
-(20) "Nominated person" has the same meaning as in section 1305.01 of the Revised Code.
+(20) "Negotiable instrument" has the same meaning as in section 1303.03 of the Revised Code.
 
-(21) "Note" has the same meaning as in section 1303.03 of the Revised Code.
+(21) "Nominated person" has the same meaning as in section 1305.01 of the Revised Code.
 
-(22) "Proceeds of a letter of credit" has the same meaning as in section 1305.13 of the Revised Code.
+(22) "Note" has the same meaning as in section 1303.03 of the Revised Code.
 
-(23) "Prove" has the same meaning as in section 1303.01 of the Revised Code.
+(23) "Proceeds of a letter of credit" has the same meaning as in section 1305.13 of the Revised Code.
 
-(24) "Sale" has the same meaning as in division (A)(11) of section 1302.01 of the Revised Code.
+(24) "Protected purchaser" has the same meaning as in section 1308.17 of the Revised Code.
 
-(25) "Securities account" has the same meaning as in section 1308.51 of the Revised Code.
+(25) "Prove" has the same meaning as in section 1303.01 of the Revised Code.
 
-(26) "Securities intermediary," "security," "security certificate," "security entitlement," and "uncertificated security" have the same meanings as in section 1308.01 of the Revised Code.
+(26) "Qualifying purchaser" has the same meaning as in section 1314.102 of the Revised Code.
+
+(27) "Sale" has the same meaning as in division (A)(11) of section 1302.01 of the Revised Code.
+
+(28) "Securities account" has the same meaning as in section 1308.51 of the Revised Code.
+
+(29) "Securities intermediary," "security," "security certificate," "security entitlement," and "uncertificated security" have the same meanings as in section 1308.01 of the Revised Code.
 
 (C) In addition, Chapter 1301. of the Revised Code contains general definitions and principles of construction and interpretations applicable throughout this chapter.
 
-The Legislative Service Commission presents the text of this section as a composite of the section as amended by multiple acts of the General Assembly. This presentation recognizes the principle stated in R.C. 1.52(B) that amendments are to be harmonized if reasonably capable of simultaneous operation.
+Last updated July 20, 2026 at 3:22 PM
 
 ## § 1309.103. Purchase-money security interest - application of payments - burden of establishing - UCC 9-103
 
@@ -504,33 +526,83 @@ The Legislative Service Commission presents the text of this section as a compos
 
 ## § 1309.104. Control of deposit account - UCC 9-104
 
+Control of deposit account [UCC 9-104]
+
 (A) A secured party has control of a deposit account if:
 
 (1) The secured party is the bank with which the deposit account is maintained;
 
-(2) The debtor, secured party, and bank have agreed in an authenticated record that the bank will comply with instructions originated by the secured party directing disposition of the funds in the deposit account without further consent by the debtor; or
+(2) The debtor, secured party, and bank have agreed in a signed record that the bank will comply with instructions originated by the secured party directing disposition of the funds in the deposit account without further consent by the debtor;
 
-(3) The secured party becomes the bank's customer with respect to the deposit account.
+(3) The secured party becomes the bank's customer with respect to the deposit account; or
+
+(4) Another person other than the debtor:
+
+(a) Has control of the deposit account and acknowledges that it has control on behalf of the secured party; or
+
+(b) Obtains control of the deposit account after having acknowledged that it will obtain control of the deposit account on behalf of the secured party.
 
 (B) A secured party that has satisfied division (A) of this section has control of a deposit account, even if the debtor retains the right to direct the disposition of funds from the deposit account.
 
-## § 1309.105. Control of electronic chattel paper - UCC 9-105
+Last updated July 20, 2026 at 3:23 PM
 
-(A) A secured party has control of electronic chattel paper if a system employed for evidencing the transfer of interests in the chattel paper reliably establishes the secured party as the person to which the chattel paper was assigned.
+## § 1309.105. Control of electronic copy of records evidencing chattel paper - UCC 9-105
 
-(B) A system satisfies division (A) of this section if the record or records comprising the chattel paper are created, stored, and assigned in such a manner that:
+Control of electronic copy of record evidencing chattel paper [UCC 9-105]
+
+(A) A purchaser has control of an authoritative electronic copy of a record evidencing chattel paper if a system employed for evidencing the assignment of interests in the chattel paper reliably establishes the purchaser as the person to which the authoritative electronic copy was assigned.
+
+(B) A system satisfies division (A) of this section if the record or records evidencing the chattel paper are created, stored, and assigned in such a manner that:
 
 (1) A single authoritative copy of the record or records exists that is unique, identifiable, and, except as otherwise provided in divisions (B)(4), (5), and (6) of this section, unalterable;
 
-(2) The authoritative copy identifies the secured party as the assignee of the record or records;
+(2) The authoritative copy identifies the purchaser as the assignee of the record or records;
 
-(3) The authoritative copy is communicated to and maintained by the secured party or its designated custodian;
+(3) The authoritative copy is communicated to and maintained by the purchaser or its designated custodian;
 
-(4) Copies or amendments that add or change an identified assignee of the authoritative copy may be made only with the consent of the secured party;
+(4) Copies or amendments that add or change an identified assignee of the authoritative copy may be made only with the consent of the purchaser;
 
 (5) Each copy of the authoritative copy and any copy of a copy is readily identifiable as a copy that is not the authoritative copy; and
 
 (6) Any amendment of the authoritative copy is readily identifiable as authorized or unauthorized.
+
+(C) A system satisfies division (A) of this section, and a purchaser has control of an authoritative electronic copy of a record evidencing chattel paper, if the electronic copy, a record attached to or logically associated with the electronic copy, or a system in which the electronic copy is recorded:
+
+(1) Enables the purchaser to readily identify each electronic copy as either an authoritative copy or a nonauthoritative copy;
+
+(2) Enables the purchaser to readily identify itself in any way, including by name, identifying number, cryptographic key, office, or account number, as the assignee of the authoritative electronic copy; and
+
+(3) Gives the purchaser exclusive power, subject to division (D) of this section, to:
+
+(a) Prevent others from adding or changing an identified assignee of the authoritative electronic copy; and
+
+(b) Transfer control of the authoritative electronic copy.
+
+(D) Subject to division (E) of this section, a power is exclusive under divisions (C)(3)(a) and (b) of this section even if:
+
+(1) The authoritative electronic copy, a record attached to or logically associated with the authoritative electronic copy, or a system in which the authoritative electronic copy is recorded limits the use of the authoritative electronic copy or has a protocol programmed to cause a change, including a transfer or loss of control; or
+
+(2) The power is shared with another person.
+
+(E) A power of a purchaser is not shared with another person under division (D)(2) of this section and the purchaser's power is not exclusive if:
+
+(1) The purchaser can exercise the power only if the power is also exercised by the other person; and
+
+(2) The other person:
+
+(a) Can exercise power without exercise of the power of the purchaser; or
+
+(b) Is the transferor to the purchaser of an interest in the chattel paper.
+
+(F) If a purchaser has the powers specified in divisions (C)(3)(a) and (b) of this section, the powers are presumed to be exclusive.
+
+(G) A purchaser has control of an authoritative electronic copy of a record evidencing chattel paper if another person, other than the transferor to the purchaser of an interest in the chattel paper:
+
+(1) Has control of the authoritative electronic copy and acknowledges that it has control on behalf of the purchaser; or
+
+(2) Obtains control of the authoritative electronic copy after having acknowledged that it will obtain control of the electronic copy on behalf of the purchaser.
+
+Last updated September 1, 2026 at 4:03 PM
 
 ## § 1309.106. Control of investment property - UCC 9-106
 
@@ -662,6 +734,70 @@ A security interest arising under sections 1302.42 and 1302.49, division (C) of 
 
 (D) The security interest has priority over a conflicting security interest created by the debtor.
 
+## § 1309.111. Control of electronic money - UCC 9-105A
+
+Control of electronic money [UCC 9-105A]
+
+(A) A person has control of electronic money if both of the following apply:
+
+(1) The electronic money, a record attached to or logically associated with the electronic money, or a system in which the electronic money is recorded gives the person both of the following:
+
+(a) Power to avail itself of substantially all the benefits from the electronic money;
+
+(b) Exclusive power, subject to division (B) of this section, to do both of the following:
+
+(i) Prevent others from availing themselves of substantially all the benefit from the electronic money;
+
+(ii) Transfer control of the electronic money to another person or cause another person to obtain control of other electronic money as a result of the transfer of the electronic money.
+
+(2) The electronic money, a record attached to or logically associated with the electronic money, or a system in which the electronic money is recorded enables the person to readily identify itself in any way, including by name, identifying number, cryptographic key, office, or account number, as having the powers under division (A)(1) of this section.
+
+(B) Subject to division (C) of this section, a power is exclusive under divisions (A)(1)(b)(i) and (ii) of this section even if either or both of the following apply:
+
+(1) The electronic money, a record attached to or logically associated with the electronic money, or a system in which the electronic money is recorded limits the use of the electronic money or has a protocol programmed to cause a change, including a transfer or loss of control;
+
+(2) The power is shared with another person.
+
+(C) A power of a person is not shared with another person under division (B)(2) of this section and the person's power is not exclusive if both of the following apply:
+
+(1) The person can exercise the power only if the power is also exercised by the other person.
+
+(2) The other person either:
+
+(a) Can exercise the power without exercise of the power by the person;
+
+(b) Is the transferor to the person of an interest in the electronic money.
+
+(D) If a person has the powers specified in divisions (A)(1)(b)(i) and (ii) of this section, the powers are presumed to be exclusive.
+
+(E) A person has control of electronic money if another person, other than the transferor to the person of an interest in the electronic money, either:
+
+(1) Has control of the electronic money and acknowledges that it has control on behalf of the person;
+
+(2) Obtains control of the electronic money after having acknowledged that it will obtain control of the electronic money on behalf of the person.
+
+Last updated September 1, 2026 at 4:04 PM
+
+## § 1309.112. Control of controllable electronic record, controllable account, or controllable payment intangible - UCC 9-107A
+
+Control of controllable electronic record, controllable account, or controllable payment intangible [UCC 9-107A]
+
+(A) A secured party has control of a controllable electronic record as provided in section 1314.105 of the Revised Code.
+
+(B) A secured party has control of a controllable account or controllable payment intangible if the secured party has control of the controllable electronic record that evidences the controllable account or controllable payment intangible.
+
+Last updated September 1, 2026 at 4:06 PM
+
+## § 1309.113. No requirement to acknowledge or confirm; no duties - UCC 9-107B
+
+No requirement to acknowledge or confirm; no duties [UCC 9-107B]
+
+(A) A person that has control under section 1309.104 or 1309.105 of the Revised Code is not required to acknowledge that it has control on behalf of another person.
+
+(B) If a person acknowledges that it has or will obtain control on behalf of another person, unless the person otherwise agrees or law other than this chapter otherwise provides, the person does not owe any duty to the other person and is not required to confirm the acknowledgment to any other person.
+
+Last updated September 1, 2026 at 4:07 PM
+
 ## § 1309.201. General effectiveness of security agreement - UCC 9-201
 
 (A) Except as otherwise provided in Chapters 1301., 1302., 1303., 1304., 1305., 1307., 1308., 1309., and 1310. of the Revised Code, a security agreement is effective according to its terms between the parties, against purchasers of the collateral, and against creditors.
@@ -682,6 +818,8 @@ Except as otherwise provided with respect to consignments or sales of accounts, 
 
 ## § 1309.203. Attachment and enforceability of security interest - proceeds - supporting obligation - formal requisites - UCC 9-203
 
+Attachment and enforceability of security interest; proceeds; supporting obligations; formal requisites [UCC 9-203]
+
 (A) A security interest attaches to collateral when it becomes enforceable against the debtor with respect to the collateral, unless an agreement expressly postpones the time of attachment.
 
 (B) Except as otherwise provided in divisions (C) to (I) of this section, a security interest is enforceable against the debtor and third parties with respect to the collateral only if:
@@ -692,13 +830,15 @@ Except as otherwise provided with respect to consignments or sales of accounts, 
 
 (3) One of the following conditions is met:
 
-(a) The debtor has authenticated a security agreement that provides a description of the collateral and, if the security interest covers timber to be cut, a description of the land concerned;
+(a) The debtor has signed a security agreement that provides a description of the collateral and, if the security interest covers timber to be cut, a description of the land concerned;
 
 (b) The collateral is not a certificated security and is in the possession of the secured party under section 1309.313 of the Revised Code pursuant to the debtor's security agreement;
 
-(c) The collateral is a certificated security in registered form and the security certificate has been delivered to the secured party under section 1308.27 of the Revised Code pursuant to the debtor's security agreement; or
+(c) The collateral is a certificated security in registered form and the security certificate has been delivered to the secured party under section 1308.27 of the Revised Code pursuant to the debtor's security agreement;
 
-(d) The collateral is deposit accounts, electronic chattel paper, investment property, letter-of-credit rights, or electronic documents, and the secured party has control under section 1307.106, 1309.104, 1309.105, 1309.106, or 1309.107 of the Revised Code pursuant to the debtor's security agreement.
+(d) The collateral is controllable accounts, controllable electronic records, controllable payment intangibles, deposit accounts, electronic documents, electronic money, investment property, or letter-of-credit rights, and the secured party has control under section 1307.106, 1309.104, 1309.105, 1309.106, 1309.107, 1309.111, or 1309.112 of the Revised Code pursuant to the debtor's security agreement;
+
+(e) The collateral is chattel paper and the secured party has possession and control under section 1309.345 of the Revised Code pursuant to the debtor's security agreement.
 
 (C) Division (B) of this section is subject to section 1304.20 of the Revised Code on the security interest of a collecting bank, section 1305.18 of the Revised Code on the security interest of a letter-of-credit issuer or nominated person, section 1309.110 of the Revised Code on a security interest arising under Chapter 1302. or 1310. of the Revised Code, and section 1309.206 of the Revised Code on security interests in investment property.
 
@@ -722,17 +862,31 @@ Except as otherwise provided with respect to consignments or sales of accounts, 
 
 (I) The attachment of a security interest in a commodity account is also attachment of a security interest in the commodity contracts carried in the commodity account.
 
+Last updated July 20, 2026 at 3:27 PM
+
 ## § 1309.204. After-acquired property - future advances - UCC 9-204
+
+After-acquired property; future advances [UCC 9-204]
 
 (A) Except as provided in division (B) of this section, a security agreement may create or provide for a security interest in after-acquired collateral.
 
-(B) A security interest does not attach under a term constituting an after-acquired property clause to:
+(B) Subject to division (D) of this section, a security interest does not attach under a term constituting an after-acquired property clause to:
 
 (1) Consumer goods other than accessions when given as additional security unless the debtor acquires rights in them within ten days after the secured party gives value; or
 
 (2) A commercial tort claim.
 
 (C) A security agreement may provide that collateral secures, or that accounts, chattel paper, payment intangibles, or promissory notes are sold in connection with, future advances or other value, whether or not the advances or value are given pursuant to commitment.
+
+(D) Division (B) of this section does not prevent a security interest from attaching to any of the following:
+
+(1) To consumer goods as proceeds under section 1309.315 of the Revised Code or as commingled goods under section 1309.336 of the Revised Code;
+
+(2) To a commercial tort claim as proceeds under section 1309.315 of the Revised Code;
+
+(3) Under an after-acquired property clause to property that is proceeds of consumer goods or a commercial tort claim.
+
+Last updated July 20, 2026 at 3:27 PM
 
 ## § 1309.205. Use or disposition of collateral permissible - UCC 9-205
 
@@ -776,6 +930,8 @@ Except as otherwise provided with respect to consignments or sales of accounts, 
 
 ## § 1309.207. Rights and duties of secured party having possession or control of collateral - UCC 9-207
 
+Rights and duties of secured party having possession or control of collateral [UCC 9-207]
+
 (A) Except as otherwise provided in division (D) of this section, a secured party shall use reasonable care in the custody and preservation of collateral in the secured party's possession. In the case of an instrument or chattel paper, reasonable care includes taking necessary steps to preserve rights against prior parties unless otherwise agreed.
 
 (B) Except as otherwise provided in division (D) of this section, if a secured party has possession of collateral:
@@ -794,7 +950,7 @@ Except as otherwise provided with respect to consignments or sales of accounts, 
 
 (c) Except in the case of consumer goods, in the manner and to the extent agreed by the debtor.
 
-(C) Except as otherwise provided in division (D) of this section, a secured party having possession of collateral or control of collateral under section 1307.106, 1309.104, 1309.105, 1309.106, or 1309.107 of the Revised Code:
+(C) Except as otherwise provided in division (D) of this section, a secured party having possession of collateral or control of collateral under section 1307.106, 1309.104, 1309.105, 1309.106, 1309.107, 1309.111, or 1309.112 of the Revised Code:
 
 (1) May hold as additional security any proceeds, except money or funds, received from the collateral;
 
@@ -812,13 +968,17 @@ Except as otherwise provided with respect to consignments or sales of accounts, 
 
 (2) Divisions (B) and (C) of this section do not apply.
 
+Last updated July 20, 2026 at 3:28 PM
+
 ## § 1309.208. Additional duties of secured party having control of collateral - UCC 9-208
+
+Additional duties of secured party having control of collateral [UCC 9-208]
 
 (A) This section applies to cases in which there is no outstanding secured obligation and the secured party is not committed to make advances, incur obligations, or otherwise give value.
 
-(B) Within ten days after receiving an authenticated demand by the debtor:
+(B) Within ten days after receiving a signed demand by the debtor:
 
-(1) A secured party having control of a deposit account under division (A)(2) of section 1309.104 of the Revised Code shall send to the bank with which the deposit account is maintained an authenticated statement that releases the bank from any further obligation to comply with instructions originated by the secured party.
+(1) A secured party having control of a deposit account under division (A)(2) of section 1309.104 of the Revised Code shall send to the bank with which the deposit account is maintained a signed record that releases the bank from any further obligation to comply with instructions originated by the secured party.
 
 (2) A secured party having control of a deposit account under division (A)(3) of section 1309.104 of the Revised Code shall:
 
@@ -826,27 +986,23 @@ Except as otherwise provided with respect to consignments or sales of accounts, 
 
 (b) Transfer the balance on deposit into a deposit account in the debtor's name.
 
-(3) A secured party, other than a buyer, having control of electronic chattel paper under section 1309.105 of the Revised Code shall:
+(3) A secured party, other than a buyer, having control under section 1309.105 of the Revised Code of an authoritative electronic copy of a record evidencing chattel paper shall transfer control of the electronic copy to the debtor or a person designated by the debtor;
 
-(a) Communicate the authoritative copy of the electronic chattel paper to the debtor or its designated custodian;
+(4) A secured party having control of investment property under division (D)(2) of section 1308.24 or division (B) of section 1309.106 of the Revised Code shall send to the securities intermediary or commodity intermediary with which the security entitlement or commodity contract is maintained a signed record that releases the securities intermediary or commodity intermediary from any further obligation to comply with entitlement orders or directions originated by the secured party;
 
-(b) If the debtor designates a custodian that is the designated custodian with which the authoritative copy of the electronic chattel paper is maintained for the secured party, communicate to the custodian an authenticated record releasing the designated custodian from any further obligation to comply with instructions originated by the secured party and instructing the custodian to comply with instructions originated by the debtor; and
+(5) A secured party having control of a letter-of-credit right under section 1309.107 of the Revised Code shall send to each person having an unfulfilled obligation to pay or deliver proceeds of the letter of credit to the secured party a signed release from any further obligation to pay or deliver proceeds of the letter of credit to the secured party;
 
-(c) Take appropriate action to enable the debtor or its designated custodian to make copies of or revisions to the authoritative copy that add or change an identified assignee of the authoritative copy without the consent of the secured party.
+(6) A secured party having control under section 1307.106 of the Revised Code of an authoritative electronic copy of an electronic document shall transfer control of the electronic copy to the debtor or a person designated by the debtor;
 
-(4) A secured party having control of investment property under division (D)(2) of section 1308.24 or division (B) of section 1309.106 of the Revised Code shall send to the securities intermediary or commodity intermediary with which the security entitlement or commodity contract is maintained an authenticated record that releases the securities intermediary or commodity intermediary from any further obligation to comply with entitlement orders or directions originated by the secured party; and
+(7) A secured party having control under section 1309.111 of the Revised Code of electronic money shall transfer control of the electronic money to the debtor or a person designated by the debtor; and
 
-(5) A secured party having control of a letter-of-credit right under section 1309.107 of the Revised Code shall send to each person having an unfulfilled obligation to pay or deliver proceeds of the letter of credit to the secured party an authenticated release from any further obligation to pay or deliver proceeds of the letter of credit to the secured party.
+(8) A secured party having control under section 1314.105 of the Revised Code of a controllable electronic record, other than a buyer of a controllable account or a controllable payment intangible evidenced by the controllable electronic record, shall transfer control of the controllable electronic record to the debtor or a person designated by the debtor.
 
-(6) A secured party having control of an electronic document shall:
-
-(a) Give control of the electronic document to the debtor or its designated custodian;
-
-(b) If the debtor designates a custodian that is the designated custodian with which the authoritative copy of the electronic document is maintained for the secured party, communicate to the custodian an authenticated record releasing the designated custodian from any further obligation to comply with instructions originated by the secured party and instructing the custodian to comply with instructions originated by the debtor; and
-
-(c) Take appropriate action to enable the debtor or its designated custodian to make copies of or revisions to the authoritative copy which add or change an identified assignee of the authoritative copy without the consent of the secured party.
+Last updated July 20, 2026 at 3:29 PM
 
 ## § 1309.209. Duties of secured party if account debtor has been notified of assignment - UCC 9-209
+
+Duties of secured party if account debtor has been notified of assignment [UCC 9-209]
 
 (A) Except as otherwise provided in division (C) of this section, this section applies if:
 
@@ -854,37 +1010,41 @@ Except as otherwise provided with respect to consignments or sales of accounts, 
 
 (2) The secured party is not committed to make advances, incur obligations, or otherwise give value.
 
-(B) Within ten days after receiving an authenticated demand by the debtor, a secured party shall send to an account debtor that has received notification of an assignment to the secured party as assignee under division (A) of section 1309.406 of the Revised Code an authenticated record that releases the account debtor from any further obligation to the secured party.
+(B) Within ten days after receiving a signed demand by the debtor, a secured party shall send to an account debtor that has received notification under section 1309.406 or 1314.106 of the Revised Code of an assignment to the secured party as assignee a signed record that releases the account debtor from any further obligation to the secured party.
 
 (C) This section does not apply to an assignment constituting the sale of an account, chattel paper, or payment intangible.
 
+Last updated July 20, 2026 at 3:30 PM
+
 ## § 1309.210. Request for accounting - request regarding list of collateral or statement of account - UCC 9-210
+
+Request for accounting; request regarding list of collateral or statement of account [UCC 9-210]
 
 (A) As used in this section:
 
 (1) "Request" means a record of a type described in division (A)(2), (3), or (4) of this section.
 
-(2) "Request for an accounting" means a record authenticated by a debtor requesting that the recipient provide an accounting of the unpaid obligations secured by collateral and reasonably identifying the transaction or relationship that is the subject of the request.
+(2) "Request for an accounting" means a record signed by a debtor requesting that the recipient provide an accounting of the unpaid obligations secured by collateral and reasonably identifying the transaction or relationship that is the subject of the request.
 
-(3) "Request regarding a list of collateral" means a record authenticated by a debtor requesting that the recipient approve or correct a list of what the debtor believes to be the collateral securing an obligation and reasonably identifying the transaction or relationship that is the subject of the request.
+(3) "Request regarding a list of collateral" means a record signed by a debtor requesting that the recipient approve or correct a list of what the debtor believes to be the collateral securing an obligation and reasonably identifying the transaction or relationship that is the subject of the request.
 
-(4) "Request regarding a statement of account" means a record authenticated by a debtor requesting that the recipient approve or correct a statement indicating what the debtor believes to be the aggregate amount of unpaid obligations secured by collateral as of a specified date and reasonably identifying the transaction or relationship that is the subject of the request.
+(4) "Request regarding a statement of account" means a record signed by a debtor requesting that the recipient approve or correct a statement indicating what the debtor believes to be the aggregate amount of unpaid obligations secured by collateral as of a specified date and reasonably identifying the transaction or relationship that is the subject of the request.
 
 (B) Subject to divisions (C), (D), (E), and (F) of this section, a secured party, other than a buyer of accounts, chattel paper, payment intangibles, or promissory notes or a consignor, shall comply with a request within fourteen days after receipt:
 
-(1) In the case of a request for an accounting, by authenticating and sending to the debtor an accounting; and
+(1) In the case of a request for an accounting, by signing and sending to the debtor an accounting; and
 
-(2) In the case of a request regarding a list of collateral or a request regarding a statement of account, by authenticating and sending to the debtor an approval or correction.
+(2) In the case of a request regarding a list of collateral or a request regarding a statement of account, by signing and sending to the debtor an approval or correction.
 
-(C) A secured party that claims a security interest in all of a particular type of collateral owned by the debtor may comply with a request regarding a list of collateral by sending to the debtor an authenticated record including a statement to that effect within fourteen days after receipt.
+(C) A secured party that claims a security interest in all of a particular type of collateral owned by the debtor may comply with a request regarding a list of collateral by sending to the debtor a signed record including a statement to that effect within fourteen days after receipt.
 
-(D) A person that receives a request regarding a list of collateral, claims no interest in the collateral when it receives the request, and claimed an interest in the collateral at an earlier time shall comply with the request within fourteen days after receipt by sending to the debtor an authenticated record:
+(D) A person that receives a request regarding a list of collateral, claims no interest in the collateral when it receives the request, and claimed an interest in the collateral at an earlier time shall comply with the request within fourteen days after receipt by sending to the debtor a signed record:
 
 (1) Disclaiming any interest in the collateral; and
 
 (2) If known to the recipient, providing the name and mailing address of any assignee of or successor to the recipient's interest in the collateral.
 
-(E) A person that receives a request for an accounting or a request regarding a statement of account, claims no interest in the obligations when it receives the request, and claimed an interest in the obligations at an earlier time shall comply with the request within fourteen days after receipt by sending to the debtor an authenticated record:
+(E) A person that receives a request for an accounting or a request regarding a statement of account, claims no interest in the obligations when it receives the request, and claimed an interest in the obligations at an earlier time shall comply with the request within fourteen days after receipt by sending to the debtor a signed record:
 
 (1) Disclaiming any interest in the obligations; and
 
@@ -892,15 +1052,19 @@ Except as otherwise provided with respect to consignments or sales of accounts, 
 
 (F) A debtor is entitled without charge to one response to a request under this section during any six-month period. The secured party may require payment of a charge not exceeding twenty-five dollars for each additional response.
 
+Last updated July 20, 2026 at 3:31 PM
+
 ## § 1309.301. Law governing perfection and priority of security interests - UCC 9-301
 
-Except as otherwise provided in sections 1309.303 to 1309.306 of the Revised Code, the following rules determine the law governing perfection, the effect of perfection or nonperfection, and the priority of a security interest in collateral:
+Law governing perfection and priority of security interests [UCC 9-301]
+
+Except as otherwise provided in sections 1309.303 to 1309.306 and section 1309.344 of the Revised Code, the following rules determine the law governing perfection, the effect of perfection or nonperfection, and the priority of a security interest in collateral:
 
 (A) Except as otherwise provided in this section, while a debtor is located in a jurisdiction, the local law of that jurisdiction governs perfection, the effect of perfection or nonperfection, and the priority of a security interest in collateral.
 
 (B) While collateral is located in a jurisdiction, the local law of that jurisdiction governs perfection, the effect of perfection or nonperfection, and the priority of a possessory security interest in that collateral.
 
-(C) Except as otherwise provided in division (D) of this section, while tangible negotiable documents, goods, instruments, money, or tangible chattel paper is located in a jurisdiction, the local law of that jurisdiction governs:
+(C) Except as otherwise provided in division (D) of this section, while negotiable tangible documents, goods, instruments, or tangible money is located in a jurisdiction, the local law of that jurisdiction governs:
 
 (1) Perfection of a security interest in the goods by filing a fixture filing;
 
@@ -909,6 +1073,8 @@ Except as otherwise provided in sections 1309.303 to 1309.306 of the Revised Cod
 (3) The effect of perfection or nonperfection and the priority of a nonpossessory security interest in the collateral.
 
 (D) The local law of the jurisdiction in which the wellhead or minehead is located governs perfection, the effect of perfection or nonperfection, and the priority of a security interest in as-extracted collateral.
+
+Last updated July 20, 2026 at 3:32 PM
 
 ## § 1309.302. Law governing perfection and priority of agricultural liens - UCC 9-302
 
@@ -924,7 +1090,9 @@ While farm products are located in a jurisdiction, the local law of that jurisdi
 
 ## § 1309.304. Law governing perfection and priority of security interests in deposit accounts - UCC 9-304
 
-(A) The local law of a bank's jurisdiction governs perfection, the effect of perfection or nonperfection, and the priority of a security interest in a deposit account maintained with that bank.
+Law governing perfection and priority of security interests in deposit accounts [UCC 9-304]
+
+(A) The local law of a bank's jurisdiction governs perfection, the effect of perfection or nonperfection, and the priority of a security interest in a deposit account maintained with that bank even if the transaction does not bear any relation to the bank's jurisdiction.
 
 (B) The following rules determine a bank's jurisdiction for purposes of this section:
 
@@ -938,7 +1106,11 @@ While farm products are located in a jurisdiction, the local law of that jurisdi
 
 (5) If neither division (B)(1), (2), (3), nor (4) of this section applies, the bank's jurisdiction is the jurisdiction in which the chief executive office of the bank is located.
 
+Last updated July 20, 2026 at 3:33 PM
+
 ## § 1309.305. Law governing perfection and priority of security interests in investment property - UCC 9-305
+
+Law governing perfection and priority of security interests in investment property [UCC 9-305]
 
 (A) Except as otherwise provided in division (C) of this section, the following rules apply:
 
@@ -949,6 +1121,8 @@ While farm products are located in a jurisdiction, the local law of that jurisdi
 (3) The local law of the securities intermediary's jurisdiction as specified in division (E) of section 1308.05 of the Revised Code governs perfection, the effect of perfection or nonperfection, and the priority of a security interest in a security entitlement or securities account.
 
 (4) The local law of the commodity intermediary's jurisdiction governs perfection, the effect of perfection or nonperfection, and the priority of a security interest in a commodity contract or commodity account.
+
+(5) Divisions (A)(2), (3), and (4) of this section apply even if the transaction does not bear any relation to the jurisdiction.
 
 (B) The following rules determine a commodity intermediary's jurisdiction for purposes of sections 1309.301 to 1309.342 of the Revised Code:
 
@@ -969,6 +1143,8 @@ While farm products are located in a jurisdiction, the local law of that jurisdi
 (2) Automatic perfection of a security interest in investment property created by a broker or securities intermediary; and
 
 (3) Automatic perfection of a security interest in a commodity contract or commodity account created by a commodity intermediary.
+
+Last updated July 20, 2026 at 3:34 PM
 
 ## § 1309.306. Law governing perfection and priority of security interests in letter-of-credit rights - UCC 9-306
 
@@ -1066,6 +1242,8 @@ The following security interests are perfected when they attach:
 
 ## § 1309.310. When filing required to perfect security interest or agricultural lien - security interests and agricultural liens to which filing provisions do not apply - UCC 9-310
 
+When filing required to perfect security interest or agricultural lien; security interests and agricultural liens to which filing provisions do not apply [UCC 9-310]
+
 (A) Except as otherwise provided in division (B) of this section and division (B) of section 1309.312 of the Revised Code, a financing statement must be filed to perfect all security interests and agricultural liens.
 
 (B) The filing of a financing statement is not necessary to perfect a security interest:
@@ -1084,13 +1262,17 @@ The following security interests are perfected when they attach:
 
 (7) In a certificated security perfected by delivery of the security certificate to the secured party under section 1309.313 of the Revised Code;
 
-(8) In deposit accounts, electronic chattel paper, electronic documents, investment property, or letter-of-credit rights perfected by control under section 1309.314 of the Revised Code;
+(8)(a) In controllable accounts, controllable electronic records, controllable payment intangibles, deposit accounts, electronic documents, investment property, or letter-of-credit rights perfected by control under section 1309.314 of the Revised Code;
 
-(9) In proceeds which is perfected under section 1309.315 of the Revised Code; or
+(b) In chattel paper which is perfected by possession and control under section 1309.345 of the Revised Code.
+
+(9) In proceeds which is perfected under section 1309.315 of the Revised Code;
 
 (10) That is perfected under section 1309.316 of the Revised Code.
 
 (C) If a secured party assigns a perfected security interest or agricultural lien, a filing under this chapter is not required to continue the perfected status of the security interest against creditors of and transferees from the original debtor.
+
+Last updated July 20, 2026 at 3:35 PM
 
 ## § 1309.311. Perfection of security interests in property subject to certain statutes, regulations, and treaties - UCC 9-311
 
@@ -1110,15 +1292,19 @@ The following security interests are perfected when they attach:
 
 ## § 1309.312. Perfection of security interests - UCC 9-312
 
-(A) A security interest in chattel paper, negotiable documents, instruments, or investment property may be perfected by filing.
+Perfection of security interests in chattel paper, controllable accounts, controllable electronic records, controllable payment intangibles, deposit accounts, negotiable documents, goods covered by documents, instruments, investment property, letter-of-credit rights, and money; perfection by permissive filing; temporary perfection without filing or transfer of possession [UCC 9-312]
+
+(A) A security interest in chattel paper, controllable accounts, controllable electronic records, controllable payment intangibles, instruments, investment property, or negotiable documents may be perfected by filing.
 
 (B) Except as otherwise provided in divisions (C) and (D) of section 1309.315 of the Revised Code for proceeds:
 
 (1) A security interest in a deposit account may be perfected only by control under section 1309.314 of the Revised Code;
 
-(2) And except as otherwise provided in division (D) of section 1309.308 of the Revised Code, a security interest in a letter-of-credit right may be perfected only by control under section 1309.314 of the Revised Code; and
+(2) Except as otherwise provided in division (D) of section 1309.308 of the Revised Code, a security interest in a letter-of-credit right may be perfected only by control under section 1309.314 of the Revised Code;
 
-(3) A security interest in money may be perfected only by the secured party's taking possession under section 1309.313 of the Revised Code.
+(3) A security interest in tangible money may be perfected only by the secured party's taking possession under section 1309.313 of the Revised Code;
+
+(4) A security interest in electronic money may be perfected only by control under section 1309.314 of the Revised Code.
 
 (C) While goods are in the possession of a bailee that has issued a negotiable document covering the goods:
 
@@ -1134,7 +1320,7 @@ The following security interests are perfected when they attach:
 
 (3) Filing as to the goods.
 
-(E) A security interest in certificated securities, or negotiable documents, or instruments is perfected without filing or the taking of possession or control for a period of twenty days from the time it attaches to the extent that it arises for new value given under an authenticated security agreement.
+(E) A security interest in certificated securities, or negotiable documents, or instruments is perfected without filing or the taking of possession or control for a period of twenty days from the time it attaches to the extent that it arises for new value given under a signed security agreement.
 
 (F) A perfected security interest in a negotiable document or goods in possession of a bailee, other than one that has issued a negotiable document for the goods, remains perfected for a period of twenty days without filing if the secured party makes available to the debtor the goods or documents representing the goods for the purpose of:
 
@@ -1150,19 +1336,23 @@ The following security interests are perfected when they attach:
 
 (H) After the twenty-day period specified in divisions (E), (F), or (G) of this section expires, perfection depends upon compliance with this chapter.
 
+Last updated July 20, 2026 at 3:36 PM
+
 ## § 1309.313. When possession by or delivery to secured party perfects security interest without filing - UCC 9-313
 
-(A) Except as otherwise provided in division (B) of this section, a secured party may perfect a security interest in tangible negotiable documents, goods, instruments, money, or tangible chattel paper by taking possession of the collateral. A secured party may perfect a security interest in certificated securities by taking delivery of the certificated securities under section 1308.27 of the Revised Code.
+When possession by or delivery to secured party perfects security interest without filing [UCC 9-313]
+
+(A) Except as otherwise provided in division (B) of this section, a secured party may perfect a security interest in goods, instruments, negotiable tangible documents, or tangible money by taking possession of the collateral. A secured party may perfect a security interest in certificated securities by taking delivery of the certificated securities under section 1308.27 of the Revised Code.
 
 (B) With respect to goods covered by a certificate of title issued by this state, a secured party may perfect a security interest in the goods by taking possession of the goods only in the circumstances described in division (D) of section 1309.316 of the Revised Code.
 
 (C) With respect to collateral other than certificated securities and goods covered by a document, a secured party takes possession of collateral in the possession of a person other than the debtor, the secured party, or a lessee of the collateral from the debtor in the ordinary course of the debtor's business, when:
 
-(1) The person in possession authenticates a record acknowledging that the person holds possession of the collateral for the secured party's benefit; or
+(1) The person in possession signs a record acknowledging that the person holds possession of the collateral for the secured party's benefit; or
 
-(2) The person takes possession of the collateral after having authenticated a record acknowledging that the person will hold possession of collateral for the secured party's benefit.
+(2) The person takes possession of the collateral after having signed a record acknowledging that the person will hold possession of the collateral for the secured party's benefit.
 
-(D) If perfection of a security interest depends upon possession of the collateral by a secured party, perfection occurs no earlier than the time the secured party takes possession and continues only while the secured party retains possession.
+(D) If perfection of a security interest depends upon possession of the collateral by a secured party, perfection occurs not earlier than the time the secured party takes possession and continues only while the secured party retains possession.
 
 (E) A security interest in a certificated security in registered form is perfected by delivery when delivery of the certificated security occurs under section 1308.27 of the Revised Code and remains perfected by delivery until the debtor obtains possession of the security certificate.
 
@@ -1182,13 +1372,17 @@ The following security interests are perfected when they attach:
 
 (I) A secured party does not relinquish possession, even if a delivery under division (H) of this section violates the rights of a debtor. A person to whom collateral is delivered under division (H) of this section does not owe any duty to the secured party and is not required to confirm the delivery to another person unless the person otherwise agrees or law other than this chapter otherwise provides.
 
+Last updated July 20, 2026 at 3:37 PM
+
 ## § 1309.314. Perfection by control - UCC 9-314
 
-(A) A security interest in investment property, deposit accounts, letter-of-credit rights, electronic chattel paper, or electronic documents may be perfected by control of the collateral under section 1307.106, 1309.104, 1309.105, 1309.106, or 1309.107 of the Revised Code.
+Perfection by control [UCC 9-314]
 
-(B) A security interest in deposit accounts, electronic chattel paper, letter-of-credit rights, or electronic documents is perfected by control under section 1307.106, 1309.104, 1309.105, or 1309.107 of the Revised Code when the secured party obtains control and remains perfected by control only while the secured party retains control.
+(A) A security interest in controllable accounts, controllable electronic records, controllable payment intangibles, deposit accounts, electronic documents, electronic money, investment property, or letter-of-credit rights may be perfected by control of the collateral under section 1307.106, 1309.104, 1309.106, 1309.107, 1309.111, or 1309.112 of the Revised Code.
 
-(C) A security interest in investment property is perfected by control under section 1309.106 of the Revised Code from the time the secured party obtains control and remains perfected by control until:
+(B) A security interest in controllable accounts, controllable electronic records, controllable payment intangibles, deposit accounts, electronic documents, electronic money, or letter-of-credit rights is perfected by control under section 1307.106, 1309.104, 1309.107, 1309.111, or 1309.112 of the Revised Code not earlier than the time the secured party obtains control and remains perfected by control only while the secured party retains control.
+
+(C) A security interest in investment property is perfected by control under section 1309.106 of the Revised Code not earlier than the time the secured party obtains control and remains perfected by control until:
 
 (1) The secured party does not have control; and
 
@@ -1199,6 +1393,8 @@ The following security interests are perfected when they attach:
 (b) If the collateral is an uncertificated security, the issuer has registered or registers the debtor as the registered owner; or
 
 (c) If the collateral is a security entitlement, the debtor is or becomes the entitlement holder.
+
+Last updated July 20, 2026 at 3:38 PM
 
 ## § 1309.315. Secured party's rights on disposition of collateral and in proceeds - UCC 9-315
 
@@ -1238,7 +1434,9 @@ The following security interests are perfected when they attach:
 
 ## § 1309.316. Continued perfection of security interest following change in governing law - UCC 9-316
 
-(A) A security interest perfected pursuant to the law of the jurisdiction designated in division (A) of section 1309.301 or division (C) of section 1309.305 of the Revised Code remains perfected until the earliest of:
+Continued perfection of security interest following change in governing law [UCC 9-316]
+
+(A) A security interest perfected pursuant to the law of the jurisdiction designated in division (A) of section 1309.301, division (C) of section 1309.305, division (D) of section 1309.343, or division (B) of section 1309.344 of the Revised Code remains perfected until the earliest of:
 
 (1) The time perfection would have ceased under the law of that jurisdiction;
 
@@ -1264,7 +1462,7 @@ The following security interests are perfected when they attach:
 
 (2) The expiration of four months after the goods had become so covered.
 
-(F) A security interest in deposit accounts, letter-of-credit rights, or investment property that is perfected under the law of the bank's jurisdiction, the issuer's jurisdiction, a nominated person's jurisdiction, the securities intermediary's jurisdiction, or the commodity intermediary's jurisdiction, as applicable, remains perfected until the earlier of:
+(F) A security interest in chattel paper, controllable accounts, controllable electronic records, controllable payment intangibles, deposit accounts, letter-of-credit rights, or investment property that is perfected under the law of the chattel paper's jurisdiction, the controllable electronic record's jurisdiction, the bank's jurisdiction, the issuer's jurisdiction, a nominated person's jurisdiction, the securities intermediary's jurisdiction, or the commodity intermediary's jurisdiction, as applicable, remains perfected until the earlier of:
 
 (1) The time the security interest would have become unperfected under the law of that jurisdiction; or
 
@@ -1284,7 +1482,11 @@ The following security interests are perfected when they attach:
 
 (2) A security interest perfected by the financing statement and that becomes perfected under the law of the other jurisdiction before the earlier of the time the financing statement would have become ineffective under the law of the jurisdiction designated in division (A) of section 1309.301 or division (C) of section 1309.305 of the Revised Code or the expiration of the four-month period remains perfected thereafter. A security interest that is perfected by the financing statement but that does not become perfected under the law of the other jurisdiction before the earlier time or event becomes unperfected and is deemed never to have been perfected as against a purchaser of the collateral for value.
 
+Last updated July 20, 2026 at 3:38 PM
+
 ## § 1309.317. Interests that take priority over or take free of unperfected security interest or agricultural lien - UCC 9-317
+
+Interests that take priority over or take free of security interest or agricultural lien [UCC 9-317]
 
 (A) A security interest or agricultural lien is subordinate to the rights of:
 
@@ -1296,13 +1498,27 @@ The following security interests are perfected when they attach:
 
 (b) One of the conditions specified in division (B)(3) of section 1309.203 of the Revised Code is met and a financing statement covering the collateral is filed.
 
-(B) Except as otherwise provided in division (E) of this section, a buyer, other than a secured party, of tangible chattel paper, tangible documents, goods, instruments, or a certificated security takes free of a security interest or agricultural lien if the buyer gives value and receives delivery of the collateral without knowledge of the security interest or agricultural lien and before it is perfected.
+(B) Except as otherwise provided in division (E) of this section, a buyer, other than a secured party, of goods, instruments, tangible documents, or a certificated security takes free of a security interest or agricultural lien if the buyer gives value and receives delivery of the collateral without knowledge of the security interest or agricultural lien and before it is perfected.
 
 (C) Except as otherwise provided in division (E) of this section, a lessee of goods takes free of a security interest or agricultural lien if the lessee gives value and receives delivery of the collateral without knowledge of the security interest or agricultural lien and before it is perfected.
 
-(D) A licensee of a general intangible or a buyer, other than a secured party, of collateral other than tangible chattel paper, tangible documents, goods, instruments, or a certificated security takes free of a security interest if the licensee or buyer gives value without knowledge of the security interest and before it is perfected.
+(D) Subject to divisions (F) to (I) of this section, a licensee of a general intangible or a buyer, other than a secured party, of collateral other than electronic money, goods, instruments, tangible documents, or a certificated security takes free of a security interest if the licensee or buyer gives value without knowledge of the security interest and before it is perfected.
 
 (E) Except as otherwise provided in sections 1309.320 and 1309.321 of the Revised Code, if a person files a financing statement with respect to a purchase money security interest before or within twenty days after the debtor receives delivery of the collateral, the security interest takes priority over the rights of a buyer, lessee, or lien creditor that arise between the time the security interest attaches and the time of filing.
+
+(F) A buyer, other than a secured party, of chattel paper takes free of a security interest if, without knowledge of the security interest and before it is perfected, the buyer gives value and:
+
+(1) Receives delivery of each authoritative copy of the record evidencing the chattel paper; and
+
+(2) If each authoritative electronic copy of the record evidencing the chattel paper can be subjected to control under section 1309.105 of the Revised Code, obtains control of each authoritative electronic copy.
+
+(G) A buyer of an electronic document takes free of a security interest if, without knowledge of the security interest and before it is perfected, the buyer gives value and, if each authoritative electronic copy of the document can be subjected to control under section 1307.106 of the Revised Code, obtains control of each authoritative electronic copy.
+
+(H) A buyer of a controllable electronic record takes free of a security interest if, without knowledge of the security interest and before it is perfected, the buyer gives value and obtains control of the controllable electronic record.
+
+(I) A buyer, other than a secured party, of a controllable account or a controllable payment intangible takes free of a security interest if, without knowledge of the security interest and before it is perfected, the buyer gives value and obtains control of the controllable account or controllable payment intangible.
+
+Last updated July 20, 2026 at 3:39 PM
 
 ## § 1309.318. No interest retained in right to payment that is sold - rights and title of seller of account or chattel paper with respect to creditors and purchasers - UCC 9-318
 
@@ -1390,6 +1606,8 @@ The following security interests are perfected when they attach:
 
 ## § 1309.323. Future advances - UCC 9-323
 
+Future advances [UCC 9-323]
+
 (A) Except as otherwise provided in division (C) of this section, for purposes of determining the priority of a perfected security interest under division (A)(1) of section 1309.322 of the Revised Code, perfection of the security interest dates from the time an advance is made to the extent that the security interest secures an advance that:
 
 (1) Is made while the security interest is perfected only:
@@ -1408,7 +1626,7 @@ The following security interests are perfected when they attach:
 
 (C) Divisions (A) and (B) of this section do not apply to a security interest held by a secured party that is a buyer of accounts, chattel paper, payment intangibles, or promissory notes or a consignor.
 
-(D) Except as otherwise provided in division (E) of this section, a buyer of goods other than a buyer in ordinary course of business takes free of a security interest to the extent that it secures advances made after the earlier of:
+(D) Except as otherwise provided in division (E) of this section, a buyer of goods takes free of a security interest to the extent that it secures advances made after the earlier of:
 
 (1) The time the secured party acquires knowledge of the buyer's purchase; or
 
@@ -1416,7 +1634,7 @@ The following security interests are perfected when they attach:
 
 (E) Division (D) of this section does not apply if the advance is made pursuant to a commitment entered into without knowledge of the buyer's purchase and before the expiration of the forty-five-day period.
 
-(F) Except as otherwise provided in division (G) of this section, a lessee of goods, other than a lessee in ordinary course of business, takes the leasehold interest free of a security interest to the extent that it secures advances made after the earlier of:
+(F) Except as otherwise provided in division (G) of this section, a lessee of goods takes the leasehold interest free of a security interest to the extent that it secures advances made after the earlier of:
 
 (1) The time the secured party acquires knowledge of the lease; or
 
@@ -1424,7 +1642,11 @@ The following security interests are perfected when they attach:
 
 (G) Division (F) of this section does not apply if the advance is made pursuant to a commitment entered into without knowledge of the lease and before the expiration of the forty-five-day period.
 
+Last updated July 20, 2026 at 3:40 PM
+
 ## § 1309.324. Priority of purchase-money security interests - UCC 9-324
+
+Priority of purchase-money security interests [UCC 9-324]
 
 (A) Except as otherwise provided in division (G) of this section, a perfected purchase money security interest in goods other than inventory or livestock has priority over a conflicting security interest in the same goods, and, except as otherwise provided in section 1309.327 of the Revised Code, a perfected security interest in its identifiable proceeds also has priority, if the purchase money security interest is perfected when the debtor receives possession of the collateral or within twenty days thereafter.
 
@@ -1432,7 +1654,7 @@ The following security interests are perfected when they attach:
 
 (1) The purchase money security interest is perfected when the debtor receives possession of the inventory;
 
-(2) The purchase money secured party sends an authenticated notification to the holder of the conflicting security interest;
+(2) The purchase money secured party sends a signed notification to the holder of the conflicting security interest;
 
 (3) The holder of the conflicting security interest receives the notification within five years before the debtor receives possession of the inventory; and
 
@@ -1448,7 +1670,7 @@ The following security interests are perfected when they attach:
 
 (1) The purchase money security interest is perfected when the debtor receives possession of the livestock;
 
-(2) The purchase money secured party sends an authenticated notification to the holder of the conflicting security interest;
+(2) The purchase money secured party sends a signed notification to the holder of the conflicting security interest;
 
 (3) The holder of the conflicting security interest receives the notification within six months before the debtor receives possession of the livestock; and
 
@@ -1467,6 +1689,8 @@ The following security interests are perfected when they attach:
 (1) A security interest securing an obligation incurred as all or part of the price of the collateral has priority over a security interest securing an obligation incurred for value given to enable the debtor to acquire rights in or the use of collateral; and
 
 (2) In all other cases, division (A) of section 1309.322 of the Revised Code applies to the qualifying security interests.
+
+Last updated July 20, 2026 at 3:41 PM
 
 ## § 1309.325. Priority of security interests in transferred collateral - UCC 9-325
 
@@ -1542,13 +1766,15 @@ The following govern priority among conflicting security interests in the same l
 
 ## § 1309.330. Priority of purchases of chattel paper or instrument - UCC 9-330
 
+Priority of purchaser of chattel paper or instrument [UCC 9-330]
+
 (A) A purchaser of chattel paper has priority over a security interest in the chattel paper that is claimed merely as proceeds of inventory subject to a security interest if:
 
-(1) In good faith and in the ordinary course of the purchaser's business, the purchaser gives new value and takes possession of the chattel paper or obtains control of the chattel paper under section 1309.105 of the Revised Code; and
+(1) In good faith and in the ordinary course of the purchaser's business, the purchaser gives new value, takes possession of each authoritative tangible copy of the record evidencing the chattel paper, and obtains control under section 1309.105 of the Revised Code of each authoritative electronic copy of the record evidencing the chattel paper; and
 
-(2) The chattel paper does not indicate that it has been assigned to an identified assignee other than the purchaser.
+(2) The authoritative copies of the record evidencing the chattel paper do not indicate that the chattel paper has been assigned to an identified assignee other than the purchaser.
 
-(B) A purchaser of chattel paper has priority over a security interest in the chattel paper that is claimed other than merely as proceeds of inventory subject to a security interest if the purchaser gives new value and takes possession of the chattel paper or obtains control of the chattel paper under section 1309.105 of the Revised Code in good faith, in the ordinary course of the purchaser's business, and without knowledge that the purchase violates the rights of the secured party.
+(B) A purchaser of chattel paper has priority over a security interest in the chattel paper that is claimed other than merely as proceeds of inventory subject to a security interest if the purchaser gives new value, takes possession of each authoritative tangible copy of the record evidencing the chattel paper, and obtains control under section 1309.105 of the Revised Code of each authoritative electronic copy of the record evidencing the chattel paper in good faith, in the ordinary course of the purchaser's business, and without knowledge that the purchase violates the rights of the secured party.
 
 (C) Except as otherwise provided in section 1309.327 of the Revised Code, a purchaser having priority in chattel paper under division (A) or (B) of this section also has priority in proceeds of the chattel paper to the extent that:
 
@@ -1560,21 +1786,33 @@ The following govern priority among conflicting security interests in the same l
 
 (E) For purposes of divisions (A) and (B) of this section, the holder of a purchase money security interest in inventory gives new value for chattel paper constituting proceeds of the inventory.
 
-(F) For purposes of divisions (B) and (D) of this section, if chattel paper or an instrument indicates that it has been assigned to an identified secured party other than the purchaser, a purchaser of the chattel paper or instrument has knowledge that the purchase violates the rights of the secured party.
+(F) For purposes of divisions (B) and (D) of this section, if the authoritative copies of the record evidencing chattel paper or an instrument indicate that the chattel paper or instrument has been assigned to an identified secured party other than the purchaser, a purchaser of the chattel paper or instrument has knowledge that the purchase violates the rights of the secured party.
 
-## § 1309.331. Priority of rights of purchasers of instruments, documents, and securities under other chapters - priority of interests in financial assets and security entitlements under Chapter 1308 - UCC 9-331
+Last updated July 20, 2026 at 3:42 PM
 
-(A) This chapter does not limit the rights of a holder in due course of a negotiable instrument, as defined in section 1303.32 of the Revised Code, or a holder to whom a negotiable document of title has been duly negotiated under section 1307.501 of the Revised Code, or a protected purchaser of a security under section 1308.17 of the Revised Code. These holders or purchasers take priority over an earlier security interest, even though perfected, to the extent provided in Chapters 1303., 1307., and 1308. of the Revised Code.
+## § 1309.331. Priority of rights and priority of interests- UCC 9-331
 
-(B) This chapter does not limit the rights of or impose liability on a person to the extent that the person is protected against the assertion of a claim under Chapter 1308. of the Revised Code.
+Priority of rights of purchasers of controllable accounts, controllable electronic records, controllable payment intangibles, documents, instruments, and securities under other chapters; priority of interests in financial assets and security entitlements and protection against assertion of claim under Chapters 1303., 1307., 1308., and 1314. of the Revised Code [UCC 9-331]
+
+(A) This chapter does not limit the rights of a holder in due course of a negotiable instrument, as defined in section 1303.32 of the Revised Code, or a holder to whom a negotiable document of title has been duly negotiated under section 1307.501 of the Revised Code, a protected purchaser of a security under section 1308.17 of the Revised Code, or a qualifying purchaser of a controllable account, controllable electronic record, or controllable payment intangible. These holders or purchasers take priority over an earlier security interest, even though perfected, to the extent provided in Chapters 1303., 1307., 1308., and 1314. of the Revised Code.
+
+(B) This chapter does not limit the rights of or impose liability on a person to the extent that the person is protected against the assertion of a claim under Chapters 1308. and 1314. of the Revised Code.
 
 (C) Filing under this chapter does not constitute notice of a claim or defense to the holders, purchasers, or persons described in divisions (A) and (B) of this section.
 
+Last updated September 1, 2026 at 4:40 PM
+
 ## § 1309.332. Transfer of money - transfer of funds from deposit account - UCC 9-332
 
-(A) A transferee of money takes the money free of a security interest unless the transferee acts in collusion with the debtor in violating the rights of the secured party.
+Transfer of money; transfer of funds from deposit account [UCC 9-332]
 
-(B) A transferee of funds from a deposit account takes the funds free of a security interest in the deposit account unless the transferee acts in collusion with the debtor in violating the rights of the secured party.
+(A) A transferee of tangible money takes the money free of a security interest if the transferee receives possession of the money without acting in collusion with the debtor in violating the rights of the secured party.
+
+(B) A transferee of funds from a deposit account takes the funds free of a security interest in the deposit account if the transferee receives the funds without acting in collusion with the debtor in violating the rights of the secured party.
+
+(C) A transferee of electronic money takes the money free of a security interest if the transferee obtains control of the money without acting in collusion with the debtor in violating the rights of the secured party.
+
+Last updated July 20, 2026 at 3:44 PM
 
 ## § 1309.333. Priority of certain liens arising by operation of law - UCC 9-333
 
@@ -1589,6 +1827,8 @@ The following govern priority among conflicting security interests in the same l
 (B) A possessory lien on goods has priority over a security interest in the goods unless the lien is created by a statute that expressly provides otherwise.
 
 ## § 1309.334. Priority of security interests in fixtures and crops - UCC 9-334
+
+Priority of security interests in fixtures and crops [UCC 9-334]
 
 (A) A security interest under this chapter may be created in goods that are fixtures or may continue in goods that become fixtures. A security interest does not exist under this chapter in ordinary building materials incorporated into an improvement on land.
 
@@ -1618,7 +1858,7 @@ The following govern priority among conflicting security interests in the same l
 
 (b) Equipment that is not primarily used or leased for use in the operation of the real property; or
 
-(c) Replacements of domestic appliances that are consumer goods;
+(c) Replacements of domestic appliances that are consumer goods ;
 
 (3) The conflicting interest is a lien on the real property obtained by legal or equitable proceedings after the security interest was perfected by any method permitted by this chapter; or
 
@@ -1630,7 +1870,7 @@ The following govern priority among conflicting security interests in the same l
 
 (F) A security interest in fixtures, whether or not perfected, has priority over the conflicting interest of an encumbrancer or owner of the real property if:
 
-(1) The encumbrancer or owner has, in an authenticated record, consented to the security interest or disclaimed an interest in the goods as fixtures; or
+(1) The encumbrancer or owner has, in a signed record, consented to the security interest or disclaimed an interest in the goods as fixtures; or
 
 (2) The debtor has a right to remove the goods as against the encumbrancer or owner.
 
@@ -1641,6 +1881,8 @@ The following govern priority among conflicting security interests in the same l
 (I) A perfected security interest in crops growing on real property has priority over a conflicting interest of an encumbrancer or owner of the real property if the debtor has an interest of record in or is in possession of the real property.
 
 (J) Division (I) of this section prevails over any inconsistent statutes not specifically enumerated under division (D)(2) of section 1309.109 of the Revised Code and applicable by their terms.
+
+Last updated July 20, 2026 at 3:44 PM
 
 ## § 1309.335. Accessions - UCC 9-335
 
@@ -1704,7 +1946,9 @@ Nothing in this chapter precludes subordination by agreement by any person entit
 
 ## § 1309.341. Bank's rights and duties with respect to deposit account - UCC 9-341
 
-Except as otherwise provided in division (C) of section 1309.340 of the Revised Code, and unless the bank otherwise agrees in an authenticated record, a bank's rights and duties with respect to a deposit account maintained with the bank are not terminated, suspended, or modified by:
+Bank's rights and duties with respect to deposit account [UCC 9-341]
+
+Except as otherwise provided in division (C) of section 1309.340 of the Revised Code, and unless the bank otherwise agrees in a signed record, a bank's rights and duties with respect to a deposit account maintained with the bank are not terminated, suspended, or modified by:
 
 (A) The creation, attachment, or perfection of a security interest in the deposit account;
 
@@ -1712,9 +1956,73 @@ Except as otherwise provided in division (C) of section 1309.340 of the Revised 
 
 (C) The bank's receipt of instructions from the secured party.
 
+Last updated July 20, 2026 at 3:45 PM
+
 ## § 1309.342. Bank's right to refuse to enter into or disclose existence of control agreement - UCC 9-342
 
 This chapter does not require a bank to enter into an agreement of the kind described in division (A)(2) of section 1309.104 of the Revised Code, even if its customer so requests or directs. A bank that has entered into an agreement of the kind described in division (A)(2) of that section is not required to confirm the existence of the agreement to another person unless requested to do so by its customer.
+
+## § 1309.343. Perfection and priority of security interests in chattel paper - UCC 9-306A
+
+Law governing perfection and priority of security interests in chattel paper [UCC 9-306A]
+
+(A) Except as provided in division (D) of this section, if chattel paper is evidenced only by an authoritative electronic copy of the chattel paper or is evidenced by an authoritative electronic copy and an authoritative tangible copy, the local law of the chattel paper's jurisdiction governs perfection, the effect of perfection or nonperfection, and the priority of a security interest in the chattel paper, even if the transaction does not bear any relation to the chattel paper's jurisdiction.
+
+(B) The following rules determine the chattel paper's jurisdiction under this section:
+
+(1) If the authoritative electronic copy of a recording evidencing chattel paper, or a record attached to or logically associated with the electronic copy and readily available for review, expressly provides that a particular jurisdiction is the chattel paper's jurisdiction for purposes of this section, this chapter, or Chapters 1301., 1302., 1303., 1304., 1305., 1307., 1308., 1309., 1310., and 1314. of the Revised Code, that jurisdiction is the chattel paper's jurisdiction.
+
+(2) If division (B)(1) of this section does not apply and the rules of the system in which the authoritative electronic copy is recorded are readily available for review and expressly provide that a particular jurisdiction is the chattel paper's jurisdiction for purposes of this section, this chapter, or Chapters 1301., 1302., 1303., 1304., 1305., 1307., 1308., 1309., 1310., and 1314. of the Revised Code, that jurisdiction is the chattel paper's jurisdiction.
+
+(3) If divisions (B)(1) and (2) of this section do not apply and the authoritative electronic copy, or a record attached to or logically associated with the electronic copy and readily available for review, expressly provides that the chattel paper is governed by the law of a particular jurisdiction, that jurisdiction is the chattel paper's jurisdiction.
+
+(4) If divisions (B)(1), (2), and (3) of this section do not apply and the rules of the system in which the authoritative electronic copy is recorded are readily available for review and expressly provide that the chattel paper or the system is governed by the law of a particular jurisdiction, that jurisdiction is the chattel paper's jurisdiction.
+
+(5) If divisions (B)(1) to (4) of this section do not apply, the chattel paper's jurisdiction is the jurisdiction in which the debtor is located.
+
+(C) If an authoritative tangible copy of a record evidences chattel paper and the chattel paper is not evidenced by an authoritative electronic copy, while the authoritative tangible copy of the record is located in a jurisdiction, the local law of that jurisdiction governs both of the following:
+
+(1) Perfection of a security interest in the chattel paper by possession under section 1309.314 of the Revised Code;
+
+(2) The effect of perfection and nonperfection and the priority of a security interest in the chattel paper.
+
+(D) The local law of the jurisdiction in which the debtor is located governs perfection of a security interest in the chattel paper by filing.
+
+Last updated September 1, 2026 at 4:49 PM
+
+## § 1309.344. Perfection and priority of security interests in controllable accounts, controllable electronic records, and controllable payment intangibles - UCC 9-306B
+
+Law governing perfection and priority of security interests in controllable accounts, controllable electronic records, and controllable payment intangibles [UCC 9-306B]
+
+(A) Except as provided in division (B) of this section, the local law of the controllable electronic record's jurisdiction specified in divisions (C) and (D) of section 1314.107 of the Revised Code governs perfection, the effect of perfection or nonperfection, and the priority of a security interest in a controllable electronic record and a security interest in a controllable account or controllable payment intangible governed by the controllable electronic record.
+
+(B) The local law of the jurisdiction in which the debtor is located governs both of the following:
+
+(1) Perfection of a security interest in a controllable account, controllable electronic record, or controllable payment intangible by filing;
+
+(2) Automatic perfection of a security interest in a controllable payment intangible created by the sale of the controllable payment intangible.
+
+Last updated September 1, 2026 at 4:50 PM
+
+## § 1309.345. Perfection by possession and control of chattel paper - UCC 9-314A
+
+Perfection by possession and control of chattel paper [UCC 9-314A]
+
+(A) A secured party may perfect a security interest in chattel paper by taking possession of each authoritative tangible copy of the record evidencing the chattel paper and obtaining control of each authoritative electronic copy of the electronic record evidencing the chattel paper.
+
+(B) A security interest is perfected under division (A) of this section not earlier than the time the secured party takes possession and obtains control and remains perfected under division (A) of this section only while the secured party retains possession and control.
+
+(C) Divisions (C), (F), (G), (H), and (I) of section 1309.313 of the Revised Code apply to perfection by possession of an authoritative tangible copy of a record evidencing chattel paper.
+
+Last updated September 1, 2026 at 4:51 PM
+
+## § 1309.346. Priority of security interest in controllable account, controllable electronic record, and controllable payment intangible - UCC 9-326A
+
+Priority of security interest in controllable account, controllable electronic record, and controllable payment intangible [UCC 9-326A]
+
+A security interest in a controllable account, controllable electronic record, or controllable payment intangible held by a secured party having control of the account, electronic record, or payment intangible has priority over a conflicting security interest held by a secured party that does not have control.
+
+Last updated September 1, 2026 at 4:51 PM
 
 ## § 1309.401. Alienability of debtor's rights - UCC 9-401
 
@@ -1754,11 +2062,13 @@ The existence of a security interest, agricultural lien, or authority given to a
 
 ## § 1309.404. Rights acquired by assignee - claims and defenses against assignee - UCC 9-404
 
+Rights acquired by assignee; claims and defenses against assignee [UCC 9-404]
+
 (A) Unless an account debtor has made an enforceable agreement not to assert defenses or claims, and subject to divisions (B) to (E) of this section, the rights of an assignee are subject to:
 
 (1) All terms of the agreement between the account debtor and assignor and any defense or claim in recoupment arising from the transaction that gave rise to the contract; and
 
-(2) Any other defense or claim of the account debtor against the assignor that accrues before the account debtor receives a notification of the assignment authenticated by the assignor or the assignee.
+(2) Any other defense or claim of the account debtor against the assignor that accrues before the account debtor receives a notification of the assignment signed by the assignor or the assignee.
 
 (B) Subject to division (C) of this section and except as provided in division (D) of this section, the claim of an account debtor against an assignor may be asserted against an assignee under division (A) of this section only to reduce the amount the account debtor owes.
 
@@ -1767,6 +2077,8 @@ The existence of a security interest, agricultural lien, or authority given to a
 (D) In a consumer transaction, if a record evidences the account debtor's obligation, if law other than this chapter requires that the record include a statement to the effect that the account debtor's recovery against an assignee with respect to claims and defenses against the assignor may not exceed amounts paid by the account debtor under the record, and if the record does not include the required statement, the extent to which a claim of an account debtor against the assignor may be asserted against an assignee is determined as if the record included the required statement.
 
 (E) This section does not apply to an assignment of a health-care-insurance receivable.
+
+Last updated July 20, 2026 at 3:49 PM
 
 ## § 1309.405. Modification of assigned contract - UCC 9-405
 
@@ -1782,11 +2094,13 @@ The existence of a security interest, agricultural lien, or authority given to a
 
 (D) This section does not apply to an assignment of a health-care-insurance receivable.
 
-## § 1309.406. Discharge of account debtor - UCC 9-406
+## § 1309.406. Discharge and assignment - UCC 9-406
 
-(A) Subject to divisions (B) to (I) of this section, an account debtor on an account, chattel paper, or payment intangible may discharge its obligation by paying the assignor until, but not after, the account debtor receives a notification, authenticated by the assignor or the assignee, that the amount due or to become due has been assigned and that payment is to be made to the assignee. After receipt of the notification, the account debtor may discharge its obligation by paying the assignee and may not discharge the obligation by paying the assignor.
+Discharge of account debtor; notification of assignment; identification and proof of assignment; restrictions on assignment of accounts, chattel paper, payment intangibles, and promissory notes ineffective [UCC 9-406]
 
-(B) Subject to division (H) of this section, notification under division (A) of this section is not effective:
+(A) Subject to divisions (B) to (I) and division (L) of this section, an account debtor on an account, chattel paper, or payment intangible may discharge its obligation by paying the assignor until, but not after, the account debtor receives a notification, signed by the assignor or the assignee, that the amount due or to become due has been assigned and that payment is to be made to the assignee. After receipt of the notification, the account debtor may discharge its obligation by paying the assignee and may not discharge the obligation by paying the assignor.
+
+(B) Subject to divisions (H) and (L) of this section, notification under division (A) of this section is not effective:
 
 (1) If the notification does not reasonably identify the rights assigned;
 
@@ -1800,9 +2114,9 @@ The existence of a security interest, agricultural lien, or authority given to a
 
 (c) The account debtor knows that the assignment to that assignee is limited.
 
-(C) Subject to division (H) of this section, if requested by the account debtor, an assignee shall seasonably furnish reasonable proof that the assignment has been made. Unless the assignee complies, the account debtor may discharge its obligation by paying the assignor, even if the account debtor has received a notification under division (A) of this section.
+(C) Subject to divisions (H) and (L) of this section, if requested by the account debtor, an assignee shall seasonably furnish reasonable proof that the assignment has been made. Unless the assignee complies, the account debtor may discharge its obligation by paying the assignor, even if the account debtor has received a notification under division (A) of this section.
 
-(D) Except as otherwise provided in division (E) of this section and sections 1309.407 and 1310.31 of the Revised Code, and subject to division (H) of this section, a term in an agreement between an account debtor and an assignor or in a promissory note is ineffective to the extent that it:
+(D) As used in this division, "promissory note" includes a negotiable instrument that evidences chattel paper. Except as otherwise provided in division (E) of this section and sections 1309.407 and 1310.31 of the Revised Code, and subject to division (H) of this section, a term in an agreement between an account debtor and an assignor or in a promissory note is ineffective to the extent that it:
 
 (1) Prohibits, restricts, or requires the consent of the account debtor or person obligated on the promissory note to the assignment or transfer of, or the creation, attachment, perfection, or enforcement of a security interest in, the account, chattel paper, payment intangible, or promissory note; or
 
@@ -1816,7 +2130,7 @@ The existence of a security interest, agricultural lien, or authority given to a
 
 (2) Provides that the assignment or transfer or the creation, attachment, perfection, or enforcement of the security interest may give rise to a default, breach, right of recoupment, claim, defense, termination, right of termination, or remedy under the account or chattel paper.
 
-(G) Subject to division (H) of this section, an account debtor may not waive or vary its option under division (B)(3) of this section.
+(G) Subject to divisions (H) and (L) of this section, an account debtor may not waive or vary its option under division (B)(3) of this section.
 
 (H) This section is subject to law other than this chapter that establishes a different rule for an account debtor who is an individual and who incurred the obligation primarily for personal, family, or household purposes.
 
@@ -1829,6 +2143,10 @@ The existence of a security interest, agricultural lien, or authority given to a
 (2) A claim or right to receive benefits under a special needs trust as described in the "Omnibus Budget Reconciliation Act of 1993," 107 Stat. 312, 42 U.S.C. 1396p(d)(4), as amended.
 
 (K) Divisions (D), (F), and (J) of this section apply only to a security interest created on or after July 1, 2001. Nothing in this section shall supersede the provisions of sections 2323.58 to 2323.587 of the Revised Code. This section shall be interpreted consistently with sections 2323.58 to 2323.587 of the Revised Code.
+
+(L) Divisions (A), (B), (C), and (G) of this section do not apply to a controllable account or controllable payment intangible.
+
+Last updated September 1, 2026 at 4:53 PM
 
 ## § 1309.407. Restriction on creation or enforcement of security interest in leasehold interest or in lessor's residual interest - UCC 9-407
 
@@ -1847,6 +2165,8 @@ The existence of a security interest, agricultural lien, or authority given to a
 (C) The creation, attachment, perfection, or enforcement of a security interest in the lessor's interest under the lease contract or the lessor's residual interest in the goods is not a transfer that materially impairs the lessee's prospect of obtaining return performance or materially changes the duty of or materially increases the burden or risk imposed on the lessee within the scope of division (D) of section 1310.31 of the Revised Code unless, and then only to the extent that, enforcement actually results in a delegation of material performance of the lessor.
 
 ## § 1309.408. Restrictions on assignment of promissory notes, health-care-insurance receivables, and certain general intangibles ineffective - UCC 9-408
+
+Restrictions on assignment of promissory notes, heath-care-insurance receivables, and certain general intangibles ineffective [UCC 9-408]
 
 (A) Except as otherwise provided in division (B) of this section, a term in a promissory note or in an agreement between an account debtor and a debtor that relates to a health-care-insurance receivable or a general intangible, including a contract, permit, license, or franchise, and which term prohibits, restricts, or requires the consent of the person obligated on the promissory note or the account debtor to, the assignment or transfer of, or creation, attachment, or perfection of a security interest in, the promissory note, health-care-insurance receivable, or general intangible, is not effective to the extent that the term:
 
@@ -1883,6 +2203,10 @@ The existence of a security interest, agricultural lien, or authority given to a
 (2) A claim or right to receive benefits under a special needs trust as described in the "Omnibus Budget Reconciliation Act of 1993," 107 Stat. 312, 42 U.S.C. 1396p(d)(4), as amended.
 
 (F) Divisions (A), (C), and (E) of this section apply only to a security interest created on or after July 1, 2001. Nothing in this section shall supersede the provisions of sections 2323.58 to 2323.587 of the Revised Code. This section shall be interpreted consistently with sections 2323.58 to 2323.587 of the Revised Code.
+
+(G) As used in this section, "promissory note" includes a negotiable instrument that evidences chattel paper.
+
+Last updated July 20, 2026 at 3:51 PM
 
 ## § 1309.409. Restrictions on assignment of letter-of-credit rights ineffective - UCC 9-409
 
@@ -2054,13 +2378,15 @@ A financing statement sufficiently indicates the collateral that it covers if th
 
 ## § 1309.509. Persons entitled to file a record - UCC 9-509
 
+Persons entitled to file a record [UCC 9-509]
+
 (A) A person may file an initial financing statement, amendment that adds collateral covered by a financing statement, or amendment that adds a debtor to a financing statement only if:
 
-(1) The debtor authorizes the filing in an authenticated record or pursuant to division (B) or (C) of this section; or
+(1) The debtor authorizes the filing in a signed record or pursuant to division (B) or (C) of this section; or
 
 (2) The person holds an agricultural lien that has become effective at the time of filing, and the financing statement covers only collateral in which the person holds an agricultural lien.
 
-(B) By authenticating or becoming bound as debtor by a security agreement, a debtor or new debtor authorizes the filing of an initial financing statement, and an amendment, covering:
+(B) By signing or becoming bound as debtor by a security agreement, a debtor or new debtor authorizes the filing of an initial financing statement, and an amendment, covering:
 
 (1) The collateral described in the security agreement; and
 
@@ -2075,6 +2401,8 @@ A financing statement sufficiently indicates the collateral that it covers if th
 (2) The amendment is a termination statement for a financing statement as to which the secured party of record has failed to file or send a termination statement as required by division (A) or (C) of section 1309.513 of the Revised Code, the debtor authorizes the filing, and the termination statement indicates that the debtor authorized it to be filed.
 
 (E) If there is more than one secured party of record for a financing statement, each secured party of record may authorize the filing of an amendment under division (D) of this section.
+
+Last updated July 20, 2026 at 3:51 PM
 
 ## § 1309.510. Effectiveness of filed record - UCC 9-510
 
@@ -2114,6 +2442,8 @@ A financing statement sufficiently indicates the collateral that it covers if th
 
 ## § 1309.513. Termination statement - UCC 9-513
 
+Termination statement [UCC 9-513]
+
 (A) A secured party shall cause the secured party of record for a financing statement to file a termination statement for the financing statement if the financing statement covers consumer goods and:
 
 (1) There is no obligation secured by the collateral covered by the financing statement, and no commitment to make an advance, incur an obligation, or otherwise give value; or
@@ -2124,9 +2454,9 @@ A financing statement sufficiently indicates the collateral that it covers if th
 
 (1) Within one month after there is no obligation secured by the collateral covered by the financing statement and no commitment to make an advance, incur an obligation, or otherwise give value; or
 
-(2) If earlier, within twenty days after the secured party receives an authenticated demand from a debtor.
+(2) If earlier, within twenty days after the secured party receives a signed demand from a debtor.
 
-(C) In cases not governed by division (A) of this section, within twenty days after a secured party receives an authenticated demand from a debtor, the secured party shall cause the secured party of record for a financing statement to send to the debtor a termination statement for the financing statement or file the termination statement in the filing office if:
+(C) In cases not governed by division (A) of this section, within twenty days after a secured party receives a signed demand from a debtor, the secured party shall cause the secured party of record for a financing statement to send to the debtor a termination statement for the financing statement or file the termination statement in the filing office if:
 
 (1) Except in the case of a financing statement covering accounts or chattel paper that has been sold or goods that are the subject of a consignment, there is no obligation secured by the collateral covered by the financing statement and no commitment to make an advance, incur an obligation, or otherwise give value;
 
@@ -2137,6 +2467,8 @@ A financing statement sufficiently indicates the collateral that it covers if th
 (4) The debtor did not authorize the filing of the initial financing statement.
 
 (D) Except as provided in section 1309.510 of the Revised Code, upon the filing of a termination statement with the filing office, the financing statement to which the termination statement relates ceases to be effective. Except as provided in section 1309.510 of the Revised Code, for purposes of division (G) of section 1309.519, division (A) of section 1309.522, and division (C) of section 1309.523 of the Revised Code, the filing with the filing office of a termination statement relating to a financing statement that indicates that the debtor is a transmitting utility also causes the effectiveness of the financing statement to lapse.
+
+Last updated July 20, 2026 at 3:52 PM
 
 ## § 1309.514. Assignment of powers of secured party of record - UCC 9-514
 
@@ -2448,13 +2780,15 @@ All fees collected by the secretary of state for filings under Title XIII or XVI
 
 ## § 1309.601. Rights after default - judicial enforcement - consignor or buyer of accounts, chattel paper, payment intangibles, or promissory notes - UCC 9-601
 
+Rights after default; judicial enforcement; consignor or buyer of accounts, chattel paper, payment intangibles, or promissory notes [UCC 9-601]
+
 (A) After default, a secured party has the rights provided in sections 1309.601 to 1309.628 of the Revised Code and, except as otherwise provided in section 1309.602 of the Revised Code, those provided by agreement of the parties. A secured party:
 
 (1) May reduce a claim to judgment, foreclose, or otherwise enforce the claim, security interest, or agricultural lien by any available judicial procedure; and
 
 (2) If the collateral is documents, proceed either as to the documents or as to the goods they cover.
 
-(B) A secured party in possession of collateral or control of collateral under section 1307.106, 1309.104, 1309.105, 1309.106, or 1309.107 of the Revised Code has the rights and duties provided in section 1309.207 of the Revised Code.
+(B) A secured party in possession of collateral or control of collateral under section 1307.106, 1309.104, 1309.105, 1309.106, 1309.107, 1309.111, or 1309.112 of the Revised Code has the rights and duties provided in section 1309.207 of the Revised Code.
 
 (C) The rights under divisions (A) and (B) of this section are cumulative and may be exercised simultaneously.
 
@@ -2471,6 +2805,8 @@ All fees collected by the secretary of state for filings under Title XIII or XVI
 (F) A sale pursuant to an execution is a foreclosure of the security interest or agricultural lien by judicial procedure within the meaning of this section. A secured party may purchase at the sale and after the sale may hold the collateral free of any other requirements of this chapter.
 
 (G) Except as provided in division (C) of section 1309.607 of the Revised Code, sections 1309.601 to 1309.628 of the Revised Code do not impose any duties upon a secured party who is a consignor or a buyer of accounts, chattel paper, payment intangibles, or promissory notes.
+
+Last updated July 20, 2026 at 3:53 PM
 
 ## § 1309.602. Waiver and variance of rights and duties - UCC 9-602
 
@@ -2528,21 +2864,31 @@ Except as otherwise provided in section 1309.624 of the Revised Code, to the ext
 
 ## § 1309.605. Unknown debtor or secondary obligor - UCC 9-605
 
-A secured party does not owe a duty based on its status as secured party:
+Unknown debtor or secondary obligor [UCC 9-605]
 
-(A) To a person who is a debtor or obligor, unless the secured party knows:
+(A) Except as otherwise provided in division (B) of this section, a secured party does not owe a duty based on its status as secured party:
 
-(1) That the person is a debtor or obligor;
+(1) To a person who is a debtor or obligor, unless the secured party knows:
 
-(2) The identity of the person; and
+(a) That the person is a debtor or obligor;
 
-(3) How to communicate with the person; or
+(b) The identity of the person; and
 
-(B) To a secured party or lienholder who has filed a financing statement against a person, unless the secured party knows:
+(c) How to communicate with the person; or
 
-(1) That the person is a debtor; and
+(2) To a secured party or lienholder who has filed a financing statement against a person, unless the secured party knows:
 
-(2) The identity of the person.
+(a) That the person is a debtor; and
+
+(b) The identity of the person.
+
+(B) A secured party owes a duty based on its status as a secured party to a person if, at the time the secured party obtains control of collateral that is a controllable account, controllable electronic record, or controllable payment intangible or at a time the security interest attaches to the collateral, whichever is later:
+
+(1) The person is a debtor or obligor; and
+
+(2) The secured party knows that the information in division (A)(1)(a), (b), or (c) of this section relating to the person is not provided by the collateral, a record attached to or logically associated with the collateral, or the system in which the collateral is recorded.
+
+Last updated July 20, 2026 at 3:54 PM
 
 ## § 1309.606. Time for default for agricultural lien - UCC 9-606
 
@@ -2584,6 +2930,8 @@ For purposes of sections 1309.601 to 1309.628 of the Revised Code, a default occ
 
 ## § 1309.608. Application of proceeds of collection or enforcement - liability for deficiency and right to surplus - UCC 9-608
 
+Application of proceeds of collection or enforcement; liability for deficiency and right to surplus [UCC 9-608]
+
 (A) If a security interest or agricultural lien secures payment or performance of an obligation, the following rules apply:
 
 (1) A secured party shall apply or pay over for application the cash proceeds of collection or enforcement under section 1309.607 of the Revised Code in the following order:
@@ -2592,7 +2940,7 @@ For purposes of sections 1309.601 to 1309.628 of the Revised Code, a default occ
 
 (b) The satisfaction of obligations secured by the security interest or agricultural lien under which the collection or enforcement is made; and
 
-(c) The satisfaction of obligations secured by any subordinate security interest in or other lien on the collateral subject to the security interest or agricultural lien under which the collection or enforcement is made if the secured party receives an authenticated demand for proceeds before distribution of the proceeds is completed.
+(c) The satisfaction of obligations secured by any subordinate security interest in or other lien on the collateral subject to the security interest or agricultural lien under which the collection or enforcement is made if the secured party receives a signed demand for proceeds before distribution of the proceeds is completed.
 
 (2) If requested by a secured party, a holder of a subordinate security interest or other lien shall furnish reasonable proof of the interest or lien within a reasonable time. Unless the holder complies, the secured party is not required to comply with the holder's demand made under division (A)(1)(c) of this section.
 
@@ -2601,6 +2949,8 @@ For purposes of sections 1309.601 to 1309.628 of the Revised Code, a default occ
 (4) A secured party shall account to and pay a debtor for any surplus, and the obligor is liable for any deficiency.
 
 (B) If the underlying transaction is a sale of accounts, chattel paper, payment intangibles, or promissory notes, the debtor is not entitled to any surplus, and the obligor is not liable for any deficiency.
+
+Last updated July 20, 2026 at 3:55 PM
 
 ## § 1309.609. Secured party's right to take possession after default - UCC 9-609
 
@@ -2642,15 +2992,17 @@ For purposes of sections 1309.601 to 1309.628 of the Revised Code, a default occ
 
 ## § 1309.611. Notification before disposition of collateral - UCC 9-611
 
+Notification before disposition of collateral [UCC 9-611]
+
 (A) As used in this section, "notification date" means the earlier of the date on which:
 
-(1) A secured party sends to the debtor and any secondary obligor an authenticated notification of disposition. or
+(1) A secured party sends to the debtor and any secondary obligor a signed notification of disposition; or
 
 (2) The debtor and any secondary obligor waive the right to notification.
 
-(B) Except as provided in division (D) of this section, a secured party who disposes of collateral under section 1309.610 of the Revised Code shall send a reasonable authenticated notification of disposition to the persons specified in division (C) of this section.
+(B) Except as provided in division (D) of this section, a secured party who disposes of collateral under section 1309.610 of the Revised Code shall send a reasonable signed notification of disposition to the persons specified in division (C) of this section.
 
-(C) To comply with division (B) of this section, the secured party shall send an authenticated notification of disposition to:
+(C) To comply with division (B) of this section, the secured party shall send a signed notification of disposition to:
 
 (1) The debtor;
 
@@ -2658,7 +3010,7 @@ For purposes of sections 1309.601 to 1309.628 of the Revised Code, a default occ
 
 (3) If the collateral is other than consumer goods:
 
-(a) Any other person from whom the secured party has received, before the notification date, an authenticated notification of a claim of an interest in the collateral;
+(a) Any other person from whom the secured party has received, before the notification date, a signed notification of a claim of an interest in the collateral;
 
 (b) Any other secured party or lienholder who, ten days before the notification date, held a security interest in or other lien on the collateral perfected by the filing of a financing statement that:
 
@@ -2680,7 +3032,9 @@ For purposes of sections 1309.601 to 1309.628 of the Revised Code, a default occ
 
 (a) Did not receive a response to the request for information; or
 
-(b) Received a response to the request for information and sent an authenticated notification of disposition to each secured party or other lienholder named in that response whose financing statement covered the collateral.
+(b) Received a response to the request for information and sent a signed notification of disposition to each secured party or other lienholder named in that response whose financing statement covered the collateral.
+
+Last updated July 20, 2026 at 3:56 PM
 
 ## § 1309.612. Timeliness of notification before disposition of collateral - UCC 9-612
 
@@ -2689,6 +3043,8 @@ For purposes of sections 1309.601 to 1309.628 of the Revised Code, a default occ
 (B) A notification of disposition sent after default and ten days or more before the earliest time of disposition set forth in the notification is sent within a reasonable time before the disposition.
 
 ## § 1309.613. Contents and form of notification before disposition of collateral - general - UCC 9-613
+
+Contents and form of notification before disposition of collateral: general [UCC 9-613]
 
 (A) Except in a consumer-goods transaction, all of the following rules apply to a notification of disposition of collateral and to a disposition of collateral:
 
@@ -2714,7 +3070,7 @@ For purposes of sections 1309.601 to 1309.628 of the Revised Code, a default occ
 
 (4) A particular phrasing of the notification is not required.
 
-(B) The following form of notification and the form appearing in division (B) of section 1309.614 of the Revised Code, when completed, each provides sufficient information:
+(B) The following form of notification and the form appearing in division (B) of section 1309.614 of the Revised Code, when completed in accordance with the instructions in division (C) of this section and in division (F) of section 1309.614 of the Revised Code, each provides sufficient information:
 
 "NOTIFICATION OF DISPOSITION OF COLLATERAL
 
@@ -2722,25 +3078,41 @@ To: (Name of debtor, obligor, or other person to whom the notification is sent)
 
 From: (Name, address, and telephone number of secured party)
 
-Name of Debtor(s): (Include only if debtor(s) are not an addressee)
+(1) Name of any debtor that is not an addressee: (Name of each debtor)
 
-(FOR A PUBLIC DISPOSITION:)
+(2) We will sell (describe collateral) (to the highest qualified bidder) at a public sale. A sale could include a lease or license. The sale will be held as follows:
 
-We will sell (or lease or license, as applicable) the (describe collateral) to the highest qualified bidder in public as follows:
-
-Day and Date:_____________
+Date:_____________
 
 Time:_____________________
 
 Place:____________________
 
-(FOR A PRIVATE DISPOSITION:)
+(3) We will sell (describe collateral) at a private sale sometime after (date). A sale could include a lease or license.
 
-We will sell (or lease or license, as applicable) the (describe collateral) privately sometime after (day and date).
+(4) You are entitled to an accounting of the unpaid indebtedness secured by the property that we intend to sell or, as applicable, lease or license.
 
-You are entitled to an accounting of the unpaid indebtedness secured by the property that we intend to sell (or lease or license, as applicable) (for a charge of $_________). You may request an accounting by calling us at (telephone number)."
+(5) If you request an accounting, you must pay a charge of $_________.
+
+(6) You may request an accounting by calling us at (telephone number)."
+
+(C) The following instructions apply to the form of notification in division (B) of this section:
+
+(1) The instructions in division (C) of this section refer to the items in the form of notification described in division (B) of this section. Do not include the references to division (B) of this section in the notification. The division references are used only for the purpose of these instructions.
+
+(2) Include and complete division (B)(1) of this section only if there is a debtor that is not an addressee of the notification and list the name or names.
+
+(3) Include and complete either division (B)(2) of this section, if the notification relates to a public disposition of the collateral, or division (B)(3) of this section, if the notification relates to a private disposition of the collateral. If division (B)(2) of this section is included, include the words "to the highest qualified bidder" only if applicable.
+
+(4) Include and complete divisions (B)(4) and (6) of this section.
+
+(5) Include and complete division (B)(5) of this section only if the sender will charge the recipient for an accounting.
+
+Last updated July 20, 2026 at 3:57 PM
 
 ## § 1309.614. Contents and form of notification before disposition of collateral - consumer-goods transaction - UCC 9-614
+
+Contents and form of notification before disposition of collateral; consumer-goods transaction [UCC 9-614]
 
 (A) In a consumer-goods transaction, the following rules apply:
 
@@ -2756,7 +3128,7 @@ You are entitled to an accounting of the unpaid indebtedness secured by the prop
 
 (2) A particular phrasing of the notification is not required.
 
-(B) The following form of notification of disposition, when completed, provides sufficient information:
+(B) The following form of notification of disposition, when completed in accordance with the instructions in division (F) of this section, provides sufficient information:
 
 "(Name and address of secured party)
 
@@ -2766,13 +3138,11 @@ NOTICE OF OUR PLAN TO SELL PROPERTY
 
 (Name and address of any obligor who is also a debtor)
 
-Subject: (Identification of Transaction)
+Subject: (Identify Transaction)
 
 We have your (describe collateral), because you broke promises in our agreement.
 
-(For a public disposition)
-
-We will sell (describe collateral) at public sale. A sale could include a lease or license. The sale will be held as follows:
+(1) We will sell your (describe collateral) at public sale. A sale could include a lease or license. The sale will be held as follows:
 
 Day and date:_______________
 
@@ -2782,27 +3152,57 @@ Place:______________________
 
 You may attend the sale and bring bidders if you want.
 
-(For a private disposition)
+(2) We will sell (describe collateral) at private sale sometime after (date). A sale could include a lease or license.
 
-We will sell (describe collateral) at private sale sometime after (date). A sale could include a lease or license.
+(3) The money that we get from the sale, after paying our costs, will reduce the amount you owe. If we get less money than you owe, you (will or will not, as applicable) still owe us the difference. If we get more money than you owe, you will get the extra money, unless we must pay it to someone else.
 
-The money that we get from the sale (after paying our costs) will reduce the amount you owe. If we get less money than you owe, you (will or will not, as applicable) still owe us the difference. If we get more money than you owe, you will get the extra money, unless we must pay it to someone else. You can get the property back at any time before we sell it by paying us the full amount you owe (not just the past due payments), including our expenses. To learn the exact amount you must pay, call us at (telephone number).
+(4) You can get the property back at any time before we sell it by paying us the full amount you owe (not just the past due payments), including our expenses. To learn the exact amount you must pay, call us at (telephone number).
 
-If you want us to explain to you in writing how we have figured the amount that you owe us, you may call us at (telephone number) (or write us at (secured party's address)) and request a written explanation. (We will charge you $________ for the explanation if we sent you another written explanation of the amount you owe us within the last six months.)
+(5) If you want us to explain to you in writing how we have figured the amount that you owe us, do both of the following:
 
-If you need more information about the sale, call us at (telephone number) (or write us at (secured party's address)).
+(a) Call us at (telephone number) (or) (write us at (secured party's address)) (or contact us by (description of electronic communication method));
 
-We are sending this notice to the following other people who have an interest in (describe collateral) or who owe money under your agreement:
+(b) Request (a written explanation)(a written explanation or an explanation in (description of electronic record))(an explanation in (description of electronic record)).
+
+(6) We will charge you $________ for the explanation if we sent you another written explanation of the amount you owe us within the last six months.
+
+(7) If you need more information about the sale, (call us at (telephone number)) (or) (write us at (secured party's address)) (or contact us by (description of electronic communication method)).
+
+(8) We are sending this notice to the following other people who have an interest in (describe collateral) or who owe money under your agreement:
 
 (Names of all other debtors and obligors, if any)."
 
-(C) A notification in, the form contained in division (B) of this section is sufficient, even if additional information appears at the end of the form.
+(C) A notification in the form contained in division (B) of this section is sufficient, even if additional information appears at the end of the form.
 
 (D) A notification in the form of division (B) of this section is sufficient, even if it includes errors in information not required by division (A)(1) of this section, unless the error is misleading with respect to rights arising under this chapter.
 
 (E) If a notification under this section is not in the form contained in division (B) of this section, law other than this chapter determines the effect of including information not required by division (A)(1) of this section.
 
+(F) The following instructions apply to the form of notification in division (B) of this section:
+
+(1) The instructions in division (F) of this section refer to the items in the form of notification described in division (B) of this section. Do not include the references to division (B) of this section in the notification. The division references are used only for the purposes of these instructions.
+
+(2) Include and complete either division (B)(1) of this section, if the notification relates to a public disposition of the collateral, or division (B)(2) of this section, if the notification relates to a private disposition of the collateral.
+
+(3) Include and complete divisions (B)(3), (4), and (5) of this section.
+
+(4) In division (B)(5) of this section, include and complete any one of the three alternative methods for the explanation: writing, writing or electronic record, or electronic record.
+
+(5) In division (B)(5)(a) of this section, include the telephone number. In addition, the sender may include and complete either or both of the two alternative methods of communication, writing or electronic communication, for the recipient of the notification to communicate with the sender. Neither of the two additional methods of communication is required to be included.
+
+(6) In division (B)(5)(b) of this section, include and complete the method for the explanation: writing, writing or electronic record, or electronic record, included in division (B)(5) of this section.
+
+(7) Include and complete division (B)(6) of this section only if a written explanation is included in division (B)(5) of this section as a method for communicating the explanation and the sender will charge the recipient for another written explanation.
+
+(8) In division (B)(7) of this section, include either the telephone number or the address or both the telephone number and address. In addition, the sender may include and complete the additional method of communication, electronic communication, for the recipient of the notification to communicate with the sender. The additional method of electronic communication is not required to be included.
+
+(9) If division (B)(8) of this section does not apply, insert "none" after "agreement: ".
+
+Last updated July 20, 2026 at 3:58 PM
+
 ## § 1309.615. Application of proceeds of disposition - liability for deficiency and right to surplus - UCC 9-615
+
+Application of proceeds of disposition; liability for deficiency and right to surplus [UCC 9-615]
 
 (A) A secured party shall apply or pay over for application the cash proceeds of disposition under section 1309.610 of the Revised Code in the following order to:
 
@@ -2812,11 +3212,11 @@ We are sending this notice to the following other people who have an interest in
 
 (3) The satisfaction of obligations secured by any subordinate security interest in or other subordinate lien on the collateral if:
 
-(a) The secured party receives from the holder of the subordinate security interest or other lien an authenticated demand for proceeds before distribution of the proceeds is completed; and
+(a) The secured party receives from the holder of the subordinate security interest or other lien a signed demand for proceeds before distribution of the proceeds is completed; and
 
 (b) In a case in which a consignor has an interest in the collateral, the subordinate security interest or other lien is senior to the interest of the consignor; and
 
-(4) A secured party who is a consignor of the collateral if the secured party receives from the consignor an authenticated demand for proceeds before distribution of the proceeds is completed.
+(4) A secured party who is a consignor of the collateral if the secured party receives from the consignor a signed demand for proceeds before distribution of the proceeds is completed.
 
 (B) If a secured party so requests, a holder of a subordinate security interest or other lien shall furnish reasonable proof of the interest or lien within a reasonable time. Unless the holder does so, the secured party is not required to comply with the holder's demand under division (A)(3) of this section.
 
@@ -2844,11 +3244,15 @@ We are sending this notice to the following other people who have an interest in
 
 (3) Is not obligated to account to or pay the holder of the security interest or other lien for any surplus.
 
+Last updated July 20, 2026 at 3:58 PM
+
 ## § 1309.616. Explanation of calculation of surplus or deficiency - UCC 9-616
+
+Explanation of calculation of surplus or deficiency [UCC 9-616]
 
 (A) As used in this section:
 
-(1) "Explanation" means a writing that:
+(1) "Explanation" means a record that:
 
 (a) States the amount of the surplus or deficiency;
 
@@ -2860,7 +3264,7 @@ We are sending this notice to the following other people who have an interest in
 
 (2) "Request" means a record:
 
-(a) Authenticated by a debtor or consumer obligor;
+(a) Signed by a debtor or consumer obligor;
 
 (b) Requests that the recipient provide an explanation; and
 
@@ -2870,13 +3274,13 @@ We are sending this notice to the following other people who have an interest in
 
 (1) Send an explanation to the debtor or consumer obligor, as applicable, after the disposition and:
 
-(a) Before or when the secured party accounts to the debtor and pays any surplus or first makes written demand on the consumer obligor after the disposition for payment of the deficiency; and
+(a) Before or when the secured party accounts to the debtor and pays any surplus or first makes demand in a record on the consumer obligor after the disposition for payment of the deficiency; and
 
 (b) Within fourteen days after receipt of a request; or
 
 (2) In the case of a consumer obligor who is liable for a deficiency, within fourteen days after receipt of a request, send to the consumer obligor a record waiving the secured party's right to a deficiency.
 
-(C) To comply with division (A)(1)(b) of this section, a writing must provide all of the following information in the following order:
+(C) To comply with division (A)(1)(b) of this section, an explanation must provide all of the following information in the following order:
 
 (1) The aggregate amount of obligations secured by the security interest under which the disposition was made, and, if the amount reflects a rebate of unearned interest or credit service charge, an indication of that fact, calculated as of a specified date:
 
@@ -2897,6 +3301,8 @@ We are sending this notice to the following other people who have an interest in
 (D) A particular phrasing of the explanation is not required. An explanation that complies substantially with the requirements of division (A) of this section is sufficient, even if it includes minor errors that are not seriously misleading.
 
 (E) A debtor or consumer obligor is entitled without charge to one response to a request under this section during any six-month period in which the secured party did not send to the debtor or consumer obligor an explanation pursuant to division (B)(1) of this section. The secured party may require payment of a charge not exceeding twenty-five dollars for each additional response.
+
+Last updated July 20, 2026 at 3:59 PM
 
 ## § 1309.617. Rights of transferee of collateral - UCC 9-617
 
@@ -2936,7 +3342,9 @@ We are sending this notice to the following other people who have an interest in
 
 ## § 1309.619. Transfer of record or legal title - UCC 9-619
 
-(A) As used in this section, "transfer statement" means a record authenticated by a secured party that states:
+Transfer of record or legal title [UCC 9-619]
+
+(A) As used in this section, "transfer statement" means a record signed by a secured party that states:
 
 (1) The debtor has defaulted in connection with an obligation secured by specified collateral;
 
@@ -2956,13 +3364,17 @@ We are sending this notice to the following other people who have an interest in
 
 (C) A transfer of the record or legal title to collateral to a secured party under division (B) of this section or otherwise is not of itself a disposition of collateral under this chapter and does not of itself relieve the secured party of its duties under this chapter.
 
+Last updated July 20, 2026 at 4:00 PM
+
 ## § 1309.620. Acceptance of collateral in full or partial satisfaction of obligation - compulsory disposition of collateral - UCC 9-620
+
+Acceptance of collateral in full or partial satisfaction of obligation; compulsory disposition of collateral [UCC 9-620]
 
 (A) Except as otherwise provided in division (G) of this section, a secured party may accept collateral in full or partial satisfaction of the obligation it secures only if:
 
 (1) The debtor consents to the acceptance under division (C) of this section;
 
-(2) The secured party, within the time prescribed in division (D) of this section, does not receive a notification of objection to the proposal authenticated by:
+(2) The secured party, within the time prescribed in division (D) of this section, does not receive a notification of objection to the proposal signed by:
 
 (a) A person to whom the secured party was required to send a proposal under section 1309.621 of the Revised Code; or
 
@@ -2974,13 +3386,13 @@ We are sending this notice to the following other people who have an interest in
 
 (B) A purported or apparent acceptance of collateral under this section is not effective unless:
 
-(1) The secured party consents to the acceptance in an authenticated record or sends a proposal to the debtor; and
+(1) The secured party consents to the acceptance in a signed record or sends a proposal to the debtor; and
 
 (2) The conditions of division (A) of this section are met.
 
 (C) For purposes of this section:
 
-(1) A debtor consents to an acceptance of collateral in partial satisfaction of the obligation it secures only if the debtor agrees to the terms of the acceptance in a record authenticated after default; and
+(1) A debtor consents to an acceptance of collateral in partial satisfaction of the obligation it secures only if the debtor agrees to the terms of the acceptance in a record signed after default; and
 
 (2) A debtor consents to an acceptance of collateral in full satisfaction of the obligation it secures only if the debtor agrees to the terms of the acceptance in a record authenticated after default or the secured party:
 
@@ -2988,7 +3400,7 @@ We are sending this notice to the following other people who have an interest in
 
 (b) In the proposal, proposes to accept collateral in full satisfaction of the obligation it secures; and
 
-(c) Does not receive a notification of objection authenticated by the debtor within twenty days after the proposal is sent.
+(c) Does not receive a notification of objection signed by the debtor within twenty days after the proposal is sent.
 
 (D) To be effective under division (A)(2) of this section, a notification of objection must be received by the secured party:
 
@@ -3010,15 +3422,19 @@ We are sending this notice to the following other people who have an interest in
 
 (1) Within ninety days after taking possession; or
 
-(2) Within any longer period to which the debtor and all secondary obligors have agreed in an agreement to that effect entered into and authenticated after default.
+(2) Within any longer period to which the debtor and all secondary obligors have agreed in an agreement to that effect entered into and signed after default.
 
 (G) In a consumer transaction, a secured party may not accept collateral in partial satisfaction of the obligation it secures.
 
+Last updated July 20, 2026 at 4:01 PM
+
 ## § 1309.621. Notification of proposal to accept collateral - UCC 9-621
+
+Notification of proposal to accept collateral [UCC 9-621]
 
 (A) A secured party who desires to accept collateral in full or partial satisfaction of the obligation it secures shall send its proposal to:
 
-(1) Any person from whom the secured party has received, before the debtor consented to the acceptance, an authenticated notification of a claim of an interest in the collateral;
+(1) Any person from whom the secured party has received, before the debtor consented to the acceptance, a signed notification of a claim of an interest in the collateral;
 
 (2) Any other secured party or lienholder who, ten days before the debtor consented to the acceptance, held a security interest in or other lien on the collateral perfected by the filing of a financing statement that:
 
@@ -3031,6 +3447,8 @@ We are sending this notice to the following other people who have an interest in
 (3) Any other secured party who, ten days before the debtor consented to the acceptance, held a security interest in the collateral perfected by compliance with a statute, regulation, or treaty described in division (A) of section 1309.311 of the Revised Code.
 
 (B) A secured party who desires to accept collateral in partial satisfaction of the obligation it secures shall send its proposal to any secondary obligor in addition to the persons described in division (A) of this section.
+
+Last updated July 20, 2026 at 4:02 PM
 
 ## § 1309.622. Effect of acceptance of collateral - UCC 9-622
 
@@ -3066,11 +3484,15 @@ We are sending this notice to the following other people who have an interest in
 
 ## § 1309.624. Waiver - UCC 9-624
 
-(A) A debtor or secondary obligor may waive the right to notification of disposition of collateral under section 1309.611 of the Revised Code only by an agreement to that effect entered into and authenticated after default.
+Waiver [UCC 9-624]
 
-(B) A debtor may waive the right to require disposition of collateral under division (E) of section 1309.620 of the Revised Code only by an agreement to that effect entered into and authenticated after default.
+(A) A debtor or secondary obligor may waive the right to notification of disposition of collateral under section 1309.611 of the Revised Code only by an agreement to that effect entered into and signed after default.
 
-(C) Except in a consumer-goods transaction, a debtor or secondary obligor may waive the right to redeem collateral under section 1309.623 of the Revised Code only by an agreement to that effect entered into and authenticated after default.
+(B) A debtor may waive the right to require disposition of collateral under division (E) of section 1309.620 of the Revised Code only by an agreement to that effect entered into and signed after default.
+
+(C) Except in a consumer-goods transaction, a debtor or secondary obligor may waive the right to redeem collateral under section 1309.623 of the Revised Code only by an agreement to that effect entered into and signed after default.
+
+Last updated July 20, 2026 at 4:03 PM
 
 ## § 1309.625. Remedies for secured party's failure to comply with chapter - UCC 9-625
 
@@ -3148,13 +3570,15 @@ In an action arising from a transaction in which the amount of a deficiency or s
 
 ## § 1309.628. Nonliability and limitation on liability of secured party - liability of secondary obligor - UCC 9-628
 
-(A) Unless a secured party knows that a person is a debtor or obligor, knows the identity of the person, and knows how to communicate with the person:
+Nonliability and limitation on liability of secured party; liability of secondary obligor [UCC 9-628]
+
+(A) Subject to division (F) of this section, unless a secured party knows that a person is a debtor or obligor, knows the identity of the person, and knows how to communicate with the person:
 
 (1) The secured party is not liable to the person, or to a secured party or lienholder that has filed a financing statement against the person, for failure to comply with this chapter; and
 
 (2) The failure of the secured party to comply with this chapter does not affect the liability of the person for a deficiency.
 
-(B) A secured party is not liable because of its status as secured party:
+(B) Subject to division (F) of this section, a secured party is not liable because of its status as secured party:
 
 (1) To a person that is a debtor or obligor, unless the secured party knows;
 
@@ -3179,6 +3603,14 @@ In an action arising from a transaction in which the amount of a deficiency or s
 (D) A secured party is not liable to any person under division (C)(2) of section 1309.625 of the Revised Code for its failure to comply with section 1309.616 of the Revised Code.
 
 (E) A secured party is not liable under division (C)(2) of section 1309.625 of the Revised Code more than once with respect to any one secured obligation.
+
+(F) Divisions (A) and (B) of this section do not apply to limit the liability of a secured party to a person if, at the time the secured party obtains control of collateral that is a controllable account, controllable electronic record, or controllable payment intangible or at the time the security interest attaches to the collateral, whichever is later:
+
+(1) The person is a debtor or obligor; or
+
+(2) The secured party knows that the information in division (B)(1)(a), (b), or (c) of this section relating to the person is not provided by the collateral, a record attached to or logically associated with the collateral, or the system in which the collateral is recorded.
+
+Last updated July 20, 2026 at 4:04 PM
 
 ## § 1309.702. Savings clause - UCC 9-702
 

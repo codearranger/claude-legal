@@ -1,7 +1,7 @@
 # Ohio Revised Code Chapter 4113 — Miscellaneous Labor — Whistleblower (4113.52), Prompt-Pay (4113.15)
 
 > **Source:** https://codes.ohio.gov/ohio-revised-code/chapter-4113
-> **Fetched:** 2026-06-11
+> **Fetched:** 2027-01-01
 > **Format:** verbatim conversion of the Ohio LSC HTML
 > publication at `codes.ohio.gov`
 
@@ -366,7 +366,7 @@ The employer of an employee whose duties include providing health care or superv
 
 ## § 4113.52. Reporting violations by state and local officials and employees
 
-(A)(1)(a) All state officials and employees employed by or appointed to a state agency as defined in division (D) of section 121.41 of the Revised Code shall report alleged fraud, theft in office, or the misuse or misappropriation of public money by a state official or employee to the inspector general. All other state employees and elected officials shall report fraud, theft in office, or the misuse or misappropriation of public money to the auditor of state's fraud-reporting system under section 117.103 of the Revised Code.
+(A)(1)(a) All state officials and employees employed by or appointed to a state agency as defined in division (D) of section 121.41 of the Revised Code shall report alleged fraud, theft in office, or the misuse or misappropriation of public money by a state official or employee to the auditor of state's fraud-reporting system under section 117.103 of the Revised Code. An official or employee of the auditor of state may report alleged fraud, theft in office, or the misuse or misappropriation of public money to the inspector general. Nothing in this division prohibits the auditor of state or the inspector general from referring a report to the other office when appropriate.
 
 (b) A person is required to make a report under division (A)(1)(c) of this section if the person meets any of the following:
 
@@ -396,7 +396,7 @@ The employer of an employee whose duties include providing health care or superv
 
 (4) The reporting requirements under division (A) of this section are not intended to infringe, and should not be interpreted as infringing on, the constitutional right against self-incrimination.
 
-(B) Except as otherwise provided in division (C) of this section, no employer shall take any disciplinary or retaliatory action against an person for making any report authorized by division (A)(1) or (2) of this section, or as a result of the person's having made any inquiry or taken any other action to ensure the accuracy of any information reported under either such division. No employer shall take any disciplinary or retaliatory action against a person for making any report authorized by division (A)(3) of this section if the person made a reasonable and good faith effort to determine the accuracy of any information so reported, or as a result of the person's having made any inquiry or taken any other action to ensure the accuracy of any information reported under that division. For purposes of this division, disciplinary or retaliatory action by the employer includes, without limitation, doing any of the following:
+(B) Except as otherwise provided in division (C) of this section, no employer shall take any disciplinary or retaliatory action against a person for making any report authorized by division (A)(1) or (2) of this section, or as a result of the person's having made any inquiry or taken any other action to ensure the accuracy of any information reported under either such division. No employer shall take any disciplinary or retaliatory action against a person for making any report authorized by division (A)(3) of this section if the person made a reasonable and good faith effort to determine the accuracy of any information so reported, or as a result of the person's having made any inquiry or taken any other action to ensure the accuracy of any information reported under that division. For purposes of this division, disciplinary or retaliatory action by the employer includes, without limitation, doing any of the following:
 
 (1) Removing or suspending the person from employment;
 
@@ -410,7 +410,7 @@ The employer of an employee whose duties include providing health care or superv
 
 (C) A person shall make a reasonable and good faith effort to determine the accuracy of any information reported under division (A)(1) or (2) of this section. If the person who makes a report under either division fails to make such an effort, the person may be subject to disciplinary action by the person's employer, including suspension or removal, for reporting information without a reasonable basis to do so under division (A)(1) or (2) of this section.
 
-(D) If an employer takes any disciplinary or retaliatory action against an person as a result of the person's having filed a report under division (A) of this section, the person may bring a civil action for appropriate injunctive relief or for the remedies set forth in division (E) of this section, or both, within one hundred eighty days after the date the disciplinary or retaliatory action was taken, in a court of common pleas in accordance with the Rules of Civil Procedure. A civil action under this division is not available to a person as a remedy for any disciplinary or retaliatory action taken by an appointing authority against the person as a result of the person's having filed a report under division (A) of section 124.341 of the Revised Code.
+(D) If an employer takes any disciplinary or retaliatory action against a person as a result of the person's having filed a report under division (A) of this section, the person may bring a civil action for appropriate injunctive relief or for the remedies set forth in division (E) of this section, or both, within one hundred eighty days after the date the disciplinary or retaliatory action was taken, in a court of common pleas in accordance with the Rules of Civil Procedure. A civil action under this division is not available to a person as a remedy for any disciplinary or retaliatory action taken by an appointing authority against the person as a result of the person's having filed a report under division (A) of section 124.341 of the Revised Code.
 
 (E) The court, in rendering a judgment for the person in an action brought pursuant to division (D) of this section, may order, as it determines appropriate, reinstatement of the person to the same position that the person held at the time of the disciplinary or retaliatory action and at the same site of employment or to a comparable position at that site, the payment of back wages, full reinstatement of fringe benefits and seniority rights, or any combination of these remedies. The court also may award the prevailing party all or a portion of the costs of litigation and, if the person who brought the action prevails in the action, may award the prevailing person reasonable attorney's fees, witness fees, and fees for experts who testify at trial, in an amount the court determines appropriate. If the court determines that an employer deliberately has violated division (B) of this section, the court, in making an award of back pay, may include interest at the rate specified in section 1343.03 of the Revised Code.
 
@@ -438,7 +438,7 @@ The employer of an employee whose duties include providing health care or superv
 
 (H) Nothing in this section shall be construed to limit the authority of an auditor to make inquiries or interview state or local government employees or officials or otherwise perform audit procedures related to fraud during the course of an audit or attestation engagement.
 
-Last updated January 17, 2024 at 5:29 PM
+Last updated August 12, 2026 at 4:14 PM
 
 ## § 4113.53. Effect of collective bargaining agreement, confidentiality requirements
 

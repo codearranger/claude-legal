@@ -1,7 +1,7 @@
 # Rules for the Government of the Bar of Ohio (Gov. Bar R.)
 
 > **Source:** https://www.supremecourt.ohio.gov/docs/LegalResources/Rules/govbar/govbar.pdf
-> **Fetched:** 2026-05-14
+> **Fetched:** 2027-01-01
 > **Format:** verbatim conversion of the official PDF source
 
 > **NOT LEGAL ADVICE.** Generated content is a drafting aid;
@@ -26,7 +26,7 @@ X    Continuing Legal Education
 XI   Limited Practice of Law by Foreign Legal Consultants
 XII  Pro Hac Vice Admission
 XIII [Reserved]
-XIV Certification of Attorneys as Specialists
+XIV [Reserved]
 XV   Supreme Court Commission on Professionalism
 XVI Lawyer Referral and Information Services; Legal Services Plans
 XVII [Reserved]
@@ -47,6 +47,13 @@ Appendix VIII:   Regulations Governing Procedure on Complaints and Hearings Befo
 
 RULE I.        ADMISSION TO THE PRACTICE OF LAW
 
+       Definitions
+
+       As used in the Supreme Court Rules for the Government of the Bar of Ohio:
+
+      “Accrediting Agency” means an accrediting agency recognized by the United States
+Department of Education.
+
        Section 1.      General Requirements.
 
        To be admitted to the practice of law in Ohio, an applicant shall satisfy all of the following
@@ -54,13 +61,13 @@ requirements:
 
        (A)      Be at least twenty-one years of age;
 
-       (B)      Have earned a bachelor’s degree or doctoral-level degree from an accredited
-college or university;
+       (B)      Have earned a bachelor’s degree or doctoral-level degree from a college or
+university accredited by an accrediting agency;
 
-        (C)      Have earned a J.D. or an L.L.B. degree from a law school that was approved by
-the American Bar Association at the time the degree was earned or, if not located in the United
-States, from a law school evaluated and approved in accordance with Sections 2(C), 10(C)(12), or
-11(B)(7) of this rule;
+        (C)     Have earned a J.D. or an L.L.B. degree from a law school that was approved by
+an accrediting agency at the time the degree was earned or, if not located in the United States, from
+a law school evaluated and approved in accordance with Sections 2(C), 10(C)(11), or 11(B)(6) of
+this rule;
 
         (D)     Prior to taking the Ohio bar examination, being admitted without examination
 pursuant to Section 10 of this rule, or being admitted by transferred Uniform Bar Examination
@@ -89,9 +96,8 @@ Admissions and shall include all of the following:
         (1)      A certificate from the dean of the law school the applicant is attending, certifying
 that the applicant has begun the study of law;
 
-       (2)     A properly authenticated transcript of college credits showing the applicant has
+        (2)     A properly authenticated transcript of college credits showing the applicant has
 earned a bachelor’s degree in compliance with Section 1(B) of this rule or a certificate from the
-
 dean of the law school the applicant is attending, certifying that the applicant is participating in a
 three-plus-three program;
 
@@ -127,19 +133,18 @@ educational evaluation showing that the applicant’s secondary education includ
 to one year of undergraduate study. The registration application shall be processed while the
 applicant’s undergraduate education is evaluated.
 
-        (2)    If an applicant’s legal education was not received in the United States, the applicant
+       (2)     If an applicant’s legal education was not received in the United States, the applicant
 must submit an education evaluation completed by an education evaluation service approved by
 the Court and a properly authenticated transcript showing successful completion of thirty credit
-hours of courses taken at a law school approved by the American Bar Association. Twenty of the
-thirty hours of coursework must be chosen from a list of courses specified by the Court; the
-remaining ten hours of coursework do not have to be chosen from the list of courses. The thirty
-hours of coursework must be completed within a period not greater than forty-eight calendar
-months. The applicant’s education evaluation from an education evaluation service must show
-that the applicant has completed at least three years of fulltime post-secondary formal legal
-education and received a law degree in order for the Court to find legal educational equivalence.
-The registration application shall not be processed until the applicant’s legal education is approved
-by the Court.
+hours of courses taken at a law school approved by an accrediting agency. Twenty of the thirty
+hours of coursework must be chosen from a list of courses specified by the Court; the remaining
+ten hours of coursework do not have to be chosen from the list of courses. The thirty hours of
 
+coursework must be completed within a period not greater than forty-eight calendar months. The
+applicant’s education evaluation from an education evaluation service must show that the applicant
+has completed at least three years of fulltime post-secondary formal legal education and received
+a law degree in order for the Court to find legal educational equivalence. The registration
+application shall not be processed until the applicant’s legal education is approved by the Court.
         (D)     If an applicant does not file a complete registration application on or before the
 fifteenth day of November in the applicant’s second year of law school, the applicant shall pay an
 additional late fee of two hundred dollars.
@@ -230,7 +235,6 @@ than ten classroom hours of instruction in legal ethics;
 
         (2)     A certificate from a law school or a continuing legal education sponsor, certifying
 that the applicant has received at least one hour of instruction on substance abuse, including causes,
-
 prevention, detection, and treatment alternatives. Substance abuse instruction that is provided by
 a continuing legal education sponsor qualifies under this section only if it has been accredited by
 the Commission on Continuing Legal Education as an approved activity under Gov. Bar R. X.
@@ -258,27 +262,10 @@ law. The applicant shall not be admitted to the practice of law unless the Board
 approval of the applicant’s character, fitness, and moral qualifications no fewer than six months
 before the applicant’s admission.
 
-       (H)     As used in this rule:
-
-        (1)    “Accredited college or university” means a college or university approved by one
-of the following accrediting associations or, if not located in the United States or Canada, a college
-or university evaluated and approved in accordance with Sections 2(C), 10(C)(12), or 11(B)(7) of
-this rule: Middle States Association of Colleges and Schools/Commission on Higher Education;
-New England Association of Schools and Colleges--Commission on Institutions of Higher
-Education; Higher Learning Commission; Northwest Association of Schools and Colleges;
-Southern Association of Colleges and Schools--Commission on Colleges; Western Association of
-Schools and Colleges--Accrediting Commission for Senior Colleges; and Universities Canada.
-
-        (2)    “Three-plus-three program” means an education program requiring six years of
-full-time study through which an individual earns a bachelor’s degree from an accredited college
-or university while simultaneously earning a J.D. or an L.L.B. degree from a law school approved
-by the American Bar Association at the time the J.D. or L.L.B. degree is earned.
-
        Section 4.      Bar Examiners; Readers.
 
-       (A)   The Board of Bar Examiners shall be appointed by the Court and shall consist of
+        (A)      The Board of Bar Examiners shall be appointed by the Court and shall consist of
 eighteen members of the bar of Ohio in good standing. The term of office of each bar examiner
-
 shall be five years, beginning the first day of November immediately following the appointment.
 No bar examiner shall be appointed to more than two full terms of office. Vacancies for any cause
 shall be filled by appointment by the Court for the unexpired term. Such partial term appointment
@@ -322,10 +309,9 @@ supervise the readers.
 
        Section 5.      Ohio Bar Examination.
 
-       (A)     Two Ohio bar examinations shall be held each year in Ohio, one commencing in
+        (A)     Two Ohio bar examinations shall be held each year in Ohio, one commencing in
 February and one commencing in July. The examinations shall be the UBE prepared by the NCBE
 and shall be scheduled consistent with the dates designated by the NCBE for administration of the
-
 UBE. The UBE shall consist of the Multistate Essay Examination (MEE), two Multistate
 Performance Test (MPT) items, and the Multistate Bar Examination (MBE), which are
 administered in four half-day sessions over a period of two days. The UBE covers such subjects
@@ -339,6 +325,7 @@ the MEE and the MPT, shall be graded under the direction of the Board of Bar Exa
 Board shall adopt rules and policies for grading that are consistent with the sound testing practices
 followed by all jurisdictions that administer the UBE. The rules shall include a provision for the
 NCBE to covert the raw scores on the written portion of an examination to the MBE scale by the
+
 methodology used for UBE jurisdictions. The rules also shall include a provision for regrading of
 the written portion of the examination, prior to announcement of examination results, for any
 applicant whose total examination score after scaling falls within two points below the minimum
@@ -386,21 +373,23 @@ and shall pay the fee for the MPRE to the NCBE.
        (C)     Subject to the Court’s approval, the Board of Bar Examiners shall determine and
 publish the scaled score necessary to pass the MPRE.
 
-       Section 7.     Ohio Law Component.
+       Section 7.      Ohio Law Component.
 
-        (A)     Before being admitted to the practice of law in Ohio by examination or by
-transferred UBE score, an applicant shall take and pass the Ohio Law Component prepared and
-maintained by the Board of Bar Examiners. If applying to transfer a UBE score, an applicant may
-take the Ohio Law Component any time after the acceptance of the application by the Office of
-Bar Admissions. If applying by examination, an applicant may take the Ohio Law Component at
-any time after the applicant completes the final day of the Ohio bar examination.
+        (A)    Before being admitted to the practice of law in Ohio by examination or by
+transferred bar examination score, an applicant shall take and pass the Ohio Law Component
+prepared and maintained by the Board of Bar Examiners. If applying to transfer a UBE score, an
+applicant may schedule to take the Ohio Law Component any time after the acceptance of the
+application by the Office of Bar Admissions. If applying by examination, an applicant may
+schedule to take the Ohio Law Component any time after filing a registration application under
+Section 2 of this Rule and upon the applicant’s certification that the applicant has completed at
+least two years of law school.
 
        (B)     Subject to the Court’s approval, the Board shall determine and publish the score
 necessary to pass the Ohio Law Component.
 
        (C)     An applicant shall pay any fee associated with the Ohio Law Component.
 
-       Section 8.     Application for Reexamination.
+       Section 8.      Application for Reexamination.
 
          (A)    An applicant who has failed and seeks to retake an Ohio bar examination shall file
 with the Office of Bar Admissions an Application for Reexamination. A reexamination
@@ -505,7 +494,6 @@ not admitted to practice in that jurisdiction;
          (c)     Practice as an attorney for a corporation, partnership, trust, individual, or other
 entity, provided such practice was performed in a jurisdiction in which the applicant was admitted
 or in a jurisdiction that affirmatively permitted such practice by a lawyer not admitted to practice
-
 in that jurisdiction and involved the primary duties of furnishing legal counsel, drafting legal
 documents and pleadings, interpreting and giving advice regarding the law, or preparing, trying,
 or presenting cases before courts, tribunals, executive departments, administrative bureaus, or
@@ -518,8 +506,7 @@ military, or a state or local government with the same primary duties as describ
         (e)     Employment as a judge, magistrate, referee, or similar official for the federal or a
 state or local government, provided that such employment is available only to attorneys;
 
-       (f)    Fulltime employment as a teacher of law at a law school approved by the American
-Bar Association.
+       (f)     Employment as a teacher of law at a law school approved by an accrediting agency.
 
         (2)      “Jurisdiction” means a state of the United States, the District of Columbia, Puerto
 Rico, the United States Virgin Islands, or any territory or insular possession subject to the
@@ -555,15 +542,15 @@ years of applying for admission without examination;
         (6)     The applicant satisfies the general admission requirements of Section 1(A) through
 (D) of this rule;
 
-       (7)     If applicable, the applicant has registered pursuant to Gov. Bar R. VI, Section 3.
+        (7)     If applicable, the applicant has registered pursuant to Gov. Bar R. VI, Section 3.
 
         (C)    An applicant for admission to the practice of law in Ohio without examination shall
 file with the Office of Bar Admissions an “Application for Admission to the Practice of Law
 Without Examination.” The application shall include all of the following:
 
-       (1)     An affidavit stating all of the following:
+        (1)     An affidavit stating all of the following:
 
-       (a)     That the applicant has not engaged in the unauthorized practice of law;
+        (a)     That the applicant has not engaged in the unauthorized practice of law;
 
       (b)      That the applicant has studied the Rules for the Government of the Bar of Ohio, the
 Ohio Rules of Professional Conduct, and the Code of Judicial Conduct, all as adopted by the Court;
@@ -610,6 +597,7 @@ conducting a character investigation of the applicant;
         (11) Certificates or official transcripts evidencing compliance with Section 1(B) through
 (D) of this rule. If the applicant’s undergraduate or legal education was not received in the United
 States, a one hundred fifty dollar fee shall accompany the application for evaluation of the
+
 applicant’s legal education. If the applicant’s legal education was not received in the United States,
 the application shall not be processed until the applicant’s legal education is approved by the Court.
 
@@ -642,9 +630,8 @@ presented to the Court in regular session by an attorney at law of this State or
 and take an oath of office administered by an active Ohio judge or a justice from the highest court
 in a jurisdiction in which the applicant is admitted.
 
-      (2)    Upon approval of the applicant for admission under this Section, the Office of Bar
+       (2)     Upon approval of the applicant for admission under this Section, the Office of Bar
 Admissions shall schedule the presentation before the Court or provide the applicant an affidavit
-
 for administration of the oath before an eligible judge or justice. Should the applicant choose to
 be presented to the Court, it shall be the applicant’s responsibility to notify the presenting attorney.
 The presentation shall be allotted two minutes and the applicant and the presenting attorney shall
@@ -654,22 +641,29 @@ appear in person. The applicant shall be administered the oath of office followi
 if the applicant does not take the oath of office within twelve months after the Court’s approval of
 the application.
 
-        (H)     An applicant under this section shall not engage in the practice of law in Ohio prior
+        (H)    An applicant under this section shall not engage in the practice of law in Ohio prior
 to the presentation of the applicant to the Court pursuant to division (G) of this section. This
+
 division does not apply to participation by an attorney not yet admitted to practice in Ohio in a
 cause being litigated in Ohio when such participation is with leave of the judge hearing such cause.
 
        Section 11.     Admission by Transferred UBE Score.
 
-       (A)     An applicant may apply for admission to the practice of law in Ohio by filing an
+      (A)     As used in this section, “UBE” includes both the “Legacy UBE,” prepared by the
+NCBE and administered through February 2028, and the “NextGen UBE,” prepared by the NCBE
+and administered in select jurisdictions starting in July 2026. The minimum score required for the
+Legacy UBE shall be two hundred and seventy. The minimum score required for the NextGen
+UBE shall be six hundred and twenty.
+
+       (B)     An applicant may apply for admission to the practice of law in Ohio by filing an
 Application to Transfer UBE score if all of the following apply:
 
-       (1)     The applicant earned an UBE score that meets or exceeds the minimum score
+       (1)     The applicant earned a UBE score that meets or exceeds the minimum score
 required by the Board of Bar Examiners, subject to approval by the Court;
 
         (2)     The qualifying UBE score was earned in an administration of the UBE that occurred
 within five years of the date of the applicant’s submission of an application pursuant to division
-(B) of this section, but no earlier than the date of the February 2016 administration of the UBE.
+(C) of this section.
 
        (3)     The applicant has taken the MPRE prepared and administered by the NCBE and
 earned the scaled score required by the Board, subject to approval by the Court;
@@ -677,7 +671,7 @@ earned the scaled score required by the Board, subject to approval by the Court;
        (4)    The applicant has met all requirements of Section 1 of this rule, including
 successful completion of the Ohio Law Component.
 
-        (B)     An applicant under this section shall file with the Office of Bar Admissions an
+        (C)     An applicant under this section shall file with the Office of Bar Admissions an
 Application for Admission to the Practice of Law by Transferred UBE Score. The application
 shall include all of the following:
 
@@ -708,27 +702,27 @@ applicant’s foreign education. If the applicant’s legal education was not re
 States, the application shall not be processed until the applicant’s legal education is approved by
 the Court.
 
-        (C)     The Office of Bar Admissions shall refer the application and the report of the NCBE
+        (D)     The Office of Bar Admissions shall refer the application and the report of the NCBE
 to the regional or local bar association admissions committee in accordance with Sections 12 and
 13 of this rule. The applicant shall be reviewed and approved as to character, fitness, and moral
 qualifications in accordance with the procedures provided in Sections 12 and 13 of this rule.
 
-        (D)     An applicant under this section shall be under a continuing duty to update the
+        (E)     An applicant under this section shall be under a continuing duty to update the
 information contained in the application, including the character questionnaire, and to report
 promptly to the Office of Bar Admissions all changes or additions to information in the application
 that occur prior to the applicant’s admission to practice.
 
-     (E)    An applicant under this section shall successfully complete the Ohio Law
+     (F)    An applicant under this section shall successfully complete the Ohio Law
 Component within the timeframe required by the Board.
 
-        (F)     An applicant under this section who has been approved for admission under this
+        (G)     An applicant under this section who has been approved for admission under this
 section shall be administered the oath of office pursuant to Section 9 of this rule.
 
-        (G)     An applicant under this section shall be considered withdrawn if the applicant does
+        (H)     An applicant under this section shall be considered withdrawn if the applicant does
 not take the oath of office within twelve months after being approved for admission to the practice
 of law in Ohio.
 
-        (H)    An applicant under this section shall not engage in the practice of law in Ohio prior
+        (I)    An applicant under this section shall not engage in the practice of law in Ohio prior
 to approval by the Court and administration of the oath pursuant to Section 9 of this rule. This
 division does not apply to applicants whose practice is affirmatively permitted by Ohio law,
 including those who have been approved for practice pending admission pursuant to Section 19 of
@@ -740,8 +734,9 @@ this rule.
 Court and shall consist of twelve attorneys admitted to the practice of law in Ohio, one from each
 appellate district.
 
-         (b)   The term of office of each commissioner shall be three years. A commissioner shall
+        (b)    The term of office of each commissioner shall be three years. A commissioner shall
 be eligible for reappointment, but shall not serve more than three consecutive full terms. A
+
 commissioner shall be eligible for reappointment after serving three consecutive full terms, but
 only upon at least a one-year break in service. Appointments to fill a vacancy shall not constitute
 a full term. A commissioner serving on the Board on January 1, 2017, shall continue to serve on
@@ -833,6 +828,7 @@ Admissions under division (C) of this section.
 
         (B)     The admissions committee shall investigate the character, fitness, and moral
 qualifications of applicants for admission to the practice of law in the State, report its findings and
+
 recommendations to the Board of Commissioners on Character and Fitness, and obtain and offer
 such information as pertains to the character, fitness, and moral qualifications of the applicants at
 hearings conducted by the Board’s duly designated panels pursuant to this rule.
@@ -871,7 +867,6 @@ answer on the character questionnaire should be changed or supplemented because 
 occurring after the date on which the character questionnaire was originally signed by the applicant
 and notarized. A member of an admissions committee shall not interview an applicant or otherwise
 participate in an admissions committee’s investigation or recommendation of an applicant if it is
-
 reasonable to expect that the member’s judgment will be, or could be, affected by such member’s
 own financial, business, property, or personal interest or other conflict of interest.
 
@@ -890,11 +885,11 @@ before the admissions committee may be grounds for a recommendation of disapprov
        (2)     The admissions committee shall determine an applicant’s character, fitness, and
 moral qualifications in accordance with all of the following:
 
-       (a)     The provisions of this rule;
+        (a)    The provisions of this rule;
 
-       (b)     The applicable decisions of the Supreme Court of the United States;
+        (b)    The applicable decisions of the Supreme Court of the United States;
 
-       (c)     The applicable decisions of the Supreme Court of Ohio;
+        (c)    The applicable decisions of the Supreme Court of Ohio;
 
        (d)    Any standards of conduct promulgated by the Board and approved by the Court
 under Section 12(B)(2)(b) of this rule.
@@ -908,16 +903,16 @@ disapproval of the applicant. Factors to be considered carefully by the admissio
 before making a recommendation about an applicant’s character, fitness, and moral qualifications
 shall include, but are not limited to, all of the following:
 
-       (a)     Commission or conviction of a crime, subject to division (D)(5) of this section;
+        (a)    Commission or conviction of a crime, subject to division (D)(5) of this section;
 
-       (b)     Evidence of an existing and untreated chemical (drug or alcohol) dependency;
+        (b)    Evidence of an existing and untreated chemical (drug or alcohol) dependency;
 
-       (c)     Commission of an act constituting the unauthorized practice of law;
+        (c)    Commission of an act constituting the unauthorized practice of law;
 
       (d)      Violation of the honor code of the applicant’s law school or any other academic
 misconduct;
 
-       (e)     A pattern of disregard of the laws of this state, another state, or the United States;
+        (e)    A pattern of disregard of the laws of this state, another state, or the United States;
 
         (f)    Failure to provide complete and accurate information concerning the applicant’s
 past;
@@ -926,13 +921,13 @@ past;
 
         (h)    Acts involving dishonesty, fraud, deceit, or misrepresentation;
 
-        (i)    Abuse of legal process;
+       (i)     Abuse of legal process;
 
-        (j)    Neglect of financial responsibilities;
+       (j)     Neglect of financial responsibilities;
 
-        (k)    Neglect of professional obligations;
+       (k)     Neglect of professional obligations;
 
-        (l)    Violation of an order of a court;
+       (l)     Violation of an order of a court;
 
       (m)      Denial of admission to the bar in another jurisdiction on character and fitness
 grounds;
@@ -945,25 +940,25 @@ and moral qualifications of an applicant qualify the applicant for admission to 
 In making this determination, the following factors shall be considered in assigning weight and
 significance to the applicant’s prior conduct:
 
-        (a)    Age of the applicant at the time of the conduct;
+       (a)     Age of the applicant at the time of the conduct;
 
-        (b)    Recency of the conduct;
+       (b)     Recency of the conduct;
 
-        (c)    Reliability of the information concerning the conduct;
+       (c)     Reliability of the information concerning the conduct;
 
-        (d)    Seriousness of the conduct;
+       (d)     Seriousness of the conduct;
 
-        (e)    Factors underlying the conduct;
+       (e)     Factors underlying the conduct;
 
-        (f)    Cumulative effect of the conduct;
+       (f)     Cumulative effect of the conduct;
 
-        (g)    Evidence of rehabilitation;
+       (g)     Evidence of rehabilitation;
 
-        (h)    Positive social contributions of the applicant since the conduct;
+       (h)     Positive social contributions of the applicant since the conduct;
 
-        (i)    Candor of the applicant in the admissions process;
+       (i)     Candor of the applicant in the admissions process;
 
-        (j)    Materiality of any omissions or misrepresentations.
+       (j)     Materiality of any omissions or misrepresentations.
 
         (5)(a) If an applicant has been convicted of a felony under the laws of this state, the laws
 of the United States, or the laws of another state or territory of the United States, or adjudicated a
@@ -1008,9 +1003,8 @@ race, color, national origin, or religion of the applicant;
          (b)    Disability of the applicant, provided that the applicant, though disabled, is able to
 satisfy the essential eligibility requirements for the practice of law.
 
-        (E)    After reviewing the character questionnaire and the report of the NCBE,
+         (E)     After reviewing the character questionnaire and the report of the NCBE,
 interviewing the applicant, and conducting any further investigation, the admissions committee
-
 shall file with the Office of Bar Admissions a written report with its recommendations on a form
 prescribed by the Board.
 
@@ -1057,7 +1051,6 @@ withdrawn.
         (C)(1) Upon receipt of a notice of appeal that has been timely filed, the secretary shall, by
 entry, appoint a panel consisting of three commissioners and designate one of them chair of the
 panel. No commissioner appointed to the panel shall be from the appellate district in which the
-
 admissions committee that made the recommendation is located. Except with the applicant’s
 consent, a commissioner shall not sit as a member of a hearing panel or otherwise participate in
 the Board’s investigation or recommendation of an applicant if it is reasonable to expect that the
@@ -1206,7 +1199,7 @@ Services.
         (B)     Parties shall bear their own costs in proceedings brought under Section 14 of this
 rule before the Board of Commissioners on Character and Fitness and the Court.
 
-       Section 17.     Publication of List of Applicants for Admission.
+        Section 17.    Publication of List of Applicants for Admission.
 
          At least twice yearly, the Court shall publish in the Ohio Official Reports Advance Sheets
 a list of the names, cities, and counties or states of residence of those persons who have applied
@@ -1214,104 +1207,69 @@ for admission to the practice of law by Ohio Bar Examination since the list was 
 The Court shall distribute copies of the list to all regional and local bar association admissions
 committees.
 
-       Section 18.     Military Spouse Attorneys Admission.
+        Section 18.    Military and Military Spouse Attorneys Admission.
 
         (A)    An applicant may apply for temporary admission to the practice of law in Ohio as
-a military spouse attorney pursuant to division (B) of this section if all of the following concerning
-the applicant apply:
+a military or military spouse attorney pursuant to division (B) of this section if all of the following
+concerning the applicant apply:
 
-       (1)    Is present in Ohio as the spouse of an active service member of the United States
-armed forces assigned to a military installation within the state;
+        (1)    Is licensed to practice law in another State, the District of Columbia, Puerto Rico,
+the United States Virgin Islands, or any territory or insular possession subject to the jurisdiction
+of the United States;
 
-       (2)     Has earned a bachelor’s degree from an accredited college or university or, if not
-located in the United States, from a college or university evaluated and approved in accordance
-with division (B)(3) of this section;
+        (2)    Is present in Ohio, either as an active service member of the United States armed
+forces assigned to a military installation within the state or the spouse of such person;
 
-       (3)    Has earned a J.D. or an L.L.B. degree from a law school that was approved by the
-American Bar Association at the time the degree was earned or, if not located in the United States,
-from a law school evaluated and approved in accordance with division (B)(3) of this section;
+       (3)     Is in good standing in all jurisdictions in which the applicant is admitted or has been
+admitted to the practice of law;
 
-       (4)     Has not taken and failed an Ohio bar examination;
+        (4)     Is not currently subject to discipline or the subject of a pending disciplinary matter
+in any jurisdiction in which the applicant is admitted or has been admitted to the practice of law;
 
-       (5)     Is not admitted to the practice of law in this state;
-
-       (6)     Has not engaged in the unauthorized practice of law;
-
-       (7)     Is a citizen or a resident alien of the United States;
-
-        (8)    Has taken and passed a bar examination and has been admitted as an attorney at
-law in the highest court of another state or in the District of Columbia;
-
-        (9)    Is in good standing in all jurisdictions in which the applicant is admitted to the
-practice of law;
-
-        (10) Is not currently subject to discipline or the subject of a pending disciplinary matter
-in any jurisdiction in which the applicant is admitted to the practice of law;
-
-        (11)    Has not resigned from the practice of law with discipline pending in any
+        (5)     Has not resigned from the practice of law with discipline pending in any
 jurisdiction;
 
-        (12) Has not voluntarily or involuntarily relinquished a license to practice law in any
-jurisdiction in order to avoid discipline or as a result of discipline imposed by a relevant authority;
+        (6)     Has not voluntarily relinquished a license to practice law in any jurisdiction while
+the subject of a pending disciplinary matter;
 
-       (13) Has not been disciplined for professional misconduct within the past ten years or
-been disbarred by any jurisdiction.
+        (7)     Has not been disciplined or disbarred by any jurisdiction.
 
        (B)     An applicant for temporary admission to the practice of law in Ohio as a military
-spouse attorney shall file an application with the Office of Bar Admissions. The application shall
-be on a form furnished by the office and include all of the following:
+or military spouse attorney shall file an application with the Bar Admissions Section. The
+application shall be on a form furnished by the office and include all of the following:
 
         (1)     An affidavit from the applicant stating all of the following:
 
-        (a)     The applicant has not engaged in the unauthorized practice of law;
+        (a)     The applicant is the person described and identified in the application;
 
-        (b)     The applicant is a citizen or a resident alien of the United States;
+        (b)     All statements made in the application are true, correct, and complete;
 
-        (c)     The applicant has read, is familiar with, and agrees to be bound by the Rules for the
-Government of the Bar of Ohio and the Ohio Rules of Professional Conduct and to submit to the
-jurisdiction of the Supreme Court for disciplinary purposes pursuant to Gov. Bar R. V.
+        (c)    The applicant has read and understands requirements to receive a license to practice
+        law and the scope of practice of a license to practice law in Ohio;
 
-        (2)    A copy of the United States Military Orders of the spouse of the applicant,
-establishing that the spouse is in Ohio due to military orders;
+        (d)    The applicant meets and shall comply with requirements described in division
+        (B)(1)(c) of this rule;
 
-        (3)     Certificates or official transcripts evidencing compliance with division (A)(2) and
-(3) of this section. If the applicant’s undergraduate or legal education was not received in the
-United States, a one hundred fifty dollar fee shall accompany the application for evaluation of the
-applicant’s education. If the applicant’s undergraduate or legal education was not received in the
-United States, the application shall not be processed until the applicant’s education is approved by
-the Court.
+        (e)     The applicant is in good standing in all jurisdictions in which the applicant holds
+        or has held a license.
 
-       (4)     A certificate from the admissions authority in the jurisdiction from which the
-applicant seeks admission, demonstrating that the applicant has taken and passed a bar examination
-and has been admitted to the practice of law in that jurisdiction;
+       (2)     A copy of the United States Military Orders of the applicant or the applicant’s
+spouse, establishing that the applicant is in Ohio due to military orders;
 
-       (5)     A certificate of good standing from each jurisdiction in which the applicant is
-admitted to practice law, dated no earlier than sixty days prior to the submission of the application;
+        (3)     If the applicant is applying as a military spouse, a copy of the marriage certificate;
 
-       (6)    A typed questionnaire for use by the NCBE and the Board of Commissioners on
-Character and Fitness in conducting a character investigation and report of the applicant;
+       (C)     Upon filing a completed application that demonstrates the applicant’s eligibility
+under this section, the Bar Admissions Section shall issue the applicant a provisional temporary
+admission to the practice of law in Ohio as a military or military spouse attorney. The provisional
+temporary admission to the practice of law shall expire upon the approval or disapproval of the
+applicant.
 
-       (7)      A fee in the amount charged by the NCBE for conducting a character investigation
-and report of the applicant;
+       (D)     Before approval of the applicant for a temporary admission under this Section or
+carrying out division (C) of this Section, the Bar Admissions Section may conduct a background
+check of the applicant.
 
-          (8)   A nonrefundable application fee of seventy-five dollars.
-
-       (C)      Upon filing a completed application that demonstrates the applicant’s eligibility
-under this section, the Office of Bar Admissions shall issue the applicant a provisional temporary
-admission to the practice of law in Ohio as a military spouse attorney. The provisional temporary
-admission to the practice of law shall expire upon the approval or disapproval of the applicant.
-
-       (D)     Upon receipt of the character report of the applicant by the NCBE, the Office of
-Bar Admissions shall submit the report and the application to the Board of Commissioners on
-Character and Fitness, which shall review the report and the application. The Board may request
-additional information or materials from the applicant and may conduct a personal interview to
-determine the applicant’s character, fitness, and moral qualifications to practice law. The Board
-may recommend that the applicant be approved as possessing the requisite character, fitness, and
-moral qualifications for admission or may submit a recommendation to the Court as to the
-disapproval of the applicant in accordance with Section 14 of this rule.
-
-        (E)    Both of the following shall apply to a military spouse attorney temporarily licensed
-to practice law in Ohio pursuant to this section:
+      (E)      Both of the following shall apply to a military or military spouse attorney
+temporarily licensed to practice law in Ohio pursuant to this section:
 
         (1)     The attorney shall be entitled to all privileges, rights, and benefits and subject to all
 duties, obligations, and responsibilities of active members of the bar of this jurisdiction, including
@@ -1324,15 +1282,15 @@ Conduct and agencies of this jurisdiction with respect to the laws and rules of 
 governing the conduct and discipline of attorneys, to the same extent as members of the bar of this
 jurisdiction.
 
-       (F)(1) The authority of a military spouse attorney temporarily licensed to practice law in
-Ohio pursuant to this section shall automatically terminate upon the occurrence of any of the
-following:
+        (F)(1) The authority of a military or military spouse attorney temporarily licensed to
+practice law in Ohio pursuant to this section shall automatically terminate upon the occurrence of
+any of the following:
 
-          (a)   The spouse of the attorney is no longer an active member of the United States armed
-forces;
+     (a)      The military attorney or the attorney’s military spouse is no longer an active
+member of the United States armed forces;
 
-       (b)     The attorney is no longer married to the spouse who is an active member of the
-United States armed forces;
+       (b)     The attorney spouse is no longer married to the spouse who is an active member of
+the United States armed forces;
 
         (c)     A change in the military orders of the spouse reflecting a permanent change of
 station to a military installation other than Ohio, except that if the spouse has been assigned to an
@@ -1344,10 +1302,15 @@ authorized;
 rule of the Supreme Court;
 
        (e)     The attorney is suspended or disbarred in any jurisdiction in which the attorney is
-admitted to the practice of law.
+admitted to the practice of law;
 
-        (2)     Within sixty days of the occurrence of any event listed in division (F)(1) of this
-section, the attorney shall notify the Office of Bar Admissions of the event in writing.
+       (f)      The attorney permanently relocates outside of Ohio for reasons unrelated to the
+attorney’s, or the attorney’s military spouse’s, military orders;
+
+        (g)    The attorney requests termination of the temporary licensure.
+
+        (2)     Within thirty days of the occurrence of any event listed in division (F)(1) of this
+section, the attorney shall notify the Bar Admissions Section of the event in writing.
 
       Section 19.      Practice Pending Admission during the Admission to the Practice of
 Law Process.
@@ -1433,7 +1396,7 @@ June 1, 2000; October 1, 2000; February 1, 2003; October 1, 2003; February 1, 20
 October 1, 2007; January 1, 2008; February 1, 2009; August 1, 2010; January 1, 2013; January 1,
 2014, July 1, 2014; January 1, 2015; January 1, 2017; July 1, 2017; September 2, 2019; June 1,
 2020; March 2, 2021; September 1, 2021; January 17, 2023; April 1, 2024; October 15, 2024;
-January 31, 2025.]
+January 31, 2025; August 6, 2026; September 1, 2026; November 1, 2026.]
 
 RULE II.       LIMITED PRACTICE OF LAW BY A LEGAL INTERN
 
@@ -1461,8 +1424,8 @@ criminal cases for the state of Ohio or a municipal corporation.
 
        To be eligible for a legal intern certificate, either of the following shall apply:
 
-       (A)    The applicant shall be enrolled in a law school approved by the American Bar
-Association and meet all of the following requirements:
+      (A)      The applicant shall be enrolled in a law school approved by an accrediting agency
+and meet all of the following requirements:
 
        (1)     Have received at least one-third of the total hourly academic credits required for
 graduation;
@@ -1473,8 +1436,8 @@ applicant is enrolled;
        (3)     Have read and agreed to be bound by this rule, Gov. Bar R. IV, and the Ohio Rules
 of Professional Conduct as adopted by the Supreme Court.
 
-       (B)    The applicant shall be a graduate of a law school approved by the American Bar
-Association and meet both of the following requirements:
+      (B)     The applicant shall be a graduate of a law school approved by an accrediting agency
+and meet both of the following requirements:
 
       (1)     Have applied to take or has taken and is awaiting the results of the first Ohio bar
 examination following graduation;
@@ -1517,7 +1480,7 @@ section, the legal intern certificate shall automatically expire upon the occurr
 following:
 
        (1)    On the date, prior to graduation, the legal intern is no longer enrolled in a law school
-approved by the American Bar Association;
+approved by an accrediting agency;
 
        (2)     On the date the legal intern graduates from law school, if the legal intern has not
 applied to take the first Ohio bar examination following graduation;
@@ -1619,7 +1582,7 @@ reporting or evaluation requirements regarding an award of academic credit to th
 
 [Effective: February 28, 1972; amended effective February 12, 1973; January 1, 1979; July 1,
 1983; January 1, 1992; October 1, 2000; February 1, 2007; May 1, 2007; August 1, 2009; April 1,
-2024.]
+2024; August 6, 2026.]
 
 RULE III. LEGAL             PROFESSIONAL             ASSOCIATIONS           AUTHORIZED            TO
 PRACTICE LAW
@@ -2475,15 +2438,15 @@ the mediator or facilitator was acting as a mediator or facilitator.
 Board may file a motion requesting that the Board restrict public access to all or a portion of a
 document filed with the Board. Additionally, the chair of a hearing panel or a master may request
 that the Board restrict public access to all or a portion of a document filed with the Board. In
-considering the motion or request, the Board chair shall apply the standards set forth in Sup. R.
-45(E). If the Board chair finds that public access to a document should be restricted, the order
+considering the motion or request, the Board chair shall apply the standards set forth in Sup.R.
+11.14. If the Board chair finds that public access to a document should be restricted, the order
 shall direct the use of the least restrictive means available, including but not limited to redaction
 of the information rather than limiting access to the entire document.
 
        (D)     Personal Identifiers. A party to a matter pending before the Board shall be
 responsible for omitting personal identifiers from a case document filed with the Board, consistent
-with Sup. R. 45(D). As used in this rule, “personal identifiers” and “case document” shall have
-the same meaning as in Sup. R. 44.
+with Sup.R. 11.13. As used in this rule, “personal identifiers” and “case document” shall have the
+same meaning as in Sup.R. 11.09.
 
         (E)     Response to Grievance. Notwithstanding the other provisions of this rule, the
 respondent’s reply to the grievance, made during the course of an investigation by the Office of
@@ -2499,7 +2462,7 @@ protection of the public.
 section or in rules adopted by the Supreme Court, documents and records pertaining to the
 administration and finances of the Board and the Office of Disciplinary Counsel, including
 budgets, reports, and records of income and expenditures, shall be made available, upon request,
-as provided in Sup. R. 45.
+as provided in Sup.R. 11.10 through 11.14.
 
        Section 9.      Filing and Investigation of Grievances.
 
@@ -2747,12 +2710,12 @@ probable cause has been made by a panel or the Board, the director shall dispose
 and investigatory materials, other than the formal complaint certified to the Board. File destruction
 shall be conducted in a manner that ensures confidentiality.
 
-        Section 12.     Proceedings Before the Board on Certified Complaints.
+       Section 12.     Proceedings Before the Board on Certified Complaints.
 
         (A)     Manner of Discipline. Any judicial officer or attorney found guilty of misconduct
 shall be disciplined as follows:
 
-        (1)     Disbarment from the practice of law;
+       (1)     Disbarment from the practice of law;
 
        (2)     Suspension from the practice of law for an indefinite period subject to reinstatement
 as provided in Section 25 of this rule;
@@ -5022,12 +4985,12 @@ Section 16.   Public Access to Records.
        service addresses, and social security numbers, information maintained by the Office of
        Attorney Services, provided by the office to another office of the Supreme Court, or
        provided by the office to the Ohio Access to Justice Foundation pursuant Section 4(D)(2)
-       of this rule shall be available for public access pursuant to Sup. R. 44 through 47.
+       of this rule shall be available for public access pursuant to Sup.R. 11.09 through 11.16.
 
 (B)    Residence address
 
        If the attorney has not provided a valid office address, the attorney’s residential address
-       shall be considered available for public access pursuant to Sup. R. 44 through 47.
+       shall be considered available for public access pursuant to Sup.R. 11.09 through 11.16.
 
 (C)    Use of e-mail addresses
 
@@ -5841,7 +5804,7 @@ Section 6.     Public Access to Unauthorized Practice of Law Documents and Proce
       restrict public access to all or a portion of a document filed with the Board. Additionally,
       the chairperson of a hearing panel may request that the Board restrict public access to all
       or a portion of a document filed with the Board. In considering the motion or request, the
-      Board chairperson shall apply the standards set forth in Sup. R. 45(E). If the Board
+      Board chairperson shall apply the standards set forth in Sup.R. 11.14. If the Board
       chairperson finds that public access to a document should be restricted, the order shall
       direct the use of the least restrictive means available, including but not limited to redaction
       of the information rather than limiting access to the entire document.
@@ -5849,9 +5812,9 @@ Section 6.     Public Access to Unauthorized Practice of Law Documents and Proce
 (D)   Personal identifiers
 
       A party to a matter pending before the Board shall be responsible for omitting personal
-      identifiers from a case document filed with the Board, consistent with Sup. R. 45(D). As
+      identifiers from a case document filed with the Board, consistent with Sup.R. 11.13. As
       used in this rule, “personal identifiers” and “case document” shall have the same meaning
-      as in Sup. R. 44.
+      as in Sup.R. 11.09.
 
 (E)   Response to allegations
 
@@ -5871,7 +5834,7 @@ Section 6.     Public Access to Unauthorized Practice of Law Documents and Proce
        Except as otherwise provided in this section or in rules adopted by the Court, documents
        and records pertaining to the administration and finances of the Board, including budgets,
        reports, and records of income and expenditures, shall be made available, upon request,
-       as provided in Sup. R. 45.
+       as provided in Sup.R. 11.10 through 11.14.
 
 Section 7.    Filing and Investigation of Unauthorized Practice of Law Allegations
 
@@ -6598,43 +6561,58 @@ consent decree agreement.
                (iv)   Registered as a foreign legal consultant under Gov. Bar R. XI and
                rendering legal services in compliance with that rule;
 
-                      (v)     Granted permission to appear pro hac vice by a tribunal in a
-                      proceeding in accordance with Gov. Bar R. XII and rendering legal services
-                      in that proceeding;
+       (v)     Granted permission to appear pro hac vice by a tribunal in a
+       proceeding in accordance with Gov. Bar R. XII and rendering legal services
+       in that proceeding;
 
-                      (vi)   Rendering legal services in accordance with Rule 5.5 of the Ohio
-                      Rules of Professional Conduct (titled “Unauthorized Practice of Law;
-                      Multijurisdictional Practice of Law”).
+       (vi)   Rendering legal services in accordance with Rule 5.5 of the Ohio
+       Rules of Professional Conduct (titled “Unauthorized Practice of Law;
+       Multijurisdictional Practice of Law”);
 
-              (b)     The rendering of legal services for another by any person:
+       (vii) Representing a property owner or tenant in connection with a
+       property tax valuation complaint at the County Board of Revision under
+       section 5715.19 of the Revised Code, provided that the person providing
+       representation: holds a designation from a professional assessment
+       organization such as the Institute for Professionals in Taxation, the National
+       Council of Property Taxation, or the International Association of Assessing
+       Officers; or is a public accountant who holds a permit under section 4701.10
+       of the Revised Code; or is a general or real estate appraiser licensed or
+       certified under Chapter 4763 of the Revised Code; or is a real estate broker
+       licensed under Chapter 4735 of the Revised Code. The representation shall
+       be permitted only after the property owner or tenant signs a disclosure form
+       with the person providing the representation on a form prescribed by the
+       Supreme Court. The signed form must be filed with the County Board of
+       Revision where representation will occur.
 
-                      (i)    Disbarred from the practice of law in Ohio under Gov. Bar R. V;
+(b)    The rendering of legal services for another by any person:
 
-                      (ii)   Designated as resigned or resigned with disciplinary action pending
-                      under former Gov. Bar R. V (prior to September 1, 2007);
+       (i)    Disbarred from the practice of law in Ohio under Gov. Bar R. V;
 
-                      (iii) Designated as retired or resigned with disciplinary action pending
-                      under Gov. Bar R. VI.
+       (ii)   Designated as resigned or resigned with disciplinary action pending
+       under former Gov. Bar R. V (prior to September 1, 2007);
 
-              (c)     The rendering of legal services for another by any person admitted to the
-              practice of law in Ohio under Gov. Bar R. I while the person is:
+       (iii) Designated as retired or resigned with disciplinary action pending
+       under Gov. Bar R. VI.
 
-                      (i)    Suspended from the practice of law under Gov. Bar R. V;
+(c)     The rendering of legal services for another by any person admitted to the
+practice of law in Ohio under Gov. Bar R. I while the person is:
 
-                      (ii)   Registered as an inactive attorney under Gov. Bar R. VI;
+       (i)    Suspended from the practice of law under Gov. Bar R. V;
 
-                      (iii) Summarily suspended from the practice of law under Gov. Bar R.
-                      VI for failure to register;
+       (ii)   Registered as an inactive attorney under Gov. Bar R. VI;
 
-                      (iv)     Suspended from the practice of law under Gov. Bar R. X for failure
-                      to satisfy continuing legal education requirements;
+       (iii) Summarily suspended from the practice of law under Gov. Bar R.
+       VI for failure to register;
 
-                      (v)   Registered as retired under former Gov. Bar R. VI (prior to
-                      September 1, 2007).
+       (iv)     Suspended from the practice of law under Gov. Bar R. X for failure
+       to satisfy continuing legal education requirements;
 
-              (d)     Holding out to the public or otherwise representing oneself as authorized to
-              practice law in Ohio by a person not authorized to practice law by the Supreme
-              Court Rules for the Government of the Bar or Prof. Cond. R. 5.5.
+                       (v)   Registered as retired under former Gov. Bar R. VI (prior to
+                       September 1, 2007).
+
+               (d)     Holding out to the public or otherwise representing oneself as authorized to
+               practice law in Ohio by a person not authorized to practice law by the Supreme
+               Court Rules for the Government of the Bar or Prof. Cond. R. 5.5.
 
        (2)     For purposes of this section, “holding out” includes conduct prohibited by divisions
        (A)(l) and (2) and (B)(l) of section 4705.07 of the Revised Code.
@@ -6643,7 +6621,8 @@ consent decree agreement.
 November 6, 1978; April 25, 1983; July 1, 1983; November 30, 1983; June 6, 1988; January 1,
 1989; January 1, 1990; January 1, 1992; January 1, 1993; January 1, 1995; June 16, 2003; January
 1, 2005; November 1, 2007; January 1, 2008; September 1, 2008; September 1, 2010; January 1,
-2011; January 1, 2013; January 1, 2015; July 1, 2021; December 1, 2022; October 15, 2024.]
+2011; January 1, 2013; January 1, 2015; July 1, 2021; December 1, 2022; October 15, 2024;
+October 20, 2026.]
 
 RULE VIII. LAWYERS’ FUND FOR CLIENT PROTECTION OF THE SUPREME
 COURT OF OHIO.
@@ -6673,6 +6652,7 @@ Lawyers’ Fund for Client Protection of the Supreme Court of Ohio consisting of
 appointed by the Supreme Court, at least one of whom shall be a person not admitted to the practice
 of law in Ohio or any other state. The Court shall designate one member as chair and one member
 as vice-chair, who shall hold such office for the length of their term. All terms shall be for a period
+
 of three years commencing on the first day of January. No member shall serve more than two
 consecutive three-year terms. The Board shall have its principal office in Columbus.
 
@@ -6785,18 +6765,18 @@ of the foregoing;
         (G)     A payment from the fund, by way of subrogation or otherwise, will not benefit any
 entity specified in division (F) of this section.
 
-       Section 4.      Dishonest Conduct.
+       Section 4.     Dishonest Conduct.
 
        For purposes of this rule, dishonest conduct consists of wrongful acts or omissions by an
 attorney in the nature of defalcation or embezzlement of money, or the wrongful taking or
 conversion of money, property, or other things of value.
 
-       Section 5.      Maximum Recovery.
+       Section 5.     Maximum Recovery.
 
        The Board shall determine the maximum amount of reimbursement to be awarded to a
 claimant. No reimbursement shall exceed one hundred thousand dollars.
 
-       Section 6.      Conditions of Payment; Attorney Fees.
+       Section 6.     Conditions of Payment; Attorney Fees.
 
        (A)     As a condition to payment, the claimant shall execute any interest, take any action,
 or enter into any agreements as the Board requires, including assignments, subrogation
@@ -6809,7 +6789,7 @@ claimant. The Board may allow an award of attorney fees to be paid out of the fu
 that the attorney's services were necessary to prosecute a claim under this rule and upon other
 conditions as the Board may direct.
 
-       Section 7.      Claims Procedure.
+       Section 7.     Claims Procedure.
 
         (A)     Forms. The Board shall provide forms for the presentation of claims to
 Disciplinary Counsel, all bar associations, and to any other person upon request. The Board shall
@@ -6857,13 +6837,13 @@ to appear and testify or produce records before the Board. All subpoenas shall b
 name and under the Seal of the Supreme Court, signed by the chair, vice-chair, or Director, and
 served as provided by law.
 
-        (E)     Confidentiality.
+        (E)    Confidentiality.
 
         All claims filed under this rule and all records obtained by the Board pursuant to this rule
 shall be confidential. If a reimbursement is made under this rule, the reimbursement, the name of
 the claimant, the name of the attorney, and the nature of the claim may be disclosed.
 
-        (F)     Consideration of Claims.
+        (F)    Consideration of Claims.
 
         The Board, in its sole discretion, but on the affirmative vote of at least four members, shall
 determine the eligible claims that merit reimbursement from the fund and the amount, time,
@@ -6902,8 +6882,8 @@ SERVICES, PUBLIC DEFENDER, AND LAW SCHOOL PROGRAMS
         A person not admitted to the practice of law in Ohio may become certified to temporarily
 practice law in this state if that person satisfies all of the following:
 
-      (A)    The person has earned a degree from a law school that is accredited by the
-American Bar Association;
+       (A)     The person has earned a degree from a law school that is accredited by an
+accrediting agency;
 
          (B)     The person has taken and passed a bar examination, and has been admitted and is
 in good standing as an attorney at law in the highest court of another state, the District of Columbia,
@@ -6914,12 +6894,12 @@ or a territory of the United States;
         (D)    The person has not had an application for admission in Ohio denied on character
 and fitness grounds pursuant to Gov. Bar R. I;
 
-        (E)     The person is employed by or associated with a legal services or public defender
+         (E)    The person is employed by or associated with a legal services or public defender
 program that provides legal services solely to indigent clients, or is employed as a supervising
 attorney in a criminal or poverty law and litigation program administered by an Ohio law school
-that is accredited by the American Bar Association. For purposes of this rule, legal services
-program shall mean any organization that receives financial assistance from the state public
-defender pursuant to section 120.53 of the Revised Code.
+that is accredited by an accrediting agency. For purposes of this rule, legal services program shall
+mean any organization that receives financial assistance from the state public defender pursuant to
+section 120.53 of the Revised Code.
 
        Section 2.      Application.
 
@@ -7027,7 +7007,7 @@ initiative and at any time, may revoke a temporary certificate for disciplinary 
 
 [Not analogous to former Rule IX, effective January 1, 1981; amended effective July 2, 1990; July
 2, 1991; October 1, 2000; October 1, 2003; February 1, 2007; May 1, 2007; January 1, 2008; June
-1, 2020; April 1, 2024.]
+1, 2020; April 1, 2024; August 6, 2026.]
 
 The Supreme Court, on June 4, 1991, amended Section 5 of this rule, effective July 2, 1991, but
 did not modify the repeal provision of Section 7. The Supreme Court Reporter has advised that
@@ -7196,15 +7176,15 @@ required credit hours for teaching during the biennial compliance period.
         (1)     As used in this section, “semester credit hour” means the number of academic
 credit hours received by a student for successfully completing a specific higher education course.
 
-        (2)    The Commission may allow three credit hours for each semester credit hour taught
+       (2)     The Commission may allow three credit hours for each semester credit hour taught
 by an adjunct or part-time professor for a course that is part of the curriculum of a J.D., LL.M., or
-Ph.D. program at a law school accredited by the American Bar Association the first time the course
-is taught by that professor and one-half credit hour for each semester credit hour the course is
+Ph.D. program at a law school accredited by an accrediting agency the first time the course is
+taught by that professor and one-half credit hour for each semester credit hour the course is
 subsequently taught by that professor.
 
-        (3)     The Commission may allow one-half credit hour for each semester credit hour
-taught by a full-time professor at a law school accredited by the American Bar Association for a
-course that is part of the curriculum of a J.D., LL.M., or Ph.D. program.
+         (3)     The Commission may allow one-half credit hour for each semester credit hour
+taught by a full-time professor at a law school accredited by an accrediting agency for a course
+that is part of the curriculum of a J.D., LL.M., or Ph.D. program.
 
        (4)     Prorated credit may be granted for quarter or trimester hours.
 
@@ -7215,8 +7195,8 @@ maximum of twelve credit hours for publications during a biennial compliance per
        (E)     Law school course credit. The Commission may allow three credit hours for each
 semester credit hour of a course taken as part of the curriculum of a J.D., LL.M., or Ph.D. program
 
-at a law school accredited by the American Bar Association. Prorated credit may be granted for
-quarter or trimester hours.
+at a law school accredited by an accrediting agency. Prorated credit may be granted for quarter or
+trimester hours.
 
        (F)     Mayor’s court education credit. The Commission may allow one credit hour for
 every two credit hours of accredited mayor’s court education completed by an attorney for the
@@ -7742,6 +7722,9 @@ on October 15, 2024, shall be effective on October 15, 2024.
        (EE) The amendments to Section 5 of this rule, adopted by the Supreme Court of Ohio
 on July 25, 2024, shall be effective on January 1, 2025.
 
+      (FF) The amendments to Section 5 of this rule, adopted by the Supreme Court of Ohio
+on August 6, 2026, shall be effective on August 6, 2026.
+
 [Effective: July 1, 1988 and January 1, 1989; amended effective January 1, 1989; July 1, 1989;
 December 15, 1989; May 28, 1990; September 1, 1990; January 1, 1991; February 18, 1991;
 September 1, 1991; January 1, 1992; July 1, 1992; January 1, 1994; January 1, 1995; January 1,
@@ -7749,7 +7732,7 @@ September 1, 1991; January 1, 1992; July 1, 1992; January 1, 1994; January 1, 19
 21, 2002; July 1, 2002, September 1, 2004, November 7, 2005; November 1, 2007; November 1,
 2008; December 1, 2011; January 1, 2014; January 1, 2015; July 1, 2017; November 1, 2017;
 January 1, 2019; July 1, 2019; February 1, 2020; June 1, 2020; August 1, 2022; September 1, 2022;
-January 1, 2023; March 13, 2024; October 15, 2024; January 1, 2025.]
+January 1, 2023; March 13, 2024; October 15, 2024; January 1, 2025; August 6, 2026.]
 
 RULE XI.       LIMITED PRACTICE OF LAW BY FOREIGN LEGAL CONSULTANTS
 
@@ -8135,678 +8118,7 @@ June 5, 2025.]
 (Former Rule XIII entitled Funds for Dispute Resolution Program was repealed effective October
 12, 2004)
 
-RULE XIV. CERTIFICATION OF ATTORNEYS AS SPECIALISTS
-
-Section 1.     Purpose.
-
-The purpose of this rule is to enhance public access to appropriate legal services by regulating the
-certification of attorneys as specialists.
-
-Section 2.     Supreme Court Commission on Certification of Attorneys as Specialists.
-
-(A)     Creation
-
-       There is hereby created the Supreme Court Commission on Certification of Attorneys as
-       Specialists.
-
-(B)    Duties and authority
-
-       (1)     The Commission shall approve and regulate organizations that certify attorneys
-       practicing in Ohio as specialists and shall do all of the following:
-
-               (a)    Approve organizations as qualified to certify attorneys as specialists
-               pursuant to the standards set forth in this rule. Organizations approved by the
-               Commission shall be styled “accredited organizations.”
-
-               (b)    Review and evaluate the programs of accredited organizations to ensure
-               compliance with this rule;
-
-               (c)     Deny, suspend, or revoke the approval of an accredited organization upon
-               the determination of the Commission the organization has failed to comply with the
-               requirements of this rule;
-
-               (d)    Maintain records of accredited organizations approved by the Commission
-               under Section 3 of this rule;
-
-               (e)    Report to the Disciplinary Counsel or a certified grievance committee any
-               attorney who the Commission believes has violated this rule;
-
-               (f)     Cooperate with other organizations, boards, and organizations engaged in
-               the field of attorney specialization;
-
-               (g)     Enlist the assistance of advisory committees to advise the Commission;
-
-               (h)    Enhance public access to appropriate legal services by informing the
-               general public of the meaning of the certification of an attorney as a specialist;
-
-               (i)    Subject to the approval of the Supreme Court, adopt regulations reasonably
-               needed to implement this rule that are not inconsistent with this rule.
-
-      (2)    The Commission has no independent policy-setting authority.
-
-(C)   Membership
-
-      (1)    The Commission consists of the following eighteen members appointed by the
-      Chief Justice and Justices of the Supreme Court:
-
-             (a)    Twelve attorneys admitted to the practice of law in Ohio, one from each
-             appellate district. The appellate district of each of the twelve attorneys shall be
-             determined by the location of the attorney's principal office.
-
-             (b)    Three law faculty members from separate Ohio law schools engaged in full-
-             time legal education;
-
-             (c)    Two judges;
-
-             (d)     An attorney admitted to the practice of law in Ohio who is certified as a
-             specialist in an area recognized as a specialty by the Court.
-
-      (2)     Each Commission member shall have experience or an interest in attorney
-      specialization.
-
-      (3)    Commission membership should be broad-based and multi-disciplinary to
-      represent a cross section of interests related to attorney specialization and reflect the
-      gender, racial, ethnic, and geographical diversity of the state.
-
-      (4)     The term of a Commission member is three years. A Commission member is
-      eligible for reappointment, but shall not serve more than three consecutive full terms. A
-      Commission member is eligible for reappointment after serving three consecutive full
-      terms, but only upon at least a one-year break in service.
-
-      (5)     Each Commission member appointed because of the member’s elected position,
-      official position, employment, organizational affiliation, or other status ceases to be a
-      member at such time the member no longer holds that position, employment, affiliation, or
-      status.
-
-      (6)     Vacancies on the Commission shall be filled in the same manner as original
-      appointments. A Commission member appointed to fill a vacancy occurring prior to the
-      expiration of the term for which the appointee's predecessor was serving holds office for
-      the remainder of the term.
-
-(D)   Chairperson and vice-chairperson
-
-      At the first meeting each year of the Commission, the Commission members shall elect a
-      chairperson and vice-chairperson. The term of the chairperson and vice-chairperson is one
-      year. A chairperson and vice-chairperson shall not serve more than six consecutive terms.
-
-(E)   Secretary
-
-      The Administrative Director of the Court shall assign a Court employee to serve as
-      secretary to the Commission. The secretary assists the Commission as necessary in the
-      implementation of its work, but at all times is considered an employee of the Court.
-
-(F)   Meetings
-
-      (1)    The Commission may meet in person or by telephone or other electronic means
-      available to the Court.
-
-      (2)     The Commission shall meet as often as required to complete its work, provided the
-      Commission shall meet a minimum of two times per year. The Commission may meet at
-      the call of the chairperson or at the request of a majority of the Commission members.
-
-      (3)     All Commission meetings shall be scheduled for a time and place so as to minimize
-      costs to the Court and to be accessible to Commission members, Court staff, and the public.
-
-      (4)    Public notice of all Commission meetings shall be provided on the Court’s website.
-
-      (5)    All Commission meetings shall be open to the public.
-
-(G)   Member attendance
-
-      (1)      For a fully effective Commission, a Commission member shall make a good faith
-      effort to attend each Commission meeting at the place, or in the format, as scheduled.
-
-      (2)     A Commission member who is unable to attend a meeting due to an unavoidable
-      conflict may request the chairperson allow the member to participate by telephone or other
-      electronic means available to the Court. A Commission member participating in this
-      manner is considered present for meeting attendance, quorum, and voting purposes.
-
-      (3)    A Commission member may not designate a replacement for participation in or
-      voting at meetings.
-
-      (4)     The secretary for the Commission shall notify the Chief Justice and the
-      Administrative Director of the Court if a Commission member misses three meetings of
-      the Commission within a twelve-month period. Upon such notice, the Administrative
-      Director shall inform the Justices of the Court in order that the Court may consider the
-      replacement of the Commission member.
-
-(H)   Minutes
-
-      Minutes shall be kept at every Commission meeting and distributed to the Commission
-      members for review prior to and approval at the next meeting.
-
-(I)   Quorum
-
-      A quorum exists when a majority of the Commission members is present for the meeting,
-      including those members participating by telephone or other electronic means.
-
-(J)   Actions
-
-      At any Commission meeting at which a quorum is present, the Commission members may
-      take action by affirmative vote of a majority of the members in attendance.
-
-(K)   Subcommittees
-
-      (1)     The Commission may form such subcommittees it believes necessary to complete
-      the work of the Commission. A subcommittee should consist of select Commission
-      members and other persons who the chairperson believes will assist in a full exploration of
-      the issue under the review of the subcommittee.
-
-      (2)  A subcommittee should remain relatively small in size and have a ratio of
-      Commission members to non-Commission members not exceeding one to three.
-
-      (3)     Divisions (E), (F)(1) and (3), (F)(5), (G)(2), (G)(3), (I), (J), (L), and (N) through
-      (Q) of this section apply to the work and non-Commission members of a subcommittee.
-
-(L)   Code of ethics
-
-      A Commission member shall comply with the requirements of the Court’s “Code of Ethics
-      for Court Appointees.” The secretary for the Commission shall provide each Commission
-      member with a copy of the code following the member’s appointment to the Commission
-      and thereafter at the first meeting each year of the Commission.
-
-(M)   Annual report
-
-      By January 31st of each year, the chairperson of the Commission, with the assistance of
-      the secretary of the Commission, shall prepare a report for the Chief Justice, Justices, and
-      Administrative Director of the Court detailing the activities and accomplishments of the
-      Commission during the previous calendar year, the status of attorney specialization and
-      certification in the state, and the anticipated activities of the Commission during the
-      upcoming calendar year. The secretary shall submit the report to the Administrative
-      Director for distribution to the Chief Justice and Justices and publication on the Court’s
-      website.
-
-(N)    Work Product
-
-       The work product of the Commission is the property of the Court.
-
-(O)    Budget
-
-       The budget of the Commission is set by the Court through its internal budget process and
-       as implemented by the Court office, section, or program through which the Commission
-       operates. The Commission has no authority to set its own budget.
-
-(P)    Compensation
-
-       A Commission member serves without compensation.
-
-(Q)    Reimbursement of Expenses
-
-       A Commission member shall be reimbursed for reasonable and ordinary expenses incurred
-       in service to the Commission as permitted by the Court’s Guidelines for Travel by Court
-       Appointees. A member shall not be entitled to compensation beyond reasonable and
-       ordinary expenses.
-
-Section 3.    Standards for Approval of Accredited Organizations.
-
-(A)    Not-for-profit status
-
-       An accredited organization shall be a not-for-profit organization.
-
-(B)    Investigations
-
-       An accredited organization shall investigate recommendations and obtain any data that may
-       be required to ensure an attorney is in compliance with this rule.
-
-(C)    Cooperation
-
-       An accredited organization shall cooperate with the Commission and perform other duties
-       as may be required by the Commission.
-
-(D)    Filing of application
-
-       An organization may file an application for accreditation with the Commission by
-       completing an application provided by the Commission and paying the required application
-       fee. An application for accreditation shall be accompanied by all of the following
-       documents:
-
-(1)    The organization’s governing documents, including articles of
-incorporation, bylaws, resolutions, and other documents setting forth the standards,
-procedures, guidelines, or practices of the organization’s certification program;
-
-(2)    Documents demonstrating the financial stability of the organization and, if
-necessary, any supporting parent organization;
-
-(3)    Biographical summaries of members of the governing board or governing
-committee of the organization, including specific information concerning the
-degree of involvement in the specialty area of persons who review and pass upon
-attorneys’ applications for certification;
-
-(4)    Materials furnished to the attorneys seeking certification, including
-application forms, booklets, or pamphlets describing the certification program, peer
-reference forms, rules and procedures, and evaluation guides;
-
-(5)      Copies of examinations given by the organization in the past two years, or
-in the case of an organization with a new certification program, copies of proposed
-examinations. If an organization accepts examinations given by another entity, the
-organization shall provide copies of the examinations. The organization shall also
-provide evidence of the examination’s validity and reliability; an explanation of
-how the examinations are developed, conducted, and reviewed; and an explanation
-of the standards employed for grading and evaluating the examinations. The factors
-used to judge the suitability and rigor of any examination shall include all of the
-following:
-
-       (a)    Evidence the method by which pass/fail levels are established is a
-       true measure of expertise in the specialty area;
-
-       (b)   Evidence of both reliability and validity for each form of the
-       examination;
-
-       (c)    Evidence of periodic review of the examination to ensure relevance
-       to knowledge and skills needed in the specialty area as the law and practice
-       methods develop over time;
-
-       (d)     Evidence the law of Ohio, when different from the general law, is a
-       part of the examination;
-
-       (e)   Evidence effective measures are taken to protect the security of all
-       examinations;
-
-       (f)    Evidence the written          examination    includes    professional
-       responsibility and ethics.
-
-(E)   Organizational standard
-
-      (1)    An organization shall demonstrate it operates in accordance with the following
-      standards:
-
-             (a)     Its primary purpose includes the identification of attorneys who possess an
-             enhanced level of skill and expertise in the area of law or practice for which
-             specialist certification is being issued;
-
-             (b)   Its certification program develops and improves the professional
-             competence of attorneys;
-
-             (c)     It possesses and will continue to maintain the governance and
-             organizational structures, a reliable source of adequate financial resources, and the
-             established administrative processes needed to carry out a certification program in
-             an unbiased, professional, and ethically responsible manner. The primary criteria
-             for determining organizational capabilities are the following:
-
-                    (i)     The existence of management, administrative, and business
-                    practices that allow the accredited organization to operate its certification
-                    program effectively and provide efficient service to attorneys who submit
-                    applications for certification. The processes and procedures used in the
-                    certification process should include safeguards to ensure unbiased
-                    consideration of attorneys seeking certification.
-
-                    (ii)     A history of adequate financing during the three years preceding the
-                    filing of the application. If the accredited organization is newly formed,
-                    this criterion shall be applied to a parent or sponsoring organization or to
-                    the individual founders, if no founding organization is involved.
-
-                    (iii) The existence of a budget and financial plan for three years
-                    following a grant of accreditation should it be made. If an accredited
-                    organization has previously been accredited and has been in existence for
-                    at least five years, the existence of a budget and financial plan for the year
-                    following accreditation shall be sufficient.
-
-                    (iv)    The presence of persons retained by or on the governing board,
-                    evaluation committees, or staff of the organization who are qualified by
-                    experience, education, and background to carry out the program of
-                    certification, including persons with a background in evaluating the validity
-                    and reliability of examinations and experienced practitioners in the areas of
-                    law in which the organization conducts certification programs. The
-                    majority of the persons who implement and supervise each specialty
-                    program shall be attorneys who have expertise in the area for which
-                    accreditation is sought.
-
-                      (v)    The existence of a handbook, guide, or manual that outlines the
-                      standards, policies, procedures, guides for self-study, and application
-                      procedures;
-
-                      (vi)    Evidence the accredited organization maintains and publishes a
-                      policy providing an appeal procedure for an attorney seeking certification
-                      to challenge the decision of the persons who review and pass upon the
-                      applications of attorneys seeking certification. The policy shall provide an
-                      attorney seeking certification with the opportunity to present an appeal to
-                      an impartial decision-maker in the event of denial of eligibility or denial of
-                      certification. Impartial decision-makers may include persons associated
-                      with the accredited organization.
-
-                      (vii) The existence of policies and procedures for the revocation of
-                      certification and specialization, including the mandatory requirement an
-                      attorney who is certified as a specialist shall immediately report the
-                      attorney’s disbarment or suspension from the practice of law in any
-                      jurisdiction.
-
-      (2)     The materials published by the accredited organization shall not state or imply that
-      membership in, or the completion of education programs offered by, any specific
-      organization are required for certification. This prohibition does not apply to requirements
-      relating to the practice of law that are set out in statutes, rules, and regulations promulgated
-      by the government of the United States, by the government of any state or political
-      subdivision thereof, or by any agency or instrumentality of any of the foregoing.
-
-      (3)     The description of the program shall indicate the accredited organization does not
-      discriminate against attorneys seeking certification on the basis of race, color, national
-      origin, religion, gender, sexual orientation, disability, or age. Experience requirements for
-      attorneys seeking certification or recertification that may indirectly have an effect on a
-      particular age group shall be reasonable.
-
-(F)   Review and decision
-
-      An application for accreditation shall be reviewed and decided as follows:
-
-              (1)     Upon receipt of an application for accreditation, the secretary for the
-              Commission shall review materials submitted by the accredited organization for
-              conformance with this rule. If an application is incomplete or if other documents
-              or information are required, the secretary shall notify the accredited organization.
-              The accredited organization shall comply with the request within sixty days from
-              the receipt of the notice or request an extension. If the application is not completed
-              within this period, and if no extension is granted, the application shall be considered
-              lapsed and ineligible for consideration. The secretary shall give notice to the
-              accredited organization once an application is complete. Withdrawal of an
-
-application does not preclude a subsequent application by the accredited
-organization.
-
-(2)     After review by the secretary for the Commission, the Commission
-chairperson shall designate a review panel of not fewer than three members of the
-Commission for each completed application. The application and supporting
-materials shall be provided to the review panel for independent review and
-consideration. The review panel may seek comment and information from
-whatever sources it deems appropriate, including other attorneys admitted to
-practice in Ohio and professionals who practice in or are knowledgeable concerning
-the specialty. The review panel shall prepare a written report to the Commission
-concerning the application. The written report shall recommend the application be
-approved, denied, or deferred and shall state the reasons for the recommendation.
-
-(3)    If the Commission determines the accredited organization and its
-application satisfy all criteria required for the certification of specialists in an area
-of specialization included in the application, the accredited organization shall be
-designated an accredited organization.
-
-(4)     If the Commission determines the accredited organization or the application
-do not satisfy all criteria required for the certification of specialists in an area of
-specialization, the application shall be denied for that specific area. When an
-application is denied by the Commission, the accredited organization may request
-reconsideration of the denial within thirty days following its receipt of the
-Commission’s decision. Requests for reconsideration shall be made in writing to
-the Commission and should demonstrate why the Commission’s denial was
-unreasonable.
-
-(5)    The Commission shall not approve or deny an application until a written
-report from the review panel for that application has been presented to the
-Commission.
-
-(6)     In making a final decision regarding an application, the Commission shall
-consider all materials relating to an application. These materials include the final
-report of the review panel, copies of the application and supporting documents
-originally submitted by the accredited organization, and any further materials the
-accredited organization has submitted for consideration.
-
-(7)    The Commission shall review and make a decision on an application for
-accreditation as expeditiously as possible.
-
-(8)     The Commission shall promptly notify the accredited organization in
-writing of the decision of the Commission regarding an application for accreditation
-or a request for reconsideration.
-
-             (9)     The Commission may revoke an accredited organization’s accreditation
-             upon a determination the organization has ceased to exist; has failed to operate its
-             certification program in compliance with this rule; or has materially changed its
-             structure, operating standards, guidelines, or criteria for certification or
-             recertification. The Commission, on its own or acting upon a complaint from a
-             third party, may determine reasonable grounds exist for considering the revocation
-             of accreditation. The Commission shall schedule the matter for deliberation at one
-             of the Commission’s regularly scheduled meetings and promptly shall provide the
-             accredited organization with written notice of the meeting and an opportunity to be
-             heard at that meeting.
-
-             (10) An organization whose accreditation has been revoked may reapply for
-             accreditation in accordance with the Commission decision revoking accreditation
-             and as set forth in this rule.
-
-             (11) An accredited organization may request its accreditation be withdrawn by
-             providing written notice to the secretary for the Commission.
-
-(G)   Annual reporting
-
-      An accredited organization shall annually report the following in writing to the
-      Commission in accordance with a schedule as set by the Commission:
-
-             (1)     The current status of each area of specialization with information on the
-             names, attorney registration numbers, and current addresses of Ohio attorneys
-             certified or recertified as specialists by the accredited organization on a form
-             promulgated by the Commission;
-
-             (2)     Any proposed material changes in the accredited organization’s structure,
-             operating standards, guidelines, or criteria for certification or recertification, at least
-             sixty days before those changes are to become effective;
-
-             (3)    Any additional information as requested by the Commission, including but
-             not limited to the information set forth in divisions (D) and (E) of this section.
-
-(H)   Additional areas of specialization requested by an accredited organization
-
-      For any new areas of specialization offered by the accredited organization not previously
-      included in the organization’s initial application, the organization shall demonstrate the
-      organization meets the requirements of this rule for the specialty area on an application
-      form promulgated by the Commission consistent with Section 3 of this rule. The
-      application shall include the names, attorney registration numbers, and current addresses
-      of Ohio attorneys certified as a specialist in the new area. For any new areas of
-      specialization, the accredited organization shall also propose a definition for the new
-      specialization area which the Commission may adopt, modify, or reject.
-
-Section 4.     Minimum Standards for Certification of Specialists.
-
-(A)    Substantial involvement
-
-       An attorney seeking certification shall demonstrate substantial involvement in the specialty
-       area in the representation of clients during the three-year period immediately preceding
-       application to an accredited organization. At a minimum, an attorney shall demonstrate
-       that during the three-year period immediately preceding the attorney’s application the
-       attorney devoted at least twenty-five percent of the time a typical attorney devotes to a
-       normal, full-time legal practice to practicing in the specialty area.
-
-(B)    Peer review
-
-       (1)     An attorney seeking certification shall submit the names of at least five references
-       from attorneys or judges who are knowledgeable regarding the practice area and are
-       familiar with the competence of the attorney.
-
-       (2)    The accredited organization shall send the reference forms to potential references.
-
-       (3)    The reference forms shall inquire into the respondent’s area of practice, the
-       respondent’s familiarity with both the specialty area and the attorney seeking certification,
-       and the length of time the respondent has been practicing law and has known the attorney
-       seeking certification. The form also shall inquire about the qualifications of the attorney
-       seeking certification in various aspects of the practice and, as appropriate, the attorney’s
-       dealings with judges and opposing counsel.
-
-       (4)     The attorney may not submit as a reference any attorney or judge who is related to
-       the attorney seeking certification or who is currently engaged in legal practice with an
-       attorney or who has the same employer.
-
-       (5)    The accredited organization may seek and consider other references.
-
-(C)    Written examination
-
-       An attorney seeking certification shall pass a rigorous written examination testing at the
-       highest level the knowledge and skills of the substantive and procedural law in the specialty
-       area.
-
-(D)    Educational experience
-
-       (1)     An attorney seeking certification as a specialist shall complete a minimum of thirty-
-       six hours of continuing legal education in the specialty area in which the attorney is seeking
-       certification within the three-year period preceding the attorney’s application for
-       certification. The continuing legal education shall fully comply with Gov. Bar R. X and
-       the CLE Regulations.
-
-      (2)     In addition to the requirements of Gov. Bar R. X, a specialist shall complete twelve
-      hours of continuing legal education every two years in each specialty area for which the
-      specialist is certified.
-
-      (3)     An accredited organization may exempt an attorney from the continuing education
-      requirements in the event of a severe, prolonged illness or disability that prevents the
-      specialist from participating in accredited continuing legal education programs and
-      activities and in the requirements for certification renewal established by the Commission
-      and the accredited organization as follows:
-
-             (a)     Before the deadline for recertification, the attorney shows, by a
-             preponderance of the evidence and to the satisfaction of the accredited organization,
-             completing the requirements for recertification presents an extreme hardship and
-             recertification is significantly more difficult as a result of the severe, prolonged
-             illness or disability;
-
-             (b)     After the deadline for recertification, the attorney shows, by a
-             preponderance of the evidence and to the satisfaction of the accredited organization,
-             completing the requirements for recertification presented an extreme hardship,
-             recertification was significantly more difficult as a result of the severe, prolonged
-             illness or disability, and there exists an adequate explanation as to why the attorney
-             did not seek exemption prior to the end of the attorney’s certification period;
-
-             (c)    The duration of an exemption granted shall be dependent upon the severity
-             of the attorney’s illness or disability and may be limited, as determined by the
-             accredited organization;
-
-             (d)     An accredited organization shall develop standards to assess all exemption
-             requests and review all requests in accordance with those standards. The standards
-             shall include an appeal procedure for an attorney requesting an exemption to
-             challenge the decision of the member or members of the accredited organization
-             who reviewed and passed upon the attorney’s request. The appeal procedure shall
-             provide the attorney requesting the exemption with an opportunity to appeal to a
-             separate, impartial decision-maker in the event of denial of eligibility for or denial
-             of an exemption. The separate, impartial decision-maker may include a person
-             associated with the accredited organization.
-
-(E)   Good standing
-
-      An attorney seeking certification shall provide proof of both of the following:
-
-             (1)     The attorney is registered for active status pursuant to Gov. Bar R. VI, is in
-             good standing with the Supreme Court, and has no current or pending disciplinary
-             matter in Ohio or another state;
-
-             (2)(a) The attorney is covered by professional liability insurance through an
-             insurance company authorized to transact business in Ohio, in an amount not less
-             than five hundred thousand dollars per loss, and has demonstrated ability to pay all
-             claims that fall within the liability insurance deductible, except that attorneys who
-             meet the following criteria may be exempted from this requirement:
-
-                     (i)     An attorney who can demonstrate the attorney’s employment
-                     relationship will fully cover any professional liability claim or provide
-                     immunity;
-
-                     (ii)    An attorney employed by an entity, other than a law firm, whose
-                     sole professional practice is for that entity;
-
-                     (iii) An attorney employed by a governmental entity that would be
-                     immune from liability claims.
-
-             (b)    The attorney shall notify the accredited organization immediately of any
-             cancellation or change in the attorney’s professional liability insurance coverage.
-
-(F)   Attorney acknowledgement
-
-      The attorney shall sign and submit an attorney certification and acknowledgement on a
-      form promulgated by the Commission. Once the attorney is certified, this form shall be
-      collected annually by the accredited organization from the attorney and shall be stored and
-      maintained by the organization for the length of the attorney’s current certification period.
-
-(G)   Specialists who become judges or magistrates
-
-      No sitting, full-time judge or magistrate may represent or hold themselves out as a certified
-      specialist nor may any accrediting organization represent or hold out a sitting, full-time
-      judge or magistrate as a specialist. When a certified specialist assumes a position of sitting,
-      full-time judge or magistrate, the date on which the specialist’s certification would
-      otherwise expire shall be noted by the accrediting organization. If the specialist’s tenure
-      as a sitting, full-time judge or magistrate concludes before that expiration date, and
-      provided the specialist has in the interim continued to satisfy the continuing legal education
-      requirements of this rule, the judge’s or magistrate’s certification may resume upon
-      request, subject to any reasonable requirements of the accrediting organization, and
-      continue until the next expiration date.
-
-(H)   Length of certification
-
-      The period of certification as a specialist shall be set by the accredited organization, but
-      shall be not less than three or more than seven years. During the certification period, the
-      Commission may require directly, or through the accredited organization, evidence from
-      the specialist of continued qualification for certification as a specialist.
-
-(I)    Certification renewals
-
-       Application for and approval of continued certification as a specialist shall be required
-       prior to the end of each certification period. To qualify for continued certification as a
-       specialist, an attorney accredited organization shall pay the required fee and satisfy the
-       requirements for certification renewal established by the accredited organization.
-
-Section 5.    Privileges Conferred and Limitations Imposed.
-
-(A)    Communication of specialization
-
-       An attorney certified as a specialist by an organization accredited under this rule may
-       communicate that fact, provided the attorney shall identify the name of the accredited
-       organization in the communication. Additionally, the attorney may represent that the
-       accredited organization is approved by the Commission.
-
-(B)    Effect of specialization
-
-       (1)    This rule shall not limit the right of a certified specialist to practice in any field of
-       law.
-
-       (2)     An attorney shall not be required to be certified as a specialist in order to practice
-       in any field of law.
-
-(C)    Multiple specializations
-
-       An attorney may be certified as a specialist in more than one field of law.
-
-(D)    Communication by accredited organization
-
-       An accredited organization may hold itself out as “Accredited by the Supreme Court of
-       Ohio Commission on Certification of Attorneys as Specialists” under the following
-       conditions:
-
-              (1)     The accredited organization using this announcement or otherwise referring
-              to its accreditation by the Commission shall provide notice to attorneys applying
-              for certification that accreditation by the Commission indicates solely that the
-              accredited organization’s certification program has met the requirements of this
-              rule;
-
-              (2)    The accredited organization shall not permit certified attorneys to state or
-              imply that they are certified or accredited by the Commission or by the Court.
-
-Section 6.    Fees; Miscellaneous.
-
-(A)    Fees and funding
-
-       (1)    The Commission shall establish and collect reasonable fees from accredited
-       organizations.
-
-       (2)    The Commission shall be funded from the fees established pursuant to division
-       (A)(1) of this section.
-
-       (3)  At the request of the Administrative Director of the Supreme Court, the
-       Commission shall prepare and submit a proposed annual budget for approval by the Court.
-
-(B)    Liability
-
-       Accredited organizations shall hold and save the Commission and the Court, its member
-       volunteers, officers, agents, and employees harmless from liability of any kind, including
-       costs, expenses, and attorney fees, for any suit or damages sustained by any person or
-       property arising out of an accredited organization’s or accredited organization’s application
-       for accreditation by the Commission or arising out of any actions of the accredited
-       organization or attorneys to whom specialization is granted or denied.
-
-(C)    Public records
-
-       (1)     Except as provided in division (C)(2) of this section, the records of the Commission
-       shall be available for public access pursuant to Sup. R. 44 through 47.
-
-       (2)    An accredited organization may request the Commission limit distribution of
-       documents the organization has submitted to the Commission to those persons who need
-       the information to fulfill obligations specified in these rules. In such cases, the
-       Commission shall take reasonable steps to honor such a request, but the Commission shall
-       not be responsible for disclosure due to circumstances beyond its immediate control.
-       Actual or proposed written examinations submitted to the Commission shall be kept
-       confidential.
-
-Section 7.    Effective Date.
-
-[Effective: January 1, 1993; amended effective November 17, 1993; May 8, 2000; April 1, 2017;
-April 15, 2024; October 15, 2024.]
+RULE XIV. [RESERVED]
 
 RULE XV.       SUPREME COURT COMMISSION ON PROFESSIONALISM
 
@@ -9679,8 +8991,24 @@ November 20, 2025, shall take effect on January 1, 2026.
        (XXXXXX) The amendments to the Board of Bar Examiners Policy on Applicants with
 Disabilities adopted by the Supreme Court on January 8, 2026, shall take effect on January 22,
 2026.
-       (YYYYYY) The amendments to Gov.Bar R. XX(2) adopted by the Supreme court on
+       (YYYYYY) The amendments to Gov.Bar R. XX(2) adopted by the Supreme Court on
 March 25, 2026, shall take effect on April 8, 2026.
+
+       (ZZZZZZ)      Gov.Bar R. XIV, adopted effective January 1, 1993, was repealed effective
+May 1, 2026.
+
+      (AAAAAAA) The amendments to Gov.Bar R. I(18) adopted by the Supreme Court on
+May 19, 2026, shall take effect on September 1, 2026.
+
+       (BBBBBBB) The amendments to Gov.Bar R. I, Sections 1 through 3, 10; Gov.Bar R. II,
+Sections 2 and 4; Gov.Bar R. IX(1) and Gov.Bar R. X(5) adopted by the Supreme Court on August
+6, 2026, shall take effect on August 6, 2026.
+
+       (CCCCCCC) The amendments to Gov.Bar R. VII(31)(J)(1)(a) adopted by the Supreme
+Court on October 13, 2026, shall take effect on October 20, 2026.
+
+      (DDDDDDD) The amendments to Gov.Bar R. I, Sections 7, 10, and 11 adopted by the
+Supreme Court on May 19, 2026, shall take effect on November 1, 2026.
 
                                    APPENDICES
 
@@ -10022,17 +9350,17 @@ Approved CLE Activity.
 
        401.2 Law School Teaching Credit
 
-         (A)    An Attorney, Magistrate, or Judge who is an adjunct or part-time professor may
+       (A)     An Attorney, Magistrate, or Judge who is an adjunct or part-time professor may
 receive three credit hours of CLE Credit for each Semester Credit Hour of a course that is part of
-the curriculum of a J.D., LL.M., or Ph.D. program taught at an ABA-accredited law school the
-first time the course is taught by that Attorney, Magistrate, or Judge and one-half credit hour for
-each Semester Credit Hour the course is subsequently taught by that Attorney, Magistrate, or
-Judge. Prorated credit will be granted for quarter or trimester hours.
+the curriculum of a J.D., LL.M., or Ph.D. program taught at a law school accredited by an
+accrediting agency the first time the course is taught by that Attorney, Magistrate, or Judge and
+one-half credit hour for each Semester Credit Hour the course is subsequently taught by that
+Attorney, Magistrate, or Judge. Prorated credit will be granted for quarter or trimester hours.
 
-        (B)     An Attorney, Magistrate, or Judge who is a full-time professor may receive one-
+        (B)    An Attorney, Magistrate, or Judge who is a full-time professor may receive one-
 half credit hour of CLE Credit for each Semester Credit Hour of a course that is part of the
-curriculum of a J.D., LL.M., or Ph.D. program taught at an ABA-accredited law school. Prorated
-credit will be granted for quarter or trimester hours.
+curriculum of a J.D., LL.M., or Ph.D. program taught at a law school accredited by an accrediting
+agency. Prorated credit will be granted for quarter or trimester hours.
 
       (C)     An Attorney, Magistrate, or Judge shall submit an application for CLE Credit in a
 manner authorized by the Commission within thirty days after the last day of the course.
@@ -10048,10 +9376,10 @@ by participating as a mentor in the Supreme Court Lawyer to Lawyer Mentoring Pro
 
        Regulation 402: Law School Course Credit
 
-        (A)    An Attorney, Magistrate, or Judge may receive three hours of CLE Credit for each
+       (A)      An Attorney, Magistrate, or Judge may receive three hours of CLE Credit for each
 Semester Credit Hour of a course that is part of the curriculum of a J.D., LL.M., or Ph.D. program
-completed at an ABA-accredited law school. Prorated credit will be granted for quarter or
-trimester hours.
+completed at an a law school accredited by an accrediting agency. Prorated credit will be granted
+for quarter or trimester hours.
 
       (B)     Taking an examination is not required for CLE Credit. The course may be
 completed for academic credit or on an audit basis.
@@ -10128,9 +9456,9 @@ established by the Commission.
         (I)    Any violations of these Regulations shall subject the Established Sponsor to late
 fees established by the Commission or other sanctions as provided in Rule X or these Regulations.
 
-       404.2 An ABA-accredited law school acting as a Sponsor of CLE Activities shall be
-considered an Established Sponsor under this Regulation. The announcement required by
-Regulation 404.1(F) shall be accompanied by the applicable fee.
+        404.2 A law school accredited by an accrediting agency acting as a Sponsor of CLE
+Activities shall be considered an Established Sponsor under this Regulation. The announcement
+required by Regulation 404.1(F) shall be accompanied by the applicable fee.
 
        Regulation 405: Accreditation of Programs
 
@@ -10438,8 +9766,8 @@ involved in that exercise;
         (2)     Specialist certification by an accredited professional organization that includes the
 skill involved in that exercise;
 
-       (3)    Faculty service at an American Bar Association accredited law school for one or
-more courses that covers the skill involved in that exercise;
+       (3)     Faculty service at a law school accredited by an accrediting agency for one or more
+courses that covers the skill involved in that exercise;
 
         (4)   Faculty service for at least two CLE programs conducted by an Ohio CLE
 Established Sponsor pursuant to Regulation 406 that covers the skill involved in that exercise;
@@ -10748,11 +10076,14 @@ on March 13, 2024, shall take effect on January 1, 2025.
         (U)     Amendments to the Regulations adopted by the Supreme Court on July 25, 2024,
 shall take effect on January 1, 2025.
 
+      (V) Amendments to Regulations 401.2, 402, 404.2, and 409.2 were adopted by the
+Supreme Court on August 6, 2026 and shall take effect on August 6, 2026.
+
 [Effective: January 1, 1989; amended effective December 15, 1989, May 29, 2000, August 7,
 2000; July 1, 2001, July 1, 2002, September 1, 2004, November 7, 2005; December 26, 2005;
 November 1, 2007; November 2008; January 1, 2013; January 1, 2014; November 1, 2017;
 September 1, 2018; July 1, 2019; February 1, 2020; August 1, 2022; January 1, 2023; January 1,
-2025.]
+2025; August 6, 2026.]
 
                                                                Schedule of Fees for Sponsors
                                                                (Pursuant to Regulation 901)
@@ -11040,8 +10371,8 @@ party for good cause shown.
 the parties and other panel members. The hearing date shall be no more than one hundred fifty
 days following the appointment of the panel. Continuances of the hearing date shall not thereafter
 be granted due to counsel’s or respondent’s scheduled appearance before any state court or public
-agency, except the Supreme Court of Ohio or this Board as set forth in Rule 41(B)(2) of the Rules
-of Superintendence for the Courts of Ohio.
+agency, except the Supreme Court of Ohio or this Board as set forth in Rule 5.24(A)(2) of the
+Rules of Superintendence for the Courts of Ohio.
 
        (D)     Submission of Panel Reports.
 
@@ -11369,22 +10700,38 @@ Ohio Bar Examination.
 
 RULE III.      OHIO LAW COMPONENT
 
-        (A)     The Ohio Law Component shall be an online, open-book, multiple choice test on
-outline material drafted by the Board of Bar Examiners. The subject matter of the outline material
-shall be relevant Ohio-specific topics attorneys licensed in Ohio are reasonably expected to know.
+        (A)    The Ohio Law Component shall be a computerized, timed multiple choice test on
+outline material drafted by the Board of Bar Examiners. The subject matters tested shall include
+Ohio-specific family law, wills and trusts, constitutional law, the judicial system, and rules and
+laws.
+        (B)    The Ohio Law Component shall consist of fifty multiple choice questions, to be
+completed within two hours. The exam shall be closed book, with the applicant having no
+assistance from other people or resources during testing. The Board of Bar Examiners shall ensure
+the exam is administered in a way that monitors for such violations, using proctoring or similar
+tools.
 
-        (B)    A score of eighty percent shall be required to pass the Ohio Law Component. There
-shall be no limit on how many times an applicant may take the test to achieve a passing score,
-provided an applicant shall wait at least twenty-four hours before retaking the test.
+        (C)     The Ohio Law Component shall be offered at least four times a year, on dates
+selected by the Bar Admissions Section. An applicant intending to take the Ohio Law Component
+shall schedule to take the exam at least two weeks before the selected testing date. If an applicant
+requires testing accommodations, those accommodations must be requested in accordance with
+the “Board of Bar Examiners Policy on Applicants with Disabilities” and decided by the Board
+prior to the applicant scheduling to take the Ohio Law Component.
 
-       (C)     The Ohio Law Component outlines shall be made available to the public.
+        (D)    A scaled score of at least seventy points shall be required to pass the Ohio Law
+Component. There shall be no limit on how many times an applicant may take the test to achieve
+a passing score.
+
+       (E)    An applicant shall not disclose the contents of the Ohio Law Component. Such
+disclosure may constitute a violation of examination rules pursuant to Rule IV of this Appendix.
+
+       (F)     The Ohio Law Component outlines shall be made available to the public.
 
 RULE IV.       VIOLATION OF EXAMINATION RULES AND IRREGULARITIES
 
-       Section 1.     Violations
+       Section 1.      Violations
 
         An applicant may be subject to sanctions ranging from public reprimand to disqualification,
-if the applicant does any of the following:
+if the applicant does any of the following relating to either the UBE or the Ohio Law Component:
 
        (A)     Gives or receives aid in answering examination questions;
 
@@ -11393,11 +10740,13 @@ if the applicant does any of the following:
        (C)     Continues working on an examination segment for any period of time after time to
 stop has been called;
 
-       (D)     Brings prohibited materials into the examination hall;
+       (D)     Brings prohibited materials into the examination room;
 
-       (E)     Removes testing materials from the examination hall;
+       (E)     Removes testing materials from the examination room;
 
-       (F)     Otherwise violates any written or oral examination instructions.
+       (F)     Disclosed any contents of the examination
+
+       (G)     Otherwise violates any written or oral examination instructions.
 
        Section 2.     Investigation by Board
 
@@ -11405,17 +10754,16 @@ stop has been called;
 irregularity by an applicant, the Board of Bar Examiners shall provide the applicant an opportunity
 to submit a written explanation. The Board shall review the allegations and the applicant’s written
 response and take appropriate action, which may include referring the matter to the Board of
-
 Commissioners on Character and Fitness or an evidentiary hearing pursuant to Section 3 of this
 rule.
 
        (B)      Actions taken by the Board shall require agreement by a majority of its members
 and shall be final and not subject to appeal.
 
-        (C)   The investigation by the Board shall be confidential and not subject to subpoena.
-Records of the investigation shall not be subject to public access pursuant to Sup.R. 44 through
-47. However, a finding by the Board of irregularity or breach of examination rules shall be made
-public.
+       (C)     The investigation by the Board shall be confidential and not subject to subpoena.
+Records of the investigation shall not be subject to public access pursuant to Sup.R. 11.09 through
+11.16. However, a finding by the Board of irregularity or breach of examination rules shall be
+made public.
 
        Section 3.     Evidentiary hearing
 
@@ -11439,7 +10787,7 @@ recommendation on the results.
       (E)    Following the evidentiary hearing, the panel shall issue a report and
 recommendation to the full Board.
 
-RULE V.        EFFECTIVE DATES
+RULE V.       EFFECTIVE DATES
 
         The Rules of the Ohio Board of Bar Examiners approved by the Supreme Court November
 2, 1994, shall become effective January 1, 1995. The amendments to the Rules of the Ohio Board
@@ -11447,20 +10795,23 @@ of Bar Examiners approved by the Supreme Court June 4, 1996, shall become effect
 1996. The amendments to the Rules of the Ohio Board of Bar Examiners approved by the Supreme
 Court March 30, 1999, shall become effective June 1, 2000. The amendments to the Rules of the
 Ohio Board of Bar Examiners approved by the Supreme Court on April 4, 2020, shall become
-effective June 1, 2020.
+effective June 1, 2020. The amendments to the Rules of the Ohio Board of Bar Examiners approved
+by the Supreme Court on May 13, 2026, shall become effective November 1, 2026. The
+amendments to the Rules of the Ohio Board of Bar Examiners approved by the Supreme Court on
+October 13, 2026, shall become effective November 1, 2026.
 
              Board of Bar Examiners Policy on Applicants With Disabilities
 
 I.    POLICY
 
       It is the policy of the Ohio Board of Bar Examiners (“Board”) to administer the bar
-      examination in a manner that does not discriminate, on the basis of disability, against a
-      qualified applicant with a disability. An applicant who is otherwise eligible to take the
-      Ohio bar examination may file a request for testing accommodations (“request”) if, by
-      virtue of a disability, the applicant cannot demonstrate, under standard testing conditions,
-      that the applicant possesses the essential skills and aptitudes that the Supreme Court of
-      Ohio and the Board have determined are appropriate to require for admission to the practice
-      of law in Ohio.
+      examination and the Ohio Law Component in a manner that does not discriminate, on the
+      basis of disability, against a qualified applicant with a disability. An applicant who is
+      otherwise eligible to take the Ohio bar examination or the Ohio Law Component may file
+      a request for testing accommodations (“request”) if, by virtue of a disability, the applicant
+      cannot demonstrate, under standard testing conditions, that the applicant possesses the
+      essential skills and aptitudes that the Supreme Court of Ohio and the Board have
+      determined are appropriate to require for admission to the practice of law in Ohio.
 
       The Board shall incur the costs of all accommodations that it grants, unless otherwise
       specified.
@@ -11561,11 +10912,14 @@ VI.   REQUESTS FOR TESTING ACCOMMODATIONS
       A. Filing Deadline
 
          Requests will be considered after receipt of all required information. See Section
-         VI(B)(1) of this policy. The request must be submitted along with the Application to
-         Take the Bar Examination or Application for Re-examination (“application”) by the
-         deadline imposed by Gov.Bar R. I(3). The completed request must also be uploaded
-         to the applicant’s Bar Admissions Portal (“applicant’s portal”) on or before the filing
-         deadline of the exam the applicant wishes to take.
+         VI(B)(1) of this policy. Requests for accommodations for the UBE must be submitted
+         along with the Application to Take the Bar Examination or Application for Re-
+         examination (“application”) by the deadline imposed by Gov.Bar R. I(3). The
+         completed request must also be uploaded to the applicant’s Bar Admissions Portal
+         (“applicant’s portal”) on or before the filing deadline of the exam the applicant wishes
+         to take. Requests for accommodations for the Ohio Law Component must be submitted
+         in advance of scheduling to sit for the Ohio Law Component and must be uploaded to
+         the applicant’s portal for proper processing and review.
 
          Applicants with disabilities are subject to the same application deadline as individuals
          without disabilities. Because some of the request forms require input from third parties,
@@ -11592,11 +10946,12 @@ VI.   REQUESTS FOR TESTING ACCOMMODATIONS
 
              d. Any other additional documentation in support of the request.
 
-         2. Emergency Requests
+          2. Emergency Requests
 
               An applicant may file an emergency request after the time prescribed in Section
-              VI(A) of this policy, but shall not be filed later than the Monday of the week
-              preceding the examination, and all of the following conditions must be met:
+              VI(A) of this policy for UBE testing, but shall not be filed later than the Monday
+              of the week preceding the examination, and all of the following conditions must be
+              met:
 
               a. The applicant’s application was timely filed and complete in all other respects;
 
@@ -11638,9 +10993,9 @@ VII.   ACCOMMODATIONS DECISIONS
              If the request is denied or partially granted, the applicant may do one of the
              following, by the deadline imposed by the Board:
 
-              a. Accept the decision of the Board in-full;
+             a. Accept the decision of the Board in-full;
 
-              b. Submit relevant additional documentation in support of the applicant’s request;
+             b. Submit relevant additional documentation in support of the applicant’s request;
 
              c. Appeal the decision of the Board.
 
@@ -11685,9 +11040,14 @@ IX.   RE-EXAMINATION REQUESTS
          applicant’s request, the applicant will continue to receive the same accommodations as
          previously granted.
 
-X.    REVIEW OF EMERGENCY REQUESTS
+       C. An accommodation for the Ohio Law Component will remain active for one year after
+          the Board’s decision, unless the Board decides otherwise or revokes the
+          accommodation prior to its expiration. It is the applicant’s responsibility to know when
+          the applicant’s accommodation is in effect.
 
-      In reviewing an emergency request, the Board shall comply with the following procedures:
+X.     REVIEW OF EMERGENCY REQUESTS
+
+       In reviewing an emergency request, the Board shall comply with the following procedures:
 
        A. Before deciding the merits of an emergency request, the Board shall first determine
           whether the request qualifies as an emergency request as defined in Section VI(B)(2)
@@ -11719,7 +11079,7 @@ XI.    CONFIDENTIALITY
        developed by the Board with respect to the requests shall remain confidential.
 
 [Effective: July 27, 1988; amended effective July 8, 1992; March 8, 1995; September 26, 1995;
-January 22, 2026.]
+January 22, 2026; November 1, 2026.]
 
 APPENDIX IV:   [RESERVED]
 
@@ -12198,7 +11558,7 @@ investigation into allegations of the unauthorized practice of law need not be p
 subject of that investigation unless probable cause has been found. On the finding of probable
 cause, any subpoena issued during the investigation of the alleged misconduct shall become public
 and available for disclosure on request, with the exception that personal identifiers on the subpoena
-shall be redacted pursuant to Gov. Bar R. VII, Sec. 6(D) and Sup. R. 45(D). A motion to quash a
+shall be redacted pursuant to Gov. Bar R. VII, Sec. 6(D) and Sup.R. 11.13. A motion to quash a
 subpoena issued under this section shall be filed with the Board. If the motion to quash is filed
 before the appointment of a hearing panel, the motion shall be ruled on by the chair or vice-chair
 of the Board. If a hearing panel has been appointed, the motion to quash shall be ruled on by the

@@ -1,7 +1,7 @@
 # Ohio Revised Code Chapter 2329 — Execution of Judgments + Exemptions
 
 > **Source:** https://codes.ohio.gov/ohio-revised-code/chapter-2329
-> **Fetched:** 2026-05-14
+> **Fetched:** 2027-01-01
 > **Format:** verbatim conversion of the Ohio LSC HTML
 > publication at `codes.ohio.gov`
 
@@ -422,7 +422,7 @@ Except as provided in sections 2329.152 to 2329.154 of the Revised Code, all pub
 
 (6) The web site shall include features that allow for the cancellation of sales as required by law or court order and the postponement of sales in accordance with divisions (E)(2) and (3) of this section.
 
-(7) The web site shall provide a secure payment processing system that accepts online payments for property sold via the web site and, in an efficient and costeffective manner, transfers those payments to the appropriate county official or account.
+(7) The web site shall provide a secure payment processing system that accepts online payments for property sold via the web site and, in an efficient and cost effective manner, transfers those payments to the appropriate county official or account.
 
 (8) The web site shall include the ability for an attorney or law firm to enter a bid in a representative capacity.
 
@@ -457,6 +457,8 @@ All sales conducted on the official public sheriff sale web site shall be open f
 (4) If the sale of the real property is postponed or canceled according to divisions (E)(2) and (3) of this section, all bids made on the real property prior to the postponement or cancellation of the sale shall be void.
 
 (F) Pursuant to their authority in section 9.482 of the Revised Code, counties may elect to enter into a shared services agreement relating to the judicial sale of real property on the official public sheriff sale web site. The shared services agreement may seek to improve efficiency and reduce costs in the judicial sale of real property by consolidating administrative functions and processes.
+
+Last updated November 4, 2026 at 9:27 AM
 
 ## § 2329.154. Online registration
 

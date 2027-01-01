@@ -1,7 +1,7 @@
 # Ohio Revised Code Chapter 1303 — Uniform Commercial Code — Negotiable Instruments (Article 3)
 
 > **Source:** https://codes.ohio.gov/ohio-revised-code/chapter-1303
-> **Fetched:** 2026-05-14
+> **Fetched:** 2027-01-01
 > **Format:** verbatim conversion of the Ohio LSC HTML
 > publication at `codes.ohio.gov`
 
@@ -11,6 +11,8 @@
 ---
 
 ## § 1303.01. Definitions - UCC 3-103
+
+Definitions [UCC 3-103]
 
 (A) As used in this chapter, unless the context otherwise requires:
 
@@ -26,7 +28,11 @@
 
 (6) "Good faith" has the same meaning as in section 1301.201 of the Revised Code.
 
-(7) "Issue" means the first delivery of an instrument by the maker or drawer to a holder or nonholder for the purpose of giving rights of the instrument to any person.
+(7) "Issue" means either of the following:
+
+(a) The first delivery of an instrument by the maker or drawer to a holder or nonholder for the purpose of giving rights of the instrument to any person;
+
+(b) If agreed by the payee, the first transmission by the drawer to the payee of an image of an item and information derived from the item that enables the depositary bank to collect the item by transferring or presenting under federal law an electronic check.
 
 (8) "Issuer" means a maker or drawer of an issued or unissued instrument.
 
@@ -100,6 +106,8 @@
 
 (D) In addition, Chapter 1301. of the Revised Code contains general definitions and general principles of construction and interpretation applicable throughout this chapter.
 
+Last updated July 20, 2026 at 3:02 PM
+
 ## § 1303.02. Subject matter - UCC 3-102
 
 (A) This chapter applies to negotiable instruments. It does not apply to money, to payment orders governed by sections 1304.51 to 1304.85 of the Revised Code, or to securities governed by Chapter 1308. of the Revised Code.
@@ -109,6 +117,8 @@
 (C) If any provision of this chapter is inconsistent with any regulation of the board of governors of the federal reserve system or any operating circular of the federal reserve banks, the regulation or the operating circular supersedes the provision of this chapter to the extent of the inconsistency.
 
 ## § 1303.03. Negotiable instrument - UCC 3-104
+
+Negotiable instrument [UCC 3-104]
 
 (A) Except as provided in divisions (C) and (D) of this section, "negotiable instrument" means an unconditional promise or order to pay a fixed amount of money, with or without interest or other charges described in the promise or order, if it meets all of the following requirements:
 
@@ -122,7 +132,11 @@
 
 (b) An authorization or power to the holder to confess judgment or realize on or dispose of collateral;
 
-(c) A waiver of the benefit of any law intended for the advantage or protection of an obligor.
+(c) A waiver of the benefit of any law intended for the advantage or protection of an obligor;
+
+(d) A term that specifies the law that governs the promise or order;
+
+(e) An undertaking to resolve in a specified forum a dispute concerning the promise or order.
 
 (B) "Instrument" means a negotiable instrument.
 
@@ -159,6 +173,8 @@ An instrument may be a "check" even though it is described on its face as a "mon
 (4) It requires, as a condition to payment, a countersignature by a person whose specimen signature appears on the instrument.
 
 (J) "Certificate of deposit" means an instrument containing an acknowledgment by a bank that a sum of money has been received by the bank and a promise by the bank to repay the sum of money. A "certificate of deposit" is a note of the bank.
+
+Last updated July 20, 2026 at 3:03 PM
 
 ## § 1303.04. Issue of instrument - UCC 3-105(b)
 
@@ -650,11 +666,13 @@ If a person against whom a claim is asserted proves that that person in good fai
 
 (D) If a claimant has the right to assert a claim under division (B) of this section and if the claimant also is a person entitled to enforce a cashier's check, teller's check, or certified check that is lost, destroyed, or stolen, the claimant may assert rights with respect to the check under either this section or section 1303.38 of the Revised Code.
 
-## § 1303.41. Signature - UCC 3-401
+## § 1303.41. Signature necessary for liability on instrument - UCC 3-401
 
-(A) A person is not liable on an instrument unless the person signed the instrument or the person is represented by an agent or representative who signed the instrument and the signature is binding on the represented person pursuant to section 1303.42 of the Revised Code.
+Signature necessary for liability on instrument [UCC 3-401]
 
-(B) A signature may be made manually or by means of a device or machine and by the use of any name, including a trade or assumed name, or by a word, mark, or symbol executed or adopted by a person with present intention to authenticate a writing.
+A person is not liable on an instrument unless the person signed the instrument or the person is represented by an agent or representative who signed the instrument and the signature is binding on the represented person pursuant to section 1303.42 of the Revised Code.
+
+Last updated September 1, 2026 at 12:29 PM
 
 ## § 1303.42. Signature by representative - UCC 3-402
 
@@ -1076,6 +1094,8 @@ The obligation is owed to a person entitled to enforce the draft or to an indors
 
 ## § 1303.69. Discharge by cancellation or renunciation - UCC 3-604
 
+Discharge by cancellation or renunciation [UCC 3-604]
+
 (A) A person entitled to enforce an instrument, with or without consideration, may discharge the obligation of a party to pay the instrument in either of the following ways:
 
 (1) By surrender of the instrument to the party, destruction, mutilation, or cancellation of the instrument, cancellation or striking out of the party's signature, the addition of words to the instrument indicating discharge, or any other intentional voluntary act;
@@ -1084,7 +1104,9 @@ The obligation is owed to a person entitled to enforce the draft or to an indors
 
 (B) Cancellation or striking out of an indorsement pursuant to division (A) does not affect the status and rights of a party derived from the indorsement.
 
-(C) As used in this section, "signed," with respect to a record that is not a writing, includes the attachment to or logical association with the record of an electronic symbol, sound, or process with the present intent to adopt or accept the record.
+(C) The obligation of a party to pay a check is not discharged solely by destruction of the check in connection with a process in which information is extracted from the check and an image of the check is made and, subsequently, the information and image are transmitted for payment.
+
+Last updated July 20, 2026 at 3:05 PM
 
 ## § 1303.70. Discharge of secondary obligors - UCC 3-605
 
