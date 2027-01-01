@@ -1,7 +1,7 @@
 # Civil Practice Law and Rules — Evidence (CPLR codified evidence rules)
 
 > **Source:** https://legislation.nysenate.gov/api/3/laws/CVP?full=true
-> **Fetched:** 2026-05-14
+> **Fetched:** 2027-01-01
 > **Format:** verbatim conversion of the NY State Senate Open Legislation API JSON response
 
 > **NOT LEGAL ADVICE.** Generated content is a drafting aid; verify
@@ -181,6 +181,17 @@ thereto, by a person not present thereat, by means of any instrument,
 device or equipment; or
   (c) A person against whom the overhearing or recording described in
 paragraphs (a) and (b) was directed.
+  * 2-a. (a) Notwithstanding any inconsistent provisions of this section
+and article two hundred fifty of the penal law, no party to any
+court-annexed alternative dispute resolution proceeding or conference or
+mediation shall make an audio and/or visual recording of such
+proceeding, without the express consent of all parties to the proceeding
+and the mediator.
+  (b) No recording made in violation of this subdivision shall be
+admissible in any judicial, administrative, or arbitral proceeding.
+  (c) Any violation of this subdivision may be deemed contempt of court
+and shall be subject to fines or other sanction as the court may direct.
+  * NB Effective March 19, 2027
   3. An aggrieved person who is a party in any civil trial, hearing or
 proceeding before any court, or before any department, officer, agency,
 regulatory body, or other authority of the state, or a political
@@ -897,6 +908,47 @@ claimed to be a joint tort-feasor, offered by a defendant in mitigation
 of damages, shall be taken out of the hearing of the jury. The court
 shall deduct the proper amount, as determined pursuant to section 15-108
 of the general obligations law, from the award made by the jury.
+
+## § 4533-C. Rebuttable presumption of expenses in matrimonial actions
+
+* Rule 4533-c. Rebuttable presumption of expenses in matrimonial
+actions. 1. This rule applies to all actions wherein all or part of the
+relief sought is divorce, all actions brought in supreme court for
+custody or visitation, all applications to modify a supreme court order
+of custody or visitation, all actions wherein all or part of the relief
+sought is the dissolution, annulment or declaration of the nullity of a
+marriage, all proceedings to obtain a distribution of marital property
+following a foreign judgment of divorce, and all post-judgment
+proceedings following a judgment of divorce.
+  2. Notwithstanding anything to the contrary in rule four thousand five
+hundred thirty-three-a of this article, there shall be a rebuttable
+presumption that an itemized bill or invoice, receipted or marked paid,
+for court-ordered obligations, child related expenses, household
+expenses, goods, services or repairs in an amount not in excess of ten
+thousand dollars shall be admissible in evidence and establishes the
+necessity of and represents the reasonable value of such expenses,
+goods, services or repairs itemized therein in any action or proceeding
+set forth in subdivision one of this rule, provided that it is
+accompanied by an affirmation by the person, firm or corporation, or an
+authorized agent or employee thereof, providing such goods or services
+or making such repairs and charging for the same, stating that (a) it
+provided the goods or services or made the repairs for which the
+expenses were incurred in the amount indicated, (b) no part of the
+payment received therefor will be refunded to the debtor, and (c) the
+amounts itemized therein are the usual and customary rates charged for
+such expenses, goods, services or repairs by the affiant or the
+affiant's employer; and provided further that a true copy of such
+itemized bill or invoice together with a notice of intention to
+introduce such bill or invoice into evidence pursuant to this rule,
+indicating on its face that any objections must be in writing and set
+forth the basis for such objection or objections, is served upon the
+adverse party no later than thirty days prior to trial. Such presumption
+may be rebutted at trial only if the adverse party has served on the
+party submitting the bill or invoice and filed with the court a written
+notice of intention to rebut such bill or invoice setting forth the
+basis for such objection or objections no later than fifteen days prior
+to trial.
+  * NB Effective February 17, 2027
 
 ## § 4534. Standard of measurement used by surveyor
 

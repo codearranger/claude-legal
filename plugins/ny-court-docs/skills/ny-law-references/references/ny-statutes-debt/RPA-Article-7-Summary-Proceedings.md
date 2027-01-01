@@ -1,7 +1,7 @@
 # Real Property Actions and Proceedings Law (RPAPL) — Summary Proceedings to Recover Possession of Real Property (Holdover + Nonpayment)
 
 > **Source:** https://legislation.nysenate.gov/api/3/laws/RPA?full=true
-> **Fetched:** 2026-05-14
+> **Fetched:** 2027-01-01
 > **Format:** verbatim conversion of the NY State Senate Open Legislation API JSON response
 
 > **NOT LEGAL ADVICE.** Generated content is a drafting aid; verify
@@ -854,13 +854,15 @@ any provision for payment of rent.
 
 ## § 749-A. New York city marshals
 
-* § 749-a. New York city marshals. A marshal of the city of New York
-shall provide notice of execution of a warrant of eviction by physical
-posting of the notice and by an electronic filing. For purposes of this
-section, "electronic filing" shall mean an electronic filing as
-described in section twenty-one hundred three-a of the New York city
-civil court act.
-  * NB Repealed June 30, 2026
+§ 749-a. New York city marshals. A marshal of the city of New York
+shall provide notice of eviction in the manner prescribed in this
+article for the service of a notice of petition and by an electronic
+filing within one business day of service of the notice of eviction. For
+purposes of this section, "electronic filing" shall mean an electronic
+filing as described in section twenty-one hundred three-a of the New
+York city civil court act and "business day" shall mean any day other
+than Saturday or Sunday.
+  * NB Repealed June 30, 2028
 
 ## § 751. Stay upon paying rent or giving undertaking; discretionary stay outside city of New York
 

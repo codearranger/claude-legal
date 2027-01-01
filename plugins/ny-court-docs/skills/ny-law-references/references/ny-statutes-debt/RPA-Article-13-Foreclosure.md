@@ -1,7 +1,7 @@
 # Real Property Actions and Proceedings Law (RPAPL) — Action to Foreclose a Mortgage
 
 > **Source:** https://legislation.nysenate.gov/api/3/laws/RPA?full=true
-> **Fetched:** 2026-05-14
+> **Fetched:** 2027-01-01
 > **Format:** verbatim conversion of the NY State Senate Open Legislation API JSON response
 
 > **NOT LEGAL ADVICE.** Generated content is a drafting aid; verify
@@ -1529,7 +1529,7 @@ jurisdiction.
 homeowner or occupant to register.
   3. Any local law, ordinance or resolution that allows for the
 registration of residential mortgages in default may impose a
-registration fee not exceeding seventy-five dollars annually. A
+registration fee not exceeding three hundred dollars annually. A
 mortgagee and/or its agents are prohibited from passing along such fees
 to the mortgagor in default.
   4. For the purposes of this section, a mortgage default occurs when a
